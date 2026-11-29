@@ -3610,6 +3610,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@litleSDK",
+    "owner_url": "https://github.com/litleSDK",
+    "url": "https://github.com/litleSDK/launchreel",
+    "title": "litleSDK/launchreel",
+    "evidence": "LaunchReel () — On-chain AI launch trailers & Agen MCP video studio for v4.fun (Robinhood Chain & Solana)",
+    "published_at": "2026-11-27T13:32:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1091a20466e78e7d1d3a3638",
+    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.411328+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@lailaahsaniyah-debug",
+    "owner_url": "https://github.com/lailaahsaniyah-debug",
+    "url": "https://github.com/lailaahsaniyah-debug/TraceFarm",
+    "title": "lailaahsaniyah-debug/TraceFarm",
+    "evidence": "Agricultural Supply Chain Traceability Platform using Web2 and Solana Blockchain.",
+    "published_at": "2026-11-27T13:28:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9b1e40934bd2974e416a5a5b",
+    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.563619+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@raesander2832-del",
+    "owner_url": "https://github.com/raesander2832-del",
+    "url": "https://github.com/raesander2832-del/vrdynamics-contracts",
+    "title": "raesander2832-del/vrdynamics-contracts",
+    "evidence": "AI-audited Solana escrow and on-chain reputation protocol securing premium used car sales.",
+    "published_at": "2026-11-29T06:59:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "829dc8704692d2588fe5ca15",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.570783+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mavix21",
+    "owner_url": "https://github.com/mavix21",
+    "url": "https://github.com/mavix21/orchid-pay",
+    "title": "mavix21/orchid-pay",
+    "evidence": "Send dollars with a link. They cash out locally, no wallet or app needed.",
+    "published_at": "2026-11-29T06:57:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ea001aa8caf9533687feede7",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.708884+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fernando-mendoza",
+    "owner_url": "https://github.com/fernando-mendoza",
+    "url": "https://github.com/fernando-mendoza/guardadito",
+    "title": "fernando-mendoza/guardadito",
+    "evidence": "Guardadito: a family vault with rules on Solana (devnet). Android app with Mobile Wallet Adapter + Anchor program.",
+    "published_at": "2026-11-29T07:17:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3590d6b5347906d6e809f17e",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.845497+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jenzylove",
+    "owner_url": "https://github.com/jenzylove",
+    "url": "https://github.com/jenzylove/sayso",
+    "title": "jenzylove/sayso",
+    "evidence": "Mum says the cash amount on a call; the POS agent is paid exactly that on Solana. No card handed over, no PIN said out loud, no screen to read.",
+    "published_at": "2026-11-29T07:05:29+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4600e80e52dbbbc97c3f076c",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.980331+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Prashant-thakur77",
+    "owner_url": "https://github.com/Prashant-thakur77",
+    "url": "https://github.com/Prashant-thakur77/HOLDBACK",
+    "title": "Prashant-thakur77/HOLDBACK",
+    "evidence": "Every Solana payment gets an undo window, enforced on-chain and sized by a risk agent from cited scam evidence.",
+    "published_at": "2026-11-29T06:58:53+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7cf4464d1056f3b23594ed68",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.117118+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Treasure-cd",
+    "owner_url": "https://github.com/Treasure-cd",
+    "url": "https://github.com/Treasure-cd/veil-app",
+    "title": "Treasure-cd/veil-app",
+    "evidence": "Private payments and payroll on Solana. Checkout links, QR codes and scheduled payroll, designed to keep amounts and balances off the public ledger.",
+    "published_at": "2026-11-29T07:17:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ee6137ab41241451a2bab8f1",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.262385+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -3765,62 +3997,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "e321fdd7f801918942c7df1d",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@litleSDK",
-    "owner_url": "https://github.com/litleSDK",
-    "url": "https://github.com/litleSDK/launchreel",
-    "title": "litleSDK/launchreel",
-    "evidence": "LaunchReel () — On-chain AI launch trailers & Agen MCP video studio for v4.fun (Robinhood Chain & Solana)",
-    "published_at": "2026-11-27T13:32:01+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "1091a20466e78e7d1d3a3638",
-    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@lailaahsaniyah-debug",
-    "owner_url": "https://github.com/lailaahsaniyah-debug",
-    "url": "https://github.com/lailaahsaniyah-debug/TraceFarm",
-    "title": "lailaahsaniyah-debug/TraceFarm",
-    "evidence": "Agricultural Supply Chain Traceability Platform using Web2 and Solana Blockchain.",
-    "published_at": "2026-11-27T13:28:19+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: platform",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "9b1e40934bd2974e416a5a5b",
-    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -4663,6 +4839,171 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "28645142b12cb63e714fdffc",
     "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@omnmlr",
+    "owner_url": "https://github.com/omnmlr",
+    "url": "https://github.com/omnmlr/agus-ai",
+    "title": "omnmlr/agus-ai",
+    "evidence": "A marketplace for verifiable Android testing and AI evaluation, powered by Solana execution receipts and contributor compensation.",
+    "published_at": "2026-11-29T07:11:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: marketplace",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "55354d5a0a066e056e764430",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@alienx5499",
+    "owner_url": "https://github.com/alienx5499",
+    "url": "https://github.com/alienx5499/Siope",
+    "title": "alienx5499/Siope",
+    "evidence": "Day-rate cover for India's gig workers that pays out on Solana devnet when the internet is shut down. Nobody files a claim.",
+    "published_at": "2026-11-29T07:11:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ef96ee0671b3e42c68716d42",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@manfreddoudu-droid",
+    "owner_url": "https://github.com/manfreddoudu-droid",
+    "url": "https://github.com/manfreddoudu-droid/solinvoice-ag",
+    "title": "manfreddoudu-droid/solinvoice-ag",
+    "evidence": "AI-assisted Solana devnet invoices, payment links, on-chain verification, and Okyeame voice.",
+    "published_at": "2026-11-29T07:02:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "29616f4ec6bea203b59c9bee",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Migue3108",
+    "owner_url": "https://github.com/Migue3108",
+    "url": "https://github.com/Migue3108/mandate",
+    "title": "Migue3108/mandate",
+    "evidence": "On-chain treasury for AI agents on Solana — budgets, vendor limits, CFO approvals, anti double-pay. Built with Pollar.",
+    "published_at": "2026-11-29T06:59:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5829864c91570fa592522165",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@vaultic-win",
+    "owner_url": "https://github.com/vaultic-win",
+    "url": "https://github.com/vaultic-win/jetstreamer",
+    "title": "vaultic-win/jetstreamer",
+    "evidence": "A Solana project geared towards realtime indexing, research, and backfilling with support for all epochs in the history of Solana mainnet, capable of 4M+ TPS",
+    "published_at": "2026-11-29T07:07:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 8,
+      "forks": 6
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, dex",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "641f857ceba02babdc8d7170",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@maskarajr",
+    "owner_url": "https://github.com/maskarajr",
+    "url": "https://github.com/maskarajr/unrl",
+    "title": "maskarajr/unrl",
+    "evidence": "TLD-routed name resolution for ENS, SNS, Base Names, and Unstoppable Domains",
+    "published_at": "2026-11-29T07:06:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "abc017ea627369230d24d482",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

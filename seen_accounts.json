@@ -1079,14 +1079,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.411328+00:00"
   },
   "9b1e40934bd2974e416a5a5b": {
     "url": "https://github.com/lailaahsaniyah-debug/TraceFarm",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.563619+00:00"
   },
   "82e91ebfdf2590593bfb9a26": {
     "url": "https://github.com/vet402/vet402",
@@ -1494,6 +1496,96 @@
     "url": "https://github.com/r0ze998/wylls",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "829dc8704692d2588fe5ca15": {
+    "url": "https://github.com/raesander2832-del/vrdynamics-contracts",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.570783+00:00"
+  },
+  "ea001aa8caf9533687feede7": {
+    "url": "https://github.com/mavix21/orchid-pay",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.708884+00:00"
+  },
+  "3590d6b5347906d6e809f17e": {
+    "url": "https://github.com/fernando-mendoza/guardadito",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.845497+00:00"
+  },
+  "4600e80e52dbbbc97c3f076c": {
+    "url": "https://github.com/jenzylove/sayso",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:32.980331+00:00"
+  },
+  "7cf4464d1056f3b23594ed68": {
+    "url": "https://github.com/Prashant-thakur77/HOLDBACK",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.117118+00:00"
+  },
+  "ee6137ab41241451a2bab8f1": {
+    "url": "https://github.com/Treasure-cd/veil-app",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T07:21:33.262385+00:00"
+  },
+  "55354d5a0a066e056e764430": {
+    "url": "https://github.com/omnmlr/agus-ai",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ef96ee0671b3e42c68716d42": {
+    "url": "https://github.com/alienx5499/Siope",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "29616f4ec6bea203b59c9bee": {
+    "url": "https://github.com/manfreddoudu-droid/solinvoice-ag",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5829864c91570fa592522165": {
+    "url": "https://github.com/Migue3108/mandate",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "641f857ceba02babdc8d7170": {
+    "url": "https://github.com/vaultic-win/jetstreamer",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 58,
+    "delivery_state": "PENDING"
+  },
+  "abc017ea627369230d24d482": {
+    "url": "https://github.com/maskarajr/unrl",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
