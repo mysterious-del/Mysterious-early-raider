@@ -43,7 +43,7 @@ def save(p,v):
 
 def search(chain,expr):
  cutoff=(now()-timedelta(days=DAYS)).date().isoformat()
- q=f"({expr}) created:>={cutoff} fork:false"
+ q=f"{expr} created:>={cutoff} fork:false"
  try:
   r=S.get("https://api.github.com/search/repositories",params={"q":q,"sort":"updated","order":"desc","per_page":50},timeout=20)
   if r.status_code==403: print("GitHub rate limit/access restriction:",chain); return []
