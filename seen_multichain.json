@@ -80,42 +80,42 @@
     "repository": "https://github.com/JacobEscoto/kredowork"
   },
   "5b4d1d5451d1c681b94cd134": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418906+00:00",
     "repository": "https://github.com/Sammy949/reliefvault"
   },
   "ba8729929053acf9b443e0c3": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418907+00:00",
     "repository": "https://github.com/mariodavis/sautipay"
   },
   "0ff331a9221cbdfded98c58b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418909+00:00",
     "repository": "https://github.com/fernando-mendoza/guardadito"
   },
   "8167743cad49ed44ca30188a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418911+00:00",
     "repository": "https://github.com/ItsPranavC/fomo-wallet-alerts-poller"
   },
   "b49959674b71869f1ec06b7b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418913+00:00",
     "repository": "https://github.com/josemichaelsilva-web/somos-protocol"
   },
   "ba98b1312ff95314a65cecdb": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418914+00:00",
     "repository": "https://github.com/Alike001/tabs"
   },
   "618e93e201171da6d5475b6d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418917+00:00",
     "repository": "https://github.com/crypspider/mintradar"
   },
   "5c9124b9ef45f54efe300821": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418919+00:00",
     "repository": "https://github.com/Ashutosh0x/mobilecloud-platform"
   },
@@ -1053,5 +1053,205 @@
     "sent": false,
     "first_seen_at": "2026-11-29T07:15:45.787315+00:00",
     "repository": "https://github.com/Clearanc3turbo/Ledger-sentry-analayzer"
+  },
+  "f19f048a579d86e50eed7dea": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:30.002443+00:00",
+    "repository": "https://github.com/audren-xyz/audren"
+  },
+  "86ce6e79128b106aa2ab2397": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:30.888055+00:00",
+    "repository": "https://github.com/Admuad/launch-guardian"
+  },
+  "8819d4cdd5e49c4642afeba4": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:31.752387+00:00",
+    "repository": "https://github.com/andresouzalima1993/meme-desk-sim"
+  },
+  "7a4c006d253d69069fdc9fb6": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:32.583020+00:00",
+    "repository": "https://github.com/fahadulalim93-cloud/sol-sniper-pro"
+  },
+  "419a46bf9024c922887e4b97": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:33.498575+00:00",
+    "repository": "https://github.com/zann06/commons-mini-dao"
+  },
+  "986219558dd0d98b2e1c8081": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:34.556304+00:00",
+    "repository": "https://github.com/Fashich/Groundgraph"
+  },
+  "4375c46a03bbf40fa74b34da": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:35.452223+00:00",
+    "repository": "https://github.com/agent402-dev/agent402-toolkit"
+  },
+  "764ceb129addbf55b707b678": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284437+00:00",
+    "repository": "https://github.com/LimiNode/tg-payment-monitor"
+  },
+  "c2989623e83c72a3e749675e": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284463+00:00",
+    "repository": "https://github.com/xyjlk/go-usdt-monitor"
+  },
+  "8a0d6612a3e7cc1df91c38be": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284466+00:00",
+    "repository": "https://github.com/HyperDanisH/dework"
+  },
+  "571c39959316700ebfa34498": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284470+00:00",
+    "repository": "https://github.com/EAnge1o/paytape"
+  },
+  "5c4a8506b6aa101cba3a669c": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284473+00:00",
+    "repository": "https://github.com/Anuelss/makefun-btc-race-4h-20261129-1500"
+  },
+  "75997b18d1b867cdb69dda0b": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284475+00:00",
+    "repository": "https://github.com/ahmedaslamuk-coder/BeatSplit"
+  },
+  "9a882f05deb083130b3f4c71": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284477+00:00",
+    "repository": "https://github.com/keeganthomp/brim"
+  },
+  "e83edffde92f4b7e918a299d": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284480+00:00",
+    "repository": "https://github.com/cris0d3v/skills-ai-dev"
+  },
+  "d277f141b134c2ccdf2632c3": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284482+00:00",
+    "repository": "https://github.com/chenn19I/Dodmono-X"
+  },
+  "7e3c0b83c768b08fc2e54ed2": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284485+00:00",
+    "repository": "https://github.com/89rat/sol-mandate-agent"
+  },
+  "adffe9ebad2c4a1c9619d314": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284487+00:00",
+    "repository": "https://github.com/maxxexee/pulse-markets"
+  },
+  "fecca35dde0ef0e6940b6d9f": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284490+00:00",
+    "repository": "https://github.com/BrianObonyo/defi-vault"
+  },
+  "54e3d6a50b03e20d41dad432": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284492+00:00",
+    "repository": "https://github.com/ichasultan970-art/btc-race-4h-20261129-1500"
+  },
+  "d3875cd2e58f48459711c5f6": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284494+00:00",
+    "repository": "https://github.com/niaragaed/niara-wallet"
+  },
+  "41651ce7901c0d04ccb35c7e": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284496+00:00",
+    "repository": "https://github.com/BeautyBenedict/EVDA"
+  },
+  "db5d4bdc61087163c05bf908": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284498+00:00",
+    "repository": "https://github.com/whatsgood200/quorrel"
+  },
+  "94f0b110bdbb42009f913e44": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284500+00:00",
+    "repository": "https://github.com/shippedagents/shipped-agents"
+  },
+  "f4af9e8a387697ace286d788": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284502+00:00",
+    "repository": "https://github.com/se-umerkhan/bounty-network"
+  },
+  "74f66c86e5e0c840ea5308a3": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284504+00:00",
+    "repository": "https://github.com/rutuja2007/NFT-Nest-Project"
+  },
+  "199e2ea3e46169d6f3e2d536": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284506+00:00",
+    "repository": "https://github.com/p8zvvckk5s-jpg/blood-donation-management-dapp"
+  },
+  "c18c281ebb054d6e82d7926c": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284507+00:00",
+    "repository": "https://github.com/Velidia/skillshield"
+  },
+  "d9b94ee5c86b800c350ceb98": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284509+00:00",
+    "repository": "https://github.com/MaameAchiaa/vulnledger-dapp"
+  },
+  "6381c1e2ed1517a2301fcdb5": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284511+00:00",
+    "repository": "https://github.com/awlinapp/awlin-skill"
+  },
+  "9a5ad6a6a0ba18186c926ac2": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284513+00:00",
+    "repository": "https://github.com/Devanshu-Banerjee236/certproof"
+  },
+  "a0eb62fe8254f711c3197b05": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284514+00:00",
+    "repository": "https://github.com/nickmaio/antiety-community-wallet"
+  },
+  "fc10b0e4f1ccf7fca00a7800": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284516+00:00",
+    "repository": "https://github.com/MinervaQuantum/minerva-bridge"
+  },
+  "e164f38c2eff2d8a7c6f190e": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284518+00:00",
+    "repository": "https://github.com/secrypta/probix-7702"
+  },
+  "4ab8c60b20e1a77ea9d45828": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284520+00:00",
+    "repository": "https://github.com/cipherhouse-hq/base-usdc-allowance-check"
+  },
+  "048220ae4a6dd67e0720e25a": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284522+00:00",
+    "repository": "https://github.com/chiateaa/AgentStreak"
+  },
+  "ad4b38c7f0a8c24c7a173a24": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284525+00:00",
+    "repository": "https://github.com/chanasarif11-jpg/Tickora"
+  },
+  "32a1610529daa55041481d4d": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284527+00:00",
+    "repository": "https://github.com/illumi-d/agentshield"
+  },
+  "62dcfcccb13e289043804d9f": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284529+00:00",
+    "repository": "https://github.com/reallzaish/SkillChain"
+  },
+  "017397309118c8445c47bf67": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T17:44:36.284531+00:00",
+    "repository": "https://github.com/Anshulsantoshi/auren-risk-sentinel"
   }
 }
