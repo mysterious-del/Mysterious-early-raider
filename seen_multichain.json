@@ -40,42 +40,42 @@
     "repository": "https://github.com/sementsul/sementsul-dex"
   },
   "9005d47c6f5f0dc973413ec6": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418886+00:00",
     "repository": "https://github.com/devsignal2682/paygem"
   },
   "24b0e7ab7e05893ade1e8d22": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418889+00:00",
     "repository": "https://github.com/mazhic87/sage-x402-py"
   },
   "7da919bea8e0897193a7a48b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418892+00:00",
     "repository": "https://github.com/MyToasterIsCrying/solana-paper-bot"
   },
   "7fab4de91e5348ba9e5dde45": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418895+00:00",
     "repository": "https://github.com/sapgun/veil-solana-privacy"
   },
   "8a13a4a70e62a10e14ec96d6": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418898+00:00",
     "repository": "https://github.com/LSUDOKO/ClawRush-Live"
   },
   "5a9195371dfc04d776cebe52": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418900+00:00",
     "repository": "https://github.com/qntx/fiat24"
   },
   "92c7bea12e2211974c974ea3": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418902+00:00",
     "repository": "https://github.com/samgbm/aipacto"
   },
   "4034f5558cfa6b0c926405e8": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418904+00:00",
     "repository": "https://github.com/JacobEscoto/kredowork"
   },
@@ -958,5 +958,100 @@
     "sent": false,
     "first_seen_at": "2026-11-29T06:04:00.419185+00:00",
     "repository": "https://github.com/lionel-tlb/crop-yield-validation-study"
+  },
+  "d6ec6a9fb4d39e4d93e33357": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:39.824240+00:00",
+    "repository": "https://github.com/abaadi931/sol-desk"
+  },
+  "bcb39f96aa551747bb50ceaf": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:40.706177+00:00",
+    "repository": "https://github.com/omnmlr/agus-ai"
+  },
+  "089e544718555c73d8e9bae7": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:41.703973+00:00",
+    "repository": "https://github.com/jenzylove/sayso"
+  },
+  "358ae80008843bc58cabc3d4": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:42.595547+00:00",
+    "repository": "https://github.com/Migue3108/mandate"
+  },
+  "efcffd612f2e0007c8138386": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:43.174854+00:00",
+    "repository": "https://github.com/raesander2832-del/vrdynamics-contracts"
+  },
+  "a5b3caf0c8947618d3d3e146": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:44.034256+00:00",
+    "repository": "https://github.com/Prashant-thakur77/HOLDBACK"
+  },
+  "641d6cad7de1ab1f85fdb7e0": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:44.907463+00:00",
+    "repository": "https://github.com/mavix21/orchid-pay"
+  },
+  "d25677e8851ceec884aad7af": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787260+00:00",
+    "repository": "https://github.com/dcablorh/solgo"
+  },
+  "3146d07cf55067e17a10e62c": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787291+00:00",
+    "repository": "https://github.com/lailaahsaniyah-debug/TraceFarm"
+  },
+  "3be68aceea85c2ad85ab25c4": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787294+00:00",
+    "repository": "https://github.com/nickthelegend/clashyfun-solana-hackathon"
+  },
+  "12e0dbb2c75f99816ec9dd06": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787297+00:00",
+    "repository": "https://github.com/nichosol/stance"
+  },
+  "01d856e1402c1e353270dfb6": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787299+00:00",
+    "repository": "https://github.com/vbovu/promise-relay"
+  },
+  "c16a0b5e3480549bf1414c8c": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787302+00:00",
+    "repository": "https://github.com/mikemoulder/payon"
+  },
+  "36e1e8264c170f78458d5229": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787304+00:00",
+    "repository": "https://github.com/nomso2/SOL-PAY-ESCROW-"
+  },
+  "458a499bfd6a541ccfc021c6": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787307+00:00",
+    "repository": "https://github.com/Anish2804/pulse-prediction-market"
+  },
+  "1c63646ccecc6c56a8e98911": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787309+00:00",
+    "repository": "https://github.com/sora200419/leashpay"
+  },
+  "fd9c5b203b9dcf743e2a6c32": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787311+00:00",
+    "repository": "https://github.com/talkiebox/custody-core"
+  },
+  "ce0d7080a7fc2a90a8181ad7": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787313+00:00",
+    "repository": "https://github.com/Clearanc3turbo/slyther-analyzer"
+  },
+  "a8a7974fc3bd013b73cbef77": {
+    "sent": false,
+    "first_seen_at": "2026-11-29T07:15:45.787315+00:00",
+    "repository": "https://github.com/Clearanc3turbo/Ledger-sentry-analayzer"
   }
 }

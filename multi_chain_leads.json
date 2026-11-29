@@ -204,7 +204,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418886+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "24b0e7ab7e05893ade1e8d22",
@@ -227,7 +227,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418889+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "7da919bea8e0897193a7a48b",
@@ -250,7 +250,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418892+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "7fab4de91e5348ba9e5dde45",
@@ -273,7 +273,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418895+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "8a13a4a70e62a10e14ec96d6",
@@ -296,7 +296,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418898+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "5a9195371dfc04d776cebe52",
@@ -319,7 +319,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418900+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "92c7bea12e2211974c974ea3",
@@ -342,7 +342,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418902+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "4034f5558cfa6b0c926405e8",
@@ -365,7 +365,7 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.418904+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "5b4d1d5451d1c681b94cd134",
@@ -4396,6 +4396,447 @@
     "possible_x_profile": null,
     "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
     "first_seen_at": "2026-11-29T06:04:00.419185+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "d6ec6a9fb4d39e4d93e33357",
+    "ecosystem": "Solana",
+    "project": "abaadi931/sol-desk",
+    "description": "View-only live dashboard of a paper-trading Solana desk (no real funds).",
+    "github_owner": "abaadi931",
+    "github_profile": "https://github.com/abaadi931",
+    "repository": "https://github.com/abaadi931/sol-desk",
+    "created_at": "2026-11-18T07:07:48Z",
+    "last_updated": "2026-11-29T07:14:16Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:39.824240+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "bcb39f96aa551747bb50ceaf",
+    "ecosystem": "Solana",
+    "project": "omnmlr/agus-ai",
+    "description": "A marketplace for verifiable Android testing and AI evaluation, powered by Solana execution receipts and contributor compensation.",
+    "github_owner": "omnmlr",
+    "github_profile": "https://github.com/omnmlr",
+    "repository": "https://github.com/omnmlr/agus-ai",
+    "created_at": "2026-11-26T15:35:22Z",
+    "last_updated": "2026-11-29T07:11:08Z",
+    "stars": 1,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:40.706177+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "089e544718555c73d8e9bae7",
+    "ecosystem": "Solana",
+    "project": "jenzylove/sayso",
+    "description": "Mum says the cash amount on a call; the POS agent is paid exactly that on Solana. No card handed over, no PIN said out loud, no screen to read.",
+    "github_owner": "jenzylove",
+    "github_profile": "https://github.com/jenzylove",
+    "repository": "https://github.com/jenzylove/sayso",
+    "created_at": "2026-11-27T09:39:51Z",
+    "last_updated": "2026-11-29T07:05:29Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:41.703973+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "358ae80008843bc58cabc3d4",
+    "ecosystem": "Solana",
+    "project": "Migue3108/mandate",
+    "description": "On-chain treasury for AI agents on Solana — budgets, vendor limits, CFO approvals, anti double-pay. Built with Pollar.",
+    "github_owner": "Migue3108",
+    "github_profile": "https://github.com/Migue3108",
+    "repository": "https://github.com/Migue3108/mandate",
+    "created_at": "2026-11-28T00:15:53Z",
+    "last_updated": "2026-11-29T06:59:07Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:42.595547+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "efcffd612f2e0007c8138386",
+    "ecosystem": "Solana",
+    "project": "raesander2832-del/vrdynamics-contracts",
+    "description": "AI-audited Solana escrow and on-chain reputation protocol securing premium used car sales.",
+    "github_owner": "raesander2832-del",
+    "github_profile": "https://github.com/raesander2832-del",
+    "repository": "https://github.com/raesander2832-del/vrdynamics-contracts",
+    "created_at": "2026-11-27T06:31:11Z",
+    "last_updated": "2026-11-29T06:59:00Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": {
+      "url": "https://x.com/Techmeme",
+      "evidence": "Techmeme on X: \"Sources: Verizon is in talks to buy fiber ...",
+      "status": "Possible match — verify manually"
+    },
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:43.174854+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "a5b3caf0c8947618d3d3e146",
+    "ecosystem": "Solana",
+    "project": "Prashant-thakur77/HOLDBACK",
+    "description": "Every Solana payment gets an undo window, enforced on-chain and sized by a risk agent from cited scam evidence.",
+    "github_owner": "Prashant-thakur77",
+    "github_profile": "https://github.com/Prashant-thakur77",
+    "repository": "https://github.com/Prashant-thakur77/HOLDBACK",
+    "created_at": "2026-11-27T13:09:42Z",
+    "last_updated": "2026-11-29T06:58:53Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:44.034256+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "641d6cad7de1ab1f85fdb7e0",
+    "ecosystem": "Solana",
+    "project": "mavix21/orchid-pay",
+    "description": "Send dollars with a link. They cash out locally, no wallet or app needed.",
+    "github_owner": "mavix21",
+    "github_profile": "https://github.com/mavix21",
+    "repository": "https://github.com/mavix21/orchid-pay",
+    "created_at": "2026-11-27T14:44:34Z",
+    "last_updated": "2026-11-29T06:57:04Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:44.907463+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "d25677e8851ceec884aad7af",
+    "ecosystem": "Solana",
+    "project": "dcablorh/solgo",
+    "description": "gamed perps on solana",
+    "github_owner": "dcablorh",
+    "github_profile": "https://github.com/dcablorh",
+    "repository": "https://github.com/dcablorh/solgo",
+    "created_at": "2026-11-27T15:28:02Z",
+    "last_updated": "2026-11-29T06:55:30Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787260+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "3146d07cf55067e17a10e62c",
+    "ecosystem": "Solana",
+    "project": "lailaahsaniyah-debug/TraceFarm",
+    "description": "Agricultural Supply Chain Traceability Platform using Web2 and Solana Blockchain.",
+    "github_owner": "lailaahsaniyah-debug",
+    "github_profile": "https://github.com/lailaahsaniyah-debug",
+    "repository": "https://github.com/lailaahsaniyah-debug/TraceFarm",
+    "created_at": "2026-11-27T13:27:04Z",
+    "last_updated": "2026-11-29T06:54:00Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787291+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "3be68aceea85c2ad85ab25c4",
+    "ecosystem": "Solana",
+    "project": "nickthelegend/clashyfun-solana-hackathon",
+    "description": "Clashy: PvP trading game on Solana + MagicBlock. Clash 1v1, squad up, play 150+ games. Dev3pack Global Hackathon 2026.",
+    "github_owner": "nickthelegend",
+    "github_profile": "https://github.com/nickthelegend",
+    "repository": "https://github.com/nickthelegend/clashyfun-solana-hackathon",
+    "created_at": "2026-11-28T09:17:36Z",
+    "last_updated": "2026-11-29T06:53:04Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787294+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "12e0dbb2c75f99816ec9dd06",
+    "ecosystem": "Solana",
+    "project": "nichosol/stance",
+    "description": "Know your crypto risk profile, set a loss limit you can't quietly raise, and see which apps fit you. Solana devnet + Anchor + React.",
+    "github_owner": "nichosol",
+    "github_profile": "https://github.com/nichosol",
+    "repository": "https://github.com/nichosol/stance",
+    "created_at": "2026-11-28T22:06:08Z",
+    "last_updated": "2026-11-29T06:52:42Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787297+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "01d856e1402c1e353270dfb6",
+    "ecosystem": "Solana",
+    "project": "vbovu/promise-relay",
+    "description": "Promise Relay: fully-backed offline payment promises on Solana devnet with Supabase and Firecrawl evidence grounding",
+    "github_owner": "vbovu",
+    "github_profile": "https://github.com/vbovu",
+    "repository": "https://github.com/vbovu/promise-relay",
+    "created_at": "2026-11-29T06:47:46Z",
+    "last_updated": "2026-11-29T06:51:03Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787299+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "c16a0b5e3480549bf1414c8c",
+    "ecosystem": "Solana",
+    "project": "mikemoulder/payon",
+    "description": "One merchant account for Solana payments at the counter, online and from AI agents. Built on Pollar, Solana, Solana Mobile and Supabase.",
+    "github_owner": "mikemoulder",
+    "github_profile": "https://github.com/mikemoulder",
+    "repository": "https://github.com/mikemoulder/payon",
+    "created_at": "2026-11-28T17:21:28Z",
+    "last_updated": "2026-11-29T06:50:49Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787302+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "36e1e8264c170f78458d5229",
+    "ecosystem": "Solana",
+    "project": "nomso2/SOL-PAY-ESCROW-",
+    "description": "Sol Pay is a Solana wallet demo for sending SOL with no internet on the sender's or receiver's phone. The sender authenticates, then shows a QR code and a one time 5-digit code. The receiver scans the QR or enters the code to accept the payment. Any phone that later gets online submits it to the Solana network.",
+    "github_owner": "nomso2",
+    "github_profile": "https://github.com/nomso2",
+    "repository": "https://github.com/nomso2/SOL-PAY-ESCROW-",
+    "created_at": "2026-11-29T06:29:17Z",
+    "last_updated": "2026-11-29T06:43:36Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787304+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "458a499bfd6a541ccfc021c6",
+    "ecosystem": "Solana",
+    "project": "Anish2804/pulse-prediction-market",
+    "description": "PULSE: Real-Time Prediction Market Trading Terminal. React + TypeScript, CLOB matching engine with integer ledger, live order book, portfolio, Solana wallet sign-in. Simulated trading with demo USDC.",
+    "github_owner": "Anish2804",
+    "github_profile": "https://github.com/Anish2804",
+    "repository": "https://github.com/Anish2804/pulse-prediction-market",
+    "created_at": "2026-11-28T22:41:23Z",
+    "last_updated": "2026-11-29T06:41:20Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787307+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "1c63646ccecc6c56a8e98911",
+    "ecosystem": "Solana",
+    "project": "sora200419/leashpay",
+    "description": "On-chain spending guardrails for AI agents on Solana (Dev3pack hackathon)",
+    "github_owner": "sora200419",
+    "github_profile": "https://github.com/sora200419",
+    "repository": "https://github.com/sora200419/leashpay",
+    "created_at": "2026-11-27T12:52:18Z",
+    "last_updated": "2026-11-29T06:37:42Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787309+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "fd9c5b203b9dcf743e2a6c32",
+    "ecosystem": "Base",
+    "project": "talkiebox/custody-core",
+    "description": "A ledger-based blockchain custody wallet backend.",
+    "github_owner": "talkiebox",
+    "github_profile": "https://github.com/talkiebox",
+    "repository": "https://github.com/talkiebox/custody-core",
+    "created_at": "2026-11-25T05:54:13Z",
+    "last_updated": "2026-11-29T06:32:22Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787311+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "ce0d7080a7fc2a90a8181ad7",
+    "ecosystem": "Cosmos",
+    "project": "Clearanc3turbo/slyther-analyzer",
+    "description": "Deterministic static security scanner for EVM, Cosmos SDK, and Bitcoin codebases with SARIF v2.1.0 output",
+    "github_owner": "Clearanc3turbo",
+    "github_profile": "https://github.com/Clearanc3turbo",
+    "repository": "https://github.com/Clearanc3turbo/slyther-analyzer",
+    "created_at": "2026-11-26T11:26:22Z",
+    "last_updated": "2026-11-26T12:43:28Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Cosmos ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787313+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "a8a7974fc3bd013b73cbef77",
+    "ecosystem": "Cosmos",
+    "project": "Clearanc3turbo/Ledger-sentry-analayzer",
+    "description": "LedgerSentry — deterministic static security scanner for EVM, Cosmos SDK, and Bitcoin codebases with SARIF v2.1.0 output.",
+    "github_owner": "Clearanc3turbo",
+    "github_profile": "https://github.com/Clearanc3turbo",
+    "repository": "https://github.com/Clearanc3turbo/Ledger-sentry-analayzer",
+    "created_at": "2026-11-26T11:23:07Z",
+    "last_updated": "2026-11-26T11:23:10Z",
+    "stars": 0,
+    "score": 62,
+    "signals": [
+      "Cosmos ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days",
+      "Low-star repository; visibility may be limited"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "first_seen_at": "2026-11-29T07:15:45.787315+00:00",
     "delivery_state": "PENDING"
   }
 ]
