@@ -1158,35 +1158,40 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:49.977364+00:00"
   },
   "fed2d428270831e5db9dda6c": {
     "url": "https://github.com/imDev2023/testing-pipeline",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.183634+00:00"
   },
   "f130941e24d2144c1080bff5": {
     "url": "https://github.com/agent402-dev/agent402-toolkit",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.309176+00:00"
   },
   "1f1c8be1e484d1a76204f0ff": {
     "url": "https://github.com/MarketWhaleApp/reclaim-cli",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.456242+00:00"
   },
   "de31a4670fff6c6833c231eb": {
     "url": "https://github.com/andreolf/solbeat",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.607033+00:00"
   },
   "153b407b2e6e97ee7d21b60f": {
     "url": "https://github.com/b4chain/b4chain",
@@ -1283,7 +1288,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.728894+00:00"
   },
   "7c624d9ff20a73f0fbd262db": {
     "url": "https://github.com/andresouzalima1993/meme-desk-sim",
@@ -1665,6 +1671,43 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "dd64e51500846ef31a629727": {
+    "url": "https://github.com/openfinance-tech/mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:49.704108+00:00"
+  },
+  "a4ff93517f577fbb36356bd5": {
+    "url": "https://github.com/alihanarica/morpheus",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:49.826805+00:00"
+  },
+  "206f5c7e7276efc19982d5b1": {
+    "url": "https://github.com/allibaba112/solana-openguard",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a3967f40f8bd2ca18fe9c36f": {
+    "url": "https://github.com/Ahmaaedy/DCrypt",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c8dac125b81afbc56ddebe1a": {
+    "url": "https://github.com/searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }

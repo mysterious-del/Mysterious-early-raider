@@ -4072,6 +4072,236 @@
   },
   {
     "source": "GitHub",
+    "handle": "@TrustlessMike",
+    "owner_url": "https://github.com/TrustlessMike",
+    "url": "https://github.com/TrustlessMike/turgalium",
+    "title": "TrustlessMike/turgalium",
+    "evidence": "Zero-fee open-source 30-chain DeFi & dust migrator to Solana (MIT) — 1-click DeFi extraction, EIP-5792/7702 batching, Circle CCTP V2 Fast Transfer, and Claude MCP / ChatGPT plugins",
+    "published_at": "2026-11-27T18:30:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6fa02ed9ea20721668def941",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:49.977364+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@imDev2023",
+    "owner_url": "https://github.com/imDev2023",
+    "url": "https://github.com/imDev2023/testing-pipeline",
+    "title": "imDev2023/testing-pipeline",
+    "evidence": "The internal home of Aviary: a terminal and on-chain products built on Pipeline, a permissionless router for experimental Solana markets.",
+    "published_at": "2026-11-27T18:21:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: product",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fed2d428270831e5db9dda6c",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.183634+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@agent402-dev",
+    "owner_url": "https://github.com/agent402-dev",
+    "url": "https://github.com/agent402-dev/agent402-toolkit",
+    "title": "agent402-dev/agent402-toolkit",
+    "evidence": "Open-source x402 toolkit: seller helpers, a buyer MCP wallet with spend limits (Solana + Base), and bonded jobs on Solana.",
+    "published_at": "2026-11-27T18:16:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f130941e24d2144c1080bff5",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.309176+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@MarketWhaleApp",
+    "owner_url": "https://github.com/MarketWhaleApp",
+    "url": "https://github.com/MarketWhaleApp/reclaim-cli",
+    "title": "MarketWhaleApp/reclaim-cli",
+    "evidence": "Open-source CLI for reclaim.mwh.app that analyzes Solana wallets and executes batch reclaim transactions locally.",
+    "published_at": "2026-11-27T18:42:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1f1c8be1e484d1a76204f0ff",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.456242+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@andreolf",
+    "owner_url": "https://github.com/andreolf",
+    "url": "https://github.com/andreolf/solbeat",
+    "title": "andreolf/solbeat",
+    "evidence": "The heartbeat terminal for the Solana network — zero-key, auto-updating ecosystem report & dashboard",
+    "published_at": "2026-11-27T18:35:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dashboard",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "de31a4670fff6c6833c231eb",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.607033+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fabien-pierret",
+    "owner_url": "https://github.com/fabien-pierret",
+    "url": "https://github.com/fabien-pierret/rugradar-solana",
+    "title": "fabien-pierret/rugradar-solana",
+    "evidence": "RugRadar / Solana SIPS_infinity Forensics — Transfer-Free Coordinated Pack Detector (Lean 4.36.0, 45 theorems, 0 sorry, MIT)",
+    "published_at": "2026-11-28T01:50:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a370810e7c1b968d27cca239",
+    "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:50.728894+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@openfinance-tech",
+    "owner_url": "https://github.com/openfinance-tech",
+    "url": "https://github.com/openfinance-tech/mcp",
+    "title": "openfinance-tech/mcp",
+    "evidence": "Easy trading MCP server for AI agents. Crypto, perps, stocks, prediction markets, forex, defi and memecoins.",
+    "published_at": "2026-11-29T22:22:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dd64e51500846ef31a629727",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:49.704108+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@alihanarica",
+    "owner_url": "https://github.com/alihanarica",
+    "url": "https://github.com/alihanarica/morpheus",
+    "title": "alihanarica/morpheus",
+    "evidence": "Autonomous, fail-closed multi-agent on-chain trading engine (SQLite WAL, <1ms exit engine, shadow calibration, dual-locked live DEX adapter). Paper mode by default.",
+    "published_at": "2026-11-29T22:41:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a4ff93517f577fbb36356bd5",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T22:53:49.826805+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -4252,144 +4482,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@TrustlessMike",
-    "owner_url": "https://github.com/TrustlessMike",
-    "url": "https://github.com/TrustlessMike/turgalium",
-    "title": "TrustlessMike/turgalium",
-    "evidence": "Zero-fee open-source 30-chain DeFi & dust migrator to Solana (MIT) — 1-click DeFi extraction, EIP-5792/7702 batching, Circle CCTP V2 Fast Transfer, and Claude MCP / ChatGPT plugins",
-    "published_at": "2026-11-27T18:30:18+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6fa02ed9ea20721668def941",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@imDev2023",
-    "owner_url": "https://github.com/imDev2023",
-    "url": "https://github.com/imDev2023/testing-pipeline",
-    "title": "imDev2023/testing-pipeline",
-    "evidence": "The internal home of Aviary: a terminal and on-chain products built on Pipeline, a permissionless router for experimental Solana markets.",
-    "published_at": "2026-11-27T18:21:57+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: product",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "fed2d428270831e5db9dda6c",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@agent402-dev",
-    "owner_url": "https://github.com/agent402-dev",
-    "url": "https://github.com/agent402-dev/agent402-toolkit",
-    "title": "agent402-dev/agent402-toolkit",
-    "evidence": "Open-source x402 toolkit: seller helpers, a buyer MCP wallet with spend limits (Solana + Base), and bonded jobs on Solana.",
-    "published_at": "2026-11-27T18:16:49+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "f130941e24d2144c1080bff5",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@MarketWhaleApp",
-    "owner_url": "https://github.com/MarketWhaleApp",
-    "url": "https://github.com/MarketWhaleApp/reclaim-cli",
-    "title": "MarketWhaleApp/reclaim-cli",
-    "evidence": "Open-source CLI for reclaim.mwh.app that analyzes Solana wallets and executes batch reclaim transactions locally.",
-    "published_at": "2026-11-27T18:42:10+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app, wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "1f1c8be1e484d1a76204f0ff",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@andreolf",
-    "owner_url": "https://github.com/andreolf",
-    "url": "https://github.com/andreolf/solbeat",
-    "title": "andreolf/solbeat",
-    "evidence": "The heartbeat terminal for the Solana network — zero-key, auto-updating ecosystem report & dashboard",
-    "published_at": "2026-11-27T18:35:51+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi, dashboard",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "de31a4670fff6c6833c231eb",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@b4chain",
     "owner_url": "https://github.com/b4chain",
     "url": "https://github.com/b4chain/b4chain",
@@ -4545,34 +4637,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "ad5d87b6bd5481b3f763a1a3",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@fabien-pierret",
-    "owner_url": "https://github.com/fabien-pierret",
-    "url": "https://github.com/fabien-pierret/rugradar-solana",
-    "title": "fabien-pierret/rugradar-solana",
-    "evidence": "RugRadar / Solana SIPS_infinity Forensics — Transfer-Free Coordinated Pack Detector (Lean 4.36.0, 45 theorems, 0 sorry, MIT)",
-    "published_at": "2026-11-28T01:50:07+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "a370810e7c1b968d27cca239",
-    "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -5289,6 +5353,87 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "0b9aa43aa571e7f89bb22beb",
     "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@allibaba112",
+    "owner_url": "https://github.com/allibaba112",
+    "url": "https://github.com/allibaba112/solana-openguard",
+    "title": "allibaba112/solana-openguard",
+    "evidence": "Open-source Solana token transparency, blockchain education and developer onboarding platform. Built with Africa in mind, accessible to the world.",
+    "published_at": "2026-11-29T22:44:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "206f5c7e7276efc19982d5b1",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Ahmaaedy",
+    "owner_url": "https://github.com/Ahmaaedy",
+    "url": "https://github.com/Ahmaaedy/DCrypt",
+    "title": "Ahmaaedy/DCrypt",
+    "evidence": "Dcrypt, A Solana memecoin trading research system. Paper-trades memecoins using signals from DexScreener trending tokens, whale wallet tracking, and Telegram channels. Logs every signal and trade to SQLite for analysis.",
+    "published_at": "2026-11-29T22:39:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a3967f40f8bd2ca18fe9c36f",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@searadacunha",
+    "owner_url": "https://github.com/searadacunha",
+    "url": "https://github.com/searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS",
+    "title": "searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS",
+    "evidence": "Polymarket funding and flow investigations with point-in-time replays, archived evidence and frozen out-of-sample tests. No edge validated; no insider identified.",
+    "published_at": "2026-11-29T22:43:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 6,
+      "forks": 0
+    },
+    "score": 54,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c8dac125b81afbc56ddebe1a",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
