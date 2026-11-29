@@ -4,18 +4,18 @@ from urllib.parse import quote, urlparse
 import requests
 
 CHAINS = {
- "Solana": '"solana" OR "anchor-lang"',
- "Ethereum": '"ethereum" OR "solidity" OR "evm"',
- "Base": '"base chain" OR "base network"',
- "BNB Chain": '"BNB Chain" OR "BSC" OR "Binance Smart Chain"',
- "Arbitrum": '"Arbitrum" OR "Orbit chain"',
- "Optimism": '"Optimism" OR "OP Stack"',
- "Polygon": '"Polygon blockchain" OR "Polygon zkEVM"',
- "Avalanche": '"Avalanche blockchain" OR "Subnet EVM"',
- "Sui": '"Sui blockchain" OR "Move language"',
- "TON": '"TON blockchain" OR "Telegram TON"',
- "Cosmos": '"Cosmos SDK" OR "CosmWasm"',
- "Near": '"NEAR Protocol" OR "NEAR blockchain"',
+    "Solana": "solana",
+    "Ethereum": "ethereum",
+    "Base": "base blockchain",
+    "BNB Chain": '"BNB Chain"',
+    "Arbitrum": "arbitrum",
+    "Optimism": "optimism",
+    "Polygon": "polygon blockchain",
+    "Avalanche": "avalanche blockchain",
+    "Sui": "sui blockchain",
+    "TON": "ton blockchain",
+    "Cosmos": "cosmos sdk",
+    "Near": "near protocol",
 }
 ROOT=os.path.dirname(os.path.abspath(__file__))
 SEEN=os.path.join(ROOT,"seen_multichain.json")
