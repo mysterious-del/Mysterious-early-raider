@@ -3377,6 +3377,239 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Kaksie-codes",
+    "owner_url": "https://github.com/Kaksie-codes",
+    "url": "https://github.com/Kaksie-codes/bidazk-solana-escrow",
+    "title": "Kaksie-codes/bidazk-solana-escrow",
+    "evidence": "Bidazk: escrow for a reverse marketplace on Solana (Dev3Pack Global Hackathon)",
+    "published_at": "2026-11-27T14:01:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: marketplace",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "046ae2d14592240c0bb9c1db",
+    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.600798+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Team-YinYang",
+    "owner_url": "https://github.com/Team-YinYang",
+    "url": "https://github.com/Team-YinYang/Solo-X",
+    "title": "Team-YinYang/Solo-X",
+    "evidence": "Permissionless stablecoin issuance and settlement infrastructure on Solana, enabling no-code currency creation, collateral management, atomic conversion and automated redemption.",
+    "published_at": "2026-11-27T14:12:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ede2dda7c689c0c5fe1de83a",
+    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.751254+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Bharath-K-Shetty",
+    "owner_url": "https://github.com/Bharath-K-Shetty",
+    "url": "https://github.com/Bharath-K-Shetty/flint-hummingbot-connector",
+    "title": "Bharath-K-Shetty/flint-hummingbot-connector",
+    "evidence": "Run your existing Hummingbot strategy on Flint (Solana DEX): connector, live demo, and notes on Flint's maker API",
+    "published_at": "2026-11-27T13:53:53+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7f6c05b58e306cf971561f9c",
+    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.907084+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@b-bhu",
+    "owner_url": "https://github.com/b-bhu",
+    "url": "https://github.com/b-bhu/jhandi-munda",
+    "title": "b-bhu/jhandi-munda",
+    "evidence": "Jhandi Munda: the Indian street dice game, onchain on Solana with MagicBlock (Solana Blitz v10, devnet demo)",
+    "published_at": "2026-11-27T13:38:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fbac0268287952d6fc9d05ee",
+    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:05.064185+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cryptamazigh-proofcall",
+    "owner_url": "https://github.com/cryptamazigh-proofcall",
+    "url": "https://github.com/cryptamazigh-proofcall/proofcall",
+    "title": "cryptamazigh-proofcall/proofcall",
+    "evidence": "Verifiable reputation protocol for crypto callers & KOLs: on-chain call timestamping, real performance tracking, front-run detection and a slashable $PROOF bond.",
+    "published_at": "2026-11-29T00:00:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "29a8e51d24e683ff09d5a527",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:03.979643+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@atsp-protocol",
+    "owner_url": "https://github.com/atsp-protocol",
+    "url": "https://github.com/atsp-protocol/x402-conformance",
+    "title": "atsp-protocol/x402-conformance",
+    "evidence": "Conformance and fault-injection safety tests for x402 payments: catch double-credit, early credit and broken-settle bugs in your facilitator or resource server, in one CI step. GitHub Action, PyPI and npm.",
+    "published_at": "2026-11-28T23:47:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9900d28fc3ecee4a467da39b",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.130800+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Delight007",
+    "owner_url": "https://github.com/Delight007",
+    "url": "https://github.com/Delight007/TrustLink",
+    "title": "Delight007/TrustLink",
+    "evidence": "TrustLink is a Solana escrow platform that helps buyers, sellers, and freelancers transact with confidence. Users can research who they’re dealing with through LeviAI, agree on clear terms, hold payments in escrow until delivery is accepted, and raise a dispute if something goes wrong.",
+    "published_at": "2026-11-28T23:55:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform, payments, payment, users",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fafdde4cd196233f5df8ad25",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.291593+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@drexthealpha",
+    "owner_url": "https://github.com/drexthealpha",
+    "url": "https://github.com/drexthealpha/tok",
+    "title": "drexthealpha/tok",
+    "evidence": "Pay anyone with a link in any chat. Solana devnet.",
+    "published_at": "2026-11-28T23:49:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8f39c8527089950f760ae879",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.443055+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -3532,118 +3765,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "e321fdd7f801918942c7df1d",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Kaksie-codes",
-    "owner_url": "https://github.com/Kaksie-codes",
-    "url": "https://github.com/Kaksie-codes/bidazk-solana-escrow",
-    "title": "Kaksie-codes/bidazk-solana-escrow",
-    "evidence": "Bidazk: escrow for a reverse marketplace on Solana (Dev3Pack Global Hackathon)",
-    "published_at": "2026-11-27T14:01:48+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: marketplace",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "046ae2d14592240c0bb9c1db",
-    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Team-YinYang",
-    "owner_url": "https://github.com/Team-YinYang",
-    "url": "https://github.com/Team-YinYang/Solo-X",
-    "title": "Team-YinYang/Solo-X",
-    "evidence": "Permissionless stablecoin issuance and settlement infrastructure on Solana, enabling no-code currency creation, collateral management, atomic conversion and automated redemption.",
-    "published_at": "2026-11-27T14:12:07+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: infrastructure",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ede2dda7c689c0c5fe1de83a",
-    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Bharath-K-Shetty",
-    "owner_url": "https://github.com/Bharath-K-Shetty",
-    "url": "https://github.com/Bharath-K-Shetty/flint-hummingbot-connector",
-    "title": "Bharath-K-Shetty/flint-hummingbot-connector",
-    "evidence": "Run your existing Hummingbot strategy on Flint (Solana DEX): connector, live demo, and notes on Flint's maker API",
-    "published_at": "2026-11-27T13:53:53+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "7f6c05b58e306cf971561f9c",
-    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@b-bhu",
-    "owner_url": "https://github.com/b-bhu",
-    "url": "https://github.com/b-bhu/jhandi-munda",
-    "title": "b-bhu/jhandi-munda",
-    "evidence": "Jhandi Munda: the Indian street dice game, onchain on Solana with MagicBlock (Solana Blitz v10, devnet demo)",
-    "published_at": "2026-11-27T13:38:49+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "fbac0268287952d6fc9d05ee",
-    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -4403,6 +4524,145 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "a067fcd42793ae8730cb30bd",
     "first_seen_at": "2026-11-28T18:30:19.746455+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Erickbl20",
+    "owner_url": "https://github.com/Erickbl20",
+    "url": "https://github.com/Erickbl20/alicuota",
+    "title": "Erickbl20/alicuota",
+    "evidence": "Crédito basado en ventas verificadas, cobres con lo que cobres. Línea de crédito para tiendas financiada por un fondo de inversores en Solana. Dev3pack Global Hackathon 2026.",
+    "published_at": "2026-11-29T00:01:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e7f38aa8d46024a74455e811",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@solwhalelabs",
+    "owner_url": "https://github.com/solwhalelabs",
+    "url": "https://github.com/solwhalelabs/solwhale-pro",
+    "title": "solwhalelabs/solwhale-pro",
+    "evidence": "SolWhale Pro: Solana wallet and token due-diligence reports, email delivery, on-chain data only",
+    "published_at": "2026-11-28T23:58:54+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ebd3733c2c2b9754db591b5e",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@solwhalelabs",
+    "owner_url": "https://github.com/solwhalelabs",
+    "url": "https://github.com/solwhalelabs/solana-pay-verify",
+    "title": "solwhalelabs/solana-pay-verify",
+    "evidence": "Read-only Solana Pay payment verifier: reference/memo matching at finalized commitment (Python, MIT)",
+    "published_at": "2026-11-28T23:58:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4101c636e9a3c2ad137f1a92",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Kingsley2697",
+    "owner_url": "https://github.com/Kingsley2697",
+    "url": "https://github.com/Kingsley2697/solGain",
+    "title": "Kingsley2697/solGain",
+    "evidence": "solGain is a new platform for meme  coin trading for swaping< chart trade, through solana",
+    "published_at": "2026-11-28T23:40:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a27d2117612b18cd839f6161",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@r0ze998",
+    "owner_url": "https://github.com/r0ze998",
+    "url": "https://github.com/r0ze998/wylls",
+    "title": "r0ze998/wylls",
+    "evidence": "Wylls: a shared Civ-like world on Solana with 10-minute turns and sealed marches. The first playable part (M1) ran on a local test chain with 1,000 rule bots; AI citizens, conquest and money are designed or in progress, not built.",
+    "published_at": "2026-11-29T00:00:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "28645142b12cb63e714fdffc",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

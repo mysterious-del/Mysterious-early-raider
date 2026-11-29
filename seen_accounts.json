@@ -1047,28 +1047,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.600798+00:00"
   },
   "ede2dda7c689c0c5fe1de83a": {
     "url": "https://github.com/Team-YinYang/Solo-X",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.751254+00:00"
   },
   "7f6c05b58e306cf971561f9c": {
     "url": "https://github.com/Bharath-K-Shetty/flint-hummingbot-connector",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.907084+00:00"
   },
   "fbac0268287952d6fc9d05ee": {
     "url": "https://github.com/b-bhu/jhandi-munda",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:05.064185+00:00"
   },
   "1091a20466e78e7d1d3a3638": {
     "url": "https://github.com/litleSDK/launchreel",
@@ -1424,6 +1428,73 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-28T18:30:19.746455+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "29a8e51d24e683ff09d5a527": {
+    "url": "https://github.com/cryptamazigh-proofcall/proofcall",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:03.979643+00:00"
+  },
+  "9900d28fc3ecee4a467da39b": {
+    "url": "https://github.com/atsp-protocol/x402-conformance",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.130800+00:00"
+  },
+  "fafdde4cd196233f5df8ad25": {
+    "url": "https://github.com/Delight007/TrustLink",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.291593+00:00"
+  },
+  "8f39c8527089950f760ae879": {
+    "url": "https://github.com/drexthealpha/tok",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T00:02:04.443055+00:00"
+  },
+  "e7f38aa8d46024a74455e811": {
+    "url": "https://github.com/Erickbl20/alicuota",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ebd3733c2c2b9754db591b5e": {
+    "url": "https://github.com/solwhalelabs/solwhale-pro",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4101c636e9a3c2ad137f1a92": {
+    "url": "https://github.com/solwhalelabs/solana-pay-verify",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a27d2117612b18cd839f6161": {
+    "url": "https://github.com/Kingsley2697/solGain",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "28645142b12cb63e714fdffc": {
+    "url": "https://github.com/r0ze998/wylls",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
