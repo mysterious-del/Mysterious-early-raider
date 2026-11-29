@@ -3842,6 +3842,236 @@
   },
   {
     "source": "GitHub",
+    "handle": "@vet402",
+    "owner_url": "https://github.com/vet402",
+    "url": "https://github.com/vet402/vet402",
+    "title": "vet402/vet402",
+    "evidence": "vet402 — independent verification of the x402 agent-payment economy: it buys what endpoints actually sell, verifies fulfillment against the seller's own declaration, and publishes the results with evidence (formerly Vouch).",
+    "published_at": "2026-11-27T13:48:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "82e91ebfdf2590593bfb9a26",
+    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.468110+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bendrikoff",
+    "owner_url": "https://github.com/bendrikoff",
+    "url": "https://github.com/bendrikoff/overdraw-solana-blitz",
+    "title": "bendrikoff/overdraw-solana-blitz",
+    "evidence": "Overdraw is a two-player card duel on Solana Devnet with MagicBlock VRF, SOL stakes and collectible cards. Play at https://halwa-games.lol/",
+    "published_at": "2026-11-27T18:40:20+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "22c81392108ed6158ede8a9e",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.675880+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@niaragaed",
+    "owner_url": "https://github.com/niaragaed",
+    "url": "https://github.com/niaragaed/niara-wallet",
+    "title": "niaragaed/niara-wallet",
+    "evidence": "Passkey smart wallet on Solana: AI agents with on-chain spending limits, instant QR payments and multi-device approval.",
+    "published_at": "2026-11-29T16:07:43+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3ad25ea359535a9f140e9c05",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.256781+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@audren-xyz",
+    "owner_url": "https://github.com/audren-xyz",
+    "url": "https://github.com/audren-xyz/audren",
+    "title": "audren-xyz/audren",
+    "evidence": "Private money on Solana — sBPFv3 shielded pool, Rust/TypeScript/Swift/Kotlin SDKs, Codama/Anchor IDLs, relayer & web app",
+    "published_at": "2026-11-29T16:02:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, defi, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "928f405bce9aa0c739dd419e",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.458949+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ChristopherKirstusCamargo",
+    "owner_url": "https://github.com/ChristopherKirstusCamargo",
+    "url": "https://github.com/ChristopherKirstusCamargo/LockWallet",
+    "title": "ChristopherKirstusCamargo/LockWallet",
+    "evidence": "Lock Wallet: carteira Solana self-custody nativa para Android (Kotlin/Compose), open source. Segurança em primeiro lugar, staking nativo, dApps via MWA.",
+    "published_at": "2026-11-29T15:29:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dapp, app, wallet, staking",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4aca8b6ef30634e0010774a7",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.650395+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jakegu1",
+    "owner_url": "https://github.com/jakegu1",
+    "url": "https://github.com/jakegu1/vetagent",
+    "title": "jakegu1/vetagent",
+    "evidence": "VetAgent — token risk intelligence MCP for AI agents. Cloudflare Worker deployment. Assess token risk (liquidity/honeypot/rug) and return actionable low/medium/high verdict. Remote MCP at https://vetagent.dev/mcp.",
+    "published_at": "2026-11-29T16:20:53+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "de1b13b5d77f0ca5247dbf27",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.854333+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@OxSugX",
+    "owner_url": "https://github.com/OxSugX",
+    "url": "https://github.com/OxSugX/strike",
+    "title": "OxSugX/strike",
+    "evidence": "STRIKE — capped-loss price bets on Solana (pm-AMM). Solana Perps & Prediction Markets Hackathon Dec 2026. Devnet.",
+    "published_at": "2026-11-29T15:29:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ec4c0980aceee45a2a798473",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.069269+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Mesub-io",
+    "owner_url": "https://github.com/Mesub-io",
+    "url": "https://github.com/Mesub-io/node-sdk",
+    "title": "Mesub-io/node-sdk",
+    "evidence": "Node SDK for Mesub: verify a subscriber's token and check their access to a plan, server-side",
+    "published_at": "2026-11-29T16:01:43+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7c8a4e983e94685c2ba0bbdb",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.262023+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -4001,33 +4231,6 @@
     "delivery_state": "PENDING"
   },
   {
-    "source": "GitHub",
-    "handle": "@vet402",
-    "owner_url": "https://github.com/vet402",
-    "url": "https://github.com/vet402/vet402",
-    "title": "vet402/vet402",
-    "evidence": "vet402 — independent verification of the x402 agent-payment economy: it buys what endpoints actually sell, verifies fulfillment against the seller's own declaration, and publishes the results with evidence (formerly Vouch).",
-    "published_at": "2026-11-27T13:48:15+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 1
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payments, payment",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "82e91ebfdf2590593bfb9a26",
-    "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
     "source": "X search index",
     "handle": "@solana",
     "url": "https://x.com/solana",
@@ -4044,34 +4247,6 @@
     "verification": "Indexed public X result. Confirm profile/post manually.",
     "id": "a4a2d465c55e9fc0b889df1a",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@bendrikoff",
-    "owner_url": "https://github.com/bendrikoff",
-    "url": "https://github.com/bendrikoff/overdraw-solana-blitz",
-    "title": "bendrikoff/overdraw-solana-blitz",
-    "evidence": "Overdraw is a two-player card duel on Solana Devnet with MagicBlock VRF, SOL stakes and collectible cards. Play at https://halwa-games.lol/",
-    "published_at": "2026-11-27T18:40:20+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "22c81392108ed6158ede8a9e",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -5004,6 +5179,116 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "abc017ea627369230d24d482",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@audren-xyz",
+    "owner_url": "https://github.com/audren-xyz",
+    "url": "https://github.com/audren-xyz/examples",
+    "title": "audren-xyz/examples",
+    "evidence": "Standardized 6-building-block Audren SDK examples for Rust, TypeScript, Swift (iOS), and Kotlin (Android) on Solana",
+    "published_at": "2026-11-29T15:44:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d80fd07030b8ac7abc89ec66",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Rohitamalraj",
+    "owner_url": "https://github.com/Rohitamalraj",
+    "url": "https://github.com/Rohitamalraj/sealed",
+    "title": "Rohitamalraj/sealed",
+    "evidence": "Lock any file until a set time or until K of N trusted people approve. A native Rust Solana program checks the rules and records every refused attempt.",
+    "published_at": "2026-11-29T15:25:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "14211c4c58e4bd8f178d7f95",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@v0idum",
+    "owner_url": "https://github.com/v0idum",
+    "url": "https://github.com/v0idum/pump-swap-sdk",
+    "title": "v0idum/pump-swap-sdk",
+    "evidence": "Rust SDK for trading on PumpSwap AMM on Solana — buy/sell, pool creation, creator fees, Token-2022, cashback, Jito bundles.",
+    "published_at": "2026-11-29T16:28:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "870d52acbbf70ea2738ed502",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@403name",
+    "owner_url": "https://github.com/403name",
+    "url": "https://github.com/403name/crypto-dev-helper",
+    "title": "403name/crypto-dev-helper",
+    "evidence": "Cursor/Claude Code skill for Web3 and cryptocurrency development",
+    "published_at": "2026-11-29T16:23:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0b9aa43aa571e7f89bb22beb",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

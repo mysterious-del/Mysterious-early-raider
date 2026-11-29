@@ -1095,7 +1095,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.468110+00:00"
   },
   "a4a2d465c55e9fc0b889df1a": {
     "url": "https://x.com/solana",
@@ -1149,7 +1150,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.675880+00:00"
   },
   "6fa02ed9ea20721668def941": {
     "url": "https://github.com/TrustlessMike/turgalium",
@@ -1586,6 +1588,82 @@
     "url": "https://github.com/maskarajr/unrl",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "3ad25ea359535a9f140e9c05": {
+    "url": "https://github.com/niaragaed/niara-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.256781+00:00"
+  },
+  "928f405bce9aa0c739dd419e": {
+    "url": "https://github.com/audren-xyz/audren",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.458949+00:00"
+  },
+  "4aca8b6ef30634e0010774a7": {
+    "url": "https://github.com/ChristopherKirstusCamargo/LockWallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.650395+00:00"
+  },
+  "de1b13b5d77f0ca5247dbf27": {
+    "url": "https://github.com/jakegu1/vetagent",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:53.854333+00:00"
+  },
+  "ec4c0980aceee45a2a798473": {
+    "url": "https://github.com/OxSugX/strike",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.069269+00:00"
+  },
+  "7c8a4e983e94685c2ba0bbdb": {
+    "url": "https://github.com/Mesub-io/node-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-29T16:30:54.262023+00:00"
+  },
+  "d80fd07030b8ac7abc89ec66": {
+    "url": "https://github.com/audren-xyz/examples",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "14211c4c58e4bd8f178d7f95": {
+    "url": "https://github.com/Rohitamalraj/sealed",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "870d52acbbf70ea2738ed502": {
+    "url": "https://github.com/v0idum/pump-swap-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0b9aa43aa571e7f89bb22beb": {
+    "url": "https://github.com/403name/crypto-dev-helper",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
