@@ -1296,21 +1296,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:09.621281+00:00"
   },
   "8c68203588b6f0612e0de650": {
     "url": "https://github.com/easytrend/fiatwallet",
     "source": "GitHub",
     "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:09.768655+00:00"
   },
   "f38c91ac96850803c13c4e3c": {
     "url": "https://github.com/tigarcia/validator-version-monitor",
     "source": "GitHub",
     "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:09.928990+00:00"
   },
   "6f0be3af1f36efabf7e3d8d9": {
     "url": "https://github.com/superpios/node-scorecard",
@@ -1356,14 +1359,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-28T10:22:01.857021+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:10.136684+00:00"
   },
   "3c64f5caf475199990699dc0": {
     "url": "https://github.com/Tejanadh/ciphra",
     "source": "GitHub",
     "first_seen_at": "2026-11-28T10:22:01.857021+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:10.359828+00:00"
   },
   "27ea890e89f8e095d64f4dc0": {
     "url": "https://github.com/Phat1911/Tributary",
@@ -1417,21 +1422,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-28T18:30:19.746455+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:10.532949+00:00"
   },
   "bc25f5fc50fb7cc3252ed22c": {
     "url": "https://github.com/PangaPangaDKF/pasaje",
     "source": "GitHub",
     "first_seen_at": "2026-11-28T18:30:19.746455+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:10.731726+00:00"
   },
   "c3991c63eae8381c9cdfa3fe": {
     "url": "https://github.com/lijnati/Dialo",
     "source": "GitHub",
     "first_seen_at": "2026-11-28T18:30:19.746455+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T15:23:10.914409+00:00"
   },
   "a067fcd42793ae8730cb30bd": {
     "url": "https://github.com/Sercan0x/opeq",
@@ -1821,6 +1829,13 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "722f6ad11c9fe98625eed630": {
+    "url": "https://github.com/ahmedsignate2/kalyx-sign-guard",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T15:23:09.096788+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
