@@ -120,42 +120,42 @@
     "repository": "https://github.com/Ashutosh0x/mobilecloud-platform"
   },
   "7c478a8809236db9162c1b83": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418920+00:00",
     "repository": "https://github.com/YellowDucky123/multisig-ETH-wallet"
   },
   "62049daa0c9cc63b79860962": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418922+00:00",
     "repository": "https://github.com/owaisahmad870/forewit"
   },
   "c14fabb9ccd4818cd867c96d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418923+00:00",
     "repository": "https://github.com/jianzhenyuan8-collab/tradelock"
   },
   "9b7d8839fa869081024ddea7": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418925+00:00",
     "repository": "https://github.com/argha-sarkar-2006/MIlesstone"
   },
   "4920e864ec625a00de64a497": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418926+00:00",
     "repository": "https://github.com/lijnati/Dialo"
   },
   "8d85df97d46d6099b42aa69e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418928+00:00",
     "repository": "https://github.com/adadefibull/harmony-path-ledger-tool"
   },
   "545c9570e8d35241ff8aaf2f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418929+00:00",
     "repository": "https://github.com/yangjina-kim/sol-hourly-paper-trader"
   },
   "a625371ca49798361f8331ee": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418930+00:00",
     "repository": "https://github.com/mooncreditfi/mooncreditfi"
   },
@@ -1253,5 +1253,120 @@
     "sent": false,
     "first_seen_at": "2026-11-29T17:44:36.284531+00:00",
     "repository": "https://github.com/Anshulsantoshi/auren-risk-sentinel"
+  },
+  "8a69148ffbca9b5d29ad61e5": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:04.961174+00:00",
+    "repository": "https://github.com/audren-xyz/examples"
+  },
+  "42b3920ada0110dba6a7da40": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:05.819654+00:00",
+    "repository": "https://github.com/muherilobak-web/btc-race-24h-20261130-0200"
+  },
+  "780bfc1aca79c5db3db66df4": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:06.612442+00:00",
+    "repository": "https://github.com/keyi898/btc-race-24h-20261130-0200"
+  },
+  "18cd4eb98c0dbca1d2d7dfaf": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:07.428432+00:00",
+    "repository": "https://github.com/RWA-ID/asi-names"
+  },
+  "fc5b2ea8c001bce08be2708d": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:08.253281+00:00",
+    "repository": "https://github.com/muqadirshah2023-source/solana-gold-dashboard"
+  },
+  "934d38d0ee398cd1c55e558a": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:09.135467+00:00",
+    "repository": "https://github.com/NoelKhan/web3-blockchain-mastery"
+  },
+  "a263ace1730b636e024f7575": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:10.085103+00:00",
+    "repository": "https://github.com/allibaba112/solana-openguard"
+  },
+  "f5a4d56f8af61ca56ca0c2f0": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004099+00:00",
+    "repository": "https://github.com/cjmontcablockchain/presale-dapp"
+  },
+  "9dd38a5362d78e76e3b03aad": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004127+00:00",
+    "repository": "https://github.com/tonyarellanovi/TaskChain"
+  },
+  "e3f5044e9d2fcfec309a1e2c": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004131+00:00",
+    "repository": "https://github.com/TheMemeBanker/mintlog"
+  },
+  "5c8b734937d473a44ac8b726": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004134+00:00",
+    "repository": "https://github.com/trilltino/ComputeWorks_SolanaKit"
+  },
+  "689a9585df56aab1dd631aeb": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004137+00:00",
+    "repository": "https://github.com/alihanarica/morpheus"
+  },
+  "84b685b5b9c17ae6ab3fef52": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004140+00:00",
+    "repository": "https://github.com/Arik2779/btc-race-24h-20261130-0200"
+  },
+  "46e2a370e8776d7a227172c7": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004143+00:00",
+    "repository": "https://github.com/nickthelegend/clashy"
+  },
+  "e9d99175a09e280f7d25ff8c": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004146+00:00",
+    "repository": "https://github.com/vora95/makefun-btc-race-20261130"
+  },
+  "4f2879ad23b207ad6b472271": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004148+00:00",
+    "repository": "https://github.com/forcegtw/btc-race-bot-1130"
+  },
+  "4364bb878919b492bac28057": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004150+00:00",
+    "repository": "https://github.com/revanthkrishnasai00/CryptoScope-ML-Price-Prediction"
+  },
+  "5b64267f19ecd07bb3ffb600": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004152+00:00",
+    "repository": "https://github.com/fabien-pierret/shockguard-defi"
+  },
+  "496bbeb719d9f8e7e887e833": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004154+00:00",
+    "repository": "https://github.com/francodoneddu-ctrl/walletguard"
+  },
+  "f3b6e8e2873e53c57971f431": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004157+00:00",
+    "repository": "https://github.com/AIAgent999/vanity-wallet"
+  },
+  "831b0b1d53df5f00ab0a55f6": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004159+00:00",
+    "repository": "https://github.com/syrineallali2-pixel/HoneyTrace"
+  },
+  "c82ccce305e4e1404d86781e": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004161+00:00",
+    "repository": "https://github.com/ThothXMR/HekaAtomicSwap"
+  },
+  "43fe379afb06a55619ae940e": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T00:04:11.004164+00:00",
+    "repository": "https://github.com/ferreralfredo-web/ethereum-mainnet-mcp"
   }
 }
