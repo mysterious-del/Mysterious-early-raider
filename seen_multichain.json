@@ -200,42 +200,42 @@
     "repository": "https://github.com/Deepak-sahu9651/kisansetu"
   },
   "e792ada7733e0685d0d42e95": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418944+00:00",
     "repository": "https://github.com/EnKryptedVentures/neurobroker"
   },
   "b6cde7e0dc8439e5591f275a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418946+00:00",
     "repository": "https://github.com/ibial0/EBT"
   },
   "7f89bb3c3b45c37b23b3d0bf": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418947+00:00",
     "repository": "https://github.com/6529-Collections/6529-provenance-app"
   },
   "83789369a19876d3ee7622ed": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418950+00:00",
     "repository": "https://github.com/HellFrog655/safe-send"
   },
   "d1f2b6b2df0e3ca8d4166dbb": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418951+00:00",
     "repository": "https://github.com/sapper-agents/sapper-sdk"
   },
   "0df386e64e38aac781a4dd14": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418952+00:00",
     "repository": "https://github.com/zkwyqng/ethereum-gate-payment-fees"
   },
   "771ae0fd1d6025e65c34b0a5": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418954+00:00",
     "repository": "https://github.com/cryptamazigh-proofcall/proofcall"
   },
   "936a9cc9d1813a1061d5b5f1": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418955+00:00",
     "repository": "https://github.com/shiveksaraf/liquity-v2-delegated-borrowing"
   },
@@ -1473,5 +1473,245 @@
     "sent": false,
     "first_seen_at": "2026-11-30T08:04:36.042263+00:00",
     "repository": "https://github.com/BanroxArt/approval-audit"
+  },
+  "c916636dc395342107f61845": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:27.352603+00:00",
+    "repository": "https://github.com/ChristopherKirstusCamargo/LockWallet"
+  },
+  "f7c3c2e82bb759b0c673797c": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:28.296277+00:00",
+    "repository": "https://github.com/leanpad/lean-launchpad"
+  },
+  "2604213822b688a4e0e083c4": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:29.341714+00:00",
+    "repository": "https://github.com/envoy1084/bluechip"
+  },
+  "596e08504d1970b3cc907ea8": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:30.325845+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3555-swarmventcalendar"
+  },
+  "98ea37d8a2dcb23993cfa382": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:31.194599+00:00",
+    "repository": "https://github.com/skwanz001/makefun-solana-sprint-6h"
+  },
+  "f890c8cafcef0cbe50384201": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:32.201719+00:00",
+    "repository": "https://github.com/hermanbastig-del/my-web3-wallet"
+  },
+  "151a2ac348b8b26b23a20802": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:33.108523+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3549-src-swarmventcalendar-sol"
+  },
+  "559e4d644d6bea9344fc5bf1": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017410+00:00",
+    "repository": "https://github.com/m1651/makefun-solana-sprint"
+  },
+  "b4c46bdcac98db17bf37c69c": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017436+00:00",
+    "repository": "https://github.com/Femtech-web/Triad"
+  },
+  "ef9420fdba580eae4486f846": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017442+00:00",
+    "repository": "https://github.com/0x-zeze/u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7"
+  },
+  "b10ece82f9ee633f1770673e": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017446+00:00",
+    "repository": "https://github.com/kevinrodriguezh2027-sudo/solana-memecoin-tracker"
+  },
+  "30993208bfc4b4be85b0521a": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017449+00:00",
+    "repository": "https://github.com/LarynaB/arcanumfleet-mcp-server"
+  },
+  "fee90c7cf20f015bfc4d3fa3": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017453+00:00",
+    "repository": "https://github.com/RinKunn/eurobridge"
+  },
+  "ec72a64989e935be94526354": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017456+00:00",
+    "repository": "https://github.com/aeribase-byte/solana-sprint-bot"
+  },
+  "532a606428c5b00e4f88342c": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017459+00:00",
+    "repository": "https://github.com/Bruskots/makefun-solana-sprint-6h-20261201"
+  },
+  "b265571defd9c5a3090fcc86": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017463+00:00",
+    "repository": "https://github.com/bfedorg/agentguard-x402-mcp"
+  },
+  "42dbfbaa7b168effa13b886b": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017466+00:00",
+    "repository": "https://github.com/clankenized/clankenized"
+  },
+  "a18f0948a598f129cfdab5c0": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017469+00:00",
+    "repository": "https://github.com/Loomgateai/Loomgate"
+  },
+  "7131861f2938ff0366f925aa": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017473+00:00",
+    "repository": "https://github.com/NethermindEth/light-client-benchmarks"
+  },
+  "6a616c902f045fdf7f316078": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017476+00:00",
+    "repository": "https://github.com/adititrivedi1409-svg/solarchain"
+  },
+  "a46b7b048f0d26eb8a605a79": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017479+00:00",
+    "repository": "https://github.com/THEREALALTRUISTA/altruista-protocol"
+  },
+  "0bf579c88a14a9d6ea5f7b61": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017482+00:00",
+    "repository": "https://github.com/onrecordapp/onrecord"
+  },
+  "5039747d5dff448c0bf822f0": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017485+00:00",
+    "repository": "https://github.com/Sakamata0/AgriShield-DApp"
+  },
+  "e9fcee3c1adb139fc4ea95c6": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017488+00:00",
+    "repository": "https://github.com/Adithi2006/ADI-Coin_currency_exchanger"
+  },
+  "0d14784f3db881e21106b376": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017491+00:00",
+    "repository": "https://github.com/aaronjmars/evm-decompile"
+  },
+  "4069e541ccff865e114e1f3d": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017494+00:00",
+    "repository": "https://github.com/secrypta/drain-scan"
+  },
+  "990d5099cafb2325262df33f": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017496+00:00",
+    "repository": "https://github.com/vvvishalsingh098-stack/Blockchain-project"
+  },
+  "f605bc50d4a1fe824fb2a1b6": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017499+00:00",
+    "repository": "https://github.com/Millen5/BEYOND-AGENT-GUARD-"
+  },
+  "953724b821e1ffc71f1cacc4": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017501+00:00",
+    "repository": "https://github.com/vvvishalsingh098-stack/Blockchain-based-university-verification-and-record-management-system"
+  },
+  "be27231333ccd90a810bbbd3": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017504+00:00",
+    "repository": "https://github.com/vvvishalsingh098-stack/blockchain-university-records"
+  },
+  "817038de8231a4ebbcce46ee": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017507+00:00",
+    "repository": "https://github.com/secrypta/approval-locker"
+  },
+  "327d2e68a9145211cac7bfe7": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017509+00:00",
+    "repository": "https://github.com/vvishalsingh156-commits/blockchain-university-record_verification_system"
+  },
+  "4bb33ace19723afc5570a757": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017512+00:00",
+    "repository": "https://github.com/vvishalsingh156-commits/blockchain-university-records"
+  },
+  "3374ef2d05e55581f591f1c2": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017515+00:00",
+    "repository": "https://github.com/vvishalsingh156-commits/Blockchain_based_university_record_verification_system"
+  },
+  "10fe56b8afa8fe20ff00db8d": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017518+00:00",
+    "repository": "https://github.com/metafrogmeme-droid/claw-guard-arb-public"
+  },
+  "0dbd852bc22b85f19b3f8a7f": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017520+00:00",
+    "repository": "https://github.com/d3xm0s/Chainhound"
+  },
+  "333a72a67800ca600551cab4": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017523+00:00",
+    "repository": "https://github.com/ReinvoteProtocol/ReinvoteProtocol"
+  },
+  "7c816317cd39c7bd0b1a1be1": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017525+00:00",
+    "repository": "https://github.com/martijnhuisman4/ess6-optimism-analysis"
+  },
+  "c27aa896858ec1238b80faf2": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017528+00:00",
+    "repository": "https://github.com/MuhammadHassan253/LiquidityLens-App-"
+  },
+  "8c697182ca4115f1528d70a4": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017530+00:00",
+    "repository": "https://github.com/collec/agentvault-ai"
+  },
+  "4697fc812b41c461d532e1ff": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017533+00:00",
+    "repository": "https://github.com/zColdWater/shipbastion-agentid-gate"
+  },
+  "03bae68ccf0cbc79b7b27556": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017535+00:00",
+    "repository": "https://github.com/Thabiiey411beta/agent-signal-board-x402"
+  },
+  "df8d55a7fd5119726162f31c": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017537+00:00",
+    "repository": "https://github.com/Femtech-web/Landfall"
+  },
+  "e0ccbb26d4e174c28ff10b0d": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017540+00:00",
+    "repository": "https://github.com/Abdou293/Flash-loan-with-arbitrage-"
+  },
+  "927b15d937ae424025b5e718": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017543+00:00",
+    "repository": "https://github.com/Hassaan5646/VoltLedger-Electricity-Billing"
+  },
+  "936ae221832e5b016db416d2": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017545+00:00",
+    "repository": "https://github.com/Thabiiey411beta/agent-signal-board"
+  },
+  "79328cf0cbc52cd8626961e1": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017548+00:00",
+    "repository": "https://github.com/Lugacity01/DDoS-Attack-Mitigation-Using-Blockchain-Technology"
+  },
+  "795a474b36ad6b7362b5663d": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T22:27:34.017561+00:00",
+    "repository": "https://github.com/li-jin-quan/signalfeed"
   }
 }
