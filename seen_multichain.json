@@ -160,42 +160,42 @@
     "repository": "https://github.com/mooncreditfi/mooncreditfi"
   },
   "3c36fd50af9148e065c213bd": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418932+00:00",
     "repository": "https://github.com/shameer-hassan/MilestoneX"
   },
   "4473cfa5dd6f8d1e04cb95f5": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418933+00:00",
     "repository": "https://github.com/AkhilSampathVinay/chaintix-nft-ticketing"
   },
   "d6dbe040be6ad06288873f06": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418935+00:00",
     "repository": "https://github.com/yusufsafary/vitaliq"
   },
   "3c202d5f1f7eb7574ceff50c": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418936+00:00",
     "repository": "https://github.com/yusufsafary/humanova"
   },
   "285b262beeddbc05c9a36c66": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418938+00:00",
     "repository": "https://github.com/yusufsafary/urbanova-districts"
   },
   "270a03e5b1c7ab30de3f6a23": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418939+00:00",
     "repository": "https://github.com/identity-md-launches/launch-3500-imd-picks-complete"
   },
   "965b8f75a69d3ee232760b49": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418941+00:00",
     "repository": "https://github.com/muhammedriad98/near-core"
   },
   "a76e7c0eb662598c230e876b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-11-29T06:04:00.418942+00:00",
     "repository": "https://github.com/Deepak-sahu9651/kisansetu"
   },
@@ -1368,5 +1368,110 @@
     "sent": false,
     "first_seen_at": "2026-11-30T00:04:11.004164+00:00",
     "repository": "https://github.com/ferreralfredo-web/ethereum-mainnet-mcp"
+  },
+  "8a9b146c2f59987254b7ef3d": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:30.516721+00:00",
+    "repository": "https://github.com/ch4itu/Smaran"
+  },
+  "27462535b2f81856ef1cb771": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:31.352121+00:00",
+    "repository": "https://github.com/superjiangs/onchain-quant-kit"
+  },
+  "503ecaf73108c8418cca5431": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:32.129458+00:00",
+    "repository": "https://github.com/syxjack/age-protocol"
+  },
+  "2f9392c7e98239534e628eb2": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:32.905130+00:00",
+    "repository": "https://github.com/bigjoe420/ChainStatement"
+  },
+  "f2553b36d5d319a1b67cb244": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:33.701602+00:00",
+    "repository": "https://github.com/alphonshhhomenicmtu/openguard-solana"
+  },
+  "bc4cd090e4b51726ca78bd85": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:34.470952+00:00",
+    "repository": "https://github.com/palisec/palisec"
+  },
+  "8e1513e1ac63d89a1be719d6": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:35.260570+00:00",
+    "repository": "https://github.com/ilhamfachrudin-24/blunder-radar-ai"
+  },
+  "47cb96a4b3e13e68051aafc6": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042200+00:00",
+    "repository": "https://github.com/Raina-ya/quantum-calibration-staleness"
+  },
+  "006c8b34c07cbd9ca1dc647a": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042226+00:00",
+    "repository": "https://github.com/Pokter-xyz/erc8004-conformance-kit"
+  },
+  "659c16c386315090032d9ade": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042231+00:00",
+    "repository": "https://github.com/agentdragonbsc-spec/dragon-arena-skill"
+  },
+  "61e4ec9682063bd06d31cccd": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042233+00:00",
+    "repository": "https://github.com/spasysol/btc-race-24h-20261130-0200"
+  },
+  "3d0dedc36a33c815ff50a445": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042236+00:00",
+    "repository": "https://github.com/thestonechat/lune"
+  },
+  "00b2d6223faebf03c7da53f5": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042240+00:00",
+    "repository": "https://github.com/kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE"
+  },
+  "69fc9b03899d642fd2f503d7": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042243+00:00",
+    "repository": "https://github.com/OxSugX/strike"
+  },
+  "8d8afbc1a6c9a7a60f36e7ec": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042246+00:00",
+    "repository": "https://github.com/majorML/voltpay"
+  },
+  "f7c94011567f8aa50f826c8c": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042249+00:00",
+    "repository": "https://github.com/EashanPoojary123/trustwork-escrow-poc"
+  },
+  "93f7e15f7a46e0cf76df6efc": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042252+00:00",
+    "repository": "https://github.com/AFDudley/rust-watcher"
+  },
+  "923dad880cb642a560434b14": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042255+00:00",
+    "repository": "https://github.com/wimsio/coxywallet"
+  },
+  "3212137ec3118a7cf7a3e3f8": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042257+00:00",
+    "repository": "https://github.com/jwin345-spec/txflow"
+  },
+  "c74494a6a86fd9596ddfd3d8": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042260+00:00",
+    "repository": "https://github.com/jwin345-spec/chain-indexer"
+  },
+  "47073cde30ab6864a219c133": {
+    "sent": false,
+    "first_seen_at": "2026-11-30T08:04:36.042263+00:00",
+    "repository": "https://github.com/BanroxArt/approval-audit"
   }
 }
