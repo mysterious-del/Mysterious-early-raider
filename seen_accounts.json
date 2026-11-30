@@ -1709,5 +1709,118 @@
     "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
     "score": 54,
     "delivery_state": "PENDING"
+  },
+  "7082836a4cafaca881b255af": {
+    "url": "https://github.com/fianto-xyz/skills",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:36.224737+00:00"
+  },
+  "841bb72c98b37921f7d7850a": {
+    "url": "https://github.com/CoachyBit/apix402data-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:36.464342+00:00"
+  },
+  "87c185c458fcd53fbf720eef": {
+    "url": "https://github.com/leejennie061021/ayla-vault-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:36.684946+00:00"
+  },
+  "354187a6cc84deae8537913b": {
+    "url": "https://github.com/ch4itu/Smaran",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:36.901824+00:00"
+  },
+  "387a5b0514a8925aa747cc2d": {
+    "url": "https://github.com/bigjoe420/ChainStatement",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:37.107212+00:00"
+  },
+  "fba36993e01f575569a22d42": {
+    "url": "https://github.com/1Benji-1/luna",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:37.347292+00:00"
+  },
+  "af87f0ae5b246ee1d30703af": {
+    "url": "https://github.com/fianto-xyz/sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:37.558060+00:00"
+  },
+  "e87c353b8174ad4f7858b675": {
+    "url": "https://github.com/OneKeyHQ/app-monorepo",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-11-30T04:12:37.769674+00:00"
+  },
+  "75c4cc05ddff3b1e42eec7d8": {
+    "url": "https://github.com/SolPortalWallet/solportal-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5bbbb2b23b738c80d841a957": {
+    "url": "https://github.com/trxdeformills-rgb/overnight-paper-trader",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "081e8790adb81e042d4e5fe6": {
+    "url": "https://github.com/dannynycc/sol-lite",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e85df557e79f709dd48cdaed": {
+    "url": "https://github.com/gchacon011/Solana-PCI",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "28ce8a90686ff269a70f8b75": {
+    "url": "https://github.com/truenorth-lj/sofinance-public",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "81a5e845979e8a252c80fb39": {
+    "url": "https://github.com/gemwalletcom/wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 58,
+    "delivery_state": "PENDING"
+  },
+  "e207823a8dd9612910788114": {
+    "url": "https://github.com/pina-rs/reapers",
+    "source": "GitHub",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
