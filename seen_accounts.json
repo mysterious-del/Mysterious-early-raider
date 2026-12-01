@@ -1446,7 +1446,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-28T18:30:19.746455+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:01.164661+00:00"
   },
   "29a8e51d24e683ff09d5a527": {
     "url": "https://github.com/cryptamazigh-proofcall/proofcall",
@@ -1485,28 +1486,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:01.330807+00:00"
   },
   "ebd3733c2c2b9754db591b5e": {
     "url": "https://github.com/solwhalelabs/solwhale-pro",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:01.498640+00:00"
   },
   "4101c636e9a3c2ad137f1a92": {
     "url": "https://github.com/solwhalelabs/solana-pay-verify",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:01.664613+00:00"
   },
   "a27d2117612b18cd839f6161": {
     "url": "https://github.com/Kingsley2697/solGain",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:01.831039+00:00"
   },
   "28645142b12cb63e714fdffc": {
     "url": "https://github.com/r0ze998/wylls",
@@ -1568,14 +1573,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:02.019436+00:00"
   },
   "ef96ee0671b3e42c68716d42": {
     "url": "https://github.com/alienx5499/Siope",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:02.186709+00:00"
   },
   "29616f4ec6bea203b59c9bee": {
     "url": "https://github.com/manfreddoudu-droid/solinvoice-ag",
@@ -1836,6 +1843,49 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-30T15:23:09.096788+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8438c4b0f498792b48eb63a9": {
+    "url": "https://github.com/jewellrydev/solana-one-liner",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-01T06:08:00.990871+00:00"
+  },
+  "018990b2c055d4dbb5cc026a": {
+    "url": "https://github.com/hongjin-he/solana-perp-liquidation-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7d4bfcafdf91eb64df686c25": {
+    "url": "https://github.com/BGGQFai/BGGQFai-Website",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "892232b66c802ec5bf5191e1": {
+    "url": "https://github.com/Akixama/onchain-wrapped",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "33bf031c46ec33b1bfdbea65": {
+    "url": "https://github.com/al-shukran/airvault",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "score": 58,
+    "delivery_state": "PENDING"
+  },
+  "a3f3d8a9f122d30cb4361fa6": {
+    "url": "https://github.com/bugnet-sh/bugnet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
