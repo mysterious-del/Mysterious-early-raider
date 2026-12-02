@@ -1589,14 +1589,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.831602+00:00"
   },
   "5829864c91570fa592522165": {
     "url": "https://github.com/Migue3108/mandate",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.971231+00:00"
   },
   "641f857ceba02babdc8d7170": {
     "url": "https://github.com/vaultic-win/jetstreamer",
@@ -1665,7 +1667,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:58.111453+00:00"
   },
   "14211c4c58e4bd8f178d7f95": {
     "url": "https://github.com/Rohitamalraj/sealed",
@@ -1885,6 +1888,102 @@
     "url": "https://github.com/bugnet-sh/bugnet",
     "source": "GitHub",
     "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "c15d82258222fce5b22d70ad": {
+    "url": "https://github.com/frosimanuel/solana-wrapped",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.117385+00:00"
+  },
+  "c3a901d27bdef6c98eb73f15": {
+    "url": "https://github.com/WPPlugins/cryptopay-wc-lite",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.269039+00:00"
+  },
+  "7fee4458b22e47852021e268": {
+    "url": "https://github.com/VishAlgoDev/praman-desk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.410139+00:00"
+  },
+  "524128e2f791e21f87f3b244": {
+    "url": "https://github.com/BlockRunAI/ClawRouter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.551478+00:00"
+  },
+  "e724be57af75915ce6aed79c": {
+    "url": "https://github.com/0xNyk/awesome-agent-cortex",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.704084+00:00"
+  },
+  "0381117e3771b3c1f5e16e74": {
+    "url": "https://github.com/ItsTimmySV/sivar-cold-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c88ed321525707338cc2a4e8": {
+    "url": "https://github.com/yufulove/tailguard-solana-quant",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "1944822f77cb62ce3067f2c4": {
+    "url": "https://github.com/PrafullJ0shi/herd-of-top-traders",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "02cc9576301f55174231fd42": {
+    "url": "https://github.com/duybao01/solsplit-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "064efe319019b7ce83a09f5f": {
+    "url": "https://github.com/kurtmorales-tech/ravf",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "359c8a51f7ce003392a7b4ab": {
+    "url": "https://github.com/Rizal817/solana-longtail-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "675c0bb600c14c3b0d81179c": {
+    "url": "https://github.com/0xzcr/CRUD-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "ff60d41bbb8cac783add206d": {
+    "url": "https://github.com/solucky-games/solucky",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }

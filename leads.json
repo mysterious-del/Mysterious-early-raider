@@ -4992,6 +4992,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@manfreddoudu-droid",
+    "owner_url": "https://github.com/manfreddoudu-droid",
+    "url": "https://github.com/manfreddoudu-droid/solinvoice-ag",
+    "title": "manfreddoudu-droid/solinvoice-ag",
+    "evidence": "AI-assisted Solana devnet invoices, payment links, on-chain verification, and Okyeame voice.",
+    "published_at": "2026-11-29T07:02:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "29616f4ec6bea203b59c9bee",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.831602+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Migue3108",
+    "owner_url": "https://github.com/Migue3108",
+    "url": "https://github.com/Migue3108/mandate",
+    "title": "Migue3108/mandate",
+    "evidence": "On-chain treasury for AI agents on Solana — budgets, vendor limits, CFO approvals, anti double-pay. Built with Pollar.",
+    "published_at": "2026-11-29T06:59:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5829864c91570fa592522165",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.971231+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@audren-xyz",
+    "owner_url": "https://github.com/audren-xyz",
+    "url": "https://github.com/audren-xyz/examples",
+    "title": "audren-xyz/examples",
+    "evidence": "Standardized 6-building-block Audren SDK examples for Rust, TypeScript, Swift (iOS), and Kotlin (Android) on Solana",
+    "published_at": "2026-11-29T15:44:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d80fd07030b8ac7abc89ec66",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:58.111453+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@frosimanuel",
+    "owner_url": "https://github.com/frosimanuel",
+    "url": "https://github.com/frosimanuel/solana-wrapped",
+    "title": "frosimanuel/solana-wrapped",
+    "evidence": "A year in review for any Solana wallet: counterfactuals, token graveyard, real percentile. Built for Long Tail: a CoinGecko API Hackathon on Solana (Consumer Apps track).",
+    "published_at": "2026-12-02T02:16:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c15d82258222fce5b22d70ad",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.117385+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@WPPlugins",
+    "owner_url": "https://github.com/WPPlugins",
+    "url": "https://github.com/WPPlugins/cryptopay-wc-lite",
+    "title": "WPPlugins/cryptopay-wc-lite",
+    "evidence": "Cryptocurrency Payment Gateway for WordPress &amp; WooCommerce by CryptoPay. Accept Crypto Payments, Accept Bitcoin Payments, Solana Pay, BTC, USDT, ETH",
+    "published_at": "2026-12-02T01:34:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c3a901d27bdef6c98eb73f15",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.269039+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@VishAlgoDev",
+    "owner_url": "https://github.com/VishAlgoDev",
+    "url": "https://github.com/VishAlgoDev/praman-desk",
+    "title": "VishAlgoDev/praman-desk",
+    "evidence": "Pre-signature clearinghouse & deterministic spend firewall for autonomous agents: 651B WASM comparator, 29-tool keyless MCP, 20,022-record OFAC SDN + Non-SDN screening, and Ethereum/Solana escrow guardrails.",
+    "published_at": "2026-12-02T02:17:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7fee4458b22e47852021e268",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.410139+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@BlockRunAI",
+    "owner_url": "https://github.com/BlockRunAI",
+    "url": "https://github.com/BlockRunAI/ClawRouter",
+    "title": "BlockRunAI/ClawRouter",
+    "evidence": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
+    "published_at": "2026-12-02T02:15:06+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 6674,
+      "forks": 653
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, payments, payment",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "524128e2f791e21f87f3b244",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.551478+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@0xNyk",
+    "owner_url": "https://github.com/0xNyk",
+    "url": "https://github.com/0xNyk/awesome-agent-cortex",
+    "title": "0xNyk/awesome-agent-cortex",
+    "evidence": "Curated map of AI agent frameworks, protocols, runtimes, skills, memory, identity, security, evaluation, and commerce.",
+    "published_at": "2026-12-02T02:13:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 235,
+      "forks": 137
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e724be57af75915ce6aed79c",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-02T02:17:57.704084+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -5412,62 +5641,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@manfreddoudu-droid",
-    "owner_url": "https://github.com/manfreddoudu-droid",
-    "url": "https://github.com/manfreddoudu-droid/solinvoice-ag",
-    "title": "manfreddoudu-droid/solinvoice-ag",
-    "evidence": "AI-assisted Solana devnet invoices, payment links, on-chain verification, and Okyeame voice.",
-    "published_at": "2026-11-29T07:02:10+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "29616f4ec6bea203b59c9bee",
-    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Migue3108",
-    "owner_url": "https://github.com/Migue3108",
-    "url": "https://github.com/Migue3108/mandate",
-    "title": "Migue3108/mandate",
-    "evidence": "On-chain treasury for AI agents on Solana — budgets, vendor limits, CFO approvals, anti double-pay. Built with Pollar.",
-    "published_at": "2026-11-29T06:59:07+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "5829864c91570fa592522165",
-    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@vaultic-win",
     "owner_url": "https://github.com/vaultic-win",
     "url": "https://github.com/vaultic-win/jetstreamer",
@@ -5516,34 +5689,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "abc017ea627369230d24d482",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@audren-xyz",
-    "owner_url": "https://github.com/audren-xyz",
-    "url": "https://github.com/audren-xyz/examples",
-    "title": "audren-xyz/examples",
-    "evidence": "Standardized 6-building-block Audren SDK examples for Rust, TypeScript, Swift (iOS), and Kotlin (Android) on Solana",
-    "published_at": "2026-11-29T15:44:33+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "d80fd07030b8ac7abc89ec66",
-    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -6063,6 +6208,228 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "a3f3d8a9f122d30cb4361fa6",
     "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ItsTimmySV",
+    "owner_url": "https://github.com/ItsTimmySV",
+    "url": "https://github.com/ItsTimmySV/sivar-cold-wallet",
+    "title": "ItsTimmySV/sivar-cold-wallet",
+    "evidence": "Open-source multi-chain ESP32 cold hardware wallet firmware (Bitcoin BIP-84 PSBT, EVM, Solana SPL) for LilyGO T-Display, ESP32 & ESP32-S3",
+    "published_at": "2026-12-02T02:13:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0381117e3771b3c1f5e16e74",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@yufulove",
+    "owner_url": "https://github.com/yufulove",
+    "url": "https://github.com/yufulove/tailguard-solana-quant",
+    "title": "yufulove/tailguard-solana-quant",
+    "evidence": "Solana Long-Tail Liquidity Risk, Slippage-Aware Vectorized Backtester & LP VaR Terminal powered by CoinGecko API",
+    "published_at": "2026-12-02T02:07:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c88ed321525707338cc2a4e8",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@PrafullJ0shi",
+    "owner_url": "https://github.com/PrafullJ0shi",
+    "url": "https://github.com/PrafullJ0shi/herd-of-top-traders",
+    "title": "PrafullJ0shi/herd-of-top-traders",
+    "evidence": "Hyperliquid smart-money wallet tracker: screens every public Hyperliquid address for real profitable traders and shows their HYPE and SOL positions live, with preregistered copy-trading backtests. No test has shown an edge so far. Public data only, not financial advice.",
+    "published_at": "2026-12-02T01:48:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1944822f77cb62ce3067f2c4",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@duybao01",
+    "owner_url": "https://github.com/duybao01",
+    "url": "https://github.com/duybao01/solsplit-solana",
+    "title": "duybao01/solsplit-solana",
+    "evidence": "Zero-jargon global bill split, multi-currency Solana Pay QR & Solana Blinks consumer app powered by CoinGecko API",
+    "published_at": "2026-12-02T01:43:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "02cc9576301f55174231fd42",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@kurtmorales-tech",
+    "owner_url": "https://github.com/kurtmorales-tech",
+    "url": "https://github.com/kurtmorales-tech/ravf",
+    "title": "kurtmorales-tech/ravf",
+    "evidence": "Fixed-term native SOL lending on Solana devnet, built with Rust and Anchor.",
+    "published_at": "2026-12-02T01:44:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: lending",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "064efe319019b7ce83a09f5f",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Rizal817",
+    "owner_url": "https://github.com/Rizal817",
+    "url": "https://github.com/Rizal817/solana-longtail-radar",
+    "title": "Rizal817/solana-longtail-radar",
+    "evidence": "Solana Long-Tail Radar — analytics dashboard for Solana tokens, Long Tail hackathon (CoinGecko API x Superteam), Analytics track",
+    "published_at": "2026-12-02T01:33:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "359c8a51f7ce003392a7b4ab",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@0xzcr",
+    "owner_url": "https://github.com/0xzcr",
+    "url": "https://github.com/0xzcr/CRUD-solana",
+    "title": "0xzcr/CRUD-solana",
+    "evidence": "CRUD app on-chain Solana",
+    "published_at": "2026-12-02T02:08:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "675c0bb600c14c3b0d81179c",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@solucky-games",
+    "owner_url": "https://github.com/solucky-games",
+    "url": "https://github.com/solucky-games/solucky",
+    "title": "solucky-games/solucky",
+    "evidence": "🎰 S☉Lucky: Solana games for degens",
+    "published_at": "2026-12-02T02:01:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ff60d41bbb8cac783add206d",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
