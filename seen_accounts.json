@@ -1675,14 +1675,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.584634+00:00"
   },
   "870d52acbbf70ea2738ed502": {
     "url": "https://github.com/v0idum/pump-swap-sdk",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.792560+00:00"
   },
   "0b9aa43aa571e7f89bb22beb": {
     "url": "https://github.com/403name/crypto-dev-helper",
@@ -1712,14 +1714,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.978064+00:00"
   },
   "a3967f40f8bd2ca18fe9c36f": {
     "url": "https://github.com/Ahmaaedy/DCrypt",
     "source": "GitHub",
     "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:22.168855+00:00"
   },
   "c8dac125b81afbc56ddebe1a": {
     "url": "https://github.com/searadacunha/POLYMARKET-HOME-OF-THE-INSIDERS",
@@ -1984,6 +1988,87 @@
     "url": "https://github.com/solucky-games/solucky",
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "a9b9f3d942e96138e355ad2e": {
+    "url": "https://github.com/Rizbartg13/solscope",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:20.801717+00:00"
+  },
+  "16114dd4d8dbbe9a3c4b8e64": {
+    "url": "https://github.com/buxapi-org/buxapi-opencart",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:20.989760+00:00"
+  },
+  "3f88aa121ccbe2e9ea8ad176": {
+    "url": "https://github.com/buxapi-org/buxapi-prestashop",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.204876+00:00"
+  },
+  "106762b7b6925c87e2dc0bc2": {
+    "url": "https://github.com/buxapi-org/buxapi-woocommerce",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.389684+00:00"
+  },
+  "e2a329a70877f8ec707baa49": {
+    "url": "https://github.com/tb91117/lifeline",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "dd099ac003345c10825014a9": {
+    "url": "https://github.com/duongnq2798/real-depth-index",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c56207b8689c41f32c7385eb": {
+    "url": "https://github.com/oussasz/proof-guard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "1f4fa9dfeebbf0c473f8c3c1": {
+    "url": "https://github.com/nostalgicgarethdev/neonclient",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6d2e4a172494b39d257b5339": {
+    "url": "https://github.com/Divine572/halflife",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "eb3c047ecd57d9829cf94fa7": {
+    "url": "https://github.com/Redox-Coding/sides-app",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c8a67ae08b833cda5ea71114": {
+    "url": "https://github.com/DASMAC-com/dropset",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }

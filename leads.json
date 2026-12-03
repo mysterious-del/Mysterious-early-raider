@@ -5221,6 +5221,236 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Rohitamalraj",
+    "owner_url": "https://github.com/Rohitamalraj",
+    "url": "https://github.com/Rohitamalraj/sealed",
+    "title": "Rohitamalraj/sealed",
+    "evidence": "Lock any file until a set time or until K of N trusted people approve. A native Rust Solana program checks the rules and records every refused attempt.",
+    "published_at": "2026-11-29T15:25:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "14211c4c58e4bd8f178d7f95",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.584634+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@v0idum",
+    "owner_url": "https://github.com/v0idum",
+    "url": "https://github.com/v0idum/pump-swap-sdk",
+    "title": "v0idum/pump-swap-sdk",
+    "evidence": "Rust SDK for trading on PumpSwap AMM on Solana — buy/sell, pool creation, creator fees, Token-2022, cashback, Jito bundles.",
+    "published_at": "2026-11-29T16:28:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "870d52acbbf70ea2738ed502",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.792560+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@allibaba112",
+    "owner_url": "https://github.com/allibaba112",
+    "url": "https://github.com/allibaba112/solana-openguard",
+    "title": "allibaba112/solana-openguard",
+    "evidence": "Open-source Solana token transparency, blockchain education and developer onboarding platform. Built with Africa in mind, accessible to the world.",
+    "published_at": "2026-11-29T22:44:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "206f5c7e7276efc19982d5b1",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.978064+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Ahmaaedy",
+    "owner_url": "https://github.com/Ahmaaedy",
+    "url": "https://github.com/Ahmaaedy/DCrypt",
+    "title": "Ahmaaedy/DCrypt",
+    "evidence": "Dcrypt, A Solana memecoin trading research system. Paper-trades memecoins using signals from DexScreener trending tokens, whale wallet tracking, and Telegram channels. Logs every signal and trade to SQLite for analysis.",
+    "published_at": "2026-11-29T22:39:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a3967f40f8bd2ca18fe9c36f",
+    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:22.168855+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Rizbartg13",
+    "owner_url": "https://github.com/Rizbartg13",
+    "url": "https://github.com/Rizbartg13/solscope",
+    "title": "Rizbartg13/solscope",
+    "evidence": "SolScope - Solana DEX risk screener with append-only decision log (Long Tail Hackathon, Trading track)",
+    "published_at": "2026-12-03T00:56:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a9b9f3d942e96138e355ad2e",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:20.801717+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@buxapi-org",
+    "owner_url": "https://github.com/buxapi-org",
+    "url": "https://github.com/buxapi-org/buxapi-opencart",
+    "title": "buxapi-org/buxapi-opencart",
+    "evidence": "Crypto payment extension for OpenCart 4. Accept Bitcoin, Litecoin, and USDC, USDT and DAI on Base, Ethereum, Polygon, BNB Chain and Solana through BuxAPI. Nothing to sign up for, 0.5% per payment.",
+    "published_at": "2026-12-03T00:49:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "16114dd4d8dbbe9a3c4b8e64",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:20.989760+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@buxapi-org",
+    "owner_url": "https://github.com/buxapi-org",
+    "url": "https://github.com/buxapi-org/buxapi-prestashop",
+    "title": "buxapi-org/buxapi-prestashop",
+    "evidence": "Crypto payment module for PrestaShop 1.7 and 8. Accept Bitcoin, Litecoin, and USDC, USDT and DAI on Base, Ethereum, Polygon, BNB Chain and Solana through BuxAPI. Nothing to sign up for, 0.5% per payment.",
+    "published_at": "2026-12-03T00:49:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3f88aa121ccbe2e9ea8ad176",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.204876+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@buxapi-org",
+    "owner_url": "https://github.com/buxapi-org",
+    "url": "https://github.com/buxapi-org/buxapi-woocommerce",
+    "title": "buxapi-org/buxapi-woocommerce",
+    "evidence": "Crypto payment gateway for WooCommerce. Accept Bitcoin, Litecoin, and USDC, USDT and DAI on Base, Ethereum, Polygon, BNB Chain and Solana through BuxAPI. Nothing to sign up for, 0.5% per payment.",
+    "published_at": "2026-12-03T00:49:03+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "106762b7b6925c87e2dc0bc2",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-03T01:05:21.389684+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -5694,61 +5924,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@Rohitamalraj",
-    "owner_url": "https://github.com/Rohitamalraj",
-    "url": "https://github.com/Rohitamalraj/sealed",
-    "title": "Rohitamalraj/sealed",
-    "evidence": "Lock any file until a set time or until K of N trusted people approve. A native Rust Solana program checks the rules and records every refused attempt.",
-    "published_at": "2026-11-29T15:25:45+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "14211c4c58e4bd8f178d7f95",
-    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@v0idum",
-    "owner_url": "https://github.com/v0idum",
-    "url": "https://github.com/v0idum/pump-swap-sdk",
-    "title": "v0idum/pump-swap-sdk",
-    "evidence": "Rust SDK for trading on PumpSwap AMM on Solana — buy/sell, pool creation, creator fees, Token-2022, cashback, Jito bundles.",
-    "published_at": "2026-11-29T16:28:19+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi, sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "870d52acbbf70ea2738ed502",
-    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@403name",
     "owner_url": "https://github.com/403name",
     "url": "https://github.com/403name/crypto-dev-helper",
@@ -5771,61 +5946,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "0b9aa43aa571e7f89bb22beb",
     "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@allibaba112",
-    "owner_url": "https://github.com/allibaba112",
-    "url": "https://github.com/allibaba112/solana-openguard",
-    "title": "allibaba112/solana-openguard",
-    "evidence": "Open-source Solana token transparency, blockchain education and developer onboarding platform. Built with Africa in mind, accessible to the world.",
-    "published_at": "2026-11-29T22:44:28+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: platform",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "206f5c7e7276efc19982d5b1",
-    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Ahmaaedy",
-    "owner_url": "https://github.com/Ahmaaedy",
-    "url": "https://github.com/Ahmaaedy/DCrypt",
-    "title": "Ahmaaedy/DCrypt",
-    "evidence": "Dcrypt, A Solana memecoin trading research system. Paper-trades memecoins using signals from DexScreener trending tokens, whale wallet tracking, and Telegram channels. Logs every signal and trade to SQLite for analysis.",
-    "published_at": "2026-11-29T22:39:40+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet, dex",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "a3967f40f8bd2ca18fe9c36f",
-    "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -6430,6 +6550,201 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "ff60d41bbb8cac783add206d",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@tb91117",
+    "owner_url": "https://github.com/tb91117",
+    "url": "https://github.com/tb91117/lifeline",
+    "title": "tb91117/lifeline",
+    "evidence": "Liquidation radar for Phoenix perps on Solana: live liquidation prices, exchange stress tests, funding drift and alerts.",
+    "published_at": "2026-12-03T01:02:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: exchange",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e2a329a70877f8ec707baa49",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@duongnq2798",
+    "owner_url": "https://github.com/duongnq2798",
+    "url": "https://github.com/duongnq2798/real-depth-index",
+    "title": "duongnq2798/real-depth-index",
+    "evidence": "Real Depth Index: Solana's largest native tokens ranked by how much one sale can really take. Daily, from live Jupiter quotes and CoinGecko API data.",
+    "published_at": "2026-12-03T01:02:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dd099ac003345c10825014a9",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@oussasz",
+    "owner_url": "https://github.com/oussasz",
+    "url": "https://github.com/oussasz/proof-guard",
+    "title": "oussasz/proof-guard",
+    "evidence": "Proof Guard: the check between an AI agent and its Solana wallet. Built on CoinGecko API. Crypto Desk, a team from oovi.",
+    "published_at": "2026-12-03T00:59:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c56207b8689c41f32c7385eb",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nostalgicgarethdev",
+    "owner_url": "https://github.com/nostalgicgarethdev",
+    "url": "https://github.com/nostalgicgarethdev/neonclient",
+    "title": "nostalgicgarethdev/neonclient",
+    "evidence": "Read Solana from the bytes up: verify every transaction signature in a mainnet block, in your browser.",
+    "published_at": "2026-12-03T00:58:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1f4fa9dfeebbf0c473f8c3c1",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Divine572",
+    "owner_url": "https://github.com/Divine572",
+    "url": "https://github.com/Divine572/halflife",
+    "title": "Divine572/halflife",
+    "evidence": "Survival analysis for new Solana tokens: life tables, hazard rates and lifespans by launchpad, built on CoinGecko onchain data.",
+    "published_at": "2026-12-03T00:59:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6d2e4a172494b39d257b5339",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Redox-Coding",
+    "owner_url": "https://github.com/Redox-Coding",
+    "url": "https://github.com/Redox-Coding/sides-app",
+    "title": "Redox-Coding/sides-app",
+    "evidence": "Sides — pay for crypto-event tickets with any Solana token (CoinGecko × Superteam Long Tail hackathon)",
+    "published_at": "2026-12-03T00:49:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "eb3c047ecd57d9829cf94fa7",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@DASMAC-com",
+    "owner_url": "https://github.com/DASMAC-com",
+    "url": "https://github.com/DASMAC-com/dropset",
+    "title": "DASMAC-com/dropset",
+    "evidence": "Open and efficient national currency exchange through the power of blockchain. Forex at the speed of Solana",
+    "published_at": "2026-12-03T01:04:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: exchange",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c8a67ae08b833cda5ea71114",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
