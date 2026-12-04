@@ -1817,21 +1817,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:47.367623+00:00"
   },
   "e85df557e79f709dd48cdaed": {
     "url": "https://github.com/gchacon011/Solana-PCI",
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:47.535815+00:00"
   },
   "28ce8a90686ff269a70f8b75": {
     "url": "https://github.com/truenorth-lj/sofinance-public",
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:47.713664+00:00"
   },
   "81a5e845979e8a252c80fb39": {
     "url": "https://github.com/gemwalletcom/wallet",
@@ -1852,7 +1855,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-30T15:23:09.096788+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:47.952805+00:00"
   },
   "8438c4b0f498792b48eb63a9": {
     "url": "https://github.com/jewellrydev/solana-one-liner",
@@ -1867,14 +1871,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:48.167971+00:00"
   },
   "7d4bfcafdf91eb64df686c25": {
     "url": "https://github.com/BGGQFai/BGGQFai-Website",
     "source": "GitHub",
     "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:48.373130+00:00"
   },
   "892232b66c802ec5bf5191e1": {
     "url": "https://github.com/Akixama/onchain-wrapped",
@@ -2162,6 +2168,64 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
     "score": 54,
+    "delivery_state": "PENDING"
+  },
+  "cbcdd098345e8a853128ce37": {
+    "url": "https://github.com/xdrmotivation-sketch/gecko-lp-planner",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:47.021643+00:00"
+  },
+  "355cf8573d848253afeb81c6": {
+    "url": "https://github.com/zonelessdev/zoneless",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T13:41:47.194775+00:00"
+  },
+  "b032d090fcb98bf45f085f19": {
+    "url": "https://github.com/wklearn/solana-funding-basis-monitor",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "591cd4e5765de61377cf3a39": {
+    "url": "https://github.com/biratbelbase/trader",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3126cdeffbe3649dbde64521": {
+    "url": "https://github.com/nrlartt/wallet-portrait",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c82c3545709fea25d7ee3e88": {
+    "url": "https://github.com/gsas-bit23/solperp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "214fb38e32643e66a7060da6": {
+    "url": "https://github.com/gyfps/day-one",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ec07dccd660118a5ddc4f2d4": {
+    "url": "https://github.com/rungwise/index-data",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
