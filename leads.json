@@ -5451,6 +5451,239 @@
   },
   {
     "source": "GitHub",
+    "handle": "@SolPortalWallet",
+    "owner_url": "https://github.com/SolPortalWallet",
+    "url": "https://github.com/SolPortalWallet/solportal-wallet",
+    "title": "SolPortalWallet/solportal-wallet",
+    "evidence": "SolPortal — non-custodial Solana wallet sandbox. Simulated swaps and signatures. Nothing broadcasts.",
+    "published_at": "2026-11-30T03:17:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "75c4cc05ddff3b1e42eec7d8",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:58.055425+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@trxdeformills-rgb",
+    "owner_url": "https://github.com/trxdeformills-rgb",
+    "url": "https://github.com/trxdeformills-rgb/overnight-paper-trader",
+    "title": "trxdeformills-rgb/overnight-paper-trader",
+    "evidence": "Overnight Solana meme-coin PAPER trader (simulated fills only; no wallet, no keys)",
+    "published_at": "2026-11-30T03:07:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5bbbb2b23b738c80d841a957",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:58.295912+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@tubloko",
+    "owner_url": "https://github.com/tubloko",
+    "url": "https://github.com/tubloko/defi-keeper-analytics",
+    "title": "tubloko/defi-keeper-analytics",
+    "evidence": "Open DeFi liquidation & keeper market analytics: 267 protocols across 50+ chains, live completed-liquidation data, methodology and reports. Static Next.js site.",
+    "published_at": "2026-12-04T01:31:54+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8992daed3d784110f77e4ec9",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.027401+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jkt11",
+    "owner_url": "https://github.com/jkt11",
+    "url": "https://github.com/jkt11/hush-links",
+    "title": "jkt11/hush-links",
+    "evidence": "Zero-wallet-needed Pay-by-Link escrow protocol and gasless claim SDK on Solana",
+    "published_at": "2026-12-04T01:40:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d60644450797f3aaa4f555c8",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.204262+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Femtech-web",
+    "owner_url": "https://github.com/Femtech-web",
+    "url": "https://github.com/Femtech-web/Triad",
+    "title": "Femtech-web/Triad",
+    "evidence": "A release gate for commodity trades: a changed payment or cargo instruction moves only when the record, checks bought on Telegraph and the trusted contact agree. Every decision is a signed note; escrows on Solana and Ethereum.",
+    "published_at": "2026-12-04T01:20:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "68c76c48ae659a878b24932d",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.370255+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@MikeyPetrillo",
+    "owner_url": "https://github.com/MikeyPetrillo",
+    "url": "https://github.com/MikeyPetrillo/Agent402",
+    "title": "MikeyPetrillo/Agent402",
+    "evidence": "The payment and trust layer for agent commerce: agents find, pay for and verify paid calls across x402 and MPP, backed by signed receipts. Open source, self-hostable.",
+    "published_at": "2026-12-04T01:58:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 55,
+      "forks": 38
+    },
+    "score": 70,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, marketplace, payments, payment",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d3046d0fbb124f63fe496a4e",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.541331+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@0xjimmy",
+    "owner_url": "https://github.com/0xjimmy",
+    "url": "https://github.com/0xjimmy/nanofetch",
+    "title": "0xjimmy/nanofetch",
+    "evidence": "Trust-minimized TEE + ZK oracle framework for verifiable data from public HTTPS APIs, with permissionless proving and x402 enabled endpoints.",
+    "published_at": "2026-12-04T01:51:46+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f367101d6119cff00f6de254",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.712884+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@qubitsolana",
+    "owner_url": "https://github.com/qubitsolana",
+    "url": "https://github.com/qubitsolana/solanaqubit",
+    "title": "qubitsolana/solanaqubit",
+    "evidence": "Solana Qubit payment backend, protected vault programs, and client SDK.",
+    "published_at": "2026-12-04T01:54:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 147,
+      "forks": 30
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9f3f5e3b4e3629f01afd0089",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.884616+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -5972,62 +6205,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "c8dac125b81afbc56ddebe1a",
     "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@SolPortalWallet",
-    "owner_url": "https://github.com/SolPortalWallet",
-    "url": "https://github.com/SolPortalWallet/solportal-wallet",
-    "title": "SolPortalWallet/solportal-wallet",
-    "evidence": "SolPortal — non-custodial Solana wallet sandbox. Simulated swaps and signatures. Nothing broadcasts.",
-    "published_at": "2026-11-30T03:17:24+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "75c4cc05ddff3b1e42eec7d8",
-    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@trxdeformills-rgb",
-    "owner_url": "https://github.com/trxdeformills-rgb",
-    "url": "https://github.com/trxdeformills-rgb/overnight-paper-trader",
-    "title": "trxdeformills-rgb/overnight-paper-trader",
-    "evidence": "Overnight Solana meme-coin PAPER trader (simulated fills only; no wallet, no keys)",
-    "published_at": "2026-11-30T03:07:27+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "5bbbb2b23b738c80d841a957",
-    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -6745,6 +6922,171 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "c8a67ae08b833cda5ea71114",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bobo8866",
+    "owner_url": "https://github.com/bobo8866",
+    "url": "https://github.com/bobo8866/solana-trap-auditor",
+    "title": "bobo8866/solana-trap-auditor",
+    "evidence": "Zero-dependency quantitative Solana long-tail liquidity, Mint/Freeze honeypot & wallet exit-risk auditor powered by CoinGecko Analyst API.",
+    "published_at": "2026-12-04T01:45:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "825438df4730ea248da94217",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@QuantuLabs",
+    "owner_url": "https://github.com/QuantuLabs",
+    "url": "https://github.com/QuantuLabs/basalt",
+    "title": "QuantuLabs/basalt",
+    "evidence": "A lightweight Solana wallet with quantum-resistant withdrawals secured by hash-based SLH-DSA signatures.",
+    "published_at": "2026-12-04T01:36:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "cab23bab81dfde19981ef5a2",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@luxdao",
+    "owner_url": "https://github.com/luxdao",
+    "url": "https://github.com/luxdao/connect",
+    "title": "luxdao/connect",
+    "evidence": "Multi-chain wallet connect and sign-in library for EVM, Solana, Bitcoin, TON, XRP, and Polkadot.",
+    "published_at": "2026-12-04T01:27:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "efb07c38853f0a00c6412a8f",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@azkaanugrah30-debug",
+    "owner_url": "https://github.com/azkaanugrah30-debug",
+    "url": "https://github.com/azkaanugrah30-debug/long-tail-wallet",
+    "title": "azkaanugrah30-debug/long-tail-wallet",
+    "evidence": "Long Tail Wallet — a friendly Solana wallet viewer that tells beginners what a wallet holds and what it is worth, in plain words.",
+    "published_at": "2026-12-04T01:55:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0471c6df8d0d7650521d760f",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@twzrd-sol",
+    "owner_url": "https://github.com/twzrd-sol",
+    "url": "https://github.com/twzrd-sol/twzrd-trust",
+    "title": "twzrd-sol/twzrd-trust",
+    "evidence": "Buyer-side defense for x402 agents: price cap, recipient pin and a durable spend ledger before the signer (twzrd-x402-gate), signed spend mandates (@twzrd1111/mandate), MCP server, receipt verifiers.",
+    "published_at": "2026-12-04T01:45:20+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1e0be86f45c5a211bfa0ee95",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cake-tech",
+    "owner_url": "https://github.com/cake-tech",
+    "url": "https://github.com/cake-tech/cake_wallet",
+    "title": "cake-tech/cake_wallet",
+    "evidence": "The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero-only wallet. Need help? Check out https://docs.cakewallet.com",
+    "published_at": "2026-12-04T01:44:03+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2051,
+      "forks": 420
+    },
+    "score": 54,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a9f6099eebd45d8ea52f1250",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

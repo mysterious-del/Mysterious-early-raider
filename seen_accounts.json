@@ -1801,14 +1801,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:58.055425+00:00"
   },
   "5bbbb2b23b738c80d841a957": {
     "url": "https://github.com/trxdeformills-rgb/overnight-paper-trader",
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:58.295912+00:00"
   },
   "081e8790adb81e042d4e5fe6": {
     "url": "https://github.com/dannynycc/sol-lite",
@@ -2070,6 +2072,96 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "8992daed3d784110f77e4ec9": {
+    "url": "https://github.com/tubloko/defi-keeper-analytics",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.027401+00:00"
+  },
+  "d60644450797f3aaa4f555c8": {
+    "url": "https://github.com/jkt11/hush-links",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.204262+00:00"
+  },
+  "68c76c48ae659a878b24932d": {
+    "url": "https://github.com/Femtech-web/Triad",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.370255+00:00"
+  },
+  "d3046d0fbb124f63fe496a4e": {
+    "url": "https://github.com/MikeyPetrillo/Agent402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 70,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.541331+00:00"
+  },
+  "f367101d6119cff00f6de254": {
+    "url": "https://github.com/0xjimmy/nanofetch",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.712884+00:00"
+  },
+  "9f3f5e3b4e3629f01afd0089": {
+    "url": "https://github.com/qubitsolana/solanaqubit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T01:58:57.884616+00:00"
+  },
+  "825438df4730ea248da94217": {
+    "url": "https://github.com/bobo8866/solana-trap-auditor",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "cab23bab81dfde19981ef5a2": {
+    "url": "https://github.com/QuantuLabs/basalt",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "efb07c38853f0a00c6412a8f": {
+    "url": "https://github.com/luxdao/connect",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0471c6df8d0d7650521d760f": {
+    "url": "https://github.com/azkaanugrah30-debug/long-tail-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "1e0be86f45c5a211bfa0ee95": {
+    "url": "https://github.com/twzrd-sol/twzrd-trust",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a9f6099eebd45d8ea52f1250": {
+    "url": "https://github.com/cake-tech/cake_wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }
