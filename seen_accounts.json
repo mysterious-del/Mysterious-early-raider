@@ -1887,7 +1887,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:09.210618+00:00"
   },
   "33bf031c46ec33b1bfdbea65": {
     "url": "https://github.com/al-shukran/airvault",
@@ -1948,21 +1949,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:09.374818+00:00"
   },
   "c88ed321525707338cc2a4e8": {
     "url": "https://github.com/yufulove/tailguard-solana-quant",
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:09.578763+00:00"
   },
   "1944822f77cb62ce3067f2c4": {
     "url": "https://github.com/PrafullJ0shi/herd-of-top-traders",
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:09.768631+00:00"
   },
   "02cc9576301f55174231fd42": {
     "url": "https://github.com/duybao01/solsplit-solana",
@@ -2226,6 +2230,87 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e94b2c2fa9b4f1a6be68ef44": {
+    "url": "https://github.com/scaergus/.github",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:08.417123+00:00"
+  },
+  "65dee709e0b611eb43b388ca": {
+    "url": "https://github.com/scaergus/scaergus-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:08.654856+00:00"
+  },
+  "765724de594c917a3ad587d1": {
+    "url": "https://github.com/Nara-bot/solana-nft-indexer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:08.851663+00:00"
+  },
+  "ebe3bde693814fee873c3165": {
+    "url": "https://github.com/scaergus/scaergus",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-04T21:39:09.048721+00:00"
+  },
+  "d45fac9fb32534699c70b7be": {
+    "url": "https://github.com/Mzee04/pool-leader",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "29900f229e4562753aef9591": {
+    "url": "https://github.com/stevef210/taildrop",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4ad50004f19fc6c3f83c4c10": {
+    "url": "https://github.com/Ibrahimjibril/BeaconApp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "1b6c2d853e0d28b9a8c6079f": {
+    "url": "https://github.com/dhifanka441/langkah",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "dda849ddde8c8f39ee39dd05": {
+    "url": "https://github.com/ronaldobp223/gecko-tap",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b8a966f28bb291d7d6d11c00": {
+    "url": "https://github.com/maxxexee/pulse-markets",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "f0d506dd1116473f9905f46b": {
+    "url": "https://github.com/kansel-dev/solana-nft-sniper",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }
