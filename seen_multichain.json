@@ -1930,22 +1930,22 @@
     "repository": "https://github.com/Chia-cell/aave-v3-ethereum-analysis"
   },
   "23156afc7cbc9ab25b9f3bdf": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T09:30:39.999025+00:00",
     "repository": "https://github.com/OrvynOS/Contracts"
   },
   "4810d5757f70c53fe1ad2924": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T09:30:39.999027+00:00",
     "repository": "https://github.com/rocker-bell/Qpay"
   },
   "8f15855165b802af7e82e339": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801293+00:00",
     "repository": "https://github.com/PrafullJ0shi/herd-of-top-traders"
   },
   "2d25d12692ee5c6bb5d170a4": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801314+00:00",
     "repository": "https://github.com/tubloko/defi-liquidation-bots"
   },
@@ -1955,7 +1955,7 @@
     "repository": "https://github.com/SledgeUp/sledge-protocol"
   },
   "fce654e5dfdf1733b3faa45e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801321+00:00",
     "repository": "https://github.com/ccashwell/saltmill"
   },
@@ -2898,5 +2898,260 @@
     "sent": false,
     "first_seen_at": "2026-12-04T09:38:47.982705+00:00",
     "repository": "https://github.com/duyanai/duyan-form"
+  },
+  "6662c1608b88b5f25a84e84a": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226920+00:00",
+    "repository": "https://github.com/kake4ever/solana-preflight-api"
+  },
+  "f632a1a5269891e2c849dceb": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226949+00:00",
+    "repository": "https://github.com/SolPortalWallet/solportal-wallet"
+  },
+  "c584a215fc47f0347ba4307c": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226954+00:00",
+    "repository": "https://github.com/dhifanka441/langkah"
+  },
+  "eb1989bddd5fe6c21107d203": {
+    "sent": true,
+    "first_seen_at": "2026-12-04T20:44:15.226956+00:00",
+    "repository": "https://github.com/theweb3wizard/Proofline-delivery"
+  },
+  "70787257e42f98e89446c50f": {
+    "sent": true,
+    "first_seen_at": "2026-12-04T20:44:15.226959+00:00",
+    "repository": "https://github.com/Rizbartg13/solsleuth"
+  },
+  "3846979e4a5de8be1acc0b10": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226962+00:00",
+    "repository": "https://github.com/ronaldobp223/gecko-tap"
+  },
+  "565d9e0004cdec50cd793696": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226964+00:00",
+    "repository": "https://github.com/muhammadaldy198/sol-5970-no-bounce"
+  },
+  "4a690578e63db907b6fb37ae": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226967+00:00",
+    "repository": "https://github.com/warhol-trade/warhol"
+  },
+  "602e877bbce9ad9f48bb12a7": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226969+00:00",
+    "repository": "https://github.com/Mzee04/pool-leader"
+  },
+  "c9b511704dd6a06e6aeae7d6": {
+    "sent": true,
+    "first_seen_at": "2026-12-04T20:44:15.226972+00:00",
+    "repository": "https://github.com/felipegermano17/stoxs-swap-checkout"
+  },
+  "6d6e0f2abe533efd52d299b3": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226974+00:00",
+    "repository": "https://github.com/midomek/backtest-referee"
+  },
+  "b9708026391831933208b3dd": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226976+00:00",
+    "repository": "https://github.com/nrlartt/wallet-portrait"
+  },
+  "e987dd3726d1daeda2fbbd42": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226978+00:00",
+    "repository": "https://github.com/narida11/pm-amm-agent"
+  },
+  "d78bd6e504c125e7792d9d52": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226980+00:00",
+    "repository": "https://github.com/kxklmyt1/slippagelens"
+  },
+  "529f29762cbceb22b15a8677": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226982+00:00",
+    "repository": "https://github.com/David-Porto-Baraldes/pacioli-solana-veritas"
+  },
+  "e6153d875a1cf52da0ec784f": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226984+00:00",
+    "repository": "https://github.com/rinoo9/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882"
+  },
+  "89157cffe371eb22fc18d1aa": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226987+00:00",
+    "repository": "https://github.com/alikamatu/pooltrace"
+  },
+  "855d45c90d4585e0cf89dba5": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226989+00:00",
+    "repository": "https://github.com/guluguluyuyu-hue/rotation-radar"
+  },
+  "30125ee54822f094737b03f7": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226993+00:00",
+    "repository": "https://github.com/lightxa/makefun-u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882-v3"
+  },
+  "5fcaf9ef6eae7d0e4e9718ba": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226995+00:00",
+    "repository": "https://github.com/LiqSense/liqsense-onchain"
+  },
+  "cf28da931f948797eada5e85": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.226997+00:00",
+    "repository": "https://github.com/nbasara003/store-management-blockchain"
+  },
+  "ebe9c515fde534e1b63faa63": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227000+00:00",
+    "repository": "https://github.com/mayphoo-p/Event-Ticketing-System"
+  },
+  "98a6a953f10b8116a777a58b": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227002+00:00",
+    "repository": "https://github.com/Anyonyxhq/ANYX-source"
+  },
+  "d4fac4dfa9f084277c0eaffe": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227005+00:00",
+    "repository": "https://github.com/ilhamfachrudin-24/crypto-hunter"
+  },
+  "c6a1be8f4d50fbc9edd78804": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227007+00:00",
+    "repository": "https://github.com/Darkshanu/web3-agent-skills"
+  },
+  "2e0e3e55db7d2404eb74a85d": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227010+00:00",
+    "repository": "https://github.com/RizkyRizk/agenttips"
+  },
+  "15782027ee41d4bb5786272e": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227012+00:00",
+    "repository": "https://github.com/orbmis/agentic-guardrails-poc"
+  },
+  "5b62833c442dbc203828a26f": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227014+00:00",
+    "repository": "https://github.com/deepthimayiuppithala/chainofconsequences"
+  },
+  "a0c2bfd3d0e2684454669e31": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227016+00:00",
+    "repository": "https://github.com/genlayer-foundation/genswarms-evm"
+  },
+  "fb8646d972380352bd847182": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227018+00:00",
+    "repository": "https://github.com/OYSBIOCHAIN/OYS-BIO-SDK"
+  },
+  "1672b9d0436b33d7fecc3824": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227021+00:00",
+    "repository": "https://github.com/celo-org/celo-wallet-login"
+  },
+  "5ccf6509c908f74d470dc04b": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227023+00:00",
+    "repository": "https://github.com/erolend/erolend"
+  },
+  "04e5f1523de86242666dfac6": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227025+00:00",
+    "repository": "https://github.com/foundervoskres/nest-wallet-auth"
+  },
+  "396f3c5afcfc690523d264cc": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227027+00:00",
+    "repository": "https://github.com/OYSBIOCHAIN/OYS-BIO-EXTENSIONS"
+  },
+  "6dcc3b578d1e8db991bb4bc1": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227029+00:00",
+    "repository": "https://github.com/asho23-stack/Blockchained-based-secure-DNS-system"
+  },
+  "d09bc4fe7bf131d69c512b6f": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227032+00:00",
+    "repository": "https://github.com/shan-pt/lookalike-guard"
+  },
+  "8b5baac859adf6927c44a48f": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227034+00:00",
+    "repository": "https://github.com/AdityaKaushal17/PairClear"
+  },
+  "2a2671d2d335e874a68cdb65": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227036+00:00",
+    "repository": "https://github.com/Avapage/oracle-agents"
+  },
+  "87c20aacf42013cb08464213": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227038+00:00",
+    "repository": "https://github.com/shelbygrayman/rpc-batch-check"
+  },
+  "d42e81a57841e58f987cb1a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227040+00:00",
+    "repository": "https://github.com/Theweb3Dan/gigvault"
+  },
+  "66d9edb9b8bf804e14f50084": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227042+00:00",
+    "repository": "https://github.com/altf4yash/fund4cause"
+  },
+  "9d40f6cc523c9685a79a0653": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227044+00:00",
+    "repository": "https://github.com/MustMik/testnet-gateway"
+  },
+  "4f5bc81d9cb281078e6497be": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227046+00:00",
+    "repository": "https://github.com/9ytshade/rayls-private-evm-blockchains"
+  },
+  "fed0072502e5dc5a3c2e2e7b": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227049+00:00",
+    "repository": "https://github.com/yunj55316-commits/crypto-junkie"
+  },
+  "fae361cdeec21abaf49cb353": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227051+00:00",
+    "repository": "https://github.com/zaxcoraider/legitname"
+  },
+  "c53d10e18f18a8058368895a": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227053+00:00",
+    "repository": "https://github.com/BHAVISHYA-CYS/chain-of-consequences"
+  },
+  "88933af24bfd946876e36f30": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227055+00:00",
+    "repository": "https://github.com/ArpithaRamegowda/Network-security-analytics-and-blockchain-auditplatform"
+  },
+  "facf6818831b27244ade3631": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227057+00:00",
+    "repository": "https://github.com/NhatWoan-20/TrustAid"
+  },
+  "9ad54c2270db70789523bd25": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227059+00:00",
+    "repository": "https://github.com/Anonymously4/agent-verdict-board"
+  },
+  "38af66d0fdff6ba8e768c8c1": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227062+00:00",
+    "repository": "https://github.com/yeqi258ovo-dot/NearSend"
+  },
+  "e8ee953d2239095f53254e78": {
+    "sent": false,
+    "first_seen_at": "2026-12-04T20:44:15.227063+00:00",
+    "repository": "https://github.com/bigovennnn/steel-defect-benchmark-audit"
   }
 }
