@@ -1973,21 +1973,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:39.215417+00:00"
   },
   "064efe319019b7ce83a09f5f": {
     "url": "https://github.com/kurtmorales-tech/ravf",
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:39.395829+00:00"
   },
   "359c8a51f7ce003392a7b4ab": {
     "url": "https://github.com/Rizal817/solana-longtail-radar",
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:39.580575+00:00"
   },
   "675c0bb600c14c3b0d81179c": {
     "url": "https://github.com/0xzcr/CRUD-solana",
@@ -2040,21 +2043,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:39.760781+00:00"
   },
   "dd099ac003345c10825014a9": {
     "url": "https://github.com/duongnq2798/real-depth-index",
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:39.945800+00:00"
   },
   "c56207b8689c41f32c7385eb": {
     "url": "https://github.com/oussasz/proof-guard",
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:40.145286+00:00"
   },
   "1f4fa9dfeebbf0c473f8c3c1": {
     "url": "https://github.com/nostalgicgarethdev/neonclient",
@@ -2311,6 +2317,71 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
     "score": 54,
+    "delivery_state": "PENDING"
+  },
+  "e57d935effe3f4502a647525": {
+    "url": "https://github.com/psyto/sellable",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:38.848396+00:00"
+  },
+  "91ab6a336105fd35b57c5a74": {
+    "url": "https://github.com/Olamide-Oluwalusi/olu-agent",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T03:05:39.026372+00:00"
+  },
+  "078e0d22cb2f8151a251ba82": {
+    "url": "https://github.com/Tharun2075/graveyard-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ba8ed1535dc8d279bee934c4": {
+    "url": "https://github.com/gsas-bit23/stalkit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8de617cca2eadfa120416e17": {
+    "url": "https://github.com/jeffrey-graham/treasurywatch-sol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "30ec628b57dd74758a2e3f62": {
+    "url": "https://github.com/angelraph/vantline",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "beef5879c4b6ce0ef6096505": {
+    "url": "https://github.com/odiseo159-beep/la-salida",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "cc4fabf42ff7a7c13fce76cf": {
+    "url": "https://github.com/LarynaB/arcanumfleet-mcp-server",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "99b1176c1cc68124ba24a3c5": {
+    "url": "https://github.com/chunli0x/capture_public",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
