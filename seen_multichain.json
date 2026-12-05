@@ -2090,12 +2090,12 @@
     "repository": "https://github.com/WPPlugins/cryptonly-crypto-payments-for-fluentcart"
   },
   "8e02bd09225a41fbdf7a7b57": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801385+00:00",
     "repository": "https://github.com/TUHIN729/review-your-human-01"
   },
   "fb8a328c96ff6b71ce1f927e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801388+00:00",
     "repository": "https://github.com/PrafullJ0shi/idpin"
   },
@@ -3328,5 +3328,210 @@
     "sent": false,
     "first_seen_at": "2026-12-05T02:53:19.633744+00:00",
     "repository": "https://github.com/gogadom59-dotcom/protocol-jerico-zk-oracle"
+  },
+  "6fb96a899c781c9bdc3586ee": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854118+00:00",
+    "repository": "https://github.com/NeutronManagerTempo/crypto-portfolio-tracker"
+  },
+  "fbd90f980578d0b01f57f30b": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854148+00:00",
+    "repository": "https://github.com/chordloadercleanse/crypto-wallet-recovery"
+  },
+  "59440ab88295754ca78b4a42": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854152+00:00",
+    "repository": "https://github.com/Oiltheexemplify/ai-crypto-signals"
+  },
+  "48cc6cb67c570c8a2e299d56": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854155+00:00",
+    "repository": "https://github.com/Gorustt/long-tail-rebalancer"
+  },
+  "c3f630752ec33a1243102db2": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T11:48:39.854157+00:00",
+    "repository": "https://github.com/metavert-io/predicant"
+  },
+  "ed3756557ad108912dee122c": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854160+00:00",
+    "repository": "https://github.com/88411/longchain-agent"
+  },
+  "d96df51806604d7955a3416a": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T11:48:39.854162+00:00",
+    "repository": "https://github.com/alphonshhhomenicmtu/pulsebench-solana"
+  },
+  "55cd1cf8b79a13163f931e6b": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854165+00:00",
+    "repository": "https://github.com/kocredaka/longtail"
+  },
+  "1dcef6f50733d62e5c566ea7": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854167+00:00",
+    "repository": "https://github.com/giorgiotskh/agent-passport"
+  },
+  "15a7cfc4130f964cbe817261": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T11:48:39.854170+00:00",
+    "repository": "https://github.com/alphonshhhomenicmtu/pocketpulse-solana"
+  },
+  "17ecc7c4f0cd93c10a544a7b": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T11:48:39.854172+00:00",
+    "repository": "https://github.com/alphonshhhomenicmtu/geckoguard-solana-mcp"
+  },
+  "8802924cc37de3d1730d2431": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T11:48:39.854174+00:00",
+    "repository": "https://github.com/alphonshhhomenicmtu/sliplens-solana"
+  },
+  "3cdecb9c400ddf1b6ef79477": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854176+00:00",
+    "repository": "https://github.com/emafajriana/detective-token"
+  },
+  "87a6f774bd8d92183a0b1328": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854178+00:00",
+    "repository": "https://github.com/ztc3660507/scanguard-seeker"
+  },
+  "57e485483809e1b595f49b50": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T11:48:39.854180+00:00",
+    "repository": "https://github.com/thesithunyein/knowsta"
+  },
+  "95b56196df6d88629c5c9357": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854182+00:00",
+    "repository": "https://github.com/agitdut/agent-id-mint-radar"
+  },
+  "3c3999ca6aee2f1a223ae4a3": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854187+00:00",
+    "repository": "https://github.com/spleyapp/quantum-vault-mcp"
+  },
+  "a85dffb5aa7e3c8a89caaf1d": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854213+00:00",
+    "repository": "https://github.com/hadivarp/onchain-portfolio-dashboard"
+  },
+  "ddb45b42d7dd5ed38784b68d": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854216+00:00",
+    "repository": "https://github.com/kutluhaneth46/ballast"
+  },
+  "7751ab50429eaa27b74cc1a7": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854219+00:00",
+    "repository": "https://github.com/sanjaysargam/exit-guard"
+  },
+  "10089dd0c20a42df4d2405c1": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854221+00:00",
+    "repository": "https://github.com/lunko-app/lunko"
+  },
+  "9c2c93c92c23fd0fd29e3c48": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854225+00:00",
+    "repository": "https://github.com/kutluhaneth46/attic"
+  },
+  "17aa585728e696023e9368fc": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854228+00:00",
+    "repository": "https://github.com/0xAmirsadegh/nocturne-nft"
+  },
+  "fc7bd4bbbc6e923ffbdb0de6": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854230+00:00",
+    "repository": "https://github.com/judejones410-hue/sotto"
+  },
+  "100fcb133ce4d689aabd7def": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854232+00:00",
+    "repository": "https://github.com/kutluhaneth46/afterdrop"
+  },
+  "bd253fcf64b8c2e0a138d268": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854234+00:00",
+    "repository": "https://github.com/mroisxyz/makefun-sol-call"
+  },
+  "88b0c162fa4ea42eb0a3a12f": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854237+00:00",
+    "repository": "https://github.com/rudiuciha50/bounty-solcall"
+  },
+  "86f93bd57157733a75144761": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854240+00:00",
+    "repository": "https://github.com/Capricorn-cord/FlashCrypto-BTC-Tool"
+  },
+  "6198517d3b14574d8e4f154b": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854242+00:00",
+    "repository": "https://github.com/DrTatum/tapfunlive-"
+  },
+  "2c5aa71f346a7783209774b7": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854245+00:00",
+    "repository": "https://github.com/AdminNull0/arbitrum-dubai-guardrail"
+  },
+  "3c99a4e56b487833131b2ea4": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854248+00:00",
+    "repository": "https://github.com/asoodehhamed/portfolio"
+  },
+  "4837e73f339599588db1efae": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854250+00:00",
+    "repository": "https://github.com/InspectionDarn/ai-crypto-wallet-finder"
+  },
+  "5d58e734cbe786f8052f2fba": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854252+00:00",
+    "repository": "https://github.com/apinophutson-create/air-freight-escrow-public"
+  },
+  "60ff2798a3129333b7b69c4a": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854255+00:00",
+    "repository": "https://github.com/tejashkr-19/Fraud-x"
+  },
+  "d78e092cdb2775008aa2fe92": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854257+00:00",
+    "repository": "https://github.com/fonecc/erc4337-agent-wallet-guardrails"
+  },
+  "4268e5138e44da3b71b449af": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854259+00:00",
+    "repository": "https://github.com/terrydevops/k8s-practice"
+  },
+  "c25ad912d246e8d0b627a8ef": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854262+00:00",
+    "repository": "https://github.com/namuruiwatani/yuni"
+  },
+  "25a9d3eba93e1bda6403048a": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854265+00:00",
+    "repository": "https://github.com/0xAxelowETH/necrolock"
+  },
+  "a4f4ca5628a34b595828028e": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854268+00:00",
+    "repository": "https://github.com/expertX221/BLOCK"
+  },
+  "35a43db60c3052b1fe82c814": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854271+00:00",
+    "repository": "https://github.com/EmilSalen/EduLedger-System"
+  },
+  "a7a47863a49a48b3bc3db7b9": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T11:48:39.854273+00:00",
+    "repository": "https://github.com/nico-nordio/flashloan_bot"
   }
 }
