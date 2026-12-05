@@ -1960,7 +1960,7 @@
     "repository": "https://github.com/ccashwell/saltmill"
   },
   "86f289fc1968c054ac6ab53d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801323+00:00",
     "repository": "https://github.com/mura4123/agent2avatar-docs"
   },
@@ -1980,7 +1980,7 @@
     "repository": "https://github.com/apeirs/biq-ai-sdk-tools"
   },
   "c8c33330baf992a0a6de9a14": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801332+00:00",
     "repository": "https://github.com/tubloko/defi-keeper-analytics"
   },
@@ -2020,7 +2020,7 @@
     "repository": "https://github.com/vijaygopalbalasa/guardrail"
   },
   "28732d2482e3ad307bd77f43": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801350+00:00",
     "repository": "https://github.com/apexhive-hq/apexhive-hq"
   },
@@ -2065,12 +2065,12 @@
     "repository": "https://github.com/Trisnastore/tstore-agent-checkout"
   },
   "4c55408962724286939ecbde": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801373+00:00",
     "repository": "https://github.com/jesky1/orvyn-pass"
   },
   "997455b34c4b2058ff7ee78e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801376+00:00",
     "repository": "https://github.com/Syntaxum-Co/agnusmail-server"
   },
@@ -2085,7 +2085,7 @@
     "repository": "https://github.com/vitorsoprani/turing-dapp"
   },
   "c88e97d28ae96d4de227c841": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801383+00:00",
     "repository": "https://github.com/WPPlugins/cryptonly-crypto-payments-for-fluentcart"
   },
@@ -3153,5 +3153,180 @@
     "sent": false,
     "first_seen_at": "2026-12-04T20:44:15.227063+00:00",
     "repository": "https://github.com/bigovennnn/steel-defect-benchmark-audit"
+  },
+  "6963ac592303c179266a0f11": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633622+00:00",
+    "repository": "https://github.com/argasap87/makefun-sol-tomorrow-call-v2"
+  },
+  "15708d25280252912a7a615d": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633646+00:00",
+    "repository": "https://github.com/s4ztz4bnf6-maker/longtail-sentinel"
+  },
+  "aad819973aa07aa6f4b3edcd": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633649+00:00",
+    "repository": "https://github.com/Redox-Coding/sides-app"
+  },
+  "6a6e2726bad8c94da6c07b6a": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633652+00:00",
+    "repository": "https://github.com/Olamide-Oluwalusi/olu-agent"
+  },
+  "b7920879b34cfc7de40957f8": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633655+00:00",
+    "repository": "https://github.com/psyto/sellable"
+  },
+  "56e35af0334bedf0e51a67e0": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T02:53:19.633658+00:00",
+    "repository": "https://github.com/jconorgrogan/crypto-canary"
+  },
+  "5144f2b4434038cee3d3da7d": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633660+00:00",
+    "repository": "https://github.com/TaraxioT/ethereum-odds-network"
+  },
+  "8f0c23b4b1bc88da5a2ef01c": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633662+00:00",
+    "repository": "https://github.com/jeffrey-graham/treasurywatch-sol"
+  },
+  "1ddb2523b37da01143d4fa14": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633665+00:00",
+    "repository": "https://github.com/Sedoff726/aisn-agent-gateway"
+  },
+  "a2b5d59a76d0a172a4b5abeb": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T02:53:19.633667+00:00",
+    "repository": "https://github.com/gsas-bit23/stalkit"
+  },
+  "83c8109c89c109b3748090ea": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633670+00:00",
+    "repository": "https://github.com/nurettebayosa/flick"
+  },
+  "420273a88ca56b19659909a1": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633673+00:00",
+    "repository": "https://github.com/Eusha1879/UrbanMove-Blockchain-Taxi-System"
+  },
+  "0929274a05a0d78d888106e6": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633675+00:00",
+    "repository": "https://github.com/RenHe0111/solana-token-dd-agent"
+  },
+  "cf57bf21892d0133e9632463": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633678+00:00",
+    "repository": "https://github.com/odiseo159-beep/la-salida"
+  },
+  "99353485018ee39d6caaffca": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633681+00:00",
+    "repository": "https://github.com/catballdev/catballdev_sol-tomorrow-the-sharpest-call-wins"
+  },
+  "9912b50a208cfa455eb35f8a": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633683+00:00",
+    "repository": "https://github.com/imam234919/mintscope"
+  },
+  "f8a28c7523c2be117e83c370": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633687+00:00",
+    "repository": "https://github.com/Olamide-Oluwalusi/Oja"
+  },
+  "92dd53537113139e97916ab0": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633690+00:00",
+    "repository": "https://github.com/dxstudiobiz-oss/agentwage"
+  },
+  "1032c1349b294ed17cb9ca2c": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633694+00:00",
+    "repository": "https://github.com/hxf0618/mf-sol-call"
+  },
+  "9ce3f8e5c8e663d959be305b": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633697+00:00",
+    "repository": "https://github.com/4Quaranz/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882"
+  },
+  "7f38f3e79d70d6dabe7c35ca": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633700+00:00",
+    "repository": "https://github.com/margarinx2000/drainwatch"
+  },
+  "c07bad27efa9bac4df05eab9": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633703+00:00",
+    "repository": "https://github.com/markeljan/anonl-chat"
+  },
+  "1e8b7ba9fb3cdbf347815a4f": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633706+00:00",
+    "repository": "https://github.com/lazarusneonlab-tech/geckoguard-solana"
+  },
+  "bd2c7fe199ac922dd2af7081": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633709+00:00",
+    "repository": "https://github.com/addanz7/makefun-sol-tomorrow-call"
+  },
+  "289d00b61ec6dd20245b7650": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633712+00:00",
+    "repository": "https://github.com/dayowin123/Slippage-receipt"
+  },
+  "dd7a6b428dcfbb7b0fae09af": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633716+00:00",
+    "repository": "https://github.com/sundalamoonron-ux/craft-planet-earth-v2-moni"
+  },
+  "07192723d3c1c43b3c0d0bdb": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633719+00:00",
+    "repository": "https://github.com/gabankick888/aplication-that-can-make-mini-game-apps-mobile-at-near-protocol"
+  },
+  "2270fa333936daf7013c6a0e": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633722+00:00",
+    "repository": "https://github.com/Octacahya87/sentinel"
+  },
+  "c04a5219323e81b4128b8276": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633725+00:00",
+    "repository": "https://github.com/selawartelului/Simple-dex-swap-with-post-quantum-security-at-ethereum-chain"
+  },
+  "2b1850f74d26e58a3ba1d11f": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633728+00:00",
+    "repository": "https://github.com/josephtossi/veriql-forecast-record"
+  },
+  "fc79d5215c313a1c61311b40": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633731+00:00",
+    "repository": "https://github.com/CryptoPAYR/crypto-payment-gateway-with-instant-payouts"
+  },
+  "8d744b74f3f5b1d3781b997d": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633734+00:00",
+    "repository": "https://github.com/LucasOlguin1804/practica-6-dapp-hojas-de-vida"
+  },
+  "e857169104fcd48ced46eff8": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633738+00:00",
+    "repository": "https://github.com/Victorcollin123/claimboard-agent-id"
+  },
+  "d90e5077460f02fca6ef11e8": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633740+00:00",
+    "repository": "https://github.com/ahoracapzy/holdsight"
+  },
+  "39f7dff341780a5a5a552ad9": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T02:53:19.633744+00:00",
+    "repository": "https://github.com/gogadom59-dotcom/protocol-jerico-zk-oracle"
   }
 }
