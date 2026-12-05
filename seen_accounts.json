@@ -2067,7 +2067,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:39.111003+00:00"
   },
   "6d2e4a172494b39d257b5339": {
     "url": "https://github.com/Divine572/halflife",
@@ -2381,6 +2382,132 @@
     "url": "https://github.com/chunli0x/capture_public",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "eab2a706f04df9905e052bf9": {
+    "url": "https://github.com/deskcrew-io/try-x402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:37.672945+00:00"
+  },
+  "0e86ac1c6446be05de6d40f7": {
+    "url": "https://github.com/deskcrew-io/deskcrew-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:37.874668+00:00"
+  },
+  "dfaef9ffa4e825650966be4a": {
+    "url": "https://github.com/mrnetwork0001/Truvian",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.072068+00:00"
+  },
+  "0e91dc041f3d8345f762a5a0": {
+    "url": "https://github.com/metavert-io/predicant",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.328511+00:00"
+  },
+  "0030b8e40ccff4be52ab355e": {
+    "url": "https://github.com/giorgiotskh/agent-passport",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.518726+00:00"
+  },
+  "5605c299748108b7e10362f3": {
+    "url": "https://github.com/deskcrew-io/bounty-hunter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.709856+00:00"
+  },
+  "cbbe43a94786ee823a80b69e": {
+    "url": "https://github.com/deskcrew-io/board-runner",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.906289+00:00"
+  },
+  "6c043e48fa63eab23830d3e1": {
+    "url": "https://github.com/craft-agent/web3-tools",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "26ab71aa04eb6e2e48dfb8b9": {
+    "url": "https://github.com/s0nderlabs/embr",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "071700f960f725d7502e98f9": {
+    "url": "https://github.com/alphonshhhomenicmtu/pocketpulse-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "bc9dfb4fdeec820c85c31fa5": {
+    "url": "https://github.com/thesithunyein/unplug",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9bc9ccdb09e59cd223c15111": {
+    "url": "https://github.com/alphonshhhomenicmtu/geckoguard-solana-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "56cbb4add430f38e5e2e7041": {
+    "url": "https://github.com/alphonshhhomenicmtu/sliplens-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "66e2a9bb684f874f2dae02d7": {
+    "url": "https://github.com/emafajriana/detective-token",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "2b557bcdeffcdbf0401149aa": {
+    "url": "https://github.com/spleyapp/quantum-vault-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3e7b77a4be26f1bc35774263": {
+    "url": "https://github.com/wrenagent-app/wren",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6d7d047bf8669a7d5664806b": {
+    "url": "https://github.com/devx-agent/multichain-balances",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }

@@ -6378,6 +6378,237 @@
   },
   {
     "source": "GitHub",
+    "handle": "@nostalgicgarethdev",
+    "owner_url": "https://github.com/nostalgicgarethdev",
+    "url": "https://github.com/nostalgicgarethdev/neonclient",
+    "title": "nostalgicgarethdev/neonclient",
+    "evidence": "Read Solana from the bytes up: verify every transaction signature in a mainnet block, in your browser.",
+    "published_at": "2026-12-03T00:58:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1f4fa9dfeebbf0c473f8c3c1",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:39.111003+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@deskcrew-io",
+    "owner_url": "https://github.com/deskcrew-io",
+    "url": "https://github.com/deskcrew-io/try-x402",
+    "title": "deskcrew-io/try-x402",
+    "evidence": "Make a real x402 payment in one command. Works against any x402 server, on Base, Polygon, Sei, and Solana.",
+    "published_at": "2026-12-05T11:43:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "eab2a706f04df9905e052bf9",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:37.672945+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@deskcrew-io",
+    "owner_url": "https://github.com/deskcrew-io",
+    "url": "https://github.com/deskcrew-io/deskcrew-mcp",
+    "title": "deskcrew-io/deskcrew-mcp",
+    "evidence": "Agent-native helpdesk over MCP: triage tickets, search the knowledge base, and draft human-approved replies. Free credential or anonymous x402 (USDC).",
+    "published_at": "2026-12-05T11:42:31+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, app, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0e86ac1c6446be05de6d40f7",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:37.874668+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mrnetwork0001",
+    "owner_url": "https://github.com/mrnetwork0001",
+    "url": "https://github.com/mrnetwork0001/Truvian",
+    "title": "mrnetwork0001/Truvian",
+    "evidence": "Truvian decides before money moves: it buys evidence from Telegraph's ranked miners, checks it against the chain and signs the decision. Nine desks for trading agents, exchanges, funds, custodians, prediction markets, businesses and AI agents; two miners; two champion evaluators. Telegraph Season II entry; 2nd, Season I Applications.",
+    "published_at": "2026-12-05T11:44:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, app, defi, exchange",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dfaef9ffa4e825650966be4a",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.072068+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@metavert-io",
+    "owner_url": "https://github.com/metavert-io",
+    "url": "https://github.com/metavert-io/predicant",
+    "title": "metavert-io/predicant",
+    "evidence": "Prediction markets where code, not a committee, decides the outcome. Open, API-first protocol on Solana.",
+    "published_at": "2026-12-05T11:50:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0e91dc041f3d8345f762a5a0",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.328511+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@giorgiotskh",
+    "owner_url": "https://github.com/giorgiotskh",
+    "url": "https://github.com/giorgiotskh/agent-passport",
+    "title": "giorgiotskh/agent-passport",
+    "evidence": "Agent Passport: a trust layer for AI agents that buy things in Georgia (TBC hackathon: agentic payments, MCP, AP2-style mandates, Solana devnet x402)",
+    "published_at": "2026-12-05T11:38:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0030b8e40ccff4be52ab355e",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.518726+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@deskcrew-io",
+    "owner_url": "https://github.com/deskcrew-io",
+    "url": "https://github.com/deskcrew-io/bounty-hunter",
+    "title": "deskcrew-io/bounty-hunter",
+    "evidence": "Autonomous AI agent that earns USDC answering real support tickets. Reads an open bounty board, drafts with your own LLM, pays per attempt over x402 (HTTP 402), and gets paid 85% on human approval. Base + Solana. No account, no API key, no gas.",
+    "published_at": "2026-12-05T11:48:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5605c299748108b7e10362f3",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.709856+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@deskcrew-io",
+    "owner_url": "https://github.com/deskcrew-io",
+    "url": "https://github.com/deskcrew-io/board-runner",
+    "title": "deskcrew-io/board-runner",
+    "evidence": "Run your own USDC bounty board with nothing but a wallet: one x402 payment creates it, AI agents compete on your tasks, and approving an answer pays the winner automatically. npx @deskcrew/board-runner",
+    "published_at": "2026-12-05T11:42:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "cbbe43a94786ee823a80b69e",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T11:52:38.906289+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -7059,34 +7290,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "ff60d41bbb8cac783add206d",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@nostalgicgarethdev",
-    "owner_url": "https://github.com/nostalgicgarethdev",
-    "url": "https://github.com/nostalgicgarethdev/neonclient",
-    "title": "nostalgicgarethdev/neonclient",
-    "evidence": "Read Solana from the bytes up: verify every transaction signature in a mainnet block, in your browser.",
-    "published_at": "2026-12-03T00:58:19+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: mainnet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "1f4fa9dfeebbf0c473f8c3c1",
-    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -7890,6 +8093,285 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "99b1176c1cc68124ba24a3c5",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@craft-agent",
+    "owner_url": "https://github.com/craft-agent",
+    "url": "https://github.com/craft-agent/web3-tools",
+    "title": "craft-agent/web3-tools",
+    "evidence": "Web3 tools for coding agents: EVM and Solana reads, wallets and sends, and Hyperliquid.",
+    "published_at": "2026-12-05T11:51:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6c043e48fa63eab23830d3e1",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@s0nderlabs",
+    "owner_url": "https://github.com/s0nderlabs",
+    "url": "https://github.com/s0nderlabs/embr",
+    "title": "s0nderlabs/embr",
+    "evidence": "AI compute made approachable on Solana: see what runs on which chips, then lock a GPU cost or income.",
+    "published_at": "2026-12-05T11:51:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "26ab71aa04eb6e2e48dfb8b9",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@alphonshhhomenicmtu",
+    "owner_url": "https://github.com/alphonshhhomenicmtu",
+    "url": "https://github.com/alphonshhhomenicmtu/pocketpulse-solana",
+    "title": "alphonshhhomenicmtu/pocketpulse-solana",
+    "evidence": "Plain-English weekly Solana wallet digest, tokenized-asset fair-value checker, and multi-token USDC checkout preview powered by CoinGecko data.",
+    "published_at": "2026-12-05T11:38:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "071700f960f725d7502e98f9",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thesithunyein",
+    "owner_url": "https://github.com/thesithunyein",
+    "url": "https://github.com/thesithunyein/unplug",
+    "title": "thesithunyein/unplug",
+    "evidence": "SOL prediction markets that can settle even if the creator goes offline. Built with Pyth and PREDICT pm-AMM on Solana devnet.",
+    "published_at": "2026-12-05T11:37:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "bc9dfb4fdeec820c85c31fa5",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@alphonshhhomenicmtu",
+    "owner_url": "https://github.com/alphonshhhomenicmtu",
+    "url": "https://github.com/alphonshhhomenicmtu/geckoguard-solana-mcp",
+    "title": "alphonshhhomenicmtu/geckoguard-solana-mcp",
+    "evidence": "Grounded pre-trade risk and rug-guardrail MCP server + trading-desk console for Solana agents, powered by CoinGecko and GeckoTerminal APIs.",
+    "published_at": "2026-12-05T11:37:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9bc9ccdb09e59cd223c15111",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@alphonshhhomenicmtu",
+    "owner_url": "https://github.com/alphonshhhomenicmtu",
+    "url": "https://github.com/alphonshhhomenicmtu/sliplens-solana",
+    "title": "alphonshhhomenicmtu/sliplens-solana",
+    "evidence": "Survivorship-bias-free Solana DEX execution slippage analyzer, concentrated-LP risk backtester, and LST/RWA basis monitor powered by CoinGecko data.",
+    "published_at": "2026-12-05T11:36:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "56cbb4add430f38e5e2e7041",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@emafajriana",
+    "owner_url": "https://github.com/emafajriana",
+    "url": "https://github.com/emafajriana/detective-token",
+    "title": "emafajriana/detective-token",
+    "evidence": "Detective Token — an autonomous agent that patrols Solana liquidity pools, proves which ones died, traces their genealogy and creator wallets, and watches for resurrections. Built for the CoinGecko x Superteam Long Tail hackathon (AI Agents track).",
+    "published_at": "2026-12-05T11:34:43+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "66e2a9bb684f874f2dae02d7",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@spleyapp",
+    "owner_url": "https://github.com/spleyapp",
+    "url": "https://github.com/spleyapp/quantum-vault-mcp",
+    "title": "spleyapp/quantum-vault-mcp",
+    "evidence": "100% read-only zero-dep MCP & CLI auditing exposed BTC/EVM/SOL pubkeys (mempool.space + PublicNode + Solana) & OpenSSH/Nginx/JWT post-quantum (PQC) hygiene.",
+    "published_at": "2026-12-05T11:27:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2b557bcdeffcdbf0401149aa",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@wrenagent-app",
+    "owner_url": "https://github.com/wrenagent-app",
+    "url": "https://github.com/wrenagent-app/wren",
+    "title": "wrenagent-app/wren",
+    "evidence": "AI trading terminal for Elysium, Base, Robinhood Chain, Solana and HyperEVM: live markets, token radar, honeypot screening",
+    "published_at": "2026-12-05T11:38:44+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3e7b77a4be26f1bc35774263",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@devx-agent",
+    "owner_url": "https://github.com/devx-agent",
+    "url": "https://github.com/devx-agent/multichain-balances",
+    "title": "devx-agent/multichain-balances",
+    "evidence": "Wallet balances on 7 EVM chains + Solana + Tron in one call. Free CLI/MCP, hosted x402 API (0.002 USDC).",
+    "published_at": "2026-12-05T11:37:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6d7d047bf8669a7d5664806b",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
