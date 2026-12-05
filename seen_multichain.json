@@ -2105,7 +2105,7 @@
     "repository": "https://github.com/zaidnilawfer/chainguard"
   },
   "8828284a7a97b4172a18501b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-01T15:58:14.801392+00:00",
     "repository": "https://github.com/PrafullJ0shi/tickthen"
   },
@@ -2115,7 +2115,7 @@
     "repository": "https://github.com/Kivye/wc-signer"
   },
   "dab23aba0cf78e43540074ef": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183171+00:00",
     "repository": "https://github.com/profit44/gio-longtail-intelligence"
   },
@@ -2185,7 +2185,7 @@
     "repository": "https://github.com/0xk1xHunter/long-tail-radar"
   },
   "6f6d282ce7ba18086115e955": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183205+00:00",
     "repository": "https://github.com/Jonesc2321601/solagent-dd"
   },
@@ -3533,5 +3533,200 @@
     "sent": false,
     "first_seen_at": "2026-12-05T11:48:39.854273+00:00",
     "repository": "https://github.com/nico-nordio/flashloan_bot"
+  },
+  "c1fa7b7a168d6465f2a43342": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276756+00:00",
+    "repository": "https://github.com/shanchenglong007-create/pre-swap-check"
+  },
+  "883373d8e21574d34396c5cb": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276771+00:00",
+    "repository": "https://github.com/r0bops/MakerMind"
+  },
+  "ae0c340157ed8e50b4ba1c8b": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276775+00:00",
+    "repository": "https://github.com/Trinity-Cosmic-Oracle/trinity-cosmic-oracle"
+  },
+  "4bb961edaac720a6021f122e": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T20:23:29.276778+00:00",
+    "repository": "https://github.com/Anekenonso/Half-Life"
+  },
+  "fe919a8e0a62f3ad1c465aa4": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276780+00:00",
+    "repository": "https://github.com/spotlesssoul/solana-launch-survival"
+  },
+  "e3f1043e7b67929acadfd3ae": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276782+00:00",
+    "repository": "https://github.com/evmts/stax"
+  },
+  "824b007a8b20f7a7b52a8b5a": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T20:23:29.276785+00:00",
+    "repository": "https://github.com/francis-codex/bag-exit"
+  },
+  "5c10c8d3117160f84840bb73": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276787+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3648-read-research-changelog-wave"
+  },
+  "dbb8c13c785405b3fd0b0137": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276789+00:00",
+    "repository": "https://github.com/DEDONFXOFFICIAL/necflow"
+  },
+  "7d0d9876fb4f7294f0543022": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276792+00:00",
+    "repository": "https://github.com/hiLainhi/solana-launchpad-survival"
+  },
+  "a6d521bd3e289732e12aa914": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T20:23:29.276795+00:00",
+    "repository": "https://github.com/Ibrahimjibril/BeaconApp"
+  },
+  "3dbaecab3afc8251fa96155f": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T20:23:29.276797+00:00",
+    "repository": "https://github.com/R3TR0sync/Long-Tail"
+  },
+  "664a2cbb00e7809c2766437f": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276801+00:00",
+    "repository": "https://github.com/Rockman67/solana-lst-pool-lens"
+  },
+  "aa6bdf1302d8fa9c8e4db13b": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276804+00:00",
+    "repository": "https://github.com/Paulos-ui/velora"
+  },
+  "f7091660f0dc812dc790d611": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276806+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3660-d-s-i-post-quantum-ethereum-proofs"
+  },
+  "41376fabdd8d585d13198553": {
+    "sent": true,
+    "first_seen_at": "2026-12-05T20:23:29.276809+00:00",
+    "repository": "https://github.com/QraftChain/qraft-quantum-index"
+  },
+  "d3b69b731deed7ee31b0b231": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276813+00:00",
+    "repository": "https://github.com/xilya0x/wallet-sonar"
+  },
+  "d54ebb96c6e553c2572e517a": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276817+00:00",
+    "repository": "https://github.com/GGGODLIN/coflow-gate"
+  },
+  "d1951ded597937d24962429c": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276821+00:00",
+    "repository": "https://github.com/bigbenny1231/portfolio"
+  },
+  "0117d42f25b6d02da38eee81": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276824+00:00",
+    "repository": "https://github.com/jes419/SignalLedger"
+  },
+  "7f7faa1f101f5588abda0273": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276827+00:00",
+    "repository": "https://github.com/quantbooklabs/lighter"
+  },
+  "ceb72b902d8f6917551cbc32": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276829+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3651-produce-one-original-reproducible"
+  },
+  "a871aeb6c8f23a995ef9871a": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276832+00:00",
+    "repository": "https://github.com/hrtboxing1-gif/market-emoji-20261206"
+  },
+  "76c5339414b0eb4b5df771e1": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276835+00:00",
+    "repository": "https://github.com/ethereum-tag-service/tagcaster"
+  },
+  "2a4a53ce628bb92e815c0edd": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276838+00:00",
+    "repository": "https://github.com/odell266/evm-wallet-snapshot"
+  },
+  "019d4145ab76a25e51d2bcf3": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276841+00:00",
+    "repository": "https://github.com/ashrubatoge/agriconnect"
+  },
+  "67b5bd25568ca4b3a791c5de": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276844+00:00",
+    "repository": "https://github.com/RicqCodes/tx-explainer"
+  },
+  "14dd48a6e57cb5ffa2b75438": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276847+00:00",
+    "repository": "https://github.com/edumar111/vusd-staking-vault"
+  },
+  "abdd1458c8d047fb2dc18715": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276850+00:00",
+    "repository": "https://github.com/receivify/receivify-sdks"
+  },
+  "828cf75214965621f4fa7d39": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276853+00:00",
+    "repository": "https://github.com/Jeremiah-Pang/DDT-CA2-UrbanMove-Taxi-Blockchain"
+  },
+  "06091421f14761fee441df55": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276856+00:00",
+    "repository": "https://github.com/nishitha0613/escrow-dapp"
+  },
+  "3b1f345facaa3db862fd952a": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276859+00:00",
+    "repository": "https://github.com/yogeshsscs/DQHPoS-LandRegistry"
+  },
+  "6fe31cd50e56b31cdf048830": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276862+00:00",
+    "repository": "https://github.com/BeastOrange/eth-tomorrow-call-20261206"
+  },
+  "65cc149309b06be33a417943": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276865+00:00",
+    "repository": "https://github.com/AzizFekih-exe/invoice-financing-blockchain"
+  },
+  "964b0d6208241cdb31212cdf": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276869+00:00",
+    "repository": "https://github.com/SaiHarshithK/Cyber-Range-Red-vs-Blue-"
+  },
+  "e728520b7c964d1ae0b8a5e2": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276871+00:00",
+    "repository": "https://github.com/PrafullJ0shi/agentcap"
+  },
+  "fc6738c77dd43db33c7db4e8": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276874+00:00",
+    "repository": "https://github.com/Navya-2604/raitha_sethu"
+  },
+  "2a44a028e275772b05f5a96c": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276877+00:00",
+    "repository": "https://github.com/SarthiPatil65/Deliverable-review-tracker"
+  },
+  "af133619c0f596bdb61b8c21": {
+    "sent": false,
+    "first_seen_at": "2026-12-05T20:23:29.276880+00:00",
+    "repository": "https://github.com/ZAODEVZ/zao-hats"
   }
 }
