@@ -2075,14 +2075,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:24.740975+00:00"
   },
   "eb3c047ecd57d9829cf94fa7": {
     "url": "https://github.com/Redox-Coding/sides-app",
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:24.933138+00:00"
   },
   "c8a67ae08b833cda5ea71114": {
     "url": "https://github.com/DASMAC-com/dropset",
@@ -2144,21 +2146,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:25.113014+00:00"
   },
   "cab23bab81dfde19981ef5a2": {
     "url": "https://github.com/QuantuLabs/basalt",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:25.284631+00:00"
   },
   "efb07c38853f0a00c6412a8f": {
     "url": "https://github.com/luxdao/connect",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:25.457121+00:00"
   },
   "0471c6df8d0d7650521d760f": {
     "url": "https://github.com/azkaanugrah30-debug/long-tail-wallet",
@@ -2509,6 +2514,72 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "e8f53fc191eb1ed6eb781e49": {
+    "url": "https://github.com/Paulos-ui/velora",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:23.926002+00:00"
+  },
+  "d43335967efcee05e256be0e": {
+    "url": "https://github.com/Rockman67/solana-lst-pool-lens",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:24.107398+00:00"
+  },
+  "53eb4f8c0c63ea037efcb9e3": {
+    "url": "https://github.com/QraftChain/qraft-quantum-index",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-05T20:26:24.298087+00:00"
+  },
+  "098d88eb3dcafa99ce1d1a49": {
+    "url": "https://github.com/Anekenonso/Half-Life",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0cb239eecf36da93da925a54": {
+    "url": "https://github.com/shanchenglong007-create/pre-swap-check",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f594bc718e7e2ef4b45312b1": {
+    "url": "https://github.com/francis-codex/bag-exit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "944db8ec1ee4228f5fd11a38": {
+    "url": "https://github.com/spotlesssoul/solana-launch-survival",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "977d80c5ae065bd20e41091c": {
+    "url": "https://github.com/DEDONFXOFFICIAL/necflow",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c0ddd1bbb41460c23b4068f3": {
+    "url": "https://github.com/alanmds/trackdefi",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
