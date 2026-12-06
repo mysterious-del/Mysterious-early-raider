@@ -2233,21 +2233,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:27.456807+00:00"
   },
   "214fb38e32643e66a7060da6": {
     "url": "https://github.com/gyfps/day-one",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:27.627304+00:00"
   },
   "ec07dccd660118a5ddc4f2d4": {
     "url": "https://github.com/rungwise/index-data",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:27.813457+00:00"
   },
   "e94b2c2fa9b4f1a6be68ef44": {
     "url": "https://github.com/scaergus/.github",
@@ -2286,7 +2289,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:27.989151+00:00"
   },
   "29900f229e4562753aef9591": {
     "url": "https://github.com/stevef210/taildrop",
@@ -2651,6 +2655,94 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "66089202cf398cb701e1c6ec": {
+    "url": "https://github.com/BGBug22/pegwatch",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:26.735087+00:00"
+  },
+  "0f07bda1e2b67adb6e3ee4be": {
+    "url": "https://github.com/pswapnajit/litmus",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:26.912551+00:00"
+  },
+  "ed221ef8e9b1b658df798e27": {
+    "url": "https://github.com/plainapitools/liq-alarm",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:27.093911+00:00"
+  },
+  "97a5b2221a21a03468c4395d": {
+    "url": "https://github.com/G-ojies/naira-tap",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T10:19:27.276415+00:00"
+  },
+  "693bc3bf60a37f85c61635e5": {
+    "url": "https://github.com/ZeR0-GPT/neba",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "89fe6d3ac9708c14b123850b": {
+    "url": "https://github.com/spasysol/pump-survival",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c22eb879c06aa4229c43b16d": {
+    "url": "https://github.com/spasysol/longtail-backtester",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "665cedcb8d11e398c00a0464": {
+    "url": "https://github.com/dafallh85/NexoraID-NX4D",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "83c94633b42287156a72e496": {
+    "url": "https://github.com/edanteuu/sentinel-seeker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b330f572078e5bf20645a5bd": {
+    "url": "https://github.com/QDAYorg/qwallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "78f6c9a4a5f50c955dffed85": {
+    "url": "https://github.com/SreeramaYeshwanthGowd/vda-ledger",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c71f365a56b2479a093caea2": {
+    "url": "https://github.com/successaje/bearer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
