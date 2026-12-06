@@ -2230,7 +2230,7 @@
     "repository": "https://github.com/xAlisher/basecamp-address-book"
   },
   "2aac22ce2838792b01a0aa85": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183231+00:00",
     "repository": "https://github.com/veyntapp/veynt"
   },
@@ -2260,17 +2260,17 @@
     "repository": "https://github.com/xrplevm/xrplevm-cosmovisor"
   },
   "dba8abcb4acd31385dfd13b5": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183247+00:00",
     "repository": "https://github.com/Balance0014/crypto-research-skills"
   },
   "c6c10054132cf41072465209": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183250+00:00",
     "repository": "https://github.com/blokbay/whmcs-crypto-payments"
   },
   "15b7ba293c43780bb660f632": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183253+00:00",
     "repository": "https://github.com/blokbay/paymenter-crypto-payments"
   },
@@ -3728,5 +3728,140 @@
     "sent": false,
     "first_seen_at": "2026-12-05T20:23:29.276880+00:00",
     "repository": "https://github.com/ZAODEVZ/zao-hats"
+  },
+  "7deb4d3ae1c8d7e82d61517d": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462846+00:00",
+    "repository": "https://github.com/rumxyz/agent-streaks"
+  },
+  "6f88ae041b8b2af0276e1544": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462873+00:00",
+    "repository": "https://github.com/meer9374-a11y/solpulse-studio"
+  },
+  "6d03797526d612ad34734aa3": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462877+00:00",
+    "repository": "https://github.com/candybook-official/candy-book"
+  },
+  "1c30948b55782f417c23cfa6": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T02:18:36.462880+00:00",
+    "repository": "https://github.com/alphonshhhomenicmtu/seekerpulse-solana-android"
+  },
+  "c7b75ae60a3fab4af6b1e9da": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462882+00:00",
+    "repository": "https://github.com/wangsagent/oddson"
+  },
+  "ecdd3c6c7a8c7a7c74a767cf": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462884+00:00",
+    "repository": "https://github.com/ekzege-tech/valknet"
+  },
+  "e17e97cee4d71f71c2e2c0fa": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462887+00:00",
+    "repository": "https://github.com/HyNuwa/agent-trade-firewall"
+  },
+  "8954a89f81761979867b586b": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462889+00:00",
+    "repository": "https://github.com/printing-press/liquidity-copilot"
+  },
+  "c6c5c0748a2e390b351cad37": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462892+00:00",
+    "repository": "https://github.com/spleyapp/spley-x402-data-api"
+  },
+  "663b77754798fbb3e6e6f71a": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T02:18:36.462894+00:00",
+    "repository": "https://github.com/Shiba-Classic-DAO/keymesh-treasury"
+  },
+  "b68a942bfbd9158f622037d0": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T02:18:36.462897+00:00",
+    "repository": "https://github.com/dexalien/save-becky"
+  },
+  "124e75998d3138c4408d098e": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462899+00:00",
+    "repository": "https://github.com/TimothyHaubert/riskscope"
+  },
+  "754c0192858ba5e6e2188dbf": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462901+00:00",
+    "repository": "https://github.com/theoreticalpepe/AFTERPOOL"
+  },
+  "3f0ba2cb5bba3be66be62691": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T02:18:36.462903+00:00",
+    "repository": "https://github.com/Rizbartg13/solscope"
+  },
+  "7807a94340eb4b437d491c85": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462906+00:00",
+    "repository": "https://github.com/meer9374-a11y/solpulse-wallet-companion"
+  },
+  "3101580d29371109bb3e7d48": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462909+00:00",
+    "repository": "https://github.com/SolHorizon/SolHorizon"
+  },
+  "60e83993f249b483c43f538b": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462913+00:00",
+    "repository": "https://github.com/niloydassana-maker/solana-pool-guard"
+  },
+  "dcef19da5f59f8ba855dbeaf": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462915+00:00",
+    "repository": "https://github.com/CipherPlayLabs/wallet-kit"
+  },
+  "9d4765eeeeec309252677018": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462920+00:00",
+    "repository": "https://github.com/Bluechip-Labs/lorica-protocol-arbitrum"
+  },
+  "521d8c635508108042f5018e": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462922+00:00",
+    "repository": "https://github.com/elangrr/valtop"
+  },
+  "b67c1a92d42b13f288bb7623": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462927+00:00",
+    "repository": "https://github.com/bde-labs/deposit-data-check"
+  },
+  "035cbbd7d91ce8d0ea0042fa": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462930+00:00",
+    "repository": "https://github.com/bde-labs/log-index-check"
+  },
+  "f1645f70ac229d1da421cdad": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462933+00:00",
+    "repository": "https://github.com/vigneshbr0021/NEWWW-voice-pay"
+  },
+  "9becc1904fd2b2941eb02c22": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462936+00:00",
+    "repository": "https://github.com/0xR-1/quantum-exposure-check"
+  },
+  "92a224ccc045fee392c575c9": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462940+00:00",
+    "repository": "https://github.com/swastikjha008-jpg/TROVE"
+  },
+  "30b61703cee5a1b438c75a30": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462943+00:00",
+    "repository": "https://github.com/WPPlugins/noncepay-for-woocommerce"
+  },
+  "943c363074d3deb0c2a3cce7": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T02:18:36.462946+00:00",
+    "repository": "https://github.com/krrish612/gap-cover"
   }
 }
