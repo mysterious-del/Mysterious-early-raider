@@ -2170,14 +2170,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:27.675937+00:00"
   },
   "1e0be86f45c5a211bfa0ee95": {
     "url": "https://github.com/twzrd-sol/twzrd-trust",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T01:58:56.528462+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:27.853303+00:00"
   },
   "a9f6099eebd45d8ea52f1250": {
     "url": "https://github.com/cake-tech/cake_wallet",
@@ -2207,21 +2209,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:28.033031+00:00"
   },
   "591cd4e5765de61377cf3a39": {
     "url": "https://github.com/biratbelbase/trader",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:28.210975+00:00"
   },
   "3126cdeffbe3649dbde64521": {
     "url": "https://github.com/nrlartt/wallet-portrait",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T13:41:46.531058+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:28.392029+00:00"
   },
   "c82c3545709fea25d7ee3e88": {
     "url": "https://github.com/gsas-bit23/solperp",
@@ -2579,6 +2584,72 @@
     "url": "https://github.com/alanmds/trackdefi",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "04b6bd21f6816b657b5e495c": {
+    "url": "https://github.com/SolHorizon/SolHorizon",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:27.140130+00:00"
+  },
+  "39f9bbe28fb318ebf0e211d2": {
+    "url": "https://github.com/CipherPlayLabs/wallet-kit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:27.327905+00:00"
+  },
+  "642e3129e08657084c70846b": {
+    "url": "https://github.com/cainky/paycheck-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T01:54:27.503255+00:00"
+  },
+  "afb0d15fb617f03b0f1cf500": {
+    "url": "https://github.com/dexalien/save-becky",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "62af78cd8670a3b391adfb58": {
+    "url": "https://github.com/alphonshhhomenicmtu/seekerpulse-solana-android",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5b71e43bc1cb414347179281": {
+    "url": "https://github.com/TimothyHaubert/riskscope",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7b814118c3daaefe72e82756": {
+    "url": "https://github.com/theoreticalpepe/AFTERPOOL",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c196324a782df2fb59950dad": {
+    "url": "https://github.com/meer9374-a11y/solpulse-wallet-companion",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4a6f199f45b97fcb908fb849": {
+    "url": "https://github.com/Shiba-Classic-DAO/keymesh-treasury",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
     "delivery_state": "PENDING"
   }
