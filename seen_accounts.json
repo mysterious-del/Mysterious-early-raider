@@ -2297,28 +2297,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:43.838613+00:00"
   },
   "4ad50004f19fc6c3f83c4c10": {
     "url": "https://github.com/Ibrahimjibril/BeaconApp",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:43.965907+00:00"
   },
   "1b6c2d853e0d28b9a8c6079f": {
     "url": "https://github.com/dhifanka441/langkah",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:44.101308+00:00"
   },
   "dda849ddde8c8f39ee39dd05": {
     "url": "https://github.com/ronaldobp223/gecko-tap",
     "source": "GitHub",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:44.221145+00:00"
   },
   "b8a966f28bb291d7d6d11c00": {
     "url": "https://github.com/maxxexee/pulse-markets",
@@ -2743,6 +2747,80 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "6fcf70f2697cab078aeab016": {
+    "url": "https://github.com/devbox-zero-ops/x402-data-worker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:43.307265+00:00"
+  },
+  "bcc8515aa499728062c9a584": {
+    "url": "https://github.com/CentralOperatingNetwork/mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:43.432599+00:00"
+  },
+  "39af6634a9a1901f6470e4e5": {
+    "url": "https://github.com/Olivine-Agents/olivine",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:43.576918+00:00"
+  },
+  "270d90b3f942a97c288c5772": {
+    "url": "https://github.com/AKzar1el/trading-webhook-wedge",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-06T18:52:43.709515+00:00"
+  },
+  "47ea82663d05c05d0d269cef": {
+    "url": "https://github.com/ij8055563-wq/auto-cat",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5e270c840228f12e05886732": {
+    "url": "https://github.com/SandroAugusto/liquidity-pool-analyzer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c607ad88372259cc88deeee8": {
+    "url": "https://github.com/Renggo897/lp-lens",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7c2d03e8c28cf2180461519c": {
+    "url": "https://github.com/mdewaseptiano/kantor-virtual-hana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d93e21737f916da66d5b3a1d": {
+    "url": "https://github.com/tfx11727-ai/cart3r-trader-android",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "35feae32498e678552ef3b43": {
+    "url": "https://github.com/dede-inc/solana-narrative-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
