@@ -2275,27 +2275,27 @@
     "repository": "https://github.com/blokbay/paymenter-crypto-payments"
   },
   "9275717743a9ec06dc392b45": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183256+00:00",
     "repository": "https://github.com/blokbay/fossbilling-crypto-payments"
   },
   "a10d95cb1e8c32f64f5e6a74": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183259+00:00",
     "repository": "https://github.com/blokbay/erpnext-stablecoin-invoices"
   },
   "fdc91111262cdab191c03c87": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183261+00:00",
     "repository": "https://github.com/blokbay/edd-crypto-payments"
   },
   "34518136434bee5f5c061855": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183264+00:00",
     "repository": "https://github.com/blokbay/dolibarr-stablecoin-invoices"
   },
   "b3cabcb39a36a7fa7a67ad97": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183267+00:00",
     "repository": "https://github.com/blokbay/blokbay-node"
   },
@@ -3863,5 +3863,200 @@
     "sent": false,
     "first_seen_at": "2026-12-06T02:18:36.462946+00:00",
     "repository": "https://github.com/krrish612/gap-cover"
+  },
+  "d078a7281c7f51f25bf52fb8": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146334+00:00",
+    "repository": "https://github.com/BeautyBenedict/Sermz"
+  },
+  "e64fd806320463edc12456f8": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T11:45:48.146362+00:00",
+    "repository": "https://github.com/london160771/rip"
+  },
+  "850f99178e15ef3c42849b30": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146365+00:00",
+    "repository": "https://github.com/xyz0816/clearcheck"
+  },
+  "60da4b13792e3f74ab2a5b18": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146368+00:00",
+    "repository": "https://github.com/plainapitools/liq-alarm"
+  },
+  "6ced4900ee2f09550b77d5ad": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146371+00:00",
+    "repository": "https://github.com/angelhernandez5770-sys/solana-pool-radar"
+  },
+  "212e5ee288a9cc91be25d95d": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146374+00:00",
+    "repository": "https://github.com/prajwalshelke-dev/haven-woc-9"
+  },
+  "8b958714956414522d9b08eb": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146378+00:00",
+    "repository": "https://github.com/doms99999/longtail-radar"
+  },
+  "7e601a4538c841517b211bb8": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146381+00:00",
+    "repository": "https://github.com/31nokalos/tailsweep"
+  },
+  "24b7e7876e61df1bb5fea2f5": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146383+00:00",
+    "repository": "https://github.com/xiaogui917/solana-token-diligence-agent"
+  },
+  "8eb0ed84c430a0fd2f952b57": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146386+00:00",
+    "repository": "https://github.com/anoopbalan25-creator/dayrate"
+  },
+  "7a871fd47db40d34f0cc76d8": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T11:45:48.146389+00:00",
+    "repository": "https://github.com/pdiomede/cryptotax"
+  },
+  "c49515698b7e1d91230e0e7a": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T11:45:48.146391+00:00",
+    "repository": "https://github.com/Baheet18/vernier"
+  },
+  "534e10a424fce8e5dc71a85d": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146394+00:00",
+    "repository": "https://github.com/gatherdotfan/launchpad"
+  },
+  "1bb2df2b2adcc890eaa88a34": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146396+00:00",
+    "repository": "https://github.com/Hefaistos2026/seally-agent"
+  },
+  "5eb600be86ade8817c7c4401": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146398+00:00",
+    "repository": "https://github.com/dabiCode/NEGAS"
+  },
+  "bff673f62bb6857e16fcf5c3": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146400+00:00",
+    "repository": "https://github.com/Hefaistos2026/seal-wallet-portfolio"
+  },
+  "a321f41e06a7b6b0cd09c2bb": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146405+00:00",
+    "repository": "https://github.com/HoldFastDev/holdfast"
+  },
+  "2e4f3b2a287a31953a2baeb9": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146408+00:00",
+    "repository": "https://github.com/joezzy-web3/Setae"
+  },
+  "96cddea783c8ae5a42163089": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146411+00:00",
+    "repository": "https://github.com/SuleymanyanArkadi/wallet-radar"
+  },
+  "1910f99f7a2a376cb7da38b5": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146414+00:00",
+    "repository": "https://github.com/HoldFastDev/agent-wallet-bench"
+  },
+  "23135ad6c175dc7a7993a5da": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146417+00:00",
+    "repository": "https://github.com/G-ojies/graveyard-backtest"
+  },
+  "dd2257c26ad58003c26a3a63": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146420+00:00",
+    "repository": "https://github.com/G-ojies/launch-survival"
+  },
+  "4e477438e229e375e67d4264": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146423+00:00",
+    "repository": "https://github.com/bhavyamehta0947-ux/milestone-crowdfunding-dapp"
+  },
+  "94b4fd206df52b74c789d25d": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146425+00:00",
+    "repository": "https://github.com/juluruabhinav/health-blockchain"
+  },
+  "8aae52ecded04152f9ef66fa": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146428+00:00",
+    "repository": "https://github.com/quantumflarefun/quantumflare"
+  },
+  "1cf682bfca34b4276b282b7a": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146456+00:00",
+    "repository": "https://github.com/QDAYorg/qwallet"
+  },
+  "dae385910e6fb4590e63b67b": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146463+00:00",
+    "repository": "https://github.com/ihelpmaybe/HSI-watch"
+  },
+  "4a03a840d124d3777d8c5a1c": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146467+00:00",
+    "repository": "https://github.com/dobleh950/tacit-explainer"
+  },
+  "35798d2dc9a167eec6e3bb12": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146470+00:00",
+    "repository": "https://github.com/deepdatadev/coagentic-markets-cmc-four-chains"
+  },
+  "686df3c95b4554637b30874b": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146473+00:00",
+    "repository": "https://github.com/bde-labs/siwe-message-check"
+  },
+  "ed176ee33818e5705e1d9936": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146476+00:00",
+    "repository": "https://github.com/e2289450629/web3guard-mcp"
+  },
+  "5c6b35498a396ceb1c64c1ac": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146479+00:00",
+    "repository": "https://github.com/nearbycoder/lost-ethereum"
+  },
+  "7de29b97d72599accfa1630b": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146481+00:00",
+    "repository": "https://github.com/joriarmbruster-ethichub/web4wallet"
+  },
+  "c51a6f1d8fb1457f80b4e54f": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146485+00:00",
+    "repository": "https://github.com/thevisualxperience/tvx-music-contracts"
+  },
+  "f6c49b4a7333ebfb65005405": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146488+00:00",
+    "repository": "https://github.com/deepakannan53/Medvault"
+  },
+  "0381fa09d23b38f09abb4a91": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146490+00:00",
+    "repository": "https://github.com/Markandeshankar1213/Medlocker"
+  },
+  "92e83b7cda62458663879181": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146493+00:00",
+    "repository": "https://github.com/queeneangeline05-student/WASTEEX-Protocol"
+  },
+  "357096e7a0ff11bfb207844f": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146496+00:00",
+    "repository": "https://github.com/yesoklab/wristory-near-contracts"
+  },
+  "4ce5d6a19a19842601e98d95": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T11:45:48.146499+00:00",
+    "repository": "https://github.com/1263881hxw-cyber/assetrix-testnet-report"
   }
 }
