@@ -2300,12 +2300,12 @@
     "repository": "https://github.com/blokbay/blokbay-node"
   },
   "5f41d709df1d7b258a4cef8b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183269+00:00",
     "repository": "https://github.com/blokbay/blesta-crypto-payments"
   },
   "44f0929a02a3620a6976b15b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183272+00:00",
     "repository": "https://github.com/akwesalem-sk/agentgate"
   },
@@ -2355,7 +2355,7 @@
     "repository": "https://github.com/NdOlzzz/agentboard"
   },
   "e617b9919743969a916ff7c1": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183294+00:00",
     "repository": "https://github.com/theguysaccount/newsatoshi-commons"
   },
@@ -2370,7 +2370,7 @@
     "repository": "https://github.com/Fslrm123/agent-passport"
   },
   "1a59401547cb06dba2a346d4": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-02T15:06:00.183302+00:00",
     "repository": "https://github.com/Kusanagi8200/KUZCOIN"
   },
@@ -4058,5 +4058,190 @@
     "sent": false,
     "first_seen_at": "2026-12-06T11:45:48.146499+00:00",
     "repository": "https://github.com/1263881hxw-cyber/assetrix-testnet-report"
+  },
+  "4d2b44fbebe204da3608101a": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344688+00:00",
+    "repository": "https://github.com/hzsherlock/exit-alarm"
+  },
+  "ca1f232d51a4fb2435a6b8d0": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344715+00:00",
+    "repository": "https://github.com/pixel-archives-org/backend"
+  },
+  "ce3c2ba4cee12c0fac446d32": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344718+00:00",
+    "repository": "https://github.com/pixel-archives-org/frontend"
+  },
+  "b9b05705fa8b2fef344a6d27": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344721+00:00",
+    "repository": "https://github.com/thuxiaoxuesheng/solguard-seeker"
+  },
+  "8ea7cd3b005a21ae8c0ce76d": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344723+00:00",
+    "repository": "https://github.com/c6w67s9zjr-star/smart402"
+  },
+  "892fab82f35d5ed1a977821c": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T20:24:54.344725+00:00",
+    "repository": "https://github.com/xgbtxy/solana-perps-funding-guard"
+  },
+  "e0cd52b85be47778bcddf3e0": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344728+00:00",
+    "repository": "https://github.com/zyj3057459828-rgb/solana-graveyard"
+  },
+  "dd2d6f21cb878afc8e838289": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344730+00:00",
+    "repository": "https://github.com/bigrender/pq-wallet"
+  },
+  "d7777148a1fd9811d9aafacd": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344732+00:00",
+    "repository": "https://github.com/hassanimtiaz158/PlayChain-MultiChain-Web3-Gaming-platform"
+  },
+  "b2b9ca83e227ae5cc4ba2ca3": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T20:24:54.344733+00:00",
+    "repository": "https://github.com/katok666/solana-onchain-whale-radar"
+  },
+  "d289a4a7606bbc7f10512926": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344736+00:00",
+    "repository": "https://github.com/dede-inc/solana-narrative-radar"
+  },
+  "1641beda26c89c91d1483395": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T20:24:54.344738+00:00",
+    "repository": "https://github.com/dodo1653/dirac"
+  },
+  "a1d3d5ec9eac42355fac5fb0": {
+    "sent": true,
+    "first_seen_at": "2026-12-06T20:24:54.344739+00:00",
+    "repository": "https://github.com/emberet/JLBRK-protocol"
+  },
+  "3d9b7969425a9275ddc1b678": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344741+00:00",
+    "repository": "https://github.com/portley-0/dexter"
+  },
+  "e9694a939b98e0bc54583a4a": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344744+00:00",
+    "repository": "https://github.com/criptonlabs/agent-apis-sdk"
+  },
+  "eba2a63553e7b466b554f6e8": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344745+00:00",
+    "repository": "https://github.com/dayowin123/Orbit"
+  },
+  "a5f79b28142acb12e23ab6b5": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344748+00:00",
+    "repository": "https://github.com/DimaDoe/yayfi-dapp"
+  },
+  "b78cdc769345f2376e6bb26c": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344751+00:00",
+    "repository": "https://github.com/Intellihackz/porter-launchpad"
+  },
+  "b76263b00cbebfe29197f72b": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344753+00:00",
+    "repository": "https://github.com/Renggo897/lp-lens"
+  },
+  "7d5414ab37fdf6bd3295c866": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344755+00:00",
+    "repository": "https://github.com/danielopezr/sepolia-lottery-dapp"
+  },
+  "d55f66cd4fb015d878151a62": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344756+00:00",
+    "repository": "https://github.com/SuryaSan24x7/aurum-staking"
+  },
+  "410993346513eb76c7bf2816": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344758+00:00",
+    "repository": "https://github.com/luke-boylan/Masters-Dissertation"
+  },
+  "21a55164cc3f943d891cbb9a": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344760+00:00",
+    "repository": "https://github.com/Suppachai-Lawanaskol/bsmlogit"
+  },
+  "bec4a69a77e08384f52999a3": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344762+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3673-https-qubitcats-com-market-nft-claim-qua"
+  },
+  "22bd413f518288325cf13a13": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344765+00:00",
+    "repository": "https://github.com/Shijas786/guildhall"
+  },
+  "6e5a5ff65ccf97da6a73f594": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344767+00:00",
+    "repository": "https://github.com/EchoPrism44/vaultless"
+  },
+  "90a2adf9d2d83519c8ee9b97": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344769+00:00",
+    "repository": "https://github.com/Poom5741/shadow-markets"
+  },
+  "facc4870de34a5e2c0b96091": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344771+00:00",
+    "repository": "https://github.com/Madhumitha-v-66/Blockchain-Milestone-based-Crowdfunding-Platform-"
+  },
+  "4c3ad5c49b0abe6907c68db6": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344773+00:00",
+    "repository": "https://github.com/ivanmolto/understudy"
+  },
+  "174dd03117ffc48159571cfa": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344775+00:00",
+    "repository": "https://github.com/patrick-steve/soter"
+  },
+  "018c4dd2d5bb6049dbb062ec": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344776+00:00",
+    "repository": "https://github.com/Everleafapp/quantum-index"
+  },
+  "63a3f139a14f0aca8a9748bc": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344779+00:00",
+    "repository": "https://github.com/cuongnguyen789/DragonMarket"
+  },
+  "dd952355b650328f0c79b4f0": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344780+00:00",
+    "repository": "https://github.com/MukulKolpe/elder-wand"
+  },
+  "8d109c9ec1c13fe30ad3c42f": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344782+00:00",
+    "repository": "https://github.com/AyzRuoshui/agentrep"
+  },
+  "06e8d98a86dbb22d03346fc9": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344783+00:00",
+    "repository": "https://github.com/cjc-0/alpha402-agent"
+  },
+  "d25091d44f00b3977203d15c": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344785+00:00",
+    "repository": "https://github.com/Myu1210/agent-daily"
+  },
+  "002eb6b1dbd65b272429f563": {
+    "sent": false,
+    "first_seen_at": "2026-12-06T20:24:54.344787+00:00",
+    "repository": "https://github.com/Van7art/u-neon-autonomous-green-checks-broken-everything-f9950d49-entry"
   }
 }
