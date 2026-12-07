@@ -2509,28 +2509,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:06.713449+00:00"
   },
   "66e2a9bb684f874f2dae02d7": {
     "url": "https://github.com/emafajriana/detective-token",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:06.880324+00:00"
   },
   "2b557bcdeffcdbf0401149aa": {
     "url": "https://github.com/spleyapp/quantum-vault-mcp",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:07.009930+00:00"
   },
   "3e7b77a4be26f1bc35774263": {
     "url": "https://github.com/wrenagent-app/wren",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:07.133953+00:00"
   },
   "6d7d047bf8669a7d5664806b": {
     "url": "https://github.com/devx-agent/multichain-balances",
@@ -2568,14 +2572,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:07.260711+00:00"
   },
   "0cb239eecf36da93da925a54": {
     "url": "https://github.com/shanchenglong007-create/pre-swap-check",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:07.381655+00:00"
   },
   "f594bc718e7e2ef4b45312b1": {
     "url": "https://github.com/francis-codex/bag-exit",
@@ -2991,6 +2997,50 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "fe999505ffdc943397e8c790": {
+    "url": "https://github.com/OpeyemiMoses/oracle",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:06.284561+00:00"
+  },
+  "c42d90c87ae27c90683a9fd0": {
+    "url": "https://github.com/conwayailabs-wq/conway-01",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T23:49:06.464506+00:00"
+  },
+  "da6031ff888a3ae7c51e9312": {
+    "url": "https://github.com/StellarRep/ClockIn",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c43ef5e0ee9ffb657c47f431": {
+    "url": "https://github.com/starchfyi/long-tail",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a60fd7c493ba8fac5a2e523a": {
+    "url": "https://github.com/Nazevoip/liquidity-mirage",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "97adc53fd31fb9463677b1b0": {
+    "url": "https://github.com/FOURGSOLUTIONS-FGS/solana-narrative-tracker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
