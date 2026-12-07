@@ -2493,14 +2493,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:04.710167+00:00"
   },
   "9bc9ccdb09e59cd223c15111": {
     "url": "https://github.com/alphonshhhomenicmtu/geckoguard-solana-mcp",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:04.912674+00:00"
   },
   "56cbb4add430f38e5e2e7041": {
     "url": "https://github.com/alphonshhhomenicmtu/sliplens-solana",
@@ -2864,6 +2866,131 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "8c07791318556e9208669814": {
+    "url": "https://github.com/e2289450629/web3guard-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:03.410760+00:00"
+  },
+  "315003136b8e3c0b3df5be82": {
+    "url": "https://github.com/InspectionDarn/ai-crypto-wallet-finder",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:03.625748+00:00"
+  },
+  "81003f7d4368d13405fb04b8": {
+    "url": "https://github.com/thomasdevving/ordo",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:03.879948+00:00"
+  },
+  "e42aaa420307abfe87b27de4": {
+    "url": "https://github.com/uiriamuzu/fair-exit-pocket",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:04.078709+00:00"
+  },
+  "591448f3579479611cc43bad": {
+    "url": "https://github.com/sat1k100500-design/solana-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:04.290027+00:00"
+  },
+  "c3670241b40f694616ddd63c": {
+    "url": "https://github.com/NetrovertHQ/netro-pocket",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T09:49:04.502707+00:00"
+  },
+  "ff549350f1dcbad127e74658": {
+    "url": "https://github.com/ikhwanhsn/syra-cmc-lp-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "09b8c6841ddd5900d9efb2a5": {
+    "url": "https://github.com/xomu-xyz/xomu-client",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "84053ee624dd66f206797e62": {
+    "url": "https://github.com/nikifers85/holder-xray",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9b85314db771e9152d171652": {
+    "url": "https://github.com/xomu-xyz/xomu-engine",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "de212f7c0be19233aa72a0b6": {
+    "url": "https://github.com/xShadowxIQ/deadline-markets",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3473e1d3cd544d23db2b456c": {
+    "url": "https://github.com/hzsherlock/exit-alarm",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7d63a6d28420b277989dab6c": {
+    "url": "https://github.com/nehaiqoo-source/long-tail-perps",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5f723fc643184bc9bdc16aec": {
+    "url": "https://github.com/RohanGlitched/if-only",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "276cbf32b67bb92f4e4693ac": {
+    "url": "https://github.com/No1Adewale/Memescope",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c64135143d24d7805f13ddba": {
+    "url": "https://github.com/maziofweb3/seekerLens",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ded99789f31eb0e1fff52a7e": {
+    "url": "https://github.com/BlockRazorinc/blockrazor_docs_tc",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
