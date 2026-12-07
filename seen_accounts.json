@@ -2359,35 +2359,40 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:47.644057+00:00"
   },
   "ba8ed1535dc8d279bee934c4": {
     "url": "https://github.com/gsas-bit23/stalkit",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:47.828715+00:00"
   },
   "8de617cca2eadfa120416e17": {
     "url": "https://github.com/jeffrey-graham/treasurywatch-sol",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:48.003572+00:00"
   },
   "30ec628b57dd74758a2e3f62": {
     "url": "https://github.com/angelraph/vantline",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:48.202232+00:00"
   },
   "beef5879c4b6ce0ef6096505": {
     "url": "https://github.com/odiseo159-beep/la-salida",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:48.376874+00:00"
   },
   "cc4fabf42ff7a7c13fce76cf": {
     "url": "https://github.com/LarynaB/arcanumfleet-mcp-server",
@@ -2464,21 +2469,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:48.557735+00:00"
   },
   "26ab71aa04eb6e2e48dfb8b9": {
     "url": "https://github.com/s0nderlabs/embr",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:48.739895+00:00"
   },
   "071700f960f725d7502e98f9": {
     "url": "https://github.com/alphonshhhomenicmtu/pocketpulse-solana",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-07T01:11:48.922199+00:00"
   },
   "bc9dfb4fdeec820c85c31fa5": {
     "url": "https://github.com/thesithunyein/unplug",
@@ -2821,6 +2829,41 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "613c2ab77b4988bb36e8a307": {
+    "url": "https://github.com/SolHorizon/solhorizon.github.io",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5724dbd7a9eb0a5539aec578": {
+    "url": "https://github.com/0xJ1nn/ezchain",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f0e8feecf5cedc3fa9c79511": {
+    "url": "https://github.com/fased-ai/fased-app",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9c7bc4fe2e02a584e8e571ea": {
+    "url": "https://github.com/Majikah/majik-key-rs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "8a1efa640ecb6e392da4218d": {
+    "url": "https://github.com/solanaclassic-fndn/solana-classic",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
