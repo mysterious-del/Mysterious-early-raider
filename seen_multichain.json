@@ -4243,5 +4243,115 @@
     "sent": false,
     "first_seen_at": "2026-12-06T20:24:54.344787+00:00",
     "repository": "https://github.com/Van7art/u-neon-autonomous-green-checks-broken-everything-f9950d49-entry"
+  },
+  "043f7b657e5b4166c340847d": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839271+00:00",
+    "repository": "https://github.com/owaisahmad870/hatchcast"
+  },
+  "6ff3c2a7d9776b7b462515af": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839294+00:00",
+    "repository": "https://github.com/mdewaseptiano/kantor-virtual-hana"
+  },
+  "f1d54226acb5b69422f346af": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839300+00:00",
+    "repository": "https://github.com/nguyenhuuthang1206-byte/solana-depin-pulse"
+  },
+  "317f628dccee11995dbf2b77": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839303+00:00",
+    "repository": "https://github.com/theluckystrike/paraswap-velora-dex-routing-mcp"
+  },
+  "84780d1c37b2791ad6187789": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839306+00:00",
+    "repository": "https://github.com/kaivornxbt/afterlaunch"
+  },
+  "1fa2e4e664e1fef2ce977f5e": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839310+00:00",
+    "repository": "https://github.com/byf96l/eip55-checksum"
+  },
+  "853d82660b457dc7e96e4100": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839313+00:00",
+    "repository": "https://github.com/tydavid5/falcon-perp"
+  },
+  "d87dd7302cd0127c8fd76697": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839315+00:00",
+    "repository": "https://github.com/heruruben-hub/longtail-scout"
+  },
+  "7e04744fbf43283528f07a24": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839318+00:00",
+    "repository": "https://github.com/onykwai/lite-multisig"
+  },
+  "981564ebdc05c1581bb9d9aa": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839321+00:00",
+    "repository": "https://github.com/xi-kki/gidiup"
+  },
+  "6db638245aa968b1df12a073": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839324+00:00",
+    "repository": "https://github.com/zero-bots/zerobots"
+  },
+  "eb99f52a70e90f8b9dd054ee": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839327+00:00",
+    "repository": "https://github.com/uiriamuzu/fair-exit-pocket"
+  },
+  "b2d18c44a2a3b29e8c92b882": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839330+00:00",
+    "repository": "https://github.com/0xcf02/brot-markets-hackathon"
+  },
+  "f3489736d735c6188a2c77a8": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839332+00:00",
+    "repository": "https://github.com/theluckystrike/lifi-crosschain-bridge-routing-mcp"
+  },
+  "dd93a53583b00dc6dbb5b49c": {
+    "sent": true,
+    "first_seen_at": "2026-12-07T02:29:40.839335+00:00",
+    "repository": "https://github.com/theluckystrike/across-protocol-bridge-liquidity-mcp"
+  },
+  "3c27804f72f5546370aa82ac": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839338+00:00",
+    "repository": "https://github.com/jhonymiler/lucid-wallet"
+  },
+  "29492b0c1f33987c0bf2b262": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839343+00:00",
+    "repository": "https://github.com/pjrpjr/evm-patch-drift-oracle"
+  },
+  "341046a67fe520a6a90395a2": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839347+00:00",
+    "repository": "https://github.com/penq2c2/eip55-checksum"
+  },
+  "da62a69d58f2d6aa38dd4669": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839352+00:00",
+    "repository": "https://github.com/ricmk/secp256k1-2pow83"
+  },
+  "a5100d29ca59b457ad290164": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839356+00:00",
+    "repository": "https://github.com/IT-Kamianets/blockchain-market"
+  },
+  "24021d6af102557ab6965a7b": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839360+00:00",
+    "repository": "https://github.com/ussyalfaks/POD"
+  },
+  "5ede16a321e560438a4fb589": {
+    "sent": false,
+    "first_seen_at": "2026-12-07T02:29:40.839364+00:00",
+    "repository": "https://github.com/jl1427/FlightOn"
   }
 }
