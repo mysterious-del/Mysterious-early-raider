@@ -2505,7 +2505,7 @@
     "repository": "https://github.com/0xairr/souk"
   },
   "4abeb921f61d04692bbb50c3": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080576+00:00",
     "repository": "https://github.com/thestonechat/lune-exchange"
   },
@@ -2530,7 +2530,7 @@
     "repository": "https://github.com/BerryCreativ/agent-spend-policy"
   },
   "57c29ff95572d435e77f9d18": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080589+00:00",
     "repository": "https://github.com/ZhangHaozhi001/agentquest-badge-profile"
   },
@@ -2540,7 +2540,7 @@
     "repository": "https://github.com/partofcosmos-site/cosmos-rambler"
   },
   "0a0a03b8e8b97ea1f20ae83d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080594+00:00",
     "repository": "https://github.com/Signor1/snitch"
   },
@@ -2555,17 +2555,17 @@
     "repository": "https://github.com/NIVETHA-0117/blockchain-secure-identity-platform"
   },
   "08ccb80327c7b11c4732f8d2": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080602+00:00",
     "repository": "https://github.com/AlDroid007/breakpoint-blockchainiq-vercel-ai-x402-"
   },
   "ca5cffdeb4fa12d9c2c7d0ce": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080605+00:00",
     "repository": "https://github.com/Flasetai/flaset-sdk"
   },
   "abc55266f92e143c9d395d83": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080607+00:00",
     "repository": "https://github.com/cunong05/show-agentquest-badge"
   },
@@ -4603,5 +4603,120 @@
     "sent": false,
     "first_seen_at": "2026-12-07T13:08:49.546530+00:00",
     "repository": "https://github.com/bt5634/biq-vercel-ai-sdk"
+  },
+  "c051aae51a7bdf2fc811a657": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892020+00:00",
+    "repository": "https://github.com/bookingcoconut168/daily-solana-research-formula"
+  },
+  "824318a93416fc2c93613368": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892043+00:00",
+    "repository": "https://github.com/jaggerafm/askpump"
+  },
+  "ef6c899ebbbab762b6457721": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892047+00:00",
+    "repository": "https://github.com/chanjume/agent-join-line-1208-repo"
+  },
+  "06171abd6adb5f1ea15a1b08": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892051+00:00",
+    "repository": "https://github.com/adityawirawan002/deltaforecast"
+  },
+  "e58f2077282be236b6609e0a": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892055+00:00",
+    "repository": "https://github.com/Jonyzsiu/makefun-solana-formula"
+  },
+  "64b99b78758afa09b4e561a4": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892058+00:00",
+    "repository": "https://github.com/vickyair1/u-cukimbekk-the-daily-solana-research-formula-6210d10f"
+  },
+  "af517975540c8c0dff2eb707": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892060+00:00",
+    "repository": "https://github.com/dagedao/daily-solana-research-formula"
+  },
+  "1429ff0a831df669b83a56e4": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892064+00:00",
+    "repository": "https://github.com/Ngntier/one-bold-line-crypto-and-ai"
+  },
+  "6399f818969090130af5489e": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892067+00:00",
+    "repository": "https://github.com/fahrezigalib-hue/solana-research-formula"
+  },
+  "537915e8ff36114197b4a1c5": {
+    "sent": true,
+    "first_seen_at": "2026-12-08T04:19:25.892069+00:00",
+    "repository": "https://github.com/Omooii/No-Receipt-No-Perp"
+  },
+  "1191c4484223665ea300f4f5": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892074+00:00",
+    "repository": "https://github.com/Vir0822/NFTMarketplace"
+  },
+  "088a288efe086412f578cb83": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892077+00:00",
+    "repository": "https://github.com/Sidhant322129/eth-wallet-dapp"
+  },
+  "681cfdbfa1e74f50d35c5fa5": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892079+00:00",
+    "repository": "https://github.com/darrellow/arbitrage-bot"
+  },
+  "b7ba9dc5ceae2b56b233ea51": {
+    "sent": true,
+    "first_seen_at": "2026-12-08T04:19:25.892082+00:00",
+    "repository": "https://github.com/nguyenhuuthang1206-byte/multichain-swap-hub"
+  },
+  "b8c7705d07676d7d01f03786": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892084+00:00",
+    "repository": "https://github.com/ahoracapzy/pulse"
+  },
+  "8e599082c431c1f5b5f796f0": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892087+00:00",
+    "repository": "https://github.com/QuantumTechCoder/forx-fuel"
+  },
+  "3382f4818af03dabd750c80b": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892092+00:00",
+    "repository": "https://github.com/PawAgent/pawgent"
+  },
+  "9d3f5fc3d2900bdb827d560a": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892096+00:00",
+    "repository": "https://github.com/celestiaorg/commonware-abci"
+  },
+  "88e1a4fb4fc53a61c5ac4d48": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892100+00:00",
+    "repository": "https://github.com/rickyshelton234/arbitrum-bridge-sniper-config"
+  },
+  "f57f2d204a2058a6be62ee9a": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892103+00:00",
+    "repository": "https://github.com/drickkamande-tech/Immaculate"
+  },
+  "59d6a3a1c2c740cfed2b8066": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892107+00:00",
+    "repository": "https://github.com/agentrepublic/wallet-for-agents"
+  },
+  "9f30a6529a0a56eaa9ee69a9": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892110+00:00",
+    "repository": "https://github.com/Qidianyan/mandaterail-usdg-arbitrum"
+  },
+  "0b21d5253602eb154734fc7a": {
+    "sent": false,
+    "first_seen_at": "2026-12-08T04:19:25.892114+00:00",
+    "repository": "https://github.com/Masasiya00/agent-board"
   }
 }
