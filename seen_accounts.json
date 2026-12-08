@@ -2644,42 +2644,48 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:25.458675+00:00"
   },
   "62af78cd8670a3b391adfb58": {
     "url": "https://github.com/alphonshhhomenicmtu/seekerpulse-solana-android",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:25.606668+00:00"
   },
   "5b71e43bc1cb414347179281": {
     "url": "https://github.com/TimothyHaubert/riskscope",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:25.752140+00:00"
   },
   "7b814118c3daaefe72e82756": {
     "url": "https://github.com/theoreticalpepe/AFTERPOOL",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:25.953623+00:00"
   },
   "c196324a782df2fb59950dad": {
     "url": "https://github.com/meer9374-a11y/solpulse-wallet-companion",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:26.200348+00:00"
   },
   "4a6f199f45b97fcb908fb849": {
     "url": "https://github.com/Shiba-Classic-DAO/keymesh-treasury",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T01:54:26.585841+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:26.406859+00:00"
   },
   "66089202cf398cb701e1c6ec": {
     "url": "https://github.com/BGBug22/pegwatch",
@@ -3105,6 +3111,64 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "bfe567d6dfb2987c8dfd6ca9": {
+    "url": "https://github.com/qhuanwrites/strata-solana-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:24.891626+00:00"
+  },
+  "34e600391fb281e94ac60560": {
+    "url": "https://github.com/Angler-Network/angler-pocket",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T22:22:25.258022+00:00"
+  },
+  "525dc29c2ee88f2ee53868fd": {
+    "url": "https://github.com/ZhangHaozhi001/longtail-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8d0bab81b9c2658d8ad97177": {
+    "url": "https://github.com/kaivornxbt/afterlaunch",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7832530fa3d7551f3bd49e83": {
+    "url": "https://github.com/temz-dev/long-tail-backtester",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "74d4cbe5c744cd3dfd3c46ef": {
+    "url": "https://github.com/LuminaraGoo/token-drama",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "becd1cbd4a97f05a2ce397e8": {
+    "url": "https://github.com/DOCKPORT/xStocks-on-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b653593fcf8dc56cfb7d1dee": {
+    "url": "https://github.com/elsoul/erpc-cli",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
