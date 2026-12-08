@@ -2588,28 +2588,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.545241+00:00"
   },
   "944db8ec1ee4228f5fd11a38": {
     "url": "https://github.com/spotlesssoul/solana-launch-survival",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.742139+00:00"
   },
   "977d80c5ae065bd20e41091c": {
     "url": "https://github.com/DEDONFXOFFICIAL/necflow",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.932291+00:00"
   },
   "c0ddd1bbb41460c23b4068f3": {
     "url": "https://github.com/alanmds/trackdefi",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:14.129277+00:00"
   },
   "04b6bd21f6816b657b5e495c": {
     "url": "https://github.com/SolHorizon/SolHorizon",
@@ -3041,6 +3045,66 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "497e92358d794284dc13f92d": {
+    "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:12.763233+00:00"
+  },
+  "a3eb405972438da0ef695bd4": {
+    "url": "https://github.com/groupatagde1982/cairnbook",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:12.957194+00:00"
+  },
+  "d32f232e2bc5b31e9695701a": {
+    "url": "https://github.com/alicaneroglu0-bot/dexpion-open-data",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.154387+00:00"
+  },
+  "5dd1b273bc3f1642b4d5664d": {
+    "url": "https://github.com/rayxxdd0690-sys/solana-token-survival-dashboard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.344211+00:00"
+  },
+  "8cf22423ccee6dd41bed8650": {
+    "url": "https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f5ee4051ff0b8ffbed01c3a4": {
+    "url": "https://github.com/profit44/gio-sentinel",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "42b0166f3afe949b09f9d0f2": {
+    "url": "https://github.com/kazuumaa/makefun-solana-research-formula",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "719aca9a6bef3ee4893b205c": {
+    "url": "https://github.com/bryantdothl/phaseshift",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }

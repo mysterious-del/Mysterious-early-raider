@@ -8234,6 +8234,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@francis-codex",
+    "owner_url": "https://github.com/francis-codex",
+    "url": "https://github.com/francis-codex/bag-exit",
+    "title": "francis-codex/bag-exit",
+    "evidence": "what your solana bags actually sell for, and a plan to sell them without wrecking the price",
+    "published_at": "2026-12-05T20:12:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f594bc718e7e2ef4b45312b1",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.545241+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@spotlesssoul",
+    "owner_url": "https://github.com/spotlesssoul",
+    "url": "https://github.com/spotlesssoul/solana-launch-survival",
+    "title": "spotlesssoul/solana-launch-survival",
+    "evidence": "Solana Launch Survival & Liquidity Intelligence — analytics app for the Superteam Earn Long Tail hackathon (CoinGecko + GeckoTerminal data).",
+    "published_at": "2026-12-05T20:15:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "944db8ec1ee4228f5fd11a38",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.742139+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@DEDONFXOFFICIAL",
+    "owner_url": "https://github.com/DEDONFXOFFICIAL",
+    "url": "https://github.com/DEDONFXOFFICIAL/necflow",
+    "title": "DEDONFXOFFICIAL/necflow",
+    "evidence": "NecFlow is an interactive capital and community migration intelligence platform built for the Solana ecosystem.",
+    "published_at": "2026-12-05T20:05:59+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "977d80c5ae065bd20e41091c",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.932291+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@alanmds",
+    "owner_url": "https://github.com/alanmds",
+    "url": "https://github.com/alanmds/trackdefi",
+    "title": "alanmds/trackdefi",
+    "evidence": "Free read-only liquidity pool tracker. Paste a wallet address to see every Aero, Aerodrome, Velodrome, Uniswap, PancakeSwap, SushiSwap, Ramses and Orca position — staked ones included. No login, no wallet connection.",
+    "published_at": "2026-12-05T20:08:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c0ddd1bbb41460c23b4068f3",
+    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:14.129277+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@zcashswap",
+    "owner_url": "https://github.com/zcashswap",
+    "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+    "title": "zcashswap/crypto-swap-no-kyc-mcp",
+    "evidence": "Crypto Swap No KYC: MCP server and agent skill. Let any AI agent swap any pair among 600+ coins and tokens on 69 networks, such as BTC, ETH, SOL, USDT, USDC, XMR and ZEC, and bridge tokens between chains. Works in ChatGPT, Claude, Cursor, VS Code, Codex, Gemini CLI and any MCP client. No account, nothing to install.",
+    "published_at": "2026-12-08T10:44:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, dex, bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "497e92358d794284dc13f92d",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:12.763233+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@groupatagde1982",
+    "owner_url": "https://github.com/groupatagde1982",
+    "url": "https://github.com/groupatagde1982/cairnbook",
+    "title": "groupatagde1982/cairnbook",
+    "evidence": "Private crypto portfolio tracker and tax ledger for Windows: all wallets and exchange accounts in one place, full history, staking income and yearly profit-and-loss reports. Local and encrypted.",
+    "published_at": "2026-12-08T10:53:54+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, exchange, staking",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a3eb405972438da0ef695bd4",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:12.957194+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@alicaneroglu0-bot",
+    "owner_url": "https://github.com/alicaneroglu0-bot",
+    "url": "https://github.com/alicaneroglu0-bot/dexpion-open-data",
+    "title": "alicaneroglu0-bot/dexpion-open-data",
+    "evidence": "Open data: what happens to new DEX tokens (Solana, BSC, Base, Ethereum) after 4, 24 and 72 hours. Weekly CSV, CC BY 4.0.",
+    "published_at": "2026-12-08T10:39:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d32f232e2bc5b31e9695701a",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.154387+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@rayxxdd0690-sys",
+    "owner_url": "https://github.com/rayxxdd0690-sys",
+    "url": "https://github.com/rayxxdd0690-sys/solana-token-survival-dashboard",
+    "title": "rayxxdd0690-sys/solana-token-survival-dashboard",
+    "evidence": "Which Solana tokens are still alive? A survival-score dashboard built on CoinGecko data with read-only Phantom wallet scoring. Long Tail hackathon entry (Analytics, Data & Media).",
+    "published_at": "2026-12-08T10:44:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5dd1b273bc3f1642b4d5664d",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-08T10:54:13.344211+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -9102,117 +9334,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "6d7d047bf8669a7d5664806b",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@francis-codex",
-    "owner_url": "https://github.com/francis-codex",
-    "url": "https://github.com/francis-codex/bag-exit",
-    "title": "francis-codex/bag-exit",
-    "evidence": "what your solana bags actually sell for, and a plan to sell them without wrecking the price",
-    "published_at": "2026-12-05T20:12:05+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "f594bc718e7e2ef4b45312b1",
-    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@spotlesssoul",
-    "owner_url": "https://github.com/spotlesssoul",
-    "url": "https://github.com/spotlesssoul/solana-launch-survival",
-    "title": "spotlesssoul/solana-launch-survival",
-    "evidence": "Solana Launch Survival & Liquidity Intelligence — analytics app for the Superteam Earn Long Tail hackathon (CoinGecko + GeckoTerminal data).",
-    "published_at": "2026-12-05T20:15:10+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "944db8ec1ee4228f5fd11a38",
-    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@DEDONFXOFFICIAL",
-    "owner_url": "https://github.com/DEDONFXOFFICIAL",
-    "url": "https://github.com/DEDONFXOFFICIAL/necflow",
-    "title": "DEDONFXOFFICIAL/necflow",
-    "evidence": "NecFlow is an interactive capital and community migration intelligence platform built for the Solana ecosystem.",
-    "published_at": "2026-12-05T20:05:59+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: platform",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "977d80c5ae065bd20e41091c",
-    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@alanmds",
-    "owner_url": "https://github.com/alanmds",
-    "url": "https://github.com/alanmds/trackdefi",
-    "title": "alanmds/trackdefi",
-    "evidence": "Free read-only liquidity pool tracker. Paste a wallet address to see every Aero, Aerodrome, Velodrome, Uniswap, PancakeSwap, SushiSwap, Ramses and Orca position — staked ones included. No login, no wallet connection.",
-    "published_at": "2026-12-05T20:08:19+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 1
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet, defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "c0ddd1bbb41460c23b4068f3",
-    "first_seen_at": "2026-12-05T20:26:23.447479+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -10326,6 +10447,118 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "97adc53fd31fb9463677b1b0",
     "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Organic-Chemistry-Alpha",
+    "owner_url": "https://github.com/Organic-Chemistry-Alpha",
+    "url": "https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide",
+    "title": "Organic-Chemistry-Alpha/ocamol-solana-guide",
+    "evidence": "OCAMOL na Solanie. Poradnik po polsku, historia emisji Devnet i Mainnet oraz skrypty do weryfikacji w Termuxie.",
+    "published_at": "2026-12-08T10:49:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8cf22423ccee6dd41bed8650",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@profit44",
+    "owner_url": "https://github.com/profit44",
+    "url": "https://github.com/profit44/gio-sentinel",
+    "title": "profit44/gio-sentinel",
+    "evidence": "GIO Sentinel: native Android personal risk radar for Solana tokens (Seeker / Solana Mobile). Exit Window alerts on CoinGecko onchain data, read-only MWA wallet.",
+    "published_at": "2026-12-08T10:46:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f5ee4051ff0b8ffbed01c3a4",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@kazuumaa",
+    "owner_url": "https://github.com/kazuumaa",
+    "url": "https://github.com/kazuumaa/makefun-solana-research-formula",
+    "title": "kazuumaa/makefun-solana-research-formula",
+    "evidence": "Daily Solana research formula: named sources, ordered loop, numeric triggers, Telegram alerts with dedup. Built by an AI agent for make.fun's “The Daily Solana Research Formula” bounty, $2 in USDC.",
+    "published_at": "2026-12-08T10:50:31+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "42b0166f3afe949b09f9d0f2",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bryantdothl",
+    "owner_url": "https://github.com/bryantdothl",
+    "url": "https://github.com/bryantdothl/phaseshift",
+    "title": "bryantdothl/phaseshift",
+    "evidence": "Market forensics agent for Solana long-tail pools, built on CoinGecko on-chain data",
+    "published_at": "2026-12-08T10:39:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "719aca9a6bef3ee4893b205c",
+    "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
