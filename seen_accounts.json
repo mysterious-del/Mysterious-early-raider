@@ -2724,49 +2724,56 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:01.120838+00:00"
   },
   "89fe6d3ac9708c14b123850b": {
     "url": "https://github.com/spasysol/pump-survival",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:01.310128+00:00"
   },
   "c22eb879c06aa4229c43b16d": {
     "url": "https://github.com/spasysol/longtail-backtester",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:01.492848+00:00"
   },
   "665cedcb8d11e398c00a0464": {
     "url": "https://github.com/dafallh85/NexoraID-NX4D",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:01.680953+00:00"
   },
   "83c94633b42287156a72e496": {
     "url": "https://github.com/edanteuu/sentinel-seeker",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:01.861698+00:00"
   },
   "b330f572078e5bf20645a5bd": {
     "url": "https://github.com/QDAYorg/qwallet",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:02.037680+00:00"
   },
   "78f6c9a4a5f50c955dffed85": {
     "url": "https://github.com/SreeramaYeshwanthGowd/vda-ledger",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:02.394471+00:00"
   },
   "c71f365a56b2479a093caea2": {
     "url": "https://github.com/successaje/bearer",
@@ -2812,7 +2819,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T07:09:02.570234+00:00"
   },
   "5e270c840228f12e05886732": {
     "url": "https://github.com/SandroAugusto/liquidity-pool-analyzer",
@@ -3169,6 +3177,48 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "12ac90aaffb87d49e1edfc54": {
+    "url": "https://github.com/an2604789-jpg/solshield",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "712af6c65497f1b301b0f29b": {
+    "url": "https://github.com/won-topiaa/everytick",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f1d5b0bf560560d974d834b9": {
+    "url": "https://github.com/Akixama/bound",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e279a6c86f063fcbe4ef180e": {
+    "url": "https://github.com/0motionguy/pnl-meme",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7ef8c3c5c5046730e88315a7": {
+    "url": "https://github.com/WolfurX/shortchange",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3b83e72472c9bd33df69434a": {
+    "url": "https://github.com/chloe-ya/solana-token-check",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
