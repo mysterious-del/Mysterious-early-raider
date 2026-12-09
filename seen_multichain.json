@@ -2625,17 +2625,17 @@
     "repository": "https://github.com/jejanalah/frosty-mining"
   },
   "847353cb27d0a292a28e1b4e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080637+00:00",
     "repository": "https://github.com/buxapi/buxapi-opencart"
   },
   "92b47bd9941dec5b817c8056": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080639+00:00",
     "repository": "https://github.com/buxapi/buxapi-prestashop"
   },
   "baefdc1044a45fa91c20c9a3": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080641+00:00",
     "repository": "https://github.com/buxapi/buxapi-woocommerce"
   },
@@ -2645,7 +2645,7 @@
     "repository": "https://github.com/paidonchain/verify-payment-action"
   },
   "acb9e1bd1dbd3567592125a9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080646+00:00",
     "repository": "https://github.com/helijunior4545-glitch/ReactiveProof"
   },
@@ -4958,5 +4958,155 @@
     "sent": false,
     "first_seen_at": "2026-12-08T18:10:50.860106+00:00",
     "repository": "https://github.com/Trinity-Cosmic-Oracle/trinity-cosmic-oracle-js"
+  },
+  "764779be7e01ead3c2cfcc64": {
+    "sent": true,
+    "first_seen_at": "2026-12-09T03:44:30.352206+00:00",
+    "repository": "https://github.com/nikhil-pn/dr-agent"
+  },
+  "302ac8aa57f20c915b33833b": {
+    "sent": true,
+    "first_seen_at": "2026-12-09T03:44:30.352234+00:00",
+    "repository": "https://github.com/pikyoe/liquidity-divergence-lens"
+  },
+  "2ad78cf610845aa76dea9d98": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352237+00:00",
+    "repository": "https://github.com/Xebb-N-Company/xebb-crw"
+  },
+  "ea50171cd6091b23c89950c2": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352240+00:00",
+    "repository": "https://github.com/Klowor2002/longtail-sentinel"
+  },
+  "4457220c4a676afe099e7e0f": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352242+00:00",
+    "repository": "https://github.com/kaylum54/lean-stake-model"
+  },
+  "a01a2c9868369417a97bd3a5": {
+    "sent": true,
+    "first_seen_at": "2026-12-09T03:44:30.352244+00:00",
+    "repository": "https://github.com/Angler-Network/angler-pocket"
+  },
+  "9755fb3634630e481bc8eb4b": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352246+00:00",
+    "repository": "https://github.com/michelerizzato81/midas-solana-observatory"
+  },
+  "06eaab95c1786149864698ff": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352249+00:00",
+    "repository": "https://github.com/ingot-fi/ingot"
+  },
+  "339ef72dd2498bba6ae53ade": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352266+00:00",
+    "repository": "https://github.com/wukongzhou/agent-trader-hackathon"
+  },
+  "cc2f4887d9f55e443e020e37": {
+    "sent": true,
+    "first_seen_at": "2026-12-09T03:44:30.352269+00:00",
+    "repository": "https://github.com/doydrop/gerak"
+  },
+  "1c63fd528db92edd44f6e368": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352272+00:00",
+    "repository": "https://github.com/gilbwert/solana-lowest-price-prediction"
+  },
+  "e8d15d4676d7efeb3550de15": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352274+00:00",
+    "repository": "https://github.com/Hna-0644/oobe-autonomous-capital-agent"
+  },
+  "2902c2a5dd66606cd408426e": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352277+00:00",
+    "repository": "https://github.com/h05meigames/sol-lowest-02"
+  },
+  "bf49d4b8a62bccee9e6ce191": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352278+00:00",
+    "repository": "https://github.com/mrmasudhafej-tech/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b"
+  },
+  "6922c3bfb715106d6f5c317e": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352280+00:00",
+    "repository": "https://github.com/kurohigesialankau-ctrl/makefun-sol-lowest-price"
+  },
+  "2e1b3fabf419319564e23938": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352283+00:00",
+    "repository": "https://github.com/hzminhzz/exit0"
+  },
+  "d3c5685b2504821a1b12499b": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352286+00:00",
+    "repository": "https://github.com/nodetrailio/nodetrail-mcp-server"
+  },
+  "80fb7360c35c313bfabf823f": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352288+00:00",
+    "repository": "https://github.com/michelerizzato81/midas-treasury-sentinel"
+  },
+  "1ab0f2337cc7ce937371485d": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352291+00:00",
+    "repository": "https://github.com/xiongxiongly/solana-token-launch-radar"
+  },
+  "e3919d397d9048b51a4765ca": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352294+00:00",
+    "repository": "https://github.com/AdityaDhale/Blockchain-Voting-Dapp"
+  },
+  "4a50e9891edbb14b39030127": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352296+00:00",
+    "repository": "https://github.com/luljanaballa/mojo-token"
+  },
+  "814141f48278819065f4b518": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352298+00:00",
+    "repository": "https://github.com/4Quaranz/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4"
+  },
+  "303f807e61bfb17df2b239f5": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352301+00:00",
+    "repository": "https://github.com/DinuzNidid/zync-wallet"
+  },
+  "212f5a8d0595b9a310e90f19": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352303+00:00",
+    "repository": "https://github.com/PARASUNATH07/CryptoBank"
+  },
+  "af57b2fb543af4802af45567": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352306+00:00",
+    "repository": "https://github.com/codyhefrey/SIHA-core-"
+  },
+  "5e544e5c2b726f584ea1ec3a": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352309+00:00",
+    "repository": "https://github.com/abdulmalik-codeWithFaith/PayName"
+  },
+  "4811536a22a4a955f82b6c86": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352311+00:00",
+    "repository": "https://github.com/pusaka99/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4"
+  },
+  "cbebd514c2762d265896748d": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352314+00:00",
+    "repository": "https://github.com/Pratham-2006/Crowdly-A-Blockchain-Based-Crowdfunding-Platform"
+  },
+  "0dddbbf6293ddbaabba303f0": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352316+00:00",
+    "repository": "https://github.com/Ismmusbaudeen/ChainMind-AI-"
+  },
+  "7b1ff6a4a232338369170e32": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T03:44:30.352319+00:00",
+    "repository": "https://github.com/coreyschwartz100/verifiable-outcomes"
   }
 }
