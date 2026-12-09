@@ -2827,14 +2827,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:02.283010+00:00"
   },
   "c607ad88372259cc88deeee8": {
     "url": "https://github.com/Renggo897/lp-lens",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:02.426413+00:00"
   },
   "7c2d03e8c28cf2180461519c": {
     "url": "https://github.com/mdewaseptiano/kantor-virtual-hana",
@@ -3218,6 +3220,75 @@
     "url": "https://github.com/chloe-ya/solana-token-check",
     "source": "GitHub",
     "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "78b9275d40b064622f68e5d2": {
+    "url": "https://github.com/sudomakh/pulsedeck-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 84,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:01.440506+00:00"
+  },
+  "2fc5fafaa81d5f2ff4b2c63d": {
+    "url": "https://github.com/rome-protocol/rome-dex",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:01.577515+00:00"
+  },
+  "8a66ea9eb3e069e0cbfa94bf": {
+    "url": "https://github.com/kimminsung951/vibepay-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:01.712921+00:00"
+  },
+  "2d468e2c298fc529c6641227": {
+    "url": "https://github.com/ij8055563-wq/Autocat-mec",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:01.843701+00:00"
+  },
+  "d772155efd1c811e267dda1b": {
+    "url": "https://github.com/graphicthreads4-stack/meme-coin-alerts",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:01.977738+00:00"
+  },
+  "4062b192a9d1485f91133bb9": {
+    "url": "https://github.com/chopsol1x/board",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-09T22:25:02.137505+00:00"
+  },
+  "5983295b808bf734ac321d70": {
+    "url": "https://github.com/defunctionalization/librewallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ca0500ebb0dc43227ec0eba0": {
+    "url": "https://github.com/oryxonchain/lean-svm-verify",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "29785e9417fb1db167c1cff1": {
+    "url": "https://github.com/vignesh-chaturvedi/graduates",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
     "score": 60,
     "delivery_state": "PENDING"
   }
