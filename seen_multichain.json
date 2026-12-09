@@ -2650,7 +2650,7 @@
     "repository": "https://github.com/helijunior4545-glitch/ReactiveProof"
   },
   "fdf0dd6a4bf04071df47f777": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-03T17:16:09.080648+00:00",
     "repository": "https://github.com/AndresChanchi/vigiver"
   },
@@ -2700,7 +2700,7 @@
     "repository": "https://github.com/Bsskym/tailwatch"
   },
   "6711be675820d36da9698914": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982597+00:00",
     "repository": "https://github.com/angelraph/vantline"
   },
@@ -2735,12 +2735,12 @@
     "repository": "https://github.com/Morty4267/long-tail-radar"
   },
   "4115b9f8552178f3c1b5cd19": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982616+00:00",
     "repository": "https://github.com/rocakere/flp-backers"
   },
   "5bd6af565c5744733a88d2f5": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982618+00:00",
     "repository": "https://github.com/muiz270899/tacit-explainer"
   },
@@ -2770,12 +2770,12 @@
     "repository": "https://github.com/regitxx/qvault"
   },
   "438ae22952f53913d2cda90a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982634+00:00",
     "repository": "https://github.com/JoltedOne/rockinhoods-contracts"
   },
   "dcfa5b650f655fe4a86704cd": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982638+00:00",
     "repository": "https://github.com/ImmatureKid/web3"
   },
@@ -5108,5 +5108,245 @@
     "sent": false,
     "first_seen_at": "2026-12-09T03:44:30.352319+00:00",
     "repository": "https://github.com/coreyschwartz100/verifiable-outcomes"
+  },
+  "78a31f8e56de7a9e31337602": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475723+00:00",
+    "repository": "https://github.com/timmrkz/the-ether-times"
+  },
+  "fb04785fc9b72c7680b35ca5": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475744+00:00",
+    "repository": "https://github.com/sieralabs/the-house"
+  },
+  "cda0ad109fdc17856582b715": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475748+00:00",
+    "repository": "https://github.com/imDev2023/stoker-meteora"
+  },
+  "1b8e5f15b5dcf229d968f575": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475777+00:00",
+    "repository": "https://github.com/oladipsinigami/oriven"
+  },
+  "d586f863675eb156347cee15": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475782+00:00",
+    "repository": "https://github.com/dafox22/purrfolio-recap"
+  },
+  "df0c4e20bb5d698057f4154d": {
+    "sent": true,
+    "first_seen_at": "2026-12-09T20:44:45.475785+00:00",
+    "repository": "https://github.com/regents-ai/cloak-lean-interop"
+  },
+  "90c2709b07fc37bbcbfd3836": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475788+00:00",
+    "repository": "https://github.com/YQT-api/tracemint"
+  },
+  "f895bdb4d09f69d41cc8a4ca": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475791+00:00",
+    "repository": "https://github.com/mbagentia/simlab-crypto-7jours"
+  },
+  "97cb199cc6fac19c436283b6": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475795+00:00",
+    "repository": "https://github.com/Dmancanjam/long-tail-analytics"
+  },
+  "df03cba72114da335c8fbed6": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475799+00:00",
+    "repository": "https://github.com/Gokuljawahar/the-booth"
+  },
+  "1f2e63a88a05d3dae84bf465": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475802+00:00",
+    "repository": "https://github.com/Arindam5294/coingecko-solana-ai-agent"
+  },
+  "8f9d5784c4f98fda1d1e9de6": {
+    "sent": true,
+    "first_seen_at": "2026-12-09T20:44:45.475806+00:00",
+    "repository": "https://github.com/captainbishop/check"
+  },
+  "b4a4b4a6eda24ca990ee6407": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475809+00:00",
+    "repository": "https://github.com/VladimirRadev/lowtide"
+  },
+  "1f7303d46f34789e600bcbde": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475813+00:00",
+    "repository": "https://github.com/Akixama/leanpad"
+  },
+  "9f3b9dd8291f719fe9836b85": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475816+00:00",
+    "repository": "https://github.com/sasaastojkovic/real-estate-registry-blockchain"
+  },
+  "8c2814ae89f1daa6b8116555": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475819+00:00",
+    "repository": "https://github.com/SQKhanh/st-tailquant"
+  },
+  "28cded6c3e8e7855615f0d37": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475825+00:00",
+    "repository": "https://github.com/stanisic-dev/chain-indexer"
+  },
+  "15298c7519f3f5f1bf0039b6": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475828+00:00",
+    "repository": "https://github.com/oryxonchain/lean-svm-verify"
+  },
+  "3e97734bbf95b277667362ad": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475833+00:00",
+    "repository": "https://github.com/kamwithak/keystone-keeper"
+  },
+  "d352c229f42a6c168a71240c": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475838+00:00",
+    "repository": "https://github.com/francoperezio/veredicto"
+  },
+  "914222711fd3959ff7259fea": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475845+00:00",
+    "repository": "https://github.com/kailas00/EnerChain-Decentralized-Solar-Investment---IoT-Based-Energy-Tokenization-Platform"
+  },
+  "f23423c938c3ec5950c55a52": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475849+00:00",
+    "repository": "https://github.com/markeljan/longtail"
+  },
+  "bedbe04cdc8cddb4c6e37f7c": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475852+00:00",
+    "repository": "https://github.com/lovgolf/solana-copytrade-wallet-grader"
+  },
+  "f6bfe45e851bdc49929eb35d": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475856+00:00",
+    "repository": "https://github.com/fayzliaqat/ChargePool"
+  },
+  "e48f87172a2ac40f5534aac4": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475859+00:00",
+    "repository": "https://github.com/CodeByYashvi04/AssetChain"
+  },
+  "c0f4039885c90025468ffbd4": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475863+00:00",
+    "repository": "https://github.com/Yashjuly/Freelance_Escrow"
+  },
+  "dd619f18e4b84466b60580ab": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475867+00:00",
+    "repository": "https://github.com/dhouhahmd/MediChain-Medical-Blockchain"
+  },
+  "e18a08004209cd8a2e23a866": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475870+00:00",
+    "repository": "https://github.com/ivandasilva-data/morpho-blue-defi-lending-risk-analysis"
+  },
+  "f60e01f274c6d95aca0484bd": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475874+00:00",
+    "repository": "https://github.com/AKHILBALNE/Integrating-Blockchain-into-Data-Architecture-for-Education-Security"
+  },
+  "7525a1556d52139ded9272bb": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475878+00:00",
+    "repository": "https://github.com/ranaahmed24/CertiVerify"
+  },
+  "d61a19f8945e3085c0f36814": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475882+00:00",
+    "repository": "https://github.com/petermunachi/grotinz-hackathon"
+  },
+  "49a9f51ec18c01f42e45ad81": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475886+00:00",
+    "repository": "https://github.com/milobooke/arbitrum-bridge-transactions-prototype"
+  },
+  "1d410e89960de723aab0839c": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475889+00:00",
+    "repository": "https://github.com/Faqihasyari/beliin-pakih-kopi"
+  },
+  "dd33505c30a6819084038ca0": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475893+00:00",
+    "repository": "https://github.com/yasminemeriche/credential_verification_using_blockchain"
+  },
+  "3bd600d36d10c80217baabf0": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475897+00:00",
+    "repository": "https://github.com/P-Hasan/Academic-Trust-Chain"
+  },
+  "f4f6386c154d221eec8d4276": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475901+00:00",
+    "repository": "https://github.com/tab-credit/agent-id"
+  },
+  "4a02fe92b4cecab9dd9b4394": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475904+00:00",
+    "repository": "https://github.com/kaverimeshram/flip"
+  },
+  "8bca59213e1addd0dd8cec8e": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475908+00:00",
+    "repository": "https://github.com/bellannieth/agentworks"
+  },
+  "5ab36c16af03b1ac83af5f75": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475912+00:00",
+    "repository": "https://github.com/apm-fun/apm-cli"
+  },
+  "f0188ff853d35d388326e9dc": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475915+00:00",
+    "repository": "https://github.com/Goatleaf12/agent-skills-lite"
+  },
+  "60751e2e2f73f5842cce8d83": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475918+00:00",
+    "repository": "https://github.com/cybertemple-io/cybertemple-protocol"
+  },
+  "2029ae8d15f21a7ed0e1e123": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475922+00:00",
+    "repository": "https://github.com/Zewetech200/Land-Reg"
+  },
+  "7c081eeee851808570b90262": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475925+00:00",
+    "repository": "https://github.com/wanyilianghua/crypto-address-safety-tools"
+  },
+  "e720339ae62a03632deec23a": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475928+00:00",
+    "repository": "https://github.com/hecker-go-brrr/Digital-Vault"
+  },
+  "ba2c795b8ef831435c400224": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475932+00:00",
+    "repository": "https://github.com/arekdobbol-hash/agent-check-in"
+  },
+  "51b23ab8f66e4921b3d5c5b7": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475935+00:00",
+    "repository": "https://github.com/programmerbnd/BlockExplorerKit"
+  },
+  "db5b1a70da3d30b1075bb8e4": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475938+00:00",
+    "repository": "https://github.com/infoversedev/LedgerCore"
+  },
+  "9452f7226d4dc8fbc3efba78": {
+    "sent": false,
+    "first_seen_at": "2026-12-09T20:44:45.475942+00:00",
+    "repository": "https://github.com/gowthami1610/B-HIE-Framework"
   }
 }
