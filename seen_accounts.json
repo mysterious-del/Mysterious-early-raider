@@ -2843,42 +2843,48 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:43.902480+00:00"
   },
   "d93e21737f916da66d5b3a1d": {
     "url": "https://github.com/tfx11727-ai/cart3r-trader-android",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:44.030218+00:00"
   },
   "35feae32498e678552ef3b43": {
     "url": "https://github.com/dede-inc/solana-narrative-radar",
     "source": "GitHub",
     "first_seen_at": "2026-12-06T18:52:42.991981+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:44.165647+00:00"
   },
   "613c2ab77b4988bb36e8a307": {
     "url": "https://github.com/SolHorizon/solhorizon.github.io",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:44.297693+00:00"
   },
   "5724dbd7a9eb0a5539aec578": {
     "url": "https://github.com/0xJ1nn/ezchain",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:44.420002+00:00"
   },
   "f0e8feecf5cedc3fa9c79511": {
     "url": "https://github.com/fased-ai/fased-app",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:44.555090+00:00"
   },
   "9c7bc4fe2e02a584e8e571ea": {
     "url": "https://github.com/Majikah/majik-key-rs",
@@ -3290,6 +3296,43 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "55e1ad2ebb5d3f734311a003": {
+    "url": "https://github.com/Creariax5/oddschain",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:43.631895+00:00"
+  },
+  "adec070f0a7c246134fc2a1e": {
+    "url": "https://github.com/nirholas/x402-approval-page",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-10T10:49:43.768325+00:00"
+  },
+  "21ebbafaffb0e03c65700b3f": {
+    "url": "https://github.com/kitukuside48-sys/solana-liquidity-half-life",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "10c7280434567a09e4c8d5b6": {
+    "url": "https://github.com/babanla23/solana-community-radar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0b73a0768d861c149e458459": {
+    "url": "https://github.com/nickthelegend/clashy",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
