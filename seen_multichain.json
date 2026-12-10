@@ -2785,12 +2785,12 @@
     "repository": "https://github.com/AkshayBakale/CryptoSentinel-Blockchain-Security-Crypto-Scam-Detection-Platform"
   },
   "b8061109808b677457949748": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982645+00:00",
     "repository": "https://github.com/JackCC703/uniswap-v4-sdk-go"
   },
   "9d26692389b518654f66ea83": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982647+00:00",
     "repository": "https://github.com/guglxni/ensemble-lp"
   },
@@ -2800,7 +2800,7 @@
     "repository": "https://github.com/CriZt89/agentdrop"
   },
   "83011c21254e4519ec7e2c7a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982652+00:00",
     "repository": "https://github.com/paulo-faulstich/rpc-reliability-monitor"
   },
@@ -2820,7 +2820,7 @@
     "repository": "https://github.com/jahanzaib-codes/multichain-escrow-split"
   },
   "6b7be494d223e6d862779ce8": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982663+00:00",
     "repository": "https://github.com/fiderail/fiderail"
   },
@@ -2855,7 +2855,7 @@
     "repository": "https://github.com/dddealership-beep/opencrypto-shield"
   },
   "df3690d3c49d20685e28912e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-04T09:38:47.982682+00:00",
     "repository": "https://github.com/luxdao/evm"
   },
@@ -5348,5 +5348,195 @@
     "sent": false,
     "first_seen_at": "2026-12-09T20:44:45.475942+00:00",
     "repository": "https://github.com/gowthami1610/B-HIE-Framework"
+  },
+  "a81a775d710bac010b096bd9": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606047+00:00",
+    "repository": "https://github.com/timur-manjosov/tulipa"
+  },
+  "0fa09b7d136034fe5bd7eefa": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606074+00:00",
+    "repository": "https://github.com/bchuazw/tailcheck"
+  },
+  "ffe445c7962be2424c51644b": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606078+00:00",
+    "repository": "https://github.com/vincenbaj/Sellable"
+  },
+  "7a7aa9953af83c8b18aedb4c": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606081+00:00",
+    "repository": "https://github.com/sat1k100500-design/solana-radar"
+  },
+  "3fd41fdaca4b60af2329dab1": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606085+00:00",
+    "repository": "https://github.com/sieralabs/handshake"
+  },
+  "250de5432e1c8dba5fd7b07e": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606087+00:00",
+    "repository": "https://github.com/tekun/token-coroner"
+  },
+  "4c5232c00c4bc5b5d284a611": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606089+00:00",
+    "repository": "https://github.com/yeqing-1971/solsurvive-coingecko"
+  },
+  "dd575a78ac619b94f060b18e": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606093+00:00",
+    "repository": "https://github.com/edceds/solana-wallet-tracker"
+  },
+  "bfb58d77f8cb11f2fa41a39d": {
+    "sent": true,
+    "first_seen_at": "2026-12-10T09:30:51.606095+00:00",
+    "repository": "https://github.com/levithefirst/warbeck-app"
+  },
+  "0094fa31f6ce0bc1567707a2": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606097+00:00",
+    "repository": "https://github.com/IdalisNguyen/trama-solana-lab"
+  },
+  "d5a5f5db9059f4c086238bb3": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606100+00:00",
+    "repository": "https://github.com/sanmeliodas097/new-pool-rug-radar"
+  },
+  "d45686cc949b89d95d53214d": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606104+00:00",
+    "repository": "https://github.com/achdhaw/long-tail-coingecko-agent"
+  },
+  "c1ae0a66ed651342ab500a5d": {
+    "sent": true,
+    "first_seen_at": "2026-12-10T09:30:51.606105+00:00",
+    "repository": "https://github.com/bambini-tech/dido-mobile"
+  },
+  "626484f493bad6cfc088025e": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606108+00:00",
+    "repository": "https://github.com/DmitriyTopka/payslip-solana"
+  },
+  "75755d4283b8a4042a3ade25": {
+    "sent": true,
+    "first_seen_at": "2026-12-10T09:30:51.606111+00:00",
+    "repository": "https://github.com/Anekenonso/Basis"
+  },
+  "64a902ae76f9de2ed30dab16": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606113+00:00",
+    "repository": "https://github.com/1dulei/longtail-arb-radar"
+  },
+  "299317d97fd6b90abcc78b81": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606116+00:00",
+    "repository": "https://github.com/marcellobardus/pq-evm-wallet"
+  },
+  "ea5c8db009afe99d5b6f9f0d": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606119+00:00",
+    "repository": "https://github.com/101nov/EcoToken"
+  },
+  "7830c755e7cb936fd24756ca": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606122+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3716-release-imdchristmastreev3-merged-trunk"
+  },
+  "e2b34e303125f8daa50aa159": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606125+00:00",
+    "repository": "https://github.com/praz80/testscan"
+  },
+  "18dac74dc5ad3f67789f823c": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606128+00:00",
+    "repository": "https://github.com/Akmd29092004/smart-assignment-system"
+  },
+  "e35fbd0aee4336037e16a208": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606131+00:00",
+    "repository": "https://github.com/Akmd29092004/graduate-recruiter-matchmaking"
+  },
+  "c6ef6d95e2299345159213d8": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606134+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3715-upgrade-imd-christmas-tree"
+  },
+  "8be0a46a3c41ffc9edb17e05": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606137+00:00",
+    "repository": "https://github.com/qvaultbsc/QVAULT"
+  },
+  "e523fbeef5f64597a4337a98": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606141+00:00",
+    "repository": "https://github.com/gbaolt/catchain-lite"
+  },
+  "850c52b418476946203a6fdb": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606144+00:00",
+    "repository": "https://github.com/harinib-13/AgriTrace-"
+  },
+  "62eb065dc7c4bc0686b15c18": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606147+00:00",
+    "repository": "https://github.com/DiamondzShadow/doggy-diamondz-contracts"
+  },
+  "1faae111954542e32aa40333": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606150+00:00",
+    "repository": "https://github.com/insub/awesome-faucets"
+  },
+  "3a087b2ab950c9cbc94390c0": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606153+00:00",
+    "repository": "https://github.com/fatihsoysalcom/ethereum-holesky-faucet-checker-and-validator-estimator"
+  },
+  "1f07fdeb9ac3335fe05533a1": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606156+00:00",
+    "repository": "https://github.com/chris55de-tech/dollar-bars"
+  },
+  "2e426e88e03b1e2392d976f6": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606159+00:00",
+    "repository": "https://github.com/blueyellow1/portlg-phase2"
+  },
+  "c819b12950a43ec16c47dbd5": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606162+00:00",
+    "repository": "https://github.com/lamtran21/follow-the-money"
+  },
+  "da8e6c368be6d0db84c04d3d": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606165+00:00",
+    "repository": "https://github.com/AgenticLabs-Ltd/hyperevm-rpc-starter"
+  },
+  "531e02178115b1d8ddca6af4": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606168+00:00",
+    "repository": "https://github.com/samotleriche/BlockchainExplorer"
+  },
+  "481870b172bea98486909f68": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606172+00:00",
+    "repository": "https://github.com/zichen1003/funniest-error-message"
+  },
+  "f82d3b5ad4e5381afff013a3": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606175+00:00",
+    "repository": "https://github.com/azkamahvin88/funniest-error-elevator-entry"
+  },
+  "24e055c8a489ad621ec03dbf": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606177+00:00",
+    "repository": "https://github.com/14metehan53/decentralized-raffle-protocol"
+  },
+  "ad1dd369e59603ecc4f6d352": {
+    "sent": false,
+    "first_seen_at": "2026-12-10T09:30:51.606180+00:00",
+    "repository": "https://github.com/PirateKenny01/ev-battery-swapping-auditing"
   }
 }
