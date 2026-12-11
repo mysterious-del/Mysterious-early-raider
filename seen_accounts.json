@@ -3009,28 +3009,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:12.832061+00:00"
   },
   "276cbf32b67bb92f4e4693ac": {
     "url": "https://github.com/No1Adewale/Memescope",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:12.976278+00:00"
   },
   "c64135143d24d7805f13ddba": {
     "url": "https://github.com/maziofweb3/seekerLens",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:13.120830+00:00"
   },
   "ded99789f31eb0e1fff52a7e": {
     "url": "https://github.com/BlockRazorinc/blockrazor_docs_tc",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:13.251047+00:00"
   },
   "fe999505ffdc943397e8c790": {
     "url": "https://github.com/OpeyemiMoses/oracle",
@@ -3053,7 +3057,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:13.404819+00:00"
   },
   "c43ef5e0ee9ffb657c47f431": {
     "url": "https://github.com/starchfyi/long-tail",
@@ -3382,6 +3387,72 @@
     "url": "https://github.com/jeangarito/launch-alerts",
     "source": "GitHub",
     "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f3f758fd7b6b8e20de9bc4ae": {
+    "url": "https://github.com/Solizardking/clawd-chain-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:12.444446+00:00"
+  },
+  "8e53c41a5c4e227815f5728f": {
+    "url": "https://github.com/roman-yatsemirskyi/token-scout",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:12.586142+00:00"
+  },
+  "a9b76141cce47292b3b3e9b9": {
+    "url": "https://github.com/Dakshhhhh-ops/bag-autopsy",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T21:26:12.713411+00:00"
+  },
+  "28774017b3ebaac318b2684f": {
+    "url": "https://github.com/SolanaJax/longtails",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ea4c377611dbcb700142b2e2": {
+    "url": "https://github.com/horiii726-debug/wallet-intel",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6757c2aa5553f731c99373ba": {
+    "url": "https://github.com/sl6an2165/paper-vs-pocket",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0abf11fab99fb00076200d48": {
+    "url": "https://github.com/Jimmsuliv/solpulse-agent",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e12ca474fca3196044be3685": {
+    "url": "https://github.com/stack0stack/zolvy",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "88b988f6937901e12b36fd00": {
+    "url": "https://github.com/DJBarker87/aspisZK",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
     "score": 60,
     "delivery_state": "PENDING"
   }
