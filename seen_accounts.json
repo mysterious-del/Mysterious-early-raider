@@ -2953,49 +2953,56 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:42.671445+00:00"
   },
   "09b8c6841ddd5900d9efb2a5": {
     "url": "https://github.com/xomu-xyz/xomu-client",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:42.843562+00:00"
   },
   "84053ee624dd66f206797e62": {
     "url": "https://github.com/nikifers85/holder-xray",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:42.972545+00:00"
   },
   "9b85314db771e9152d171652": {
     "url": "https://github.com/xomu-xyz/xomu-engine",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:43.173924+00:00"
   },
   "de212f7c0be19233aa72a0b6": {
     "url": "https://github.com/xShadowxIQ/deadline-markets",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:43.315752+00:00"
   },
   "3473e1d3cd544d23db2b456c": {
     "url": "https://github.com/hzsherlock/exit-alarm",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:43.449236+00:00"
   },
   "7d63a6d28420b277989dab6c": {
     "url": "https://github.com/nehaiqoo-source/long-tail-perps",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T09:49:02.839073+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:43.587827+00:00"
   },
   "5f723fc643184bc9bdc16aec": {
     "url": "https://github.com/RohanGlitched/if-only",
@@ -3333,6 +3340,49 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "4af7e682e66b248de1e3a6ba": {
+    "url": "https://github.com/BeautyBenedict/Sermz",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-11T04:23:42.481507+00:00"
+  },
+  "6d40f4d9dac5932fee5b81c4": {
+    "url": "https://github.com/Jonathanthedeveloper/gecko-lens",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ad2653a57507dd821a3e9245": {
+    "url": "https://github.com/agnigw/longtail",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6195fc69c1f5a4c721dc5045": {
+    "url": "https://github.com/artfudpro/solana-indexer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5f0b877190e9a7be426df94f": {
+    "url": "https://github.com/Uncharted-Intelligence-Limited/Kinrill",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "fa577d5de24c281b12a6e6ed": {
+    "url": "https://github.com/jeangarito/launch-alerts",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
