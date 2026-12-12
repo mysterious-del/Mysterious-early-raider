@@ -3065,14 +3065,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:44.950458+00:00"
   },
   "a60fd7c493ba8fac5a2e523a": {
     "url": "https://github.com/Nazevoip/liquidity-mirage",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:45.269517+00:00"
   },
   "97adc53fd31fb9463677b1b0": {
     "url": "https://github.com/FOURGSOLUTIONS-FGS/solana-narrative-tracker",
@@ -3118,14 +3120,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:45.537232+00:00"
   },
   "f5ee4051ff0b8ffbed01c3a4": {
     "url": "https://github.com/profit44/gio-sentinel",
     "source": "GitHub",
     "first_seen_at": "2026-12-08T10:54:12.187875+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:45.700722+00:00"
   },
   "42b0166f3afe949b09f9d0f2": {
     "url": "https://github.com/kazuumaa/makefun-solana-research-formula",
@@ -3454,6 +3458,122 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-11T21:26:12.042887+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "52cac80a401f41a11f533aa8": {
+    "url": "https://github.com/bikininonlineaja/windowcheck",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:44.205836+00:00"
+  },
+  "88038ac5e5a7758c1caca3fe": {
+    "url": "https://github.com/TurnerCrypt/eri",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:44.397638+00:00"
+  },
+  "a3f1c0226502fe5f41019f80": {
+    "url": "https://github.com/OxToF/preflight",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:44.579144+00:00"
+  },
+  "3c96cc0892a93477b7052aa7": {
+    "url": "https://github.com/Kingvic300/KLYRO",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-12T11:30:44.789579+00:00"
+  },
+  "2c915e6ae3168450d1c44c8d": {
+    "url": "https://github.com/wadnm-wqg/poolscout",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "48ff953e88a090e63989d753": {
+    "url": "https://github.com/drichardspirit/TERPS",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "28646257f80e230fbff49c84": {
+    "url": "https://github.com/lonebeast007850/solclear",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6cb040f4a388d0b778a8e16f": {
+    "url": "https://github.com/argian-wirawans06/survival-check",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3ab73234757f9f845333be26": {
+    "url": "https://github.com/pikyoe/liquidity-divergence-lens",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "59f32ded03b84944c0ebc686": {
+    "url": "https://github.com/cryptolover10k/exit-alarm",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a994957779c5af09a8e1e19d": {
+    "url": "https://github.com/janitestkr-collab/whogotpaid",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "1d9240a609424b1de4c46283": {
+    "url": "https://github.com/janitestkr-collab/solspread",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6b8729cab10e6669fd50c0f0": {
+    "url": "https://github.com/misterick1/amrita",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8c5edb89f210d3f8137b19df": {
+    "url": "https://github.com/Spawn-Backrooms/spawn",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "989f3d4f2ae661284361af37": {
+    "url": "https://github.com/AryaSingh22/Cross-Chain-ArbEngine",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "274c88f786d57fb90b63e53b": {
+    "url": "https://github.com/Gakmots/Meridia-Wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
