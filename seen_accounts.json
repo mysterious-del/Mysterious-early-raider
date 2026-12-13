@@ -3200,7 +3200,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:52.840847+00:00"
   },
   "b653593fcf8dc56cfb7d1dee": {
     "url": "https://github.com/elsoul/erpc-cli",
@@ -3214,28 +3215,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:53.083894+00:00"
   },
   "712af6c65497f1b301b0f29b": {
     "url": "https://github.com/won-topiaa/everytick",
     "source": "GitHub",
     "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:53.266292+00:00"
   },
   "f1d5b0bf560560d974d834b9": {
     "url": "https://github.com/Akixama/bound",
     "source": "GitHub",
     "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:53.414880+00:00"
   },
   "e279a6c86f063fcbe4ef180e": {
     "url": "https://github.com/0motionguy/pnl-meme",
     "source": "GitHub",
     "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:53.606005+00:00"
   },
   "7ef8c3c5c5046730e88315a7": {
     "url": "https://github.com/WolfurX/shortchange",
@@ -3651,6 +3656,93 @@
     "url": "https://github.com/sparkysolutions10-pixel/geckoguard",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T03:18:38.657201+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "45d34dbf93deaf3098491163": {
+    "url": "https://github.com/parthbadgire-code/paypulse",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:52.215668+00:00"
+  },
+  "09f1c75977b4011e3fb3609f": {
+    "url": "https://github.com/morbidgus/solana-execution-quality",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:52.382503+00:00"
+  },
+  "516145fa7c08f563626e7803": {
+    "url": "https://github.com/Jarvis-184/long-tail-scout",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-13T18:28:52.646744+00:00"
+  },
+  "e663846ca598c93b10cae60a": {
+    "url": "https://github.com/FSA-G/token-autopsy",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c43087f4e477f1e3b1ecc5a5": {
+    "url": "https://github.com/se4filod2121-pixel/nexus-ai-agents",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8ddcc0f8e04e5bf96b6041a4": {
+    "url": "https://github.com/nan-na/longtail-sentinel",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d769901d7e77832ed5d278a6": {
+    "url": "https://github.com/hannabckp-sys/exitwise",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0218cc059c190d5f22cd1334": {
+    "url": "https://github.com/dafox22/purrfolio-recap",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8ca664446a26325dcf082af4": {
+    "url": "https://github.com/dreyyyy1/liquidity-vintage",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "37fccc9a8c1584a399357149": {
+    "url": "https://github.com/danelerr/unchart",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d4b5868cb191012c9742572b": {
+    "url": "https://github.com/EternalZaeron/clique",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "71a116f32cee65f4a3864c75": {
+    "url": "https://github.com/devcodex2025/token-monitor",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
     "score": 60,
     "delivery_state": "PENDING"
   }
