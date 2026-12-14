@@ -10552,6 +10552,239 @@
   },
   {
     "source": "GitHub",
+    "handle": "@WolfurX",
+    "owner_url": "https://github.com/WolfurX",
+    "url": "https://github.com/WolfurX/shortchange",
+    "title": "WolfurX/shortchange",
+    "evidence": "Audits Solana swaps after they land: what a wallet gave, what it got, and how that compares with the market around it",
+    "published_at": "2026-12-09T06:52:59+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7ef8c3c5c5046730e88315a7",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.500216+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@chloe-ya",
+    "owner_url": "https://github.com/chloe-ya",
+    "url": "https://github.com/chloe-ya/solana-token-check",
+    "title": "chloe-ya/solana-token-check",
+    "evidence": "Solana Token Check — paste a Solana token address, get a bilingual (EN/中文) risk card in ~10s. CoinGecko x Superteam Long Tail hackathon, Consumer Apps track.",
+    "published_at": "2026-12-09T06:51:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3b83e72472c9bd33df69434a",
+    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.641903+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@defunctionalization",
+    "owner_url": "https://github.com/defunctionalization",
+    "url": "https://github.com/defunctionalization/librewallet",
+    "title": "defunctionalization/librewallet",
+    "evidence": "A self-custody Solana wallet for LibreWolf and Firefox.",
+    "published_at": "2026-12-09T22:20:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5983295b808bf734ac321d70",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.796508+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@oryxonchain",
+    "owner_url": "https://github.com/oryxonchain",
+    "url": "https://github.com/oryxonchain/lean-svm-verify",
+    "title": "oryxonchain/lean-svm-verify",
+    "evidence": "Cross-platform CLI, reproducible Docker builder, and GitHub Action for deploying and verifying Lean 4 (lean-svm) Solana programs on OtterSec and Solscan.",
+    "published_at": "2026-12-09T22:13:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ca0500ebb0dc43227ec0eba0",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.933393+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@vignesh-chaturvedi",
+    "owner_url": "https://github.com/vignesh-chaturvedi",
+    "url": "https://github.com/vignesh-chaturvedi/graduates",
+    "title": "vignesh-chaturvedi/graduates",
+    "evidence": "Call which Solana launchpad graduates survive 24 hours. A Seeker app built on CoinGecko data.",
+    "published_at": "2026-12-09T22:18:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "29785e9417fb1db167c1cff1",
+    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:31.095125+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@kitukuside48-sys",
+    "owner_url": "https://github.com/kitukuside48-sys",
+    "url": "https://github.com/kitukuside48-sys/solana-liquidity-half-life",
+    "title": "kitukuside48-sys/solana-liquidity-half-life",
+    "evidence": "Solana liquidity half-life observatory: DEX pool survival cohorts from CoinGecko onchain data (Superteam Long Tail Analytics)",
+    "published_at": "2026-12-10T10:25:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "21ebbafaffb0e03c65700b3f",
+    "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:31.229400+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@notchx-protocol",
+    "owner_url": "https://github.com/notchx-protocol",
+    "url": "https://github.com/notchx-protocol/notchx",
+    "title": "notchx-protocol/notchx",
+    "evidence": "Risk grades for Solana long-tail tokens, built on Coingecko API data.",
+    "published_at": "2026-12-14T08:15:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9b3c1231f53084e31998dbdb",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.214738+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@magery-ai",
+    "owner_url": "https://github.com/magery-ai",
+    "url": "https://github.com/magery-ai/agent-pocket-money",
+    "title": "magery-ai/agent-pocket-money",
+    "evidence": "Pocket money for your AI agent — a small, local, auditable crypto wallet on Solana Devnet and Base Sepolia, gated by a closed-by-default policy.",
+    "published_at": "2026-12-14T08:15:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a1d6d394352ee2dbfd0451f7",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.356702+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -11555,174 +11788,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "b653593fcf8dc56cfb7d1dee",
     "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@WolfurX",
-    "owner_url": "https://github.com/WolfurX",
-    "url": "https://github.com/WolfurX/shortchange",
-    "title": "WolfurX/shortchange",
-    "evidence": "Audits Solana swaps after they land: what a wallet gave, what it got, and how that compares with the market around it",
-    "published_at": "2026-12-09T06:52:59+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "7ef8c3c5c5046730e88315a7",
-    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@chloe-ya",
-    "owner_url": "https://github.com/chloe-ya",
-    "url": "https://github.com/chloe-ya/solana-token-check",
-    "title": "chloe-ya/solana-token-check",
-    "evidence": "Solana Token Check — paste a Solana token address, get a bilingual (EN/中文) risk card in ~10s. CoinGecko x Superteam Long Tail hackathon, Consumer Apps track.",
-    "published_at": "2026-12-09T06:51:56+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "3b83e72472c9bd33df69434a",
-    "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@defunctionalization",
-    "owner_url": "https://github.com/defunctionalization",
-    "url": "https://github.com/defunctionalization/librewallet",
-    "title": "defunctionalization/librewallet",
-    "evidence": "A self-custody Solana wallet for LibreWolf and Firefox.",
-    "published_at": "2026-12-09T22:20:38+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "5983295b808bf734ac321d70",
-    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@oryxonchain",
-    "owner_url": "https://github.com/oryxonchain",
-    "url": "https://github.com/oryxonchain/lean-svm-verify",
-    "title": "oryxonchain/lean-svm-verify",
-    "evidence": "Cross-platform CLI, reproducible Docker builder, and GitHub Action for deploying and verifying Lean 4 (lean-svm) Solana programs on OtterSec and Solscan.",
-    "published_at": "2026-12-09T22:13:23+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: platform",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ca0500ebb0dc43227ec0eba0",
-    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@vignesh-chaturvedi",
-    "owner_url": "https://github.com/vignesh-chaturvedi",
-    "url": "https://github.com/vignesh-chaturvedi/graduates",
-    "title": "vignesh-chaturvedi/graduates",
-    "evidence": "Call which Solana launchpad graduates survive 24 hours. A Seeker app built on CoinGecko data.",
-    "published_at": "2026-12-09T22:18:52+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "29785e9417fb1db167c1cff1",
-    "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@kitukuside48-sys",
-    "owner_url": "https://github.com/kitukuside48-sys",
-    "url": "https://github.com/kitukuside48-sys/solana-liquidity-half-life",
-    "title": "kitukuside48-sys/solana-liquidity-half-life",
-    "evidence": "Solana liquidity half-life observatory: DEX pool survival cohorts from CoinGecko onchain data (Superteam Long Tail Analytics)",
-    "published_at": "2026-12-10T10:25:25+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "21ebbafaffb0e03c65700b3f",
-    "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -12892,6 +12957,229 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "71a116f32cee65f4a3864c75",
     "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@harizkhairi",
+    "owner_url": "https://github.com/harizkhairi",
+    "url": "https://github.com/harizkhairi/gecko-racing",
+    "title": "harizkhairi/gecko-racing",
+    "evidence": "A one-tap classroom racing game. CoinGecko SOL charts shape the hills, and Solana pool volume places the boosts.",
+    "published_at": "2026-12-14T08:16:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "841977bb1f93c158e3b8509f",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@hurricash",
+    "owner_url": "https://github.com/hurricash",
+    "url": "https://github.com/hurricash/hurricash-interface",
+    "title": "hurricash/hurricash-interface",
+    "evidence": "Hurricash single-page app for SOL deposits, withdrawals and relayer selection on Solana.",
+    "published_at": "2026-12-14T08:15:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7daa27974f62a4b56d474b84",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@hurricash",
+    "owner_url": "https://github.com/hurricash",
+    "url": "https://github.com/hurricash/hurricash-sdk",
+    "title": "hurricash/hurricash-sdk",
+    "evidence": "TypeScript SDK for Hurricash SOL pools, Classic proofs and relayer registration on Solana.",
+    "published_at": "2026-12-14T08:15:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "58612944c693b37aa03a9917",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bryanphandhy",
+    "owner_url": "https://github.com/bryanphandhy",
+    "url": "https://github.com/bryanphandhy/solpay-clear",
+    "title": "bryanphandhy/solpay-clear",
+    "evidence": "Everyday Solana Checkout (Pay With Any Token in 11 Local Currencies) & Plain-English Pre-Swap Safety Check powered by CoinGecko API + Jupiter + Solana Pay",
+    "published_at": "2026-12-14T08:15:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "48041b01dd64f1f52169efba",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@akuraposo",
+    "owner_url": "https://github.com/akuraposo",
+    "url": "https://github.com/akuraposo/geiger-seeker",
+    "title": "akuraposo/geiger-seeker",
+    "evidence": "GEIGER: Native Android Solana Seeker long-tail token risk scanner powered by CoinGecko on-chain data & Mobile Wallet Adapter.",
+    "published_at": "2026-12-14T08:14:06+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c9a772c09a4d6c6fa47364c8",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@robiyal",
+    "owner_url": "https://github.com/robiyal",
+    "url": "https://github.com/robiyal/cek-token-solana",
+    "title": "robiyal/cek-token-solana",
+    "evidence": "CekDulu — check a Solana token before you buy it. Plain-language HIJAU/KUNING/MERAH verdict from live CoinGecko, DexScreener and Solana data. Long Tail hackathon (CoinGecko x Superteam), Consumer track.",
+    "published_at": "2026-12-14T08:09:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "205ab9ea9002a24287cb3ee5",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@quantalith-io",
+    "owner_url": "https://github.com/quantalith-io",
+    "url": "https://github.com/quantalith-io/quantum-wallet-checker",
+    "title": "quantalith-io/quantum-wallet-checker",
+    "evidence": "Offline address interpretation, evidence classification and privacy-preserving report examples.",
+    "published_at": "2026-12-14T08:03:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "40fdfc465bb6773b45ee61fe",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Alitiora-Initiative",
+    "owner_url": "https://github.com/Alitiora-Initiative",
+    "url": "https://github.com/Alitiora-Initiative/WELP-UP",
+    "title": "Alitiora-Initiative/WELP-UP",
+    "evidence": "WELP UP is a browser-based Solana market research and wallet-signed trading console. It brings live market discovery, deterministic signal screening, token research, Jupiter swap review, public wallet/portfolio reads and a staged Meteora Launch Studio into one interface.",
+    "published_at": "2026-12-14T08:09:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "79254bb23739a31fcd87bc3a",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

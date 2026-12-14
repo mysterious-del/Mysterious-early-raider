@@ -3247,14 +3247,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.500216+00:00"
   },
   "3b83e72472c9bd33df69434a": {
     "url": "https://github.com/chloe-ya/solana-token-check",
     "source": "GitHub",
     "first_seen_at": "2026-12-09T07:09:00.632321+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.641903+00:00"
   },
   "78b9275d40b064622f68e5d2": {
     "url": "https://github.com/sudomakh/pulsedeck-radar",
@@ -3309,21 +3311,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.796508+00:00"
   },
   "ca0500ebb0dc43227ec0eba0": {
     "url": "https://github.com/oryxonchain/lean-svm-verify",
     "source": "GitHub",
     "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.933393+00:00"
   },
   "29785e9417fb1db167c1cff1": {
     "url": "https://github.com/vignesh-chaturvedi/graduates",
     "source": "GitHub",
     "first_seen_at": "2026-12-09T22:25:01.075573+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:31.095125+00:00"
   },
   "55e1ad2ebb5d3f734311a003": {
     "url": "https://github.com/Creariax5/oddschain",
@@ -3346,7 +3351,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:31.229400+00:00"
   },
   "10c7280434567a09e4c8d5b6": {
     "url": "https://github.com/babanla23/solana-community-radar",
@@ -3744,6 +3750,78 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9b3c1231f53084e31998dbdb": {
+    "url": "https://github.com/notchx-protocol/notchx",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.214738+00:00"
+  },
+  "a1d6d394352ee2dbfd0451f7": {
+    "url": "https://github.com/magery-ai/agent-pocket-money",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-14T08:17:30.356702+00:00"
+  },
+  "841977bb1f93c158e3b8509f": {
+    "url": "https://github.com/harizkhairi/gecko-racing",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7daa27974f62a4b56d474b84": {
+    "url": "https://github.com/hurricash/hurricash-interface",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "58612944c693b37aa03a9917": {
+    "url": "https://github.com/hurricash/hurricash-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "48041b01dd64f1f52169efba": {
+    "url": "https://github.com/bryanphandhy/solpay-clear",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c9a772c09a4d6c6fa47364c8": {
+    "url": "https://github.com/akuraposo/geiger-seeker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "205ab9ea9002a24287cb3ee5": {
+    "url": "https://github.com/robiyal/cek-token-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "40fdfc465bb6773b45ee61fe": {
+    "url": "https://github.com/quantalith-io/quantum-wallet-checker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "79254bb23739a31fcd87bc3a": {
+    "url": "https://github.com/Alitiora-Initiative/WELP-UP",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
