@@ -3359,7 +3359,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:17.534912+00:00"
   },
   "0b73a0768d861c149e458459": {
     "url": "https://github.com/nickthelegend/clashy",
@@ -3381,35 +3382,40 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:17.667083+00:00"
   },
   "ad2653a57507dd821a3e9245": {
     "url": "https://github.com/agnigw/longtail",
     "source": "GitHub",
     "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:17.797777+00:00"
   },
   "6195fc69c1f5a4c721dc5045": {
     "url": "https://github.com/artfudpro/solana-indexer",
     "source": "GitHub",
     "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:17.934252+00:00"
   },
   "5f0b877190e9a7be426df94f": {
     "url": "https://github.com/Uncharted-Intelligence-Limited/Kinrill",
     "source": "GitHub",
     "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:18.070546+00:00"
   },
   "fa577d5de24c281b12a6e6ed": {
     "url": "https://github.com/jeangarito/launch-alerts",
     "source": "GitHub",
     "first_seen_at": "2026-12-11T04:23:42.131180+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:18.197752+00:00"
   },
   "f3f758fd7b6b8e20de9bc4ae": {
     "url": "https://github.com/Solizardking/clawd-chain-sdk",
@@ -3821,6 +3827,99 @@
     "url": "https://github.com/Alitiora-Initiative/WELP-UP",
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "912cd7a6d161f48096d3e7cd": {
+    "url": "https://github.com/MaksimGalatin/shieldpay",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:17.275717+00:00"
+  },
+  "973d4343a12efc75e780b440": {
+    "url": "https://github.com/MaksimGalatin/blinkshield",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-15T05:41:17.403426+00:00"
+  },
+  "b49897f970d877ca5b3a7afc": {
+    "url": "https://github.com/irfanmokhtar/tail-or-fade",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d7a6aa015463c8ae41502342": {
+    "url": "https://github.com/gyfps/plimsol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8356047ce4ccc89e221bb63b": {
+    "url": "https://github.com/King17gold/Tokay-Agent",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "78bc3d4a1b64e46411f2398c": {
+    "url": "https://github.com/sopskistar/GoalBell",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "53a515a8e4324e51df00079a": {
+    "url": "https://github.com/paymog/sigmoid-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4f13444de822e61f92dec6d7": {
+    "url": "https://github.com/PugarHuda/ekor",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "06aaf97e750e1b4686ad66a4": {
+    "url": "https://github.com/sa-bir/fill-audit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c313a80791700ae3b3c9217e": {
+    "url": "https://github.com/brokechubb/FatTips",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "72b288334020177312f31596": {
+    "url": "https://github.com/ulsreall/web3-agent-kit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 58,
+    "delivery_state": "PENDING"
+  },
+  "c7a9e84905f1b7dc816de983": {
+    "url": "https://github.com/ijgc1020/ultrathink-api-gateway",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "4bed6456d031a12c866809be": {
+    "url": "https://github.com/0xMudit/hunch-prediction-market",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
