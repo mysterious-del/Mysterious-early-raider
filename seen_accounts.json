@@ -3542,21 +3542,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:47.982134+00:00"
   },
   "6cb040f4a388d0b778a8e16f": {
     "url": "https://github.com/argian-wirawans06/survival-check",
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:48.196662+00:00"
   },
   "3ab73234757f9f845333be26": {
     "url": "https://github.com/pikyoe/liquidity-divergence-lens",
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:48.397073+00:00"
   },
   "59f32ded03b84944c0ebc686": {
     "url": "https://github.com/cryptolover10k/exit-alarm",
@@ -3943,6 +3946,81 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "0dd252bf2c1c7e69df40354a": {
+    "url": "https://github.com/Radarbg/radar-x402-mcp-starter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:46.878039+00:00"
+  },
+  "7dbc401b0acb415617d496a8": {
+    "url": "https://github.com/chlwys/wallet-hygiene",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:47.106094+00:00"
+  },
+  "9e58181c96a02a13bb2e7618": {
+    "url": "https://github.com/EdgeVault/solgov",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:47.320321+00:00"
+  },
+  "0ba294141cd0570cf7e6d0f4": {
+    "url": "https://github.com/warhol-trade/warhol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:47.521848+00:00"
+  },
+  "cc9aa3769d707e478a3f7dcf": {
+    "url": "https://github.com/Radarbg/x402-poller-starter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T12:53:47.784101+00:00"
+  },
+  "1ac9de9f340301a4911b4f86": {
+    "url": "https://github.com/cosmicsplendor/LongshotArena",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "984f1fea4db579099980f45e": {
+    "url": "https://github.com/damir1233212/dlmm-pro-wallets",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "311dddecb6b550c92fbfc6b7": {
+    "url": "https://github.com/vedanshio/cash-register",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3c98165799740f6ec7e758c4": {
+    "url": "https://github.com/burnrate-ai/burnrate-shield",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "dc97efba408ec59d2f650940": {
+    "url": "https://github.com/qntx/openai-python",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }
