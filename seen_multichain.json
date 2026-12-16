@@ -3545,7 +3545,7 @@
     "repository": "https://github.com/r0bops/MakerMind"
   },
   "ae0c340157ed8e50b4ba1c8b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276775+00:00",
     "repository": "https://github.com/Trinity-Cosmic-Oracle/trinity-cosmic-oracle"
   },
@@ -3560,7 +3560,7 @@
     "repository": "https://github.com/spotlesssoul/solana-launch-survival"
   },
   "e3f1043e7b67929acadfd3ae": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276782+00:00",
     "repository": "https://github.com/evmts/stax"
   },
@@ -3575,7 +3575,7 @@
     "repository": "https://github.com/identity-md-launches/goal-3648-read-research-changelog-wave"
   },
   "dbb8c13c785405b3fd0b0137": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276789+00:00",
     "repository": "https://github.com/DEDONFXOFFICIAL/necflow"
   },
@@ -3600,7 +3600,7 @@
     "repository": "https://github.com/Rockman67/solana-lst-pool-lens"
   },
   "aa6bdf1302d8fa9c8e4db13b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276804+00:00",
     "repository": "https://github.com/Paulos-ui/velora"
   },
@@ -3620,12 +3620,12 @@
     "repository": "https://github.com/xilya0x/wallet-sonar"
   },
   "d54ebb96c6e553c2572e517a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276817+00:00",
     "repository": "https://github.com/GGGODLIN/coflow-gate"
   },
   "d1951ded597937d24962429c": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276821+00:00",
     "repository": "https://github.com/bigbenny1231/portfolio"
   },
@@ -7373,5 +7373,245 @@
     "sent": false,
     "first_seen_at": "2026-12-16T05:53:49.860269+00:00",
     "repository": "https://github.com/gustavo-blacknaut/greencodes-wallet"
+  },
+  "139e58d25dae915244378f59": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478383+00:00",
+    "repository": "https://github.com/daviddika/u-gentle-badger-68-polar-night-sol-c2a96242"
+  },
+  "de3ca2abb873da058ece44ca": {
+    "sent": true,
+    "first_seen_at": "2026-12-16T17:05:37.478411+00:00",
+    "repository": "https://github.com/PerkOS-xyz/Tadashi"
+  },
+  "52694e0052849024827a0297": {
+    "sent": true,
+    "first_seen_at": "2026-12-16T17:05:37.478415+00:00",
+    "repository": "https://github.com/PerkOS-xyz/Miokuri"
+  },
+  "ffda98dd097b78a35ba8f9be": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478418+00:00",
+    "repository": "https://github.com/A156413/u-kestrel-forge-free-solana-hourly-51dd9972"
+  },
+  "a510bd33bc0cd419301cc7ac": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478420+00:00",
+    "repository": "https://github.com/5xbb/exitreality-mcp"
+  },
+  "a6ba0fbcb47ec6e36e6ed6c8": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478422+00:00",
+    "repository": "https://github.com/Radarbg/x402-poller-starter"
+  },
+  "172bfa0d2ca295c9fc9e5895": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478424+00:00",
+    "repository": "https://github.com/Hellboys87/polar-night-sol-hourly-sprint"
+  },
+  "560c974bf7059445294b2f76": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478425+00:00",
+    "repository": "https://github.com/onlyoyrao999/makefun-polar-night-sol-269"
+  },
+  "1041c4181ca9a79e7d5011d3": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478427+00:00",
+    "repository": "https://github.com/ilovecrypt0/fomo-chrome-extension"
+  },
+  "dae7105882641fd115ab3613": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478429+00:00",
+    "repository": "https://github.com/testheroku000012-hub/solana-washout-frey"
+  },
+  "fad85c416c40628978793202": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478433+00:00",
+    "repository": "https://github.com/ca-carr/blockchains"
+  },
+  "b88b6536f73d1969ede54631": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478435+00:00",
+    "repository": "https://github.com/Fajargh/u-gentle-badger-68-polar-night-sol-c2a96242-001"
+  },
+  "5ef7a13ae06dd04f4e197728": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478438+00:00",
+    "repository": "https://github.com/123456ganz/poodfun"
+  },
+  "346397c9425b13490f831131": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478440+00:00",
+    "repository": "https://github.com/Unicatsolana/polar-night-sol-c2a96242-r2"
+  },
+  "7a41d6a0306572f8aa98fe93": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478443+00:00",
+    "repository": "https://github.com/zamrdzhu/polar-night-sol-1216"
+  },
+  "963c9a4087e98be6428bdb60": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478445+00:00",
+    "repository": "https://github.com/recx82-ship-it/polar-night-sol-makefun-20261216"
+  },
+  "49b43a80e4d6d84e8a1ec394": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478448+00:00",
+    "repository": "https://github.com/gemarizkyu/u-gentle-badger-68-polar-night-sol-c2a96242-entry"
+  },
+  "8d52e6e2a07eab70119cc846": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478452+00:00",
+    "repository": "https://github.com/ozrite/launchpad-survival-radar"
+  },
+  "3b20136336b387551814740c": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478454+00:00",
+    "repository": "https://github.com/tesserarh-max/tessera"
+  },
+  "e66a466f9fc0a4a47001306d": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478457+00:00",
+    "repository": "https://github.com/siriusthemaster/erc8441-hegota-lifecycle"
+  },
+  "8de178e513529772298fefa8": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478459+00:00",
+    "repository": "https://github.com/uzairbaigdev/BlockChain-Fundamentals-"
+  },
+  "9db485b3e5e45586d001a2a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478461+00:00",
+    "repository": "https://github.com/bojackduy/stablecoin-lab03"
+  },
+  "5fde12490f4797e2d27056a7": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478463+00:00",
+    "repository": "https://github.com/shubhamdaware/smart-tourist-safety-monitoring-system"
+  },
+  "4aa71ce0bae859c995bb3402": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478466+00:00",
+    "repository": "https://github.com/01alekseev/PetNet-Social-Network"
+  },
+  "2936056e092a3b1f04d4a301": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478469+00:00",
+    "repository": "https://github.com/UnrigProtocol/unrig-contracts"
+  },
+  "dadd25252e68e62e9da11caf": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478471+00:00",
+    "repository": "https://github.com/oleenwang/biq-x402-vercel-ai-sdk"
+  },
+  "51beeb410b12e8dc0d82f724": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478474+00:00",
+    "repository": "https://github.com/KOL2016/gasgolf"
+  },
+  "e1f8cb855d22af79e039968c": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478477+00:00",
+    "repository": "https://github.com/elijahtenta/Flo"
+  },
+  "7504ff05620c8d5ebc31ee5f": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478479+00:00",
+    "repository": "https://github.com/moda3m/web3domain-identity-sdk"
+  },
+  "0e412a9653f5c55cb70e7afc": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478481+00:00",
+    "repository": "https://github.com/kacilic888666/trustagent"
+  },
+  "74c82565c54ed0609cd1e114": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478483+00:00",
+    "repository": "https://github.com/mromarbilal-svg/wallet-tracker"
+  },
+  "5fe118cc41a735ab24f4dd06": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478486+00:00",
+    "repository": "https://github.com/mindweaverraw/fairbit"
+  },
+  "5d027d4c746bc1f00b350a40": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478488+00:00",
+    "repository": "https://github.com/nobugchase/Quorum"
+  },
+  "5ccfbe329cf4b11f9c5a1b76": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478491+00:00",
+    "repository": "https://github.com/RIV13R4/dormantwallet"
+  },
+  "8f7f5a5110e9b44355d0da92": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478494+00:00",
+    "repository": "https://github.com/russkiy78/trust-poker"
+  },
+  "742a1804add1f743c0a41822": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478497+00:00",
+    "repository": "https://github.com/mahofmahof/cloak-vault"
+  },
+  "e8f5c6af0cc26b44d2175d5f": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478499+00:00",
+    "repository": "https://github.com/webinstudio-plugins/hinkaldesk-bnb"
+  },
+  "ac41e6b7941e01d32cf77df1": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478501+00:00",
+    "repository": "https://github.com/webinstudio-plugins/veilfour-bnb"
+  },
+  "c2592a7f25c72fcff4d44823": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478503+00:00",
+    "repository": "https://github.com/oursmemeg-dev/ours-mcp"
+  },
+  "898c07ae599953dc9f657c4f": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478505+00:00",
+    "repository": "https://github.com/oursmemeg-dev/oursmeme-agent-skills"
+  },
+  "6b445682467a6a6ca41f2eec": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478508+00:00",
+    "repository": "https://github.com/arkaduush-code/agent-skills"
+  },
+  "630221316a00307c00cc08ce": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478511+00:00",
+    "repository": "https://github.com/123456ganz/juice"
+  },
+  "f0fd7be443f45a9fa28074b1": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478513+00:00",
+    "repository": "https://github.com/mocatob/veil-allowance"
+  },
+  "88c92c705a6069d2b49646f8": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478516+00:00",
+    "repository": "https://github.com/webinstudio-plugins/noirfuel-zec-bnb"
+  },
+  "3445b59a6cd4af4e8959e2a1": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478518+00:00",
+    "repository": "https://github.com/webinstudio-plugins/shadow-flap-bnb"
+  },
+  "a433a76698304f3d0c13663f": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478520+00:00",
+    "repository": "https://github.com/Fmaulana9/senyaplink"
+  },
+  "41e2d66132c3d808cf129a0e": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478523+00:00",
+    "repository": "https://github.com/muse-agent-sol/tiraipay"
+  },
+  "24bcf9405910aa32623791e9": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T17:05:37.478525+00:00",
+    "repository": "https://github.com/Hasini31/Blockchain-Based-Supply-Chain-Tracking-System"
   }
 }
