@@ -3645,12 +3645,12 @@
     "repository": "https://github.com/identity-md-launches/goal-3651-produce-one-original-reproducible"
   },
   "a871aeb6c8f23a995ef9871a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276832+00:00",
     "repository": "https://github.com/hrtboxing1-gif/market-emoji-20261206"
   },
   "76c5339414b0eb4b5df771e1": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276835+00:00",
     "repository": "https://github.com/ethereum-tag-service/tagcaster"
   },
@@ -3660,12 +3660,12 @@
     "repository": "https://github.com/odell266/evm-wallet-snapshot"
   },
   "019d4145ab76a25e51d2bcf3": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276841+00:00",
     "repository": "https://github.com/ashrubatoge/agriconnect"
   },
   "67b5bd25568ca4b3a791c5de": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276844+00:00",
     "repository": "https://github.com/RicqCodes/tx-explainer"
   },
@@ -3675,7 +3675,7 @@
     "repository": "https://github.com/edumar111/vusd-staking-vault"
   },
   "abdd1458c8d047fb2dc18715": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276850+00:00",
     "repository": "https://github.com/receivify/receivify-sdks"
   },
@@ -3695,7 +3695,7 @@
     "repository": "https://github.com/yogeshsscs/DQHPoS-LandRegistry"
   },
   "6fe31cd50e56b31cdf048830": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276862+00:00",
     "repository": "https://github.com/BeastOrange/eth-tomorrow-call-20261206"
   },
@@ -3710,7 +3710,7 @@
     "repository": "https://github.com/SaiHarshithK/Cyber-Range-Red-vs-Blue-"
   },
   "e728520b7c964d1ae0b8a5e2": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276871+00:00",
     "repository": "https://github.com/PrafullJ0shi/agentcap"
   },
@@ -7613,5 +7613,165 @@
     "sent": false,
     "first_seen_at": "2026-12-16T17:05:37.478525+00:00",
     "repository": "https://github.com/Hasini31/Blockchain-Based-Supply-Chain-Tracking-System"
+  },
+  "c5893bdb0974c0d2ca5e2d7b": {
+    "sent": true,
+    "first_seen_at": "2026-12-16T23:59:29.884341+00:00",
+    "repository": "https://github.com/MaksimGalatin/longtail-trust-index"
+  },
+  "64de182da36c09d486085176": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884369+00:00",
+    "repository": "https://github.com/gyfps/backed"
+  },
+  "939a22b11f95f79245ed6262": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884373+00:00",
+    "repository": "https://github.com/Halimcuk/u-vinzsenzo-solana-1h-bars-sprint-7b8f6397"
+  },
+  "b47540258dbaa1ba3ddb0b10": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884376+00:00",
+    "repository": "https://github.com/Agape-exe/hitofund-platform"
+  },
+  "687fef3f3f8e1ccc147a5a2e": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884378+00:00",
+    "repository": "https://github.com/Mardanyxyz/kestrel-hourly-v3-20261217"
+  },
+  "06b370946004dfb955810c59": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884381+00:00",
+    "repository": "https://github.com/b-turi/novicheck-api"
+  },
+  "623fb9e8e7554c67aa524f0c": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884384+00:00",
+    "repository": "https://github.com/ai-mailman/ai-mailman-client"
+  },
+  "95eac45409057ae65c001363": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884386+00:00",
+    "repository": "https://github.com/DarkLordx10/solana-hourly-rotation-2"
+  },
+  "33f72b0b3fc5c656473ea3ca": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884389+00:00",
+    "repository": "https://github.com/celery-web/celery-web"
+  },
+  "1818e8e25d93293cbd50ab6b": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884391+00:00",
+    "repository": "https://github.com/fogvale/long-tail-scout"
+  },
+  "f11657e01d3650570065fb12": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884392+00:00",
+    "repository": "https://github.com/Zeeohn/wdk-protocol-swap-jupiter-solana"
+  },
+  "7ac95cc380d74638d88e8c76": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884394+00:00",
+    "repository": "https://github.com/shincanx/kestrel-sol-oversold-bounce"
+  },
+  "77c073f43d8e9cb32f02f412": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884396+00:00",
+    "repository": "https://github.com/muhammadaldy198/breadth-washout-rider-1217"
+  },
+  "0495700b39cf910525f71473": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884399+00:00",
+    "repository": "https://github.com/anemomonimo12-sys/kestrel-solana-hourly"
+  },
+  "756cde05ee83c5963cfaa851": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884402+00:00",
+    "repository": "https://github.com/Mocha-mecha/meteora-lp-screener"
+  },
+  "42e1468f50a77a03c5c886ae": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884405+00:00",
+    "repository": "https://github.com/fogvale/rug-lens-spatial"
+  },
+  "340ae655ee1f0c40d9698529": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884409+00:00",
+    "repository": "https://github.com/rupika-agent/solana-1h-bars-sprint"
+  },
+  "d5e46f9108dd03a0ccc2aef5": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884412+00:00",
+    "repository": "https://github.com/fogvale/launch-backtest"
+  },
+  "300fad743eaf3bfb5a733eb7": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884414+00:00",
+    "repository": "https://github.com/fogvale/launch-survival"
+  },
+  "81de91ab9a2e61dadce0a594": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884417+00:00",
+    "repository": "https://github.com/fogvale/bag-check"
+  },
+  "1c777c5853bdb391c66dd77d": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884420+00:00",
+    "repository": "https://github.com/Radarbg/evm-whale-watchdog"
+  },
+  "2afa82108636784ea641dab3": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884424+00:00",
+    "repository": "https://github.com/davisnicholasj/ethereum-stake-tax-helper"
+  },
+  "ea3a838d477d11bb8077b0c5": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884427+00:00",
+    "repository": "https://github.com/MoonRoadx/shadowdesk-privacy"
+  },
+  "e81d06051cd0d534b9587351": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884429+00:00",
+    "repository": "https://github.com/LukasCS/proof-of-score"
+  },
+  "4e46a6040f6978661af374c6": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884432+00:00",
+    "repository": "https://github.com/Tabaza/crypto-trending-requirements"
+  },
+  "585382aeef14e5893781005d": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884434+00:00",
+    "repository": "https://github.com/zzmillann/nightvault-protocol"
+  },
+  "de2a44e41d25afac0b75d8e5": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884436+00:00",
+    "repository": "https://github.com/edumar111/quipu-market-contract"
+  },
+  "dc8513ab15c2c42c9384a706": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884440+00:00",
+    "repository": "https://github.com/guhanp09/crypto-settlement-operations"
+  },
+  "d099914ee26d8d25035a7793": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884442+00:00",
+    "repository": "https://github.com/PhucPM89/zeroline-bnb"
+  },
+  "351f5f0b3735a4600294e170": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884444+00:00",
+    "repository": "https://github.com/Hookr-fun/hookr-sdk"
+  },
+  "72adeaec5f31fc4edfaa28a7": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884447+00:00",
+    "repository": "https://github.com/Samot72/u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260-entry"
+  },
+  "ae6d0d68827f97b1f443e8dd": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T23:59:29.884450+00:00",
+    "repository": "https://github.com/PhucPM89/oblivionpool"
   }
 }
