@@ -3566,21 +3566,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:32.915989+00:00"
   },
   "a994957779c5af09a8e1e19d": {
     "url": "https://github.com/janitestkr-collab/whogotpaid",
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:33.066243+00:00"
   },
   "1d9240a609424b1de4c46283": {
     "url": "https://github.com/janitestkr-collab/solspread",
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:33.208672+00:00"
   },
   "6b8729cab10e6669fd50c0f0": {
     "url": "https://github.com/misterick1/amrita",
@@ -4021,6 +4024,53 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
     "score": 54,
+    "delivery_state": "PENDING"
+  },
+  "427007a2b8d2e6cd15b0c91b": {
+    "url": "https://github.com/adityawirawan002/agentroute",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:32.118773+00:00"
+  },
+  "d4e8dd233f1edf67dcfc79c6": {
+    "url": "https://github.com/satohubai/onchain-agents",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
+    "score": 70,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:32.295075+00:00"
+  },
+  "e09c4162482c85d18a3b6c69": {
+    "url": "https://github.com/gyfps/backed",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:32.464626+00:00"
+  },
+  "94282e29571c544e79c006cf": {
+    "url": "https://github.com/vybenetwork/solana-swap-api",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:32.615452+00:00"
+  },
+  "15f60c54ef797bf3948020bf": {
+    "url": "https://github.com/AudiusProject/api",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-16T21:42:32.762243+00:00"
+  },
+  "ce92fe5295fd349f806d26f1": {
+    "url": "https://github.com/Aurikology/solgraph",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
