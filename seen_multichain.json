@@ -3465,7 +3465,7 @@
     "repository": "https://github.com/rudiuciha50/bounty-solcall"
   },
   "86f93bd57157733a75144761": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T11:48:39.854240+00:00",
     "repository": "https://github.com/Capricorn-cord/FlashCrypto-BTC-Tool"
   },
@@ -3490,7 +3490,7 @@
     "repository": "https://github.com/InspectionDarn/ai-crypto-wallet-finder"
   },
   "5d58e734cbe786f8052f2fba": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T11:48:39.854252+00:00",
     "repository": "https://github.com/apinophutson-create/air-freight-escrow-public"
   },
@@ -3500,7 +3500,7 @@
     "repository": "https://github.com/tejashkr-19/Fraud-x"
   },
   "d78e092cdb2775008aa2fe92": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T11:48:39.854257+00:00",
     "repository": "https://github.com/fonecc/erc4337-agent-wallet-guardrails"
   },
@@ -3515,7 +3515,7 @@
     "repository": "https://github.com/namuruiwatani/yuni"
   },
   "25a9d3eba93e1bda6403048a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T11:48:39.854265+00:00",
     "repository": "https://github.com/0xAxelowETH/necrolock"
   },
@@ -3540,7 +3540,7 @@
     "repository": "https://github.com/shanchenglong007-create/pre-swap-check"
   },
   "883373d8e21574d34396c5cb": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276771+00:00",
     "repository": "https://github.com/r0bops/MakerMind"
   },
@@ -7093,5 +7093,285 @@
     "sent": false,
     "first_seen_at": "2026-12-15T11:59:20.777332+00:00",
     "repository": "https://github.com/Susovanbb/CryptoDeFiKit"
+  },
+  "f97223a2a99f548a239fda06": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860056+00:00",
+    "repository": "https://github.com/damir1233212/dlmm-pro-wallets"
+  },
+  "e72feba7550db7ca0e611ed3": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860075+00:00",
+    "repository": "https://github.com/ngadukun/makefun-solana-hourly-oversold-bounce"
+  },
+  "7da7454b12d0ce4e354c201a": {
+    "sent": true,
+    "first_seen_at": "2026-12-16T05:53:49.860080+00:00",
+    "repository": "https://github.com/masterailabs/agentic-store"
+  },
+  "46e4b4050979a3f3aa0ab76b": {
+    "sent": true,
+    "first_seen_at": "2026-12-16T05:53:49.860085+00:00",
+    "repository": "https://github.com/AbraHamAHamster/FirstMark---Post-Quantum-Numbered-token-launches-Solana"
+  },
+  "85934f7b074ec0fab3ddc5fc": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860088+00:00",
+    "repository": "https://github.com/xiaoyingbuddy-pixel/makefun-bars-dip-sprint"
+  },
+  "6a9373912d74e41a716ce708": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860091+00:00",
+    "repository": "https://github.com/beaulowo/nymlane"
+  },
+  "f143f15c682aa569ad07bea0": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860095+00:00",
+    "repository": "https://github.com/Unicatsolana/free-solana-hourly-51dd9972-r5"
+  },
+  "eb5928a1ca846fe293fc43bd": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860097+00:00",
+    "repository": "https://github.com/daviddika/u-kestrel-forge-free-solana-hourly-cf30086b"
+  },
+  "65b104a3b00a750da5cfbf8b": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860100+00:00",
+    "repository": "https://github.com/verrydimah-cpu/solana-hourly-sprint2-bot"
+  },
+  "9870190028fcde1ce2554384": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860103+00:00",
+    "repository": "https://github.com/lulutjati/solana-hourly-bars-sprint-ii"
+  },
+  "9995922f259c949205d26fb1": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860107+00:00",
+    "repository": "https://github.com/vunguyet/confidential-agent-treasury"
+  },
+  "e8d3bd378da73069695fe87e": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860110+00:00",
+    "repository": "https://github.com/alkafthok/long-tail-seeker-scan"
+  },
+  "d1b6e2eca8c20ed699ad5aff": {
+    "sent": true,
+    "first_seen_at": "2026-12-16T05:53:49.860113+00:00",
+    "repository": "https://github.com/AhindraD/fathom"
+  },
+  "c20105de23e77de3ee389126": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860116+00:00",
+    "repository": "https://github.com/collectivewinca/wallet-explained"
+  },
+  "194d3748a268ebd4f461acfc": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860119+00:00",
+    "repository": "https://github.com/webinstudio-plugins/shadevault-intents-bnb"
+  },
+  "3f1f2689bcb8435a0f643d97": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860121+00:00",
+    "repository": "https://github.com/0xPaasepp/makefun-solana-hourly-20261216"
+  },
+  "244ee5a29c1512cd9d56f967": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860126+00:00",
+    "repository": "https://github.com/Unicatsolana/free-solana-hourly-51dd9972-r4"
+  },
+  "2f84ba686d1fcff6fc8aeac6": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860129+00:00",
+    "repository": "https://github.com/ngadukun/makefun-solana-hourly-momentum-tilt"
+  },
+  "905ba1c97c37e19af1ac2d41": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860133+00:00",
+    "repository": "https://github.com/newgodev/veilzec"
+  },
+  "d7ec2b6adb616909def238c8": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860137+00:00",
+    "repository": "https://github.com/nirholas/wage"
+  },
+  "86c7667efbf7b3170852c360": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860140+00:00",
+    "repository": "https://github.com/hieuvoq/hieuvoq"
+  },
+  "7faad007d31b3c35556049b3": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860145+00:00",
+    "repository": "https://github.com/tonilurz/LedgerVault"
+  },
+  "9ea05b27f76ca653778c5deb": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860148+00:00",
+    "repository": "https://github.com/ahmedayman-bounty/shroud"
+  },
+  "1797eee636385e60409d3781": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860152+00:00",
+    "repository": "https://github.com/Pat333-ux/beast3-dapp"
+  },
+  "9185d1909b0b487751f5cd94": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860156+00:00",
+    "repository": "https://github.com/HelloReboot/uni-dex-arbitrage"
+  },
+  "643687964fea55d32f25ea56": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860160+00:00",
+    "repository": "https://github.com/RUNE4663/rune4663"
+  },
+  "3a7781a6536ca5495e812eb5": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860164+00:00",
+    "repository": "https://github.com/TWildberger/restake-risk-engine"
+  },
+  "fe88e3499b8c0e7f207c9e69": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860168+00:00",
+    "repository": "https://github.com/rikki403/sembunyidulu"
+  },
+  "54126e3d4986bc760b010a21": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860171+00:00",
+    "repository": "https://github.com/lumuti118/bnb-nym-stealth-rpc"
+  },
+  "168ac55da4543bfea1a63b05": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860175+00:00",
+    "repository": "https://github.com/lumuti118/bnb-fourmeme-veillaunch"
+  },
+  "139909cfff62d7a59ceb738a": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860179+00:00",
+    "repository": "https://github.com/lumuti118/bnb-anomapay-privacy-receipts"
+  },
+  "d4c9e2ded078b5b609137b12": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860183+00:00",
+    "repository": "https://github.com/lucerna-sbs/lucerna"
+  },
+  "266188b9a24b8460057780bf": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860187+00:00",
+    "repository": "https://github.com/newgodev/veilflap"
+  },
+  "919dc07b5f29ee85a8dd573b": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860191+00:00",
+    "repository": "https://github.com/newgodev/veilpay"
+  },
+  "450ff94b2c28fa97181d8625": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860194+00:00",
+    "repository": "https://github.com/newgodev/veillaunch"
+  },
+  "bbf9130c323619f71d46a397": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860198+00:00",
+    "repository": "https://github.com/o3kk/eip55-checksum"
+  },
+  "89ccc12732a1be00f3cb3dbe": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860202+00:00",
+    "repository": "https://github.com/goufon/mena-agent"
+  },
+  "ffa3f17d87021a1c491e0393": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860207+00:00",
+    "repository": "https://github.com/Richway17/four-doors"
+  },
+  "9f105045722c4c8b52449e8f": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860211+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3745-build-hidelists-hidelists-imd-site-first"
+  },
+  "8c97dfe8597cbc6d13774e14": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860214+00:00",
+    "repository": "https://github.com/Secret3dev/nodeguard"
+  },
+  "aa80dfd0a7dbbbe292a3744c": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860218+00:00",
+    "repository": "https://github.com/awaisggf/ctf-block-chain-based-leaderboard"
+  },
+  "4f94aa1a5170699845a1aca4": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860221+00:00",
+    "repository": "https://github.com/tegoons/shieldlens-anomapay"
+  },
+  "96cfdb114d0c9ce16d7bc63c": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860225+00:00",
+    "repository": "https://github.com/drfarhad17/SBAF-A-Secure-Blockchain-Enabled-Trust-Framework-for-Interoperable-Learning-Management-Systems-"
+  },
+  "7f1de53b59f18fc08a90e622": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860228+00:00",
+    "repository": "https://github.com/shazin-shafi/Pothole-Watch"
+  },
+  "a93b31a2de66768aa27d18e4": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860232+00:00",
+    "repository": "https://github.com/siriusthemaster/ephemeral-pay-bnb"
+  },
+  "b23984173ee7195496464de8": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860235+00:00",
+    "repository": "https://github.com/AbdulHadi638/DigitalTwin"
+  },
+  "ded1cd00e2645ec32f144a2b": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860238+00:00",
+    "repository": "https://github.com/kangpenyet3/sealedbid-bsc"
+  },
+  "7c2951f0c0578858b5e12c46": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860242+00:00",
+    "repository": "https://github.com/windysadega/senyappay"
+  },
+  "7d1b3ee5117d6d6a9118f9e9": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860245+00:00",
+    "repository": "https://github.com/Sharif899/veilgrade"
+  },
+  "a02cbca842b2482de2d991b2": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860249+00:00",
+    "repository": "https://github.com/atharvapitale1427-crypto/EximLeadger"
+  },
+  "6f697a5267c34a1ab6a922d4": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860252+00:00",
+    "repository": "https://github.com/deepalakshmi-ssr/FairFund"
+  },
+  "ffc7e5372dd0773146320bb4": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860256+00:00",
+    "repository": "https://github.com/guo256330-bit/veilpay"
+  },
+  "daf66ed15ea1ae4ca6af1f60": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860259+00:00",
+    "repository": "https://github.com/TerexSpace/blockchain-classroom-dapps"
+  },
+  "9ac21fa0bb0d7b9c76effb32": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860263+00:00",
+    "repository": "https://github.com/MF1133/SecureDocs-Blockchain-Document-Verification"
+  },
+  "acf515689a7dd42933eb5171": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860266+00:00",
+    "repository": "https://github.com/Idky1/bountyguard"
+  },
+  "87f79b8e10367e7549b70299": {
+    "sent": false,
+    "first_seen_at": "2026-12-16T05:53:49.860269+00:00",
+    "repository": "https://github.com/gustavo-blacknaut/greencodes-wallet"
   }
 }
