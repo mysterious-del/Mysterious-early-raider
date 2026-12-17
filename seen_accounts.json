@@ -3819,42 +3819,48 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:55.771208+00:00"
   },
   "58612944c693b37aa03a9917": {
     "url": "https://github.com/hurricash/hurricash-sdk",
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:55.931122+00:00"
   },
   "48041b01dd64f1f52169efba": {
     "url": "https://github.com/bryanphandhy/solpay-clear",
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:56.160918+00:00"
   },
   "c9a772c09a4d6c6fa47364c8": {
     "url": "https://github.com/akuraposo/geiger-seeker",
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:56.417176+00:00"
   },
   "205ab9ea9002a24287cb3ee5": {
     "url": "https://github.com/robiyal/cek-token-solana",
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:56.610596+00:00"
   },
   "40fdfc465bb6773b45ee61fe": {
     "url": "https://github.com/quantalith-io/quantum-wallet-checker",
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:56.758448+00:00"
   },
   "79254bb23739a31fcd87bc3a": {
     "url": "https://github.com/Alitiora-Initiative/WELP-UP",
@@ -3884,14 +3890,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:56.936349+00:00"
   },
   "d7a6aa015463c8ae41502342": {
     "url": "https://github.com/gyfps/plimsol",
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T23:36:57.089953+00:00"
   },
   "8356047ce4ccc89e221bb63b": {
     "url": "https://github.com/King17gold/Tokay-Agent",
@@ -4256,6 +4264,20 @@
     "url": "https://github.com/botwallet-co/botwallet-sign",
     "source": "GitHub",
     "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "dc3a9db386f5c527ab236937": {
+    "url": "https://github.com/anapests-2panted/Solscan-PC-Explorer-Tools",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "86e4507a19e5398b17055c25": {
+    "url": "https://github.com/apexhive-hq/apexhive-hq",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
