@@ -3779,14 +3779,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:42.439163+00:00"
   },
   "71a116f32cee65f4a3864c75": {
     "url": "https://github.com/devcodex2025/token-monitor",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:42.666301+00:00"
   },
   "9b3c1231f53084e31998dbdb": {
     "url": "https://github.com/notchx-protocol/notchx",
@@ -3809,7 +3811,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:42.860215+00:00"
   },
   "7daa27974f62a4b56d474b84": {
     "url": "https://github.com/hurricash/hurricash-interface",
@@ -4186,6 +4189,74 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
     "score": 58,
+    "delivery_state": "PENDING"
+  },
+  "9c202e77e696797cf8e44492": {
+    "url": "https://github.com/techleadevelopers/defi-surface-mapper",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:41.333630+00:00"
+  },
+  "fc45588361ed79058f8dac1b": {
+    "url": "https://github.com/SHiNE-DAO/SHiNE-protocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:41.528338+00:00"
+  },
+  "3c135a0171f5e21520626ab7": {
+    "url": "https://github.com/Damfortx/agent-tools-x402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:41.728301+00:00"
+  },
+  "2c15564780084a931640853a": {
+    "url": "https://github.com/OpenMindSoft-io/SHiNE-server",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:41.948069+00:00"
+  },
+  "b694545fa6739510905b6034": {
+    "url": "https://github.com/qvapay/mobile_app",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T19:58:42.193052+00:00"
+  },
+  "ec11eaa4d8009c9cca56a79c": {
+    "url": "https://github.com/PaulieB14/solana-substreams-sink-demo",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f91a2df7c0374c561c907c6c": {
+    "url": "https://github.com/FBI0101/1fiicoin",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "93452be209ad89d1a9484060": {
+    "url": "https://github.com/whollycrypto-com/whollycrypto-swift-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4f463c229087506d124639cf": {
+    "url": "https://github.com/botwallet-co/botwallet-sign",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
