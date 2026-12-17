@@ -12176,6 +12176,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@dafox22",
+    "owner_url": "https://github.com/dafox22",
+    "url": "https://github.com/dafox22/purrfolio-recap",
+    "title": "dafox22/purrfolio-recap",
+    "evidence": "Purrfolio Recap: your year on Solana as a story. Native Android app for the Solana Seeker, built on Coingecko data.",
+    "published_at": "2026-12-13T18:18:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0218cc059c190d5f22cd1334",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.907411+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dreyyyy1",
+    "owner_url": "https://github.com/dreyyyy1",
+    "url": "https://github.com/dreyyyy1/liquidity-vintage",
+    "title": "dreyyyy1/liquidity-vintage",
+    "evidence": "Gross liquidity-flow vintage for Solana PumpSwap and Meteora DAMM v2 pools, from CoinGecko Onchain liquidity events. Live: https://liquidity-vintage.vercel.app",
+    "published_at": "2026-12-13T18:17:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8ca664446a26325dcf082af4",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:05.114802+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@danelerr",
+    "owner_url": "https://github.com/danelerr",
+    "url": "https://github.com/danelerr/unchart",
+    "title": "danelerr/unchart",
+    "evidence": "Know the market without opening a chart. A live wallpaper for Solana phones: your wallet's signature paints the world, CoinGecko sets its weather.",
+    "published_at": "2026-12-13T18:12:36+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "37fccc9a8c1584a399357149",
+    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:05.327364+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mnemonicnetwork",
+    "owner_url": "https://github.com/mnemonicnetwork",
+    "url": "https://github.com/mnemonicnetwork/mnemonic-compute",
+    "title": "mnemonicnetwork/mnemonic-compute",
+    "evidence": "Content-addressed computation registry with reusable matrix outputs, SHA-256 verification and SOL payments on Solana mainnet.",
+    "published_at": "2026-12-17T15:22:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0735112a08ca98b5e126c296",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:03.918834+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@hlibsuslov",
+    "owner_url": "https://github.com/hlibsuslov",
+    "url": "https://github.com/hlibsuslov/diversify",
+    "title": "hlibsuslov/diversify",
+    "evidence": "Self-hosted, non-custodial DCA engine: every deposit buys a basket of crypto and tokenized stocks on Ethereum, BNB Chain and Solana DEXes.",
+    "published_at": "2026-12-17T15:20:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "78fad6bcaf5c03d8202eef9b",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.117657+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Glimorr",
+    "owner_url": "https://github.com/Glimorr",
+    "url": "https://github.com/Glimorr/which-blockchains-are-best-for-stablecoin-payments-between-banks",
+    "title": "Glimorr/which-blockchains-are-best-for-stablecoin-payments-between-banks",
+    "evidence": "Solana, Ethereum and Stellar for public bank stablecoin settlement; Canton and Rayls Sovereign for controlled participation. Eight payment rails, 33 historical transfers, four local Axyl payments and reproducible evidence.",
+    "published_at": "2026-12-17T15:10:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dcd2992588b1ddfd2fa20e95",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.316646+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bcp-markets",
+    "owner_url": "https://github.com/bcp-markets",
+    "url": "https://github.com/bcp-markets/tgbp-devkit",
+    "title": "bcp-markets/tgbp-devkit",
+    "evidence": "Developer kit for tGBP, the tokenised British pound: @bcptechnologies/tgbp-kit (token registry, EVM and Solana helpers, typed API client), MCP agent kit, x402 and the developer site.",
+    "published_at": "2026-12-17T15:18:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "880fb763fb0b2cd7e14d7b78",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.510420+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@crypto-chiefs",
+    "owner_url": "https://github.com/crypto-chiefs",
+    "url": "https://github.com/crypto-chiefs/psp-install",
+    "title": "crypto-chiefs/psp-install",
+    "evidence": "Self-hosted white-label crypto payment processing platform (PSP) — one-command installer. Accept crypto payments, send payouts, hosted checkout, merchant cabinets, admin panel & API under your own brand on your own server. Bitcoin, Ethereum, Tron, TON, Solana, USDT. Powered by Crypto Chief.",
+    "published_at": "2026-12-17T15:05:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 7,
+      "forks": 1
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform, payments, payment",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a1d0232a5731d2b9cde68560",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.710900+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -13292,90 +13521,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@dafox22",
-    "owner_url": "https://github.com/dafox22",
-    "url": "https://github.com/dafox22/purrfolio-recap",
-    "title": "dafox22/purrfolio-recap",
-    "evidence": "Purrfolio Recap: your year on Solana as a story. Native Android app for the Solana Seeker, built on Coingecko data.",
-    "published_at": "2026-12-13T18:18:07+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "0218cc059c190d5f22cd1334",
-    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@dreyyyy1",
-    "owner_url": "https://github.com/dreyyyy1",
-    "url": "https://github.com/dreyyyy1/liquidity-vintage",
-    "title": "dreyyyy1/liquidity-vintage",
-    "evidence": "Gross liquidity-flow vintage for Solana PumpSwap and Meteora DAMM v2 pools, from CoinGecko Onchain liquidity events. Live: https://liquidity-vintage.vercel.app",
-    "published_at": "2026-12-13T18:17:38+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8ca664446a26325dcf082af4",
-    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@danelerr",
-    "owner_url": "https://github.com/danelerr",
-    "url": "https://github.com/danelerr/unchart",
-    "title": "danelerr/unchart",
-    "evidence": "Know the market without opening a chart. A live wallpaper for Solana phones: your wallet's signature paints the world, CoinGecko sets its weather.",
-    "published_at": "2026-12-13T18:12:36+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "37fccc9a8c1584a399357149",
-    "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@EternalZaeron",
     "owner_url": "https://github.com/EternalZaeron",
     "url": "https://github.com/EternalZaeron/clique",
@@ -14254,6 +14399,60 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "0c1e06af8e0b53a100b714ac",
     "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@4carakter",
+    "owner_url": "https://github.com/4carakter",
+    "url": "https://github.com/4carakter/cekdulu",
+    "title": "4carakter/cekdulu",
+    "evidence": "CekDulu: paste a Solana token address, get a red/yellow/green safety check in plain Indonesian and rupiah, powered by CoinGecko onchain data. Built for the Superteam Long Tail Consumer Apps track.",
+    "published_at": "2026-12-17T15:08:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "706f1e5d44adea07375f4432",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@subsquid",
+    "owner_url": "https://github.com/subsquid",
+    "url": "https://github.com/subsquid/pipes-sdk",
+    "title": "subsquid/pipes-sdk",
+    "evidence": "TypeScript SDK for streaming blockchain data: tap SQD Portal sources, decode EVM/Solana/Bitcoin/Tron/Hyperliquid onchain data, handle reorgs, write to Postgres, ClickHouse, BigQuery, or Parquet.",
+    "published_at": "2026-12-17T15:16:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 25,
+      "forks": 7
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex, sdk",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "03f0c1cf167e2ede24f7feff",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

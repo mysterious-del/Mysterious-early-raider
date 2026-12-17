@@ -3755,21 +3755,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.907411+00:00"
   },
   "8ca664446a26325dcf082af4": {
     "url": "https://github.com/dreyyyy1/liquidity-vintage",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:05.114802+00:00"
   },
   "37fccc9a8c1584a399357149": {
     "url": "https://github.com/danelerr/unchart",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T18:28:51.732517+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:05.327364+00:00"
   },
   "d4b5868cb191012c9742572b": {
     "url": "https://github.com/EternalZaeron/clique",
@@ -4130,5 +4133,59 @@
     "score": 72,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-17T08:24:17.115173+00:00"
+  },
+  "0735112a08ca98b5e126c296": {
+    "url": "https://github.com/mnemonicnetwork/mnemonic-compute",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:03.918834+00:00"
+  },
+  "78fad6bcaf5c03d8202eef9b": {
+    "url": "https://github.com/hlibsuslov/diversify",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.117657+00:00"
+  },
+  "dcd2992588b1ddfd2fa20e95": {
+    "url": "https://github.com/Glimorr/which-blockchains-are-best-for-stablecoin-payments-between-banks",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.316646+00:00"
+  },
+  "880fb763fb0b2cd7e14d7b78": {
+    "url": "https://github.com/bcp-markets/tgbp-devkit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.510420+00:00"
+  },
+  "a1d0232a5731d2b9cde68560": {
+    "url": "https://github.com/crypto-chiefs/psp-install",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T15:23:04.710900+00:00"
+  },
+  "706f1e5d44adea07375f4432": {
+    "url": "https://github.com/4carakter/cekdulu",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "03f0c1cf167e2ede24f7feff": {
+    "url": "https://github.com/subsquid/pipes-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "score": 58,
+    "delivery_state": "PENDING"
   }
 }
