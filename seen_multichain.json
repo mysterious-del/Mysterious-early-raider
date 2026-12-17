@@ -3740,7 +3740,7 @@
     "repository": "https://github.com/meer9374-a11y/solpulse-studio"
   },
   "6d03797526d612ad34734aa3": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T02:18:36.462877+00:00",
     "repository": "https://github.com/candybook-official/candy-book"
   },
@@ -3755,7 +3755,7 @@
     "repository": "https://github.com/wangsagent/oddson"
   },
   "ecdd3c6c7a8c7a7c74a767cf": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T02:18:36.462884+00:00",
     "repository": "https://github.com/ekzege-tech/valknet"
   },
@@ -3810,7 +3810,7 @@
     "repository": "https://github.com/SolHorizon/SolHorizon"
   },
   "60e83993f249b483c43f538b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T02:18:36.462913+00:00",
     "repository": "https://github.com/niloydassana-maker/solana-pool-guard"
   },
@@ -3845,22 +3845,22 @@
     "repository": "https://github.com/vigneshbr0021/NEWWW-voice-pay"
   },
   "9becc1904fd2b2941eb02c22": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T02:18:36.462936+00:00",
     "repository": "https://github.com/0xR-1/quantum-exposure-check"
   },
   "92a224ccc045fee392c575c9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T02:18:36.462940+00:00",
     "repository": "https://github.com/swastikjha008-jpg/TROVE"
   },
   "30b61703cee5a1b438c75a30": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T02:18:36.462943+00:00",
     "repository": "https://github.com/WPPlugins/noncepay-for-woocommerce"
   },
   "943c363074d3deb0c2a3cce7": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T02:18:36.462946+00:00",
     "repository": "https://github.com/krrish612/gap-cover"
   },
@@ -7878,5 +7878,160 @@
     "sent": false,
     "first_seen_at": "2026-12-17T05:43:12.813724+00:00",
     "repository": "https://github.com/Drakenkun81/sealedintent-pay"
+  },
+  "b938d75d370b13299eb4ef46": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859615+00:00",
+    "repository": "https://github.com/Arbicpotato/CareProof"
+  },
+  "2f661a5e5e3a9812c8471c81": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859628+00:00",
+    "repository": "https://github.com/kunikuoas/kestrel-solana-entry"
+  },
+  "8010852727c8e6b2869cdee8": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859632+00:00",
+    "repository": "https://github.com/kunikuoas/polar-night-entry"
+  },
+  "84caba110c73063d4d95e81a": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T12:54:30.859634+00:00",
+    "repository": "https://github.com/ajfaysal/confidential-agent-allowance"
+  },
+  "ab07e2b00075af68e4212f21": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859636+00:00",
+    "repository": "https://github.com/wuge-xu/openfour-sealed-launch"
+  },
+  "d60aeae09c0f08720220e48d": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859639+00:00",
+    "repository": "https://github.com/MakeFunWithSuuto/u-kestrel-forge-free-solana-hourly-cf30086b-202612172126"
+  },
+  "0dcdec7b2177a2b57ec38fa9": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859641+00:00",
+    "repository": "https://github.com/killauxy/BlockNFTClassifier"
+  },
+  "bd2f8e13804138f3caed6e15": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859642+00:00",
+    "repository": "https://github.com/HoangQuan28/solpay-mcp"
+  },
+  "9a5c45fbe9358b6b169a2c67": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859644+00:00",
+    "repository": "https://github.com/sipLinchik/chainmind"
+  },
+  "31a249e6260a5873153ff67e": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859646+00:00",
+    "repository": "https://github.com/tranviet28/apify-solana-rug-dex-intel"
+  },
+  "cb5b97ad6a6f7661e8d1fc65": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859648+00:00",
+    "repository": "https://github.com/SarahSMR/CryptoNFTGAN"
+  },
+  "d1adc79aea75abbdfde818ef": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859650+00:00",
+    "repository": "https://github.com/se4filod2121-pixel/nexus-ai-agents"
+  },
+  "a9292d2a4a7d35709fa75372": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859652+00:00",
+    "repository": "https://github.com/aygal01/solana-hourly-bars-sprint"
+  },
+  "a356bf87a869c40bb54e9565": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859654+00:00",
+    "repository": "https://github.com/Unicatsolana/free-solana-e325f39e-e5"
+  },
+  "f9fe66b4117b4aa0ea690133": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859656+00:00",
+    "repository": "https://github.com/FXED-io/fxed-protocol-contracts"
+  },
+  "95287a094d357f3ade7b694a": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859657+00:00",
+    "repository": "https://github.com/Radarbg/x402-winner-watchtower"
+  },
+  "2ed6607f80fdcf61dc0cf450": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859661+00:00",
+    "repository": "https://github.com/neroway/app"
+  },
+  "2fcf524f1837c99f85e5f1cf": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859663+00:00",
+    "repository": "https://github.com/AZERINVEST/cloakagent-bnb"
+  },
+  "18438c2701c9814da194ebdd": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859665+00:00",
+    "repository": "https://github.com/oleenwang/biq-x402-solana-agent-kit"
+  },
+  "3e8410d4de3b0319d7ab1506": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859667+00:00",
+    "repository": "https://github.com/Radarbg/evm-token-rugcheck-poller"
+  },
+  "8ded1abb7bf845c970eec104": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859668+00:00",
+    "repository": "https://github.com/kvarengi/slvx-light-node"
+  },
+  "5a676d19e4979ee424420860": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859670+00:00",
+    "repository": "https://github.com/simsue-labs/privacy-diff"
+  },
+  "8ee23864b867a14d2ed8cd24": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859686+00:00",
+    "repository": "https://github.com/parksiihu7/blockchain-iq-bankr-skills"
+  },
+  "add9c8aa485ca191c843ee31": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859688+00:00",
+    "repository": "https://github.com/parksiihu7/biq-signal-desk-vercel-ai"
+  },
+  "13122e11c70edec980c5a712": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859691+00:00",
+    "repository": "https://github.com/simsue-labs/veillaunch"
+  },
+  "994e652356cc9f2179bcbdc7": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859693+00:00",
+    "repository": "https://github.com/syk808/mixguard-bnb"
+  },
+  "c2e21bee5d799f010d882e4d": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859695+00:00",
+    "repository": "https://github.com/Jeon1691/pq-wallet-migration-kit"
+  },
+  "dc38673e0e5fb2f4f297ebf1": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859697+00:00",
+    "repository": "https://github.com/x7/vale-wallet"
+  },
+  "ac20e275dda50cef78ee4ca2": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859699+00:00",
+    "repository": "https://github.com/josher0113/blockchainiq-vercel-ai-x402"
+  },
+  "d65f627b1b163bd7cd0d6ba9": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859701+00:00",
+    "repository": "https://github.com/OnFinality-io/agent-plugins"
+  },
+  "0d46a7cb5c07e93150d7a987": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T12:54:30.859703+00:00",
+    "repository": "https://github.com/mano19852008-creator/chainshield-registry"
   }
 }

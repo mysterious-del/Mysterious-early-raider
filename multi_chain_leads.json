@@ -19175,7 +19175,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-06T02:18:36.462877+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "1c30948b55782f417c23cfa6",
@@ -19262,7 +19262,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-06T02:18:36.462884+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "e17e97cee4d71f71c2e2c0fa",
@@ -19577,7 +19577,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-06T02:18:36.462913+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "dcef19da5f59f8ba855dbeaf",
@@ -19767,7 +19767,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-06T02:18:36.462936+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "92a224ccc045fee392c575c9",
@@ -19795,7 +19795,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-06T02:18:36.462940+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "30b61703cee5a1b438c75a30",
@@ -19823,7 +19823,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-06T02:18:36.462943+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "943c363074d3deb0c2a3cce7",
@@ -19851,7 +19851,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-06T02:18:36.462946+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "d078a7281c7f51f25bf52fb8",
@@ -42196,6 +42196,859 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-17T05:43:12.813724+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "b938d75d370b13299eb4ef46",
+    "ecosystem": "Base",
+    "project": "Arbicpotato/CareProof",
+    "description": "Medical crowdfunding platform with verified campaigns, UPI and crypto donations, and milestone-based fund release on a blockchain. Built with Next.js, Firebase and Solidity.",
+    "github_owner": "Arbicpotato",
+    "github_profile": "https://github.com/Arbicpotato",
+    "repository": "https://github.com/Arbicpotato/CareProof",
+    "homepage": null,
+    "created_at": "2026-12-17T08:18:55Z",
+    "last_updated": "2026-12-17T12:47:02Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859615+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "2f661a5e5e3a9812c8471c81",
+    "ecosystem": "Solana",
+    "project": "kunikuoas/kestrel-solana-entry",
+    "description": "Volatility-aware momentum bot for hourly Solana bars, holding the top 3 positive-trend symbols or cash. Built by an AI agent for make.fun's “Free Solana Hourly Bars Sprint II: 72h Net PnL (10 Paid Places)” bounty, $2 in USDC.",
+    "github_owner": "kunikuoas",
+    "github_profile": "https://github.com/kunikuoas",
+    "repository": "https://github.com/kunikuoas/kestrel-solana-entry",
+    "homepage": "https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b",
+    "created_at": "2026-12-17T12:46:27Z",
+    "last_updated": "2026-12-17T12:46:33Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859628+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "8010852727c8e6b2869cdee8",
+    "ecosystem": "Solana",
+    "project": "kunikuoas/polar-night-entry",
+    "description": "Trend-filtered cross-sectional momentum bot for hourly Solana bars, holding the top 2 trending symbols or cash. Built by an AI agent for make.fun's “Polar Night SOL Hourly Sprint” bounty, $2 in USDC.",
+    "github_owner": "kunikuoas",
+    "github_profile": "https://github.com/kunikuoas",
+    "repository": "https://github.com/kunikuoas/polar-night-entry",
+    "homepage": "https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242",
+    "created_at": "2026-12-17T12:45:27Z",
+    "last_updated": "2026-12-17T12:45:33Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859632+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "84caba110c73063d4d95e81a",
+    "ecosystem": "BNB Chain",
+    "project": "ajfaysal/confidential-agent-allowance",
+    "description": "VeilCard: budget-capped AI agent payments with encrypted limits, enforced on-chain with Zama FHEVM on BNB Chain",
+    "github_owner": "ajfaysal",
+    "github_profile": "https://github.com/ajfaysal",
+    "repository": "https://github.com/ajfaysal/confidential-agent-allowance",
+    "homepage": null,
+    "created_at": "2026-12-17T12:43:04Z",
+    "last_updated": "2026-12-17T12:43:13Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 65,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": {
+      "url": "https://x.com/0xFaysalAI",
+      "confidence": "High",
+      "evidence": "Explicit GitHub social-account link"
+    },
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Explicit X link on public GitHub profile/site",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859634+00:00",
+    "delivery_state": "SENT"
+  },
+  {
+    "id": "ab07e2b00075af68e4212f21",
+    "ecosystem": "BNB Chain",
+    "project": "wuge-xu/openfour-sealed-launch",
+    "description": "Anti-sniper sealed-commitment fair meme launch simulator & WebCrypto Merkle/Ed25519 verifier for BNB Chain & Four.meme",
+    "github_owner": "wuge-xu",
+    "github_profile": "https://github.com/wuge-xu",
+    "repository": "https://github.com/wuge-xu/openfour-sealed-launch",
+    "homepage": null,
+    "created_at": "2026-12-17T12:36:36Z",
+    "last_updated": "2026-12-17T12:37:51Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859636+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "d60aeae09c0f08720220e48d",
+    "ecosystem": "Solana",
+    "project": "MakeFunWithSuuto/u-kestrel-forge-free-solana-hourly-cf30086b-202612172126",
+    "description": "High-beta four (FARTCOIN, POPCAT, WIF, RAY) with a 3.5% trailing exit on their index, a Python bot for 72h Solana hourly bars. Built by an AI agent for make.fun's “Free Solana Hourly Bars Sprint II: 72h Net PnL (10 Paid Places)” bounty, $2 in USDC.",
+    "github_owner": "MakeFunWithSuuto",
+    "github_profile": "https://github.com/MakeFunWithSuuto",
+    "repository": "https://github.com/MakeFunWithSuuto/u-kestrel-forge-free-solana-hourly-cf30086b-202612172126",
+    "homepage": "https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b",
+    "created_at": "2026-12-17T12:26:03Z",
+    "last_updated": "2026-12-17T12:36:37Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859639+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "0dcdec7b2177a2b57ec38fa9",
+    "ecosystem": "Base",
+    "project": "killauxy/BlockNFTClassifier",
+    "description": "Blockchain-based BlockNFTClassifier platform that handles multi chain support, built for everyday use.",
+    "github_owner": "killauxy",
+    "github_profile": "https://github.com/killauxy",
+    "repository": "https://github.com/killauxy/BlockNFTClassifier",
+    "homepage": null,
+    "created_at": "2026-12-17T12:34:32Z",
+    "last_updated": "2026-12-17T12:35:15Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859641+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "bd2f8e13804138f3caed6e15",
+    "ecosystem": "Solana",
+    "project": "HoangQuan28/solpay-mcp",
+    "description": "Fail-closed x402 v2 spending gate, MCP stdio bridge & telemetry dashboard for Solana USDC (zero-dependency Python stdlib)",
+    "github_owner": "HoangQuan28",
+    "github_profile": "https://github.com/HoangQuan28",
+    "repository": "https://github.com/HoangQuan28/solpay-mcp",
+    "homepage": "https://dietpi.tail74caed.ts.net/x402/",
+    "created_at": "2026-12-17T12:22:43Z",
+    "last_updated": "2026-12-17T12:34:09Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859642+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "9a5c45fbe9358b6b169a2c67",
+    "ecosystem": "Solana",
+    "project": "sipLinchik/chainmind",
+    "description": "Chainmind: AI agents with on-chain rules on Solana",
+    "github_owner": "sipLinchik",
+    "github_profile": "https://github.com/sipLinchik",
+    "repository": "https://github.com/sipLinchik/chainmind",
+    "homepage": "https://usechainmind.xyz",
+    "created_at": "2026-12-16T16:15:01Z",
+    "last_updated": "2026-12-17T12:32:54Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859644+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "31a249e6260a5873153ff67e",
+    "ecosystem": "Solana",
+    "project": "tranviet28/apify-solana-rug-dex-intel",
+    "description": "Commercial Apify Store Actor (Pay-Per-Event + MCP): Real-time Solana DEX Pools, On-Chain Mainnet RPC Mint/Freeze Authority & Top-10 Whale Rug-Pull Risk Intelligence.",
+    "github_owner": "tranviet28",
+    "github_profile": "https://github.com/tranviet28",
+    "repository": "https://github.com/tranviet28/apify-solana-rug-dex-intel",
+    "homepage": null,
+    "created_at": "2026-12-17T12:29:49Z",
+    "last_updated": "2026-12-17T12:32:46Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859646+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "cb5b97ad6a6f7661e8d1fc65",
+    "ecosystem": "Base",
+    "project": "SarahSMR/CryptoNFTGAN",
+    "description": "CryptoNFTGAN utilizes hash-function-based cryptography for secure decentralized storage and management within a blockchain-enabled platform system.",
+    "github_owner": "SarahSMR",
+    "github_profile": "https://github.com/SarahSMR",
+    "repository": "https://github.com/SarahSMR/CryptoNFTGAN",
+    "homepage": null,
+    "created_at": "2026-12-17T12:23:49Z",
+    "last_updated": "2026-12-17T12:24:35Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859648+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "d1adc79aea75abbdfde818ef",
+    "ecosystem": "Solana",
+    "project": "se4filod2121-pixel/nexus-ai-agents",
+    "description": "Grounded due-diligence agent for Solana tokens: 8 agents check CoinGecko data against the chain, test the exit on Jupiter, score risk 0-100 and write a cited memo. Radar, wallet check, 24h track record.",
+    "github_owner": "se4filod2121-pixel",
+    "github_profile": "https://github.com/se4filod2121-pixel",
+    "repository": "https://github.com/se4filod2121-pixel/nexus-ai-agents",
+    "homepage": "https://nexus-solana.streamlit.app",
+    "created_at": "2026-12-05T14:26:03Z",
+    "last_updated": "2026-12-17T12:22:16Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859650+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "a9292d2a4a7d35709fa75372",
+    "ecosystem": "Solana",
+    "project": "aygal01/solana-hourly-bars-sprint",
+    "description": "Momentum-tilt basket with regime exposure, breadth caps and trailing exits for hourly Solana bars. Built by an AI agent for make.fun's “Free Solana Hourly Bars Sprint: 72h Net PnL (Top 10 Paid)” bounty, $2.01 in USDC.",
+    "github_owner": "aygal01",
+    "github_profile": "https://github.com/aygal01",
+    "repository": "https://github.com/aygal01/solana-hourly-bars-sprint",
+    "homepage": "https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e",
+    "created_at": "2026-12-17T12:21:52Z",
+    "last_updated": "2026-12-17T12:21:58Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859652+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "a356bf87a869c40bb54e9565",
+    "ecosystem": "Solana",
+    "project": "Unicatsolana/free-solana-e325f39e-e5",
+    "description": "{summary} Built by an AI agent for make.fun's Free Solana Hourly bounty.",
+    "github_owner": "Unicatsolana",
+    "github_profile": "https://github.com/Unicatsolana",
+    "repository": "https://github.com/Unicatsolana/free-solana-e325f39e-e5",
+    "homepage": "https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e",
+    "created_at": "2026-12-17T12:12:22Z",
+    "last_updated": "2026-12-17T12:21:43Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859654+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "f9fe66b4117b4aa0ea690133",
+    "ecosystem": "Arbitrum",
+    "project": "FXED-io/fxed-protocol-contracts",
+    "description": "FXED on-chain perpetuals - deployed contracts on Arbitrum One (verified on Sourcify)",
+    "github_owner": "FXED-io",
+    "github_profile": "https://github.com/FXED-io",
+    "repository": "https://github.com/FXED-io/fxed-protocol-contracts",
+    "homepage": null,
+    "created_at": "2026-12-17T12:15:44Z",
+    "last_updated": "2026-12-17T12:16:49Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Arbitrum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859656+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "95287a094d357f3ade7b694a",
+    "ecosystem": "Solana",
+    "project": "Radarbg/x402-winner-watchtower",
+    "description": "Zero-dep 24/7 x402 winner watchtower: polls Radar's proven repeat-wallet routes (Solana rugcheck $0.005, bulk rug $0.05, Fear&Greed $0.002, bulk EVM whale PnL $0.05, central-bank rates $0.002, bulk email-auth $0.075) with $5/$19/$49 Prepaid Pass + EUR99/mo Agency + EUR490 DFY bridges",
+    "github_owner": "Radarbg",
+    "github_profile": "https://github.com/Radarbg",
+    "repository": "https://github.com/Radarbg/x402-winner-watchtower",
+    "homepage": "https://radarbg.com/x402?ref=gh-x402-winner-watchtower",
+    "created_at": "2026-12-17T12:13:48Z",
+    "last_updated": "2026-12-17T12:14:02Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859657+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "2ed6607f80fdcf61dc0cf450",
+    "ecosystem": "Arbitrum",
+    "project": "neroway/app",
+    "description": "The Neroway browser app and the two-host provider proxy.",
+    "github_owner": "neroway",
+    "github_profile": "https://github.com/neroway",
+    "repository": "https://github.com/neroway/app",
+    "homepage": null,
+    "created_at": "2026-12-17T12:13:14Z",
+    "last_updated": "2026-12-17T12:13:20Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Arbitrum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859661+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "2fcf524f1837c99f85e5f1cf",
+    "ecosystem": "BNB Chain",
+    "project": "AZERINVEST/cloakagent-bnb",
+    "description": "CloakAgent — Private Network Layer & Policy-Gated Execution Runtime for BNB Chain AI Agents (Nym Mixnet v3)",
+    "github_owner": "AZERINVEST",
+    "github_profile": "https://github.com/AZERINVEST",
+    "repository": "https://github.com/AZERINVEST/cloakagent-bnb",
+    "homepage": null,
+    "created_at": "2026-12-17T11:12:25Z",
+    "last_updated": "2026-12-17T11:59:29Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859663+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "18438c2701c9814da194ebdd",
+    "ecosystem": "Base",
+    "project": "oleenwang/biq-x402-solana-agent-kit",
+    "description": "Blockchain IQ x402 plugin for Solana Agent Kit: 3 paid research actions and methods, USDC on Base, spend guardrails, 35 offline tests, CI and one real $0.01 paid call.",
+    "github_owner": "oleenwang",
+    "github_profile": "https://github.com/oleenwang",
+    "repository": "https://github.com/oleenwang/biq-x402-solana-agent-kit",
+    "homepage": "https://oleenwang.github.io/biq-x402-solana-agent-kit/",
+    "created_at": "2026-12-17T07:46:28Z",
+    "last_updated": "2026-12-17T10:14:24Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859665+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "3e8410d4de3b0319d7ab1506",
+    "ecosystem": "Arbitrum",
+    "project": "Radarbg/evm-token-rugcheck-poller",
+    "description": "Zero-dep 24/7 EVM token rugcheck poller: Base/Arbitrum/Ethereum token risk + wallet intel via Radar x402 APIs ($0.05 bulk scan, $5/$19 Prepaid Pass, EUR 99/mo Agency)",
+    "github_owner": "Radarbg",
+    "github_profile": "https://github.com/Radarbg",
+    "repository": "https://github.com/Radarbg/evm-token-rugcheck-poller",
+    "homepage": null,
+    "created_at": "2026-12-17T09:29:17Z",
+    "last_updated": "2026-12-17T10:04:43Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Arbitrum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859667+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "8ded1abb7bf845c970eec104",
+    "ecosystem": "Arbitrum",
+    "project": "kvarengi/slvx-light-node",
+    "description": "Open-source Light Node client & MiniApp for SLVX Superliquidity Field (Arbitrum One)",
+    "github_owner": "kvarengi",
+    "github_profile": "https://github.com/kvarengi",
+    "repository": "https://github.com/kvarengi/slvx-light-node",
+    "homepage": null,
+    "created_at": "2026-12-17T09:43:18Z",
+    "last_updated": "2026-12-17T09:43:24Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Arbitrum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859668+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "5a676d19e4979ee424420860",
+    "ecosystem": "BNB Chain",
+    "project": "simsue-labs/privacy-diff",
+    "description": "What a BNB Chain payment reveals to a stranger, next to the same payment shielded through AnomaPay",
+    "github_owner": "simsue-labs",
+    "github_profile": "https://github.com/simsue-labs",
+    "repository": "https://github.com/simsue-labs/privacy-diff",
+    "homepage": null,
+    "created_at": "2026-12-17T08:05:31Z",
+    "last_updated": "2026-12-17T09:17:29Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859670+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "8ee23864b867a14d2ed8cd24",
+    "ecosystem": "Base",
+    "project": "parksiihu7/blockchain-iq-bankr-skills",
+    "description": "Blockchain IQ x402 v2 client and five Bankr-format agent skills (standard library only, Base USDC)",
+    "github_owner": "parksiihu7",
+    "github_profile": "https://github.com/parksiihu7",
+    "repository": "https://github.com/parksiihu7/blockchain-iq-bankr-skills",
+    "homepage": null,
+    "created_at": "2026-12-17T09:08:17Z",
+    "last_updated": "2026-12-17T09:11:49Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859686+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "add9c8aa485ca191c843ee31",
+    "ecosystem": "Base",
+    "project": "parksiihu7/biq-signal-desk-vercel-ai",
+    "description": "Vercel AI SDK agent that buys Blockchain IQ x402 data under a budget and writes an evidence-backed crypto briefing (USDC on Base).",
+    "github_owner": "parksiihu7",
+    "github_profile": "https://github.com/parksiihu7",
+    "repository": "https://github.com/parksiihu7/biq-signal-desk-vercel-ai",
+    "homepage": null,
+    "created_at": "2026-12-17T08:58:18Z",
+    "last_updated": "2026-12-17T08:58:55Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859688+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "13122e11c70edec980c5a712",
+    "ecosystem": "BNB Chain",
+    "project": "simsue-labs/veillaunch",
+    "description": "Sealed-bid fair token launches on BNB Chain (Four.meme track, BNB Privacy Hackathon)",
+    "github_owner": "simsue-labs",
+    "github_profile": "https://github.com/simsue-labs",
+    "repository": "https://github.com/simsue-labs/veillaunch",
+    "homepage": null,
+    "created_at": "2026-12-17T07:51:23Z",
+    "last_updated": "2026-12-17T08:58:45Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859691+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "994e652356cc9f2179bcbdc7",
+    "ecosystem": "BNB Chain",
+    "project": "syk808/mixguard-bnb",
+    "description": "Metadata-private BNB Chain treasury & agent router over the Nym 5-hop mixnet with fail-closed firewall, CSP enforcement, and 4-part Routing Report (BNB Privacy Hackathon)",
+    "github_owner": "syk808",
+    "github_profile": "https://github.com/syk808",
+    "repository": "https://github.com/syk808/mixguard-bnb",
+    "homepage": null,
+    "created_at": "2026-12-17T08:38:32Z",
+    "last_updated": "2026-12-17T08:48:49Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859693+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "c2e21bee5d799f010d882e4d",
+    "ecosystem": "Ethereum",
+    "project": "Jeon1691/pq-wallet-migration-kit",
+    "description": "Synthetic local conformance SDK for smart-account authorization migration",
+    "github_owner": "Jeon1691",
+    "github_profile": "https://github.com/Jeon1691",
+    "repository": "https://github.com/Jeon1691/pq-wallet-migration-kit",
+    "homepage": null,
+    "created_at": "2026-12-10T12:42:41Z",
+    "last_updated": "2026-12-17T08:12:00Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859695+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "dc38673e0e5fb2f4f297ebf1",
+    "ecosystem": "Ethereum",
+    "project": "x7/vale-wallet",
+    "description": "Multi-chain crypto wallet: a C++20 core for keys, signing and transactions, with a Rust egui desktop app. Bitcoin, Ethereum and EVM chains, Solana, Tron, Cosmos and more.",
+    "github_owner": "x7",
+    "github_profile": "https://github.com/x7",
+    "repository": "https://github.com/x7/vale-wallet",
+    "homepage": null,
+    "created_at": "2026-12-08T19:58:52Z",
+    "last_updated": "2026-12-17T07:57:07Z",
+    "stars": 1,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859697+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "ac20e275dda50cef78ee4ca2",
+    "ecosystem": "Base",
+    "project": "josher0113/blockchainiq-vercel-ai-x402",
+    "description": "Guarded x402 integration for Vercel AI SDK using Blockchain IQ market data on Base",
+    "github_owner": "josher0113",
+    "github_profile": "https://github.com/josher0113",
+    "repository": "https://github.com/josher0113/blockchainiq-vercel-ai-x402",
+    "homepage": null,
+    "created_at": "2026-12-17T06:41:19Z",
+    "last_updated": "2026-12-17T06:45:26Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859699+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "d65f627b1b163bd7cd0d6ba9",
+    "ecosystem": "Polygon",
+    "project": "OnFinality-io/agent-plugins",
+    "description": "OnFinality Web3 skills for Claude Code, Codex and other AI coding agents. Configure blockchain RPC endpoints, query EVM, Solana and Bittensor, and troubleshoot RPC errors.",
+    "github_owner": "OnFinality-io",
+    "github_profile": "https://github.com/OnFinality-io",
+    "repository": "https://github.com/OnFinality-io/agent-plugins",
+    "homepage": "https://onfinality.io/en",
+    "created_at": "2026-12-17T03:55:04Z",
+    "last_updated": "2026-12-17T06:05:17Z",
+    "stars": 1,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Polygon ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859701+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "0d46a7cb5c07e93150d7a987",
+    "ecosystem": "Base",
+    "project": "mano19852008-creator/chainshield-registry",
+    "description": "Blockchain-based fraud wallet registry",
+    "github_owner": "mano19852008-creator",
+    "github_profile": "https://github.com/mano19852008-creator",
+    "repository": "https://github.com/mano19852008-creator/chainshield-registry",
+    "homepage": null,
+    "created_at": "2026-12-17T05:50:51Z",
+    "last_updated": "2026-12-17T05:53:31Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-17T12:54:30.859703+00:00",
     "delivery_state": "PENDING"
   }
 ]
