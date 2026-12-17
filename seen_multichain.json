@@ -3865,7 +3865,7 @@
     "repository": "https://github.com/krrish612/gap-cover"
   },
   "d078a7281c7f51f25bf52fb8": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146334+00:00",
     "repository": "https://github.com/BeautyBenedict/Sermz"
   },
@@ -3935,7 +3935,7 @@
     "repository": "https://github.com/Hefaistos2026/seally-agent"
   },
   "5eb600be86ade8817c7c4401": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146398+00:00",
     "repository": "https://github.com/dabiCode/NEGAS"
   },
@@ -3945,12 +3945,12 @@
     "repository": "https://github.com/Hefaistos2026/seal-wallet-portfolio"
   },
   "a321f41e06a7b6b0cd09c2bb": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146405+00:00",
     "repository": "https://github.com/HoldFastDev/holdfast"
   },
   "2e4f3b2a287a31953a2baeb9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146408+00:00",
     "repository": "https://github.com/joezzy-web3/Setae"
   },
@@ -3965,7 +3965,7 @@
     "repository": "https://github.com/HoldFastDev/agent-wallet-bench"
   },
   "23135ad6c175dc7a7993a5da": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146417+00:00",
     "repository": "https://github.com/G-ojies/graveyard-backtest"
   },
@@ -8033,5 +8033,175 @@
     "sent": false,
     "first_seen_at": "2026-12-17T12:54:30.859703+00:00",
     "repository": "https://github.com/mano19852008-creator/chainshield-registry"
+  },
+  "691e4c1d27909d9a4f0105c8": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T19:42:45.154677+00:00",
+    "repository": "https://github.com/Rizkijack/solana-bars-risk-brake"
+  },
+  "b75794733718abcde4916131": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154700+00:00",
+    "repository": "https://github.com/trustless-protocol/spectre-gno"
+  },
+  "cf3b3b9f2c8753a66e4b3cc5": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154705+00:00",
+    "repository": "https://github.com/Damfortx/agent-tools-x402"
+  },
+  "f8da51e131d406381ddcdb9b": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154708+00:00",
+    "repository": "https://github.com/Andrei0181/solana-ai-swarm-agent"
+  },
+  "776ec7e8b4c6b5cb2451289b": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154712+00:00",
+    "repository": "https://github.com/ikun52521-max/solana-hourly-entry"
+  },
+  "72288133aeef4d3d1ac88750": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154715+00:00",
+    "repository": "https://github.com/lumenluz/blokun"
+  },
+  "840321120e35ee11ab7feb01": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T19:42:45.154718+00:00",
+    "repository": "https://github.com/PaulieB14/solana-substreams-sink-demo"
+  },
+  "d1c10ca7a2e7f302c6849be5": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154721+00:00",
+    "repository": "https://github.com/simsue-labs/zecsettle"
+  },
+  "541f11ea540d13a95276bab8": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154724+00:00",
+    "repository": "https://github.com/aarvdev/keystub"
+  },
+  "92bdacf4df0e59d483aa8ebe": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154727+00:00",
+    "repository": "https://github.com/cryptorecceh/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68"
+  },
+  "bb8d3bea969a24286a7dc5f8": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T19:42:45.154730+00:00",
+    "repository": "https://github.com/HarryAnalyzer/analyzer-agent-api"
+  },
+  "fbeb311134723b6b976335f4": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154733+00:00",
+    "repository": "https://github.com/Demarko723/meme-desk"
+  },
+  "94a3e2f39c020bbebc3c03a4": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154737+00:00",
+    "repository": "https://github.com/defloptensor/deflopcompute"
+  },
+  "8fbd6b31e454067dac31ae16": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154740+00:00",
+    "repository": "https://github.com/Markellowww/ethereum-smart-contract"
+  },
+  "edd0a6cf16a29938b75d4c74": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154742+00:00",
+    "repository": "https://github.com/kartikey54/mixwall"
+  },
+  "9ef0ae1670be1ac28c87ca71": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154744+00:00",
+    "repository": "https://github.com/tirth-patel29/KEYWATCH"
+  },
+  "d0d52b3269d0dbc5b8675467": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154749+00:00",
+    "repository": "https://github.com/drsolama/crypto-wallet-explorer"
+  },
+  "707691384b6487e68b9b0d16": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154753+00:00",
+    "repository": "https://github.com/ikochka-1993/eip55-checksum"
+  },
+  "37325b36cb828493bbdf84a1": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154757+00:00",
+    "repository": "https://github.com/oxlydev/oxly-sdk-go"
+  },
+  "02a35e6c70872654a6c31994": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154760+00:00",
+    "repository": "https://github.com/oxlydev/oxly-sdk-python"
+  },
+  "bed3bc5eb17b1ad229336fc5": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154763+00:00",
+    "repository": "https://github.com/oxlydev/oxly-sdk-js"
+  },
+  "a2a76f14f5f43cb67aaf4cbd": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154767+00:00",
+    "repository": "https://github.com/Glimorr/which-blockchains-are-best-for-stablecoin-payments-between-banks"
+  },
+  "66fa8ef22b132c8c21eb7a32": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154771+00:00",
+    "repository": "https://github.com/mano-g-2210/chainshield-registry"
+  },
+  "8f236a5ce8aa4853a58601c1": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154775+00:00",
+    "repository": "https://github.com/hampaci/landed-split"
+  },
+  "5ebbd6c2b03eedf58112b142": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154779+00:00",
+    "repository": "https://github.com/MBW2005/ethereum-onchain-analytics"
+  },
+  "79aa28fff8c84c2670c4ba45": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154782+00:00",
+    "repository": "https://github.com/chadimohammed/ChainNFTForecast"
+  },
+  "75e12e72312e248cc4c2c2d1": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154785+00:00",
+    "repository": "https://github.com/yu7dan/0xFour"
+  },
+  "6a7488c7ce8f8829e2b8c6ed": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154789+00:00",
+    "repository": "https://github.com/killauxy/ChainNFTScorer"
+  },
+  "4b37fb3d193acd3ba012ea92": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154792+00:00",
+    "repository": "https://github.com/Maceta1994/CryptoNFTScorer"
+  },
+  "37ccc5f313c0ff88dc4f3ec9": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154795+00:00",
+    "repository": "https://github.com/chadimohammed/NeuralNFTSearch"
+  },
+  "35ef11b530b00d7d44e1a8e2": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154799+00:00",
+    "repository": "https://github.com/stivengalva/classwap-architecture"
+  },
+  "615df8c55dc66c8ef9b9a662": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154803+00:00",
+    "repository": "https://github.com/shindeshreya955-cyber/-SmartCanteen-Your-FOOD-AI-Based-Food-Safety-and-Blockchain-Based-Food-Traceability-Platform"
+  },
+  "b8d48e41e6e75895cfabdb5b": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154806+00:00",
+    "repository": "https://github.com/okxmajidcripto-dotcom/gajisenap"
+  },
+  "61ff5855bd0bb9ff703912a5": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T19:42:45.154810+00:00",
+    "repository": "https://github.com/jamdeoa/NeuralNFTLending"
   }
 }
