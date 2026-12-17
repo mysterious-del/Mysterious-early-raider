@@ -3590,7 +3590,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:53.062482+00:00"
   },
   "8c5edb89f210d3f8137b19df": {
     "url": "https://github.com/Spawn-Backrooms/spawn",
@@ -3634,35 +3635,40 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-13T03:18:38.657201+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:53.184160+00:00"
   },
   "f4f4b8c5a51f9c49f52c16b2": {
     "url": "https://github.com/christianlloydcasicas-lab/safe-split",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T03:18:38.657201+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:53.310158+00:00"
   },
   "849f9548c42d0a4eeed2b774": {
     "url": "https://github.com/0xspotonchain/long-tail-radar",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T03:18:38.657201+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:53.448339+00:00"
   },
   "2823833770bc039f9a54deed": {
     "url": "https://github.com/JISOOO1111/vouchsol-longtail",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T03:18:38.657201+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:53.570897+00:00"
   },
   "2b734247b51878f10a64800a": {
     "url": "https://github.com/ErpalCommunity/dexa",
     "source": "GitHub",
     "first_seen_at": "2026-12-13T03:18:38.657201+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:53.700125+00:00"
   },
   "77c551f0138517d1a0387abb": {
     "url": "https://github.com/margarinx2000/drainwatch",
@@ -4071,6 +4077,43 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "6e7ff75e2865ba8f78aa1926": {
+    "url": "https://github.com/leanr-protocol/leanr",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:52.806776+00:00"
+  },
+  "0029f66636e8f665d4817106": {
+    "url": "https://github.com/mtee3979/docforge-auto-revenue",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-17T01:55:52.930636+00:00"
+  },
+  "b385de6b60b8eb7ae94d2e05": {
+    "url": "https://github.com/viper402dev/viper402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f4f25dfc6737623f33338262": {
+    "url": "https://github.com/usainbluntmx/the-vault",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0c1e06af8e0b53a100b714ac": {
+    "url": "https://github.com/PerkOS-xyz/Tadashi",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
