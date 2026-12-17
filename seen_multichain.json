@@ -3715,7 +3715,7 @@
     "repository": "https://github.com/PrafullJ0shi/agentcap"
   },
   "fc6738c77dd43db33c7db4e8": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-05T20:23:29.276874+00:00",
     "repository": "https://github.com/Navya-2604/raitha_sethu"
   },
@@ -7773,5 +7773,110 @@
     "sent": false,
     "first_seen_at": "2026-12-16T23:59:29.884450+00:00",
     "repository": "https://github.com/PhucPM89/oblivionpool"
+  },
+  "40fe3d3d2e436f26dce60f27": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T05:43:12.813649+00:00",
+    "repository": "https://github.com/blixtrade/memecoin-mcp-server"
+  },
+  "d71f3e53fba8106c27a65c4c": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T05:43:12.813672+00:00",
+    "repository": "https://github.com/blixtrade/memecoin-api"
+  },
+  "82ac697ea296d682b3937a6f": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T05:43:12.813676+00:00",
+    "repository": "https://github.com/agencpad/agencpad"
+  },
+  "251faaef689a08b796d1cd74": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813680+00:00",
+    "repository": "https://github.com/cryptorecceh/u-gentle-badger-68-polar-night-sol-c2a96242"
+  },
+  "64a3b6cd3071eea3505352a3": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813682+00:00",
+    "repository": "https://github.com/Arifeantz/u-gentle-badger-68-polar-night-sol-c2a96242"
+  },
+  "a42fcafc3cd7cc821c370698": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813685+00:00",
+    "repository": "https://github.com/sevencloud69-arch/polardiver-solana-bars"
+  },
+  "044d7fbb819bff454f403ac3": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813687+00:00",
+    "repository": "https://github.com/Radarbg/solana-rug-watchdog"
+  },
+  "22154962edb33fb2ca514585": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813690+00:00",
+    "repository": "https://github.com/sevencloud69-arch/cliffcatcher-solana-bars"
+  },
+  "69a5ac309994c84a0aea3fb4": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T05:43:12.813692+00:00",
+    "repository": "https://github.com/0motionguy/pnl-trader-kit"
+  },
+  "c885161336b9ae03e60cb411": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T05:43:12.813694+00:00",
+    "repository": "https://github.com/ItzSudhan/solana-hourly-bars-sprint"
+  },
+  "940efa2334ce9304275a82a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813698+00:00",
+    "repository": "https://github.com/Caicaa06/shieldguard-anomapay"
+  },
+  "50255a69bf17ac00a3b0fa3e": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813701+00:00",
+    "repository": "https://github.com/shangenb666/u-kestrel-forge-free-solana-hourly-cf30086b"
+  },
+  "f21cb73262c142b33aef3ed5": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T05:43:12.813703+00:00",
+    "repository": "https://github.com/dadiengalfred/avax-gods-solana"
+  },
+  "edddbd97c057ac9359653391": {
+    "sent": true,
+    "first_seen_at": "2026-12-17T05:43:12.813706+00:00",
+    "repository": "https://github.com/croncowboy/croncowboy"
+  },
+  "97d3a3b8b7b763a249fb39c2": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813708+00:00",
+    "repository": "https://github.com/khoiCrypto/flap-privacy-launchpad"
+  },
+  "a186c28ab92271120832e262": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813710+00:00",
+    "repository": "https://github.com/botreevo/event-log"
+  },
+  "d605fa833185e21e28c7c8fc": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813713+00:00",
+    "repository": "https://github.com/xenon231tech/Overlook"
+  },
+  "741d61492075172ee74a1938": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813716+00:00",
+    "repository": "https://github.com/tudou9519/veil402"
+  },
+  "040167944113331938b77c82": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813719+00:00",
+    "repository": "https://github.com/DesignMaster-Solutions/quiet-balance"
+  },
+  "4547a14e96da0e79ff549113": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813722+00:00",
+    "repository": "https://github.com/starzip-inc/starzip"
+  },
+  "17881d95d33868a44099e2eb": {
+    "sent": false,
+    "first_seen_at": "2026-12-17T05:43:12.813724+00:00",
+    "repository": "https://github.com/Drakenkun81/sealedintent-pay"
   }
 }
