@@ -12870,6 +12870,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@King17gold",
+    "owner_url": "https://github.com/King17gold",
+    "url": "https://github.com/King17gold/Tokay-Agent",
+    "title": "King17gold/Tokay-Agent",
+    "evidence": "Your personal crypto agent on Solana, with live CoinGecko data and a wallet generated for you.",
+    "published_at": "2026-12-15T05:33:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8356047ce4ccc89e221bb63b",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.422701+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sopskistar",
+    "owner_url": "https://github.com/sopskistar",
+    "url": "https://github.com/sopskistar/GoalBell",
+    "title": "sopskistar/GoalBell",
+    "evidence": "GoalBell turns crypto holdings into real-life financial goals. Powered by CoinGecko, Jupiter and Solana, it monitors what users can actually afford and alerts them when their goals become achievable.",
+    "published_at": "2026-12-15T05:28:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: users",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "78bc3d4a1b64e46411f2398c",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.642514+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@paymog",
+    "owner_url": "https://github.com/paymog",
+    "url": "https://github.com/paymog/sigmoid-wallet",
+    "title": "paymog/sigmoid-wallet",
+    "evidence": "Offline transaction signer for Bitcoin, Ethereum, Solana and Hyperliquid, written in Bend with machine-checked signing proofs.",
+    "published_at": "2026-12-15T05:30:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "53a515a8e4324e51df00079a",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.876399+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@PugarHuda",
+    "owner_url": "https://github.com/PugarHuda",
+    "url": "https://github.com/PugarHuda/ekor",
+    "title": "PugarHuda/ekor",
+    "evidence": "Weekly fantasy league for long-tail Solana tokens on the Seeker. CoinGecko data, Anchor program, Mobile Wallet Adapter.",
+    "published_at": "2026-12-15T05:36:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4f13444de822e61f92dec6d7",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:19.064030+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sa-bir",
+    "owner_url": "https://github.com/sa-bir",
+    "url": "https://github.com/sa-bir/fill-audit",
+    "title": "sa-bir/fill-audit",
+    "evidence": "The hidden slippage on every Solana swap of a wallet, priced against CoinGecko minute candles. Long Tail hackathon.",
+    "published_at": "2026-12-15T05:19:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "06aaf97e750e1b4686ad66a4",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:19.259891+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@brokechubb",
+    "owner_url": "https://github.com/brokechubb",
+    "url": "https://github.com/brokechubb/FatTips",
+    "title": "brokechubb/FatTips",
+    "evidence": "https://codestats.gg A non-custodial Solana tipping bot for Discord. Tip SOL, USDC, and USDT instantly with automatic USD conversion and zero fees. 💸  ",
+    "published_at": "2026-12-15T05:29:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c313a80791700ae3b3c9217e",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:19.461373+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@blixtrade",
+    "owner_url": "https://github.com/blixtrade",
+    "url": "https://github.com/blixtrade/memecoin-mcp-server",
+    "title": "blixtrade/memecoin-mcp-server",
+    "evidence": "Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio. memecoinapi.com",
+    "published_at": "2026-12-18T02:12:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 4,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e8c8d51f856635062fce7092",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.029185+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@terra-xyz",
+    "owner_url": "https://github.com/terra-xyz",
+    "url": "https://github.com/terra-xyz/terra",
+    "title": "terra-xyz/terra",
+    "evidence": "Open protocol for a verifiable digital representation of the real world. Every reconstruction is a claim, checked by independent validators. Land is the first domain. Solana/Anchor + Rust, PostGIS",
+    "published_at": "2026-12-18T02:41:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 3,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "21230b49fac1db617950240f",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.226752+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -14013,173 +14245,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@King17gold",
-    "owner_url": "https://github.com/King17gold",
-    "url": "https://github.com/King17gold/Tokay-Agent",
-    "title": "King17gold/Tokay-Agent",
-    "evidence": "Your personal crypto agent on Solana, with live CoinGecko data and a wallet generated for you.",
-    "published_at": "2026-12-15T05:33:21+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8356047ce4ccc89e221bb63b",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@sopskistar",
-    "owner_url": "https://github.com/sopskistar",
-    "url": "https://github.com/sopskistar/GoalBell",
-    "title": "sopskistar/GoalBell",
-    "evidence": "GoalBell turns crypto holdings into real-life financial goals. Powered by CoinGecko, Jupiter and Solana, it monitors what users can actually afford and alerts them when their goals become achievable.",
-    "published_at": "2026-12-15T05:28:09+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: users",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "78bc3d4a1b64e46411f2398c",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@paymog",
-    "owner_url": "https://github.com/paymog",
-    "url": "https://github.com/paymog/sigmoid-wallet",
-    "title": "paymog/sigmoid-wallet",
-    "evidence": "Offline transaction signer for Bitcoin, Ethereum, Solana and Hyperliquid, written in Bend with machine-checked signing proofs.",
-    "published_at": "2026-12-15T05:30:34+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "53a515a8e4324e51df00079a",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@PugarHuda",
-    "owner_url": "https://github.com/PugarHuda",
-    "url": "https://github.com/PugarHuda/ekor",
-    "title": "PugarHuda/ekor",
-    "evidence": "Weekly fantasy league for long-tail Solana tokens on the Seeker. CoinGecko data, Anchor program, Mobile Wallet Adapter.",
-    "published_at": "2026-12-15T05:36:48+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4f13444de822e61f92dec6d7",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@sa-bir",
-    "owner_url": "https://github.com/sa-bir",
-    "url": "https://github.com/sa-bir/fill-audit",
-    "title": "sa-bir/fill-audit",
-    "evidence": "The hidden slippage on every Solana swap of a wallet, priced against CoinGecko minute candles. Long Tail hackathon.",
-    "published_at": "2026-12-15T05:19:28+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "06aaf97e750e1b4686ad66a4",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@brokechubb",
-    "owner_url": "https://github.com/brokechubb",
-    "url": "https://github.com/brokechubb/FatTips",
-    "title": "brokechubb/FatTips",
-    "evidence": "https://codestats.gg A non-custodial Solana tipping bot for Discord. Tip SOL, USDC, and USDT instantly with automatic USD conversion and zero fees. 💸  ",
-    "published_at": "2026-12-15T05:29:57+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 1
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payments, payment",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "c313a80791700ae3b3c9217e",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@ulsreall",
     "owner_url": "https://github.com/ulsreall",
     "url": "https://github.com/ulsreall/web3-agent-kit",
@@ -14775,6 +14840,90 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "86e4507a19e5398b17055c25",
     "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@XRPLNick",
+    "owner_url": "https://github.com/XRPLNick",
+    "url": "https://github.com/XRPLNick/superdex",
+    "title": "XRPLNick/superdex",
+    "evidence": "Autonomous 9-chain native BFT DEX on Evernode — hybrid CLOB, slip-based AMM, atomic multi-hop routing & serverless terminal across BTC, LTC, SOL, ALGO, NEAR, ADA, XRP/RLUSD, XAH/EVR & XLM/USDC.",
+    "published_at": "2026-12-18T02:23:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9728ba2a5394ba686459982d",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Demarko723",
+    "owner_url": "https://github.com/Demarko723",
+    "url": "https://github.com/Demarko723/meme-desk",
+    "title": "Demarko723/meme-desk",
+    "evidence": "Paper-only research: a rules-based Solana memecoin scanner graded on 1-minute candles. No wallet, no keys, no real trades. Not advice.",
+    "published_at": "2026-12-18T02:39:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "88eb74b7d762caa306171ebb",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@croncowboy",
+    "owner_url": "https://github.com/croncowboy",
+    "url": "https://github.com/croncowboy/croncowboy",
+    "title": "croncowboy/croncowboy",
+    "evidence": "cron · building onchain tools, wallets and automation on Solana.",
+    "published_at": "2026-12-18T02:20:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1dca6924d07906c4562ea657",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

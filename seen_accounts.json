@@ -3906,42 +3906,48 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.422701+00:00"
   },
   "78bc3d4a1b64e46411f2398c": {
     "url": "https://github.com/sopskistar/GoalBell",
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.642514+00:00"
   },
   "53a515a8e4324e51df00079a": {
     "url": "https://github.com/paymog/sigmoid-wallet",
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.876399+00:00"
   },
   "4f13444de822e61f92dec6d7": {
     "url": "https://github.com/PugarHuda/ekor",
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:19.064030+00:00"
   },
   "06aaf97e750e1b4686ad66a4": {
     "url": "https://github.com/sa-bir/fill-audit",
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:19.259891+00:00"
   },
   "c313a80791700ae3b3c9217e": {
     "url": "https://github.com/brokechubb/FatTips",
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:19.461373+00:00"
   },
   "72b288334020177312f31596": {
     "url": "https://github.com/ulsreall/web3-agent-kit",
@@ -4279,6 +4285,43 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "e8c8d51f856635062fce7092": {
+    "url": "https://github.com/blixtrade/memecoin-mcp-server",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.029185+00:00"
+  },
+  "21230b49fac1db617950240f": {
+    "url": "https://github.com/terra-xyz/terra",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T02:45:18.226752+00:00"
+  },
+  "9728ba2a5394ba686459982d": {
+    "url": "https://github.com/XRPLNick/superdex",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "88eb74b7d762caa306171ebb": {
+    "url": "https://github.com/Demarko723/meme-desk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "1dca6924d07906c4562ea657": {
+    "url": "https://github.com/croncowboy/croncowboy",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
