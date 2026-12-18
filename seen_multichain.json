@@ -3985,12 +3985,12 @@
     "repository": "https://github.com/juluruabhinav/health-blockchain"
   },
   "8aae52ecded04152f9ef66fa": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146428+00:00",
     "repository": "https://github.com/quantumflarefun/quantumflare"
   },
   "1cf682bfca34b4276b282b7a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146456+00:00",
     "repository": "https://github.com/QDAYorg/qwallet"
   },
@@ -8328,5 +8328,185 @@
     "sent": false,
     "first_seen_at": "2026-12-18T00:29:20.448666+00:00",
     "repository": "https://github.com/ketong112/quietill-nym"
+  },
+  "faabc82670c14fc0ccd4add5": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581518+00:00",
+    "repository": "https://github.com/coby245/solmandate"
+  },
+  "750a0e3aa06acbe6647a6fa3": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581550+00:00",
+    "repository": "https://github.com/AnishPrakash/countersign"
+  },
+  "0ab7e1c02b316a9eae160bf6": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581552+00:00",
+    "repository": "https://github.com/webski101/Ripyu"
+  },
+  "5692b5d91668cc2cbf45c220": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T09:28:25.581556+00:00",
+    "repository": "https://github.com/cloakxdotfun/cloak-wallet"
+  },
+  "fe35d6530a802ff707dbaf78": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T09:28:25.581559+00:00",
+    "repository": "https://github.com/Offminer/offminer"
+  },
+  "c1171147ee73378179225566": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T09:28:25.581561+00:00",
+    "repository": "https://github.com/MaksimGalatin/shieldpay"
+  },
+  "839773f5b4560ee96ffcb963": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T09:28:25.581564+00:00",
+    "repository": "https://github.com/MaksimGalatin/poisoned-data-firewall"
+  },
+  "650a54a054b60aed2304f9f7": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T09:28:25.581566+00:00",
+    "repository": "https://github.com/MaksimGalatin/blinkshield"
+  },
+  "1dd602394594f462a2ea654a": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581568+00:00",
+    "repository": "https://github.com/DualMint/solana-sdk"
+  },
+  "ed3a266a6bc0d14acc0864df": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581570+00:00",
+    "repository": "https://github.com/padharthidhanalakshmi-pixel/trustlend-chain"
+  },
+  "fff127dc76dc9eb61bc2918d": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T09:28:25.581572+00:00",
+    "repository": "https://github.com/Freemandaily/Solana-Launchpad-Survival-Tracker"
+  },
+  "251e86044403bdc8e70b992a": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581573+00:00",
+    "repository": "https://github.com/Riansherin/candle-clash-magicblock"
+  },
+  "42fa77357a0134b2ceebf3a0": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581575+00:00",
+    "repository": "https://github.com/accuard-team/accuard"
+  },
+  "07799fc780becac03f371c67": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581578+00:00",
+    "repository": "https://github.com/janitestkr-collab/foldfare-privacy-pools"
+  },
+  "ce11dfc2a84295d7724524cd": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581579+00:00",
+    "repository": "https://github.com/imnotripper/solana-hourly-72h-rotation"
+  },
+  "4c84f9acdbc30da175251d84": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581581+00:00",
+    "repository": "https://github.com/akinsanmi60/iranti"
+  },
+  "dded3c75e3ce40946a481c06": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581584+00:00",
+    "repository": "https://github.com/damien15-5/ray-seeker"
+  },
+  "ef9e0b9ae6eb7cb83fb83952": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581587+00:00",
+    "repository": "https://github.com/agenticslabs-xyz/omen"
+  },
+  "7bd2c4193723b2546884090f": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581590+00:00",
+    "repository": "https://github.com/cryptolover10k/exit-alarm"
+  },
+  "8f87b4a415ba6fc2c07135e5": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581593+00:00",
+    "repository": "https://github.com/faradah33/BookloopBlockchain"
+  },
+  "a18e49e5e016f8a405b4f317": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581595+00:00",
+    "repository": "https://github.com/sentinel-shield-bnb/sentinel-shield"
+  },
+  "2ca4464201eaf0013909a390": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581598+00:00",
+    "repository": "https://github.com/gargkanika7-cloud/Garg_SgRNA"
+  },
+  "d0617a74ab4a15eb0c96a27e": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581600+00:00",
+    "repository": "https://github.com/iamdivyasharma/crypto-aml-agent"
+  },
+  "aad816749d7110b148bc3b1f": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581603+00:00",
+    "repository": "https://github.com/johnathan8608/flashloan-arb"
+  },
+  "0f03b96730339faeadddb389": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581605+00:00",
+    "repository": "https://github.com/dreamberry-ibrahim/anomapay-private-gifting"
+  },
+  "11fa9a2ebbcb85426bdf8dea": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581607+00:00",
+    "repository": "https://github.com/dexedrne/raddeck"
+  },
+  "88f3f8699c513adb701c34a2": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581610+00:00",
+    "repository": "https://github.com/gwrxuk/defi-contagion-risk-engine"
+  },
+  "e1adb2cadb3afbff7e9064f6": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581613+00:00",
+    "repository": "https://github.com/sahasra-glitch-coder/smart-lending-platform"
+  },
+  "9348adcd5e010804a43fc3ed": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581616+00:00",
+    "repository": "https://github.com/edumar111/trueka-contract"
+  },
+  "867a0d69662a0359dc10572a": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581619+00:00",
+    "repository": "https://github.com/newgodev/veilpool"
+  },
+  "11e1f63734f19228983fae11": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581622+00:00",
+    "repository": "https://github.com/faradah33/bookloop-blockchain"
+  },
+  "795b1938538ed149f8e8760f": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581624+00:00",
+    "repository": "https://github.com/thnhcuong13/private-invoice-agent"
+  },
+  "b1a896c56c63da4450cea9b0": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581627+00:00",
+    "repository": "https://github.com/CoinFello/coinfello"
+  },
+  "8b5c8014a83a24df83447c23": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581629+00:00",
+    "repository": "https://github.com/RieryBuild/calldata-decoder"
+  },
+  "b1ca3d7692362cd45884b562": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581631+00:00",
+    "repository": "https://github.com/FTHTrading/genesis402-token-kiosk-launchpad"
+  },
+  "75dc2e575c5e3b91f8a2efb0": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T09:28:25.581634+00:00",
+    "repository": "https://github.com/Cot5cot/anomapay-what-can-they-see"
   }
 }
