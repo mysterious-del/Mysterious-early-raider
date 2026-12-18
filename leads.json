@@ -13332,6 +13332,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@4carakter",
+    "owner_url": "https://github.com/4carakter",
+    "url": "https://github.com/4carakter/cekdulu",
+    "title": "4carakter/cekdulu",
+    "evidence": "CekDulu: paste a Solana token address, get a red/yellow/green safety check in plain Indonesian and rupiah, powered by CoinGecko onchain data. Built for the Superteam Long Tail Consumer Apps track.",
+    "published_at": "2026-12-17T15:08:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "706f1e5d44adea07375f4432",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.535782+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@PaulieB14",
+    "owner_url": "https://github.com/PaulieB14",
+    "url": "https://github.com/PaulieB14/solana-substreams-sink-demo",
+    "title": "PaulieB14/solana-substreams-sink-demo",
+    "evidence": "Indexer-in-a-box demo: Solana Substreams SQL sink + GraphQL + REST/SQL + signed finalized-block checkpoints (Horizon RFC)",
+    "published_at": "2026-12-17T19:49:44+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ec11eaa4d8009c9cca56a79c",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.677247+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@FBI0101",
+    "owner_url": "https://github.com/FBI0101",
+    "url": "https://github.com/FBI0101/1fiicoin",
+    "title": "FBI0101/1fiicoin",
+    "evidence": "1fiicoin — Moeda Paralela. Token meme na Solana Devnet (testnet, sem valor real).",
+    "published_at": "2026-12-17T19:49:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f91a2df7c0374c561c907c6c",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.838545+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@whollycrypto-com",
+    "owner_url": "https://github.com/whollycrypto-com",
+    "url": "https://github.com/whollycrypto-com/whollycrypto-swift-sdk",
+    "title": "whollycrypto-com/whollycrypto-swift-sdk",
+    "evidence": "Public Swift SDK for using WhollyCrypto self-hosted crypto merchant API in Xcode iOS Official WooCommerce Plugin for WhollyCrypto to receive crypto like Bitcoin, Ethereum, Solana, USDT, USDC in your iOS app",
+    "published_at": "2026-12-17T19:55:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "93452be209ad89d1a9484060",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.979947+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@XRPLNick",
+    "owner_url": "https://github.com/XRPLNick",
+    "url": "https://github.com/XRPLNick/superdex",
+    "title": "XRPLNick/superdex",
+    "evidence": "Autonomous 9-chain native BFT DEX on Evernode — hybrid CLOB, slip-based AMM, atomic multi-hop routing & serverless terminal across BTC, LTC, SOL, ALGO, NEAR, ADA, XRP/RLUSD, XAH/EVR & XLM/USDC.",
+    "published_at": "2026-12-18T02:23:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9728ba2a5394ba686459982d",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:44.132368+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Demarko723",
+    "owner_url": "https://github.com/Demarko723",
+    "url": "https://github.com/Demarko723/meme-desk",
+    "title": "Demarko723/meme-desk",
+    "evidence": "Paper-only research: a rules-based Solana memecoin scanner graded on 1-minute candles. No wallet, no keys, no real trades. Not advice.",
+    "published_at": "2026-12-18T02:39:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "88eb74b7d762caa306171ebb",
+    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:44.275679+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nirholas",
+    "owner_url": "https://github.com/nirholas",
+    "url": "https://github.com/nirholas/x402-bridge",
+    "title": "nirholas/x402-bridge",
+    "evidence": "MCP stdio bridge that turns x402-paid HTTP endpoints into agent tools with automatic payment and spend caps.",
+    "published_at": "2026-12-18T23:27:29+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 9,
+      "forks": 0
+    },
+    "score": 70,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payments, payment, bridge",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fac6952d2505051443976df1",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.225300+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nirholas",
+    "owner_url": "https://github.com/nirholas",
+    "url": "https://github.com/nirholas/agenti",
+    "title": "nirholas/agenti",
+    "evidence": "MCP server and TypeScript SDK that give AI agents crypto wallets and x402 payments. Pay APIs, check balances, receive USDC, read market data and trade on Solana. Works with Claude, Cursor, Windsurf and any MCP client. EVM and Solana.",
+    "published_at": "2026-12-18T23:19:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 87,
+      "forks": 23
+    },
+    "score": 70,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet, payments, payment",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "55004bc1114baea63fa213c2",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.386605+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -14662,34 +14891,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@4carakter",
-    "owner_url": "https://github.com/4carakter",
-    "url": "https://github.com/4carakter/cekdulu",
-    "title": "4carakter/cekdulu",
-    "evidence": "CekDulu: paste a Solana token address, get a red/yellow/green safety check in plain Indonesian and rupiah, powered by CoinGecko onchain data. Built for the Superteam Long Tail Consumer Apps track.",
-    "published_at": "2026-12-17T15:08:09+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "706f1e5d44adea07375f4432",
-    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@subsquid",
     "owner_url": "https://github.com/subsquid",
     "url": "https://github.com/subsquid/pipes-sdk",
@@ -14711,89 +14912,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "03f0c1cf167e2ede24f7feff",
     "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@PaulieB14",
-    "owner_url": "https://github.com/PaulieB14",
-    "url": "https://github.com/PaulieB14/solana-substreams-sink-demo",
-    "title": "PaulieB14/solana-substreams-sink-demo",
-    "evidence": "Indexer-in-a-box demo: Solana Substreams SQL sink + GraphQL + REST/SQL + signed finalized-block checkpoints (Horizon RFC)",
-    "published_at": "2026-12-17T19:49:44+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ec11eaa4d8009c9cca56a79c",
-    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@FBI0101",
-    "owner_url": "https://github.com/FBI0101",
-    "url": "https://github.com/FBI0101/1fiicoin",
-    "title": "FBI0101/1fiicoin",
-    "evidence": "1fiicoin — Moeda Paralela. Token meme na Solana Devnet (testnet, sem valor real).",
-    "published_at": "2026-12-17T19:49:13+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: testnet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "f91a2df7c0374c561c907c6c",
-    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@whollycrypto-com",
-    "owner_url": "https://github.com/whollycrypto-com",
-    "url": "https://github.com/whollycrypto-com/whollycrypto-swift-sdk",
-    "title": "whollycrypto-com/whollycrypto-swift-sdk",
-    "evidence": "Public Swift SDK for using WhollyCrypto self-hosted crypto merchant API in Xcode iOS Official WooCommerce Plugin for WhollyCrypto to receive crypto like Bitcoin, Ethereum, Solana, USDT, USDC in your iOS app",
-    "published_at": "2026-12-17T19:55:32+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app, sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "93452be209ad89d1a9484060",
-    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -14875,62 +14993,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "86e4507a19e5398b17055c25",
     "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@XRPLNick",
-    "owner_url": "https://github.com/XRPLNick",
-    "url": "https://github.com/XRPLNick/superdex",
-    "title": "XRPLNick/superdex",
-    "evidence": "Autonomous 9-chain native BFT DEX on Evernode — hybrid CLOB, slip-based AMM, atomic multi-hop routing & serverless terminal across BTC, LTC, SOL, ALGO, NEAR, ADA, XRP/RLUSD, XAH/EVR & XLM/USDC.",
-    "published_at": "2026-12-18T02:23:09+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "9728ba2a5394ba686459982d",
-    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Demarko723",
-    "owner_url": "https://github.com/Demarko723",
-    "url": "https://github.com/Demarko723/meme-desk",
-    "title": "Demarko723/meme-desk",
-    "evidence": "Paper-only research: a rules-based Solana memecoin scanner graded on 1-minute candles. No wallet, no keys, no real trades. Not advice.",
-    "published_at": "2026-12-18T02:39:41+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "88eb74b7d762caa306171ebb",
-    "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -15069,6 +15131,90 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "e21fda1452d591a1b459b18b",
     "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@subhdotsol",
+    "owner_url": "https://github.com/subhdotsol",
+    "url": "https://github.com/subhdotsol/solana-ml-dsa-quest",
+    "title": "subhdotsol/solana-ml-dsa-quest",
+    "evidence": "maybe we turn it into a wallet",
+    "published_at": "2026-12-18T23:40:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f10db1a6359d774eb156ee46",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cozmarazvan12-rgb",
+    "owner_url": "https://github.com/cozmarazvan12-rgb",
+    "url": "https://github.com/cozmarazvan12-rgb/solana-desk-app",
+    "title": "cozmarazvan12-rgb/solana-desk-app",
+    "evidence": "Solana copy-trading desk phone app",
+    "published_at": "2026-12-18T23:41:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "df3b4cb76d113ee680db1e39",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@quantbloc",
+    "owner_url": "https://github.com/quantbloc",
+    "url": "https://github.com/quantbloc/quantbloc-skill",
+    "title": "quantbloc/quantbloc-skill",
+    "evidence": "Claude skill for the QuantBloc MCP connector: Solana pump.fun wallet research",
+    "published_at": "2026-12-18T23:05:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "14b308c7c3c1be1ed8f72acb",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

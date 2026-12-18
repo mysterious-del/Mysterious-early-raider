@@ -4203,7 +4203,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.535782+00:00"
   },
   "03f0c1cf167e2ede24f7feff": {
     "url": "https://github.com/subsquid/pipes-sdk",
@@ -4257,21 +4258,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.677247+00:00"
   },
   "f91a2df7c0374c561c907c6c": {
     "url": "https://github.com/FBI0101/1fiicoin",
     "source": "GitHub",
     "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.838545+00:00"
   },
   "93452be209ad89d1a9484060": {
     "url": "https://github.com/whollycrypto-com/whollycrypto-swift-sdk",
     "source": "GitHub",
     "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.979947+00:00"
   },
   "4f463c229087506d124639cf": {
     "url": "https://github.com/botwallet-co/botwallet-sign",
@@ -4315,14 +4319,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:44.132368+00:00"
   },
   "88eb74b7d762caa306171ebb": {
     "url": "https://github.com/Demarko723/meme-desk",
     "source": "GitHub",
     "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:44.275679+00:00"
   },
   "1dca6924d07906c4562ea657": {
     "url": "https://github.com/croncowboy/croncowboy",
@@ -4365,6 +4371,43 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "fac6952d2505051443976df1": {
+    "url": "https://github.com/nirholas/x402-bridge",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "score": 70,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.225300+00:00"
+  },
+  "55004bc1114baea63fa213c2": {
+    "url": "https://github.com/nirholas/agenti",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "score": 70,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T23:41:43.386605+00:00"
+  },
+  "f10db1a6359d774eb156ee46": {
+    "url": "https://github.com/subhdotsol/solana-ml-dsa-quest",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "df3b4cb76d113ee680db1e39": {
+    "url": "https://github.com/cozmarazvan12-rgb/solana-desk-app",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "14b308c7c3c1be1ed8f72acb": {
+    "url": "https://github.com/quantbloc/quantbloc-skill",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
