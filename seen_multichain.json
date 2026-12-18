@@ -3970,7 +3970,7 @@
     "repository": "https://github.com/G-ojies/graveyard-backtest"
   },
   "dd2257c26ad58003c26a3a63": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146420+00:00",
     "repository": "https://github.com/G-ojies/launch-survival"
   },
@@ -8203,5 +8203,130 @@
     "sent": false,
     "first_seen_at": "2026-12-17T19:42:45.154810+00:00",
     "repository": "https://github.com/jamdeoa/NeuralNFTLending"
+  },
+  "c91550c91acd980b849bf161": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448556+00:00",
+    "repository": "https://github.com/loanr-protocol/loanr"
+  },
+  "cfa550a86b3fdb97496908a0": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T00:29:20.448577+00:00",
+    "repository": "https://github.com/NubsCarson/weights.sol"
+  },
+  "e2f7edfcf8689708b2ca72e1": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448583+00:00",
+    "repository": "https://github.com/Masque999/u-tidy-panda-57-1115-free-solana-e325f39e"
+  },
+  "45fac588f3a5f9a3a87d177a": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T00:29:20.448588+00:00",
+    "repository": "https://github.com/ndrsyhptr/solana-bars-trend-rotation"
+  },
+  "ed6e1066aab68909a7cfec14": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T00:29:20.448591+00:00",
+    "repository": "https://github.com/hzpwe/one-tx-arcade"
+  },
+  "24e58ec4d48fe9f06afc437a": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T00:29:20.448595+00:00",
+    "repository": "https://github.com/Onefine8/shieldlink-bnb"
+  },
+  "5b0d54c1be1d8c4d20295c7d": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448598+00:00",
+    "repository": "https://github.com/mbeeler-dev/quorum-trading-desk"
+  },
+  "262112b1ca655f5868909089": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448601+00:00",
+    "repository": "https://github.com/pacho007/terminal-site"
+  },
+  "ab7e14f285eef90e7a64098c": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T00:29:20.448604+00:00",
+    "repository": "https://github.com/GexiLabs/gexi-contracts"
+  },
+  "b88c14940334f019582dbf4f": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448609+00:00",
+    "repository": "https://github.com/princeharrusilan-hue/Voting_System_ChainVote"
+  },
+  "72595d73a13550f5025671d2": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T00:29:20.448613+00:00",
+    "repository": "https://github.com/andreolf/7702-delegation-census"
+  },
+  "f08cb192db00f4628f7a35aa": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448616+00:00",
+    "repository": "https://github.com/sayfmuhammad863/zec-topup-bnb"
+  },
+  "27c920055614a3e4a2d56b18": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448619+00:00",
+    "repository": "https://github.com/nelsenwiliam/makefun-solana-bars-sprint"
+  },
+  "bf2d3dc9f906091af638c267": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T00:29:20.448623+00:00",
+    "repository": "https://github.com/Selliksss/bankr-blockchain-iq-skills"
+  },
+  "7a42554372b668b197aba5a9": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448626+00:00",
+    "repository": "https://github.com/sabiudardai-hue/abuldst-ai-narrative-agent"
+  },
+  "1a80b7f59ae0db2371288f1e": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448629+00:00",
+    "repository": "https://github.com/cryptorecceh/u-tidy-panda-57-1115-free-solana-e325f39e"
+  },
+  "67ce109bf5e7f35079ce0d69": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448634+00:00",
+    "repository": "https://github.com/aidenrichtwitter-glitch/opengrid-docs"
+  },
+  "41e3d8c9ede92f6b9c3c1e8e": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448638+00:00",
+    "repository": "https://github.com/ALDI19999/solperp-radar"
+  },
+  "4a404ad5f361b87e8092c82e": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448643+00:00",
+    "repository": "https://github.com/asmil-yul/makefun-solana-bars-sprint"
+  },
+  "261ac452ea3e38119c9d74db": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448647+00:00",
+    "repository": "https://github.com/sayfmuhammad863/nym-rpc-privacy"
+  },
+  "656fc541804df7fa3d702d0c": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448651+00:00",
+    "repository": "https://github.com/Hahashul/escrow-dapp"
+  },
+  "358c2489d71e9b4de9fbcbcf": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448654+00:00",
+    "repository": "https://github.com/Hassnainkhan1249/medichain-blockchain-medical-records"
+  },
+  "59d16b9dc8308d42c8c1f049": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448658+00:00",
+    "repository": "https://github.com/quantumbridge-org/QuantumBridge"
+  },
+  "a96cacf05bcb61c1b3985637": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448662+00:00",
+    "repository": "https://github.com/ahmedosama96ps-maker/cyberchain-blockchain-dapp"
+  },
+  "cbaf222bfcb0647a87a835df": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T00:29:20.448666+00:00",
+    "repository": "https://github.com/ketong112/quietill-nym"
   }
 }
