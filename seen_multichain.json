@@ -4020,7 +4020,7 @@
     "repository": "https://github.com/e2289450629/web3guard-mcp"
   },
   "5c6b35498a396ceb1c64c1ac": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146479+00:00",
     "repository": "https://github.com/nearbycoder/lost-ethereum"
   },
@@ -4030,7 +4030,7 @@
     "repository": "https://github.com/joriarmbruster-ethichub/web4wallet"
   },
   "c51a6f1d8fb1457f80b4e54f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T11:45:48.146485+00:00",
     "repository": "https://github.com/thevisualxperience/tvx-music-contracts"
   },
@@ -4095,7 +4095,7 @@
     "repository": "https://github.com/zyj3057459828-rgb/solana-graveyard"
   },
   "dd2d6f21cb878afc8e838289": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344730+00:00",
     "repository": "https://github.com/bigrender/pq-wallet"
   },
@@ -4110,7 +4110,7 @@
     "repository": "https://github.com/katok666/solana-onchain-whale-radar"
   },
   "d289a4a7606bbc7f10512926": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344736+00:00",
     "repository": "https://github.com/dede-inc/solana-narrative-radar"
   },
@@ -8693,5 +8693,170 @@
     "sent": false,
     "first_seen_at": "2026-12-18T17:40:55.888450+00:00",
     "repository": "https://github.com/m-yusufuysal/baseguard-skills"
+  },
+  "7ef2e99b6c640c5b457b049a": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T21:54:02.056964+00:00",
+    "repository": "https://github.com/Soyalb3rt/ascension-network"
+  },
+  "96a4d128513bef6655cf9447": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.056980+00:00",
+    "repository": "https://github.com/Rustem38/insiders-bot"
+  },
+  "e7210bde18cdad62e88c3371": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.056985+00:00",
+    "repository": "https://github.com/yipyipperton/onchain-trade-explainer"
+  },
+  "d3f4873a9af8d2fdd5b968ae": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.056988+00:00",
+    "repository": "https://github.com/sujeetkulkarni668/deadmanwallet"
+  },
+  "436c397271c28a2fe94eb723": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T21:54:02.056990+00:00",
+    "repository": "https://github.com/subhdotsol/solana-ml-dsa-quest"
+  },
+  "cacc1aca52a63af04921c9cf": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.056994+00:00",
+    "repository": "https://github.com/jesterkeri/solbrief"
+  },
+  "a977edbe1d84f3b250a9646e": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.056996+00:00",
+    "repository": "https://github.com/Project-Solutions-2026/Vault"
+  },
+  "1cd7422a70cd0c07b781aa0c": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.056999+00:00",
+    "repository": "https://github.com/DuyPham111/speedrun-ch3-dice-game"
+  },
+  "c58f7f32110145f74fff37f9": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057001+00:00",
+    "repository": "https://github.com/DuyPham111/speedrun-ch4-dex"
+  },
+  "dc78dfe8a046d53c347065b7": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057004+00:00",
+    "repository": "https://github.com/clarkai966/Awesome-Telegram-Crypto-AI-Tech-Channels"
+  },
+  "1f01832265e2c7850b5fe874": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057007+00:00",
+    "repository": "https://github.com/yehochanan1/Parish"
+  },
+  "4058cb25e91d68e1d28fd409": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T21:54:02.057011+00:00",
+    "repository": "https://github.com/BastianMIllan/MindVerse"
+  },
+  "d2c6b2f2149a0e3f9ad33926": {
+    "sent": true,
+    "first_seen_at": "2026-12-18T21:54:02.057014+00:00",
+    "repository": "https://github.com/BastianMIllan/DecentraMind"
+  },
+  "997a00de50eeef54a905ddd1": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057018+00:00",
+    "repository": "https://github.com/maddexr16/Kestrel"
+  },
+  "431db9c1f0a2b902547b8122": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057021+00:00",
+    "repository": "https://github.com/robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana"
+  },
+  "fe40d5872f6ff8436f12ecb6": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057024+00:00",
+    "repository": "https://github.com/dettox/BlockNFTCompliance"
+  },
+  "a29e66197d698934d63b6e56": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057028+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3795-build-python-3-11-cli"
+  },
+  "1cee0fc01af496f2fc88b159": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057032+00:00",
+    "repository": "https://github.com/dadiengalfred/rift-relics"
+  },
+  "e85674b636335550ddade483": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057036+00:00",
+    "repository": "https://github.com/ajidayubi/u-tidy-panda-57-1115-free-solana-e325f39e"
+  },
+  "afa84a80c408e34091c24093": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057039+00:00",
+    "repository": "https://github.com/andrean9/solana-dd-agent"
+  },
+  "6b37341e1e0e8ebd949fc43c": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057043+00:00",
+    "repository": "https://github.com/softozhik/study-evm-mcp"
+  },
+  "ce4d79673e88b3c9d2d31d0e": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057046+00:00",
+    "repository": "https://github.com/softozhik/study-viem-bot"
+  },
+  "02a0721608a798978cfcf67b": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057049+00:00",
+    "repository": "https://github.com/dogsme/tirai-bnb"
+  },
+  "dc3e5e48f42e6655252a179f": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057053+00:00",
+    "repository": "https://github.com/wwwaang3/shroudflap-bnb"
+  },
+  "3c9b3132a9b7f161551321ee": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057056+00:00",
+    "repository": "https://github.com/wwwaang3/veilmeme-bnb"
+  },
+  "9b783d9bd93f245dc0c12f2e": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057059+00:00",
+    "repository": "https://github.com/frangio/ecrecover-calls"
+  },
+  "6704a7b5a942b5bd623211c9": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057062+00:00",
+    "repository": "https://github.com/ddboy19912/bonded"
+  },
+  "d29e0211a07b12b78e0a0ced": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057066+00:00",
+    "repository": "https://github.com/janitestkr-collab/zecseal"
+  },
+  "34d6c67545f682980496eba5": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057070+00:00",
+    "repository": "https://github.com/jeffreylims/addressbill"
+  },
+  "93fe6000236b375f972cb414": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057073+00:00",
+    "repository": "https://github.com/boowenchen/twofold"
+  },
+  "520944fc783c245dddc88e04": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057077+00:00",
+    "repository": "https://github.com/boowenchen/quietmark"
+  },
+  "519fa977f71026fe229f10d9": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057080+00:00",
+    "repository": "https://github.com/wwwaang3/noirfuel-bnb"
+  },
+  "078cd950375b5c6f5e09cdd7": {
+    "sent": false,
+    "first_seen_at": "2026-12-18T21:54:02.057083+00:00",
+    "repository": "https://github.com/zinebchaq/DiplomaVerification-Blockchain"
   }
 }
