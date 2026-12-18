@@ -3975,7 +3975,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:18.704903+00:00"
   },
   "3844dfd24b15244d77a732aa": {
     "url": "https://github.com/Smurfetc/solana-memecoin-calls-dataset",
@@ -4029,21 +4030,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:18.957935+00:00"
   },
   "984f1fea4db579099980f45e": {
     "url": "https://github.com/damir1233212/dlmm-pro-wallets",
     "source": "GitHub",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.196133+00:00"
   },
   "311dddecb6b550c92fbfc6b7": {
     "url": "https://github.com/vedanshio/cash-register",
     "source": "GitHub",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.403550+00:00"
   },
   "3c98165799740f6ec7e758c4": {
     "url": "https://github.com/burnrate-ai/burnrate-shield",
@@ -4127,21 +4131,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.607449+00:00"
   },
   "f4f25dfc6737623f33338262": {
     "url": "https://github.com/usainbluntmx/the-vault",
     "source": "GitHub",
     "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.848719+00:00"
   },
   "0c1e06af8e0b53a100b714ac": {
     "url": "https://github.com/PerkOS-xyz/Tadashi",
     "source": "GitHub",
     "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:20.060395+00:00"
   },
   "f525266ce43b32ea55af9346": {
     "url": "https://github.com/escro-ai/escro.ai",
@@ -4322,6 +4329,42 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f15487a22f04704182e9fb84": {
+    "url": "https://github.com/nirholas/three.ws",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "score": 66,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:18.494358+00:00"
+  },
+  "3fd1e4f59260c0ef29b3c1b4": {
+    "url": "https://github.com/Riansherin/candle-clash-magicblock",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "49ebf6a0edacf2975bb62ad8": {
+    "url": "https://github.com/damien15-5/ray-seeker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c3351a8b087a1f8e8eef3eac": {
+    "url": "https://github.com/beacon-web3/beacon",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "e21fda1452d591a1b459b18b": {
+    "url": "https://github.com/Achyuth777/argus-ai",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }

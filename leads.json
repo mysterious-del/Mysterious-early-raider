@@ -13102,6 +13102,236 @@
   },
   {
     "source": "GitHub",
+    "handle": "@jackmania-bahlil",
+    "owner_url": "https://github.com/jackmania-bahlil",
+    "url": "https://github.com/jackmania-bahlil/watchdog-arena",
+    "title": "jackmania-bahlil/watchdog-arena",
+    "evidence": "Watchdog Arena — Play the Market prediction game from Long-Tail Watchdog alerts, seeded by MagicBlock VRF on Solana devnet",
+    "published_at": "2026-12-16T01:27:59+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9366101f9e17cc8b34931727",
+    "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:18.704903+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cosmicsplendor",
+    "owner_url": "https://github.com/cosmicsplendor",
+    "url": "https://github.com/cosmicsplendor/LongshotArena",
+    "title": "cosmicsplendor/LongshotArena",
+    "evidence": "no loss crypto prediction league. simulate trades. climb the leaderboard. earn prizes in usdc. product of coingecko x superteam longtail hackathon. built on solana.",
+    "published_at": "2026-12-16T12:40:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: product",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1ac9de9f340301a4911b4f86",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:18.957935+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@damir1233212",
+    "owner_url": "https://github.com/damir1233212",
+    "url": "https://github.com/damir1233212/dlmm-pro-wallets",
+    "title": "damir1233212/dlmm-pro-wallets",
+    "evidence": "Public directory of Solana wallets interacting with Meteora DLMM Pro (dPro1D5...)",
+    "published_at": "2026-12-16T12:49:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "984f1fea4db579099980f45e",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.196133+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@vedanshio",
+    "owner_url": "https://github.com/vedanshio",
+    "url": "https://github.com/vedanshio/cash-register",
+    "title": "vedanshio/cash-register",
+    "evidence": "CiteSignal — white-label AI-visibility audits for agencies, plus crypto-native tools for solo operators. BTC/ETH/SOL, keyless on-chain confirmation. Live: https://vedanshio.github.io/cash-register/",
+    "published_at": "2026-12-16T12:50:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "311dddecb6b550c92fbfc6b7",
+    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.403550+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@viper402dev",
+    "owner_url": "https://github.com/viper402dev",
+    "url": "https://github.com/viper402dev/viper402",
+    "title": "viper402dev/viper402",
+    "evidence": "Solana x402 V2 Pre-Trade Token Safety & Swap Routing API + MCP Server",
+    "published_at": "2026-12-17T01:41:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b385de6b60b8eb7ae94d2e05",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.607449+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@usainbluntmx",
+    "owner_url": "https://github.com/usainbluntmx",
+    "url": "https://github.com/usainbluntmx/the-vault",
+    "title": "usainbluntmx/the-vault",
+    "evidence": "Trading application created using the MagicBlock stack on Solana",
+    "published_at": "2026-12-17T01:22:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f4f25dfc6737623f33338262",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:19.848719+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@PerkOS-xyz",
+    "owner_url": "https://github.com/PerkOS-xyz",
+    "url": "https://github.com/PerkOS-xyz/Tadashi",
+    "title": "PerkOS-xyz/Tadashi",
+    "evidence": "Check a tokenized stock on Solana before you buy it: can a normal wallet buy it, what can the issuer do, and how much you pay over the estimated close. With a receipt anyone can verify. Built by PerkOS.",
+    "published_at": "2026-12-17T01:20:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0c1e06af8e0b53a100b714ac",
+    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:20.060395+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nirholas",
+    "owner_url": "https://github.com/nirholas",
+    "url": "https://github.com/nirholas/three.ws",
+    "title": "nirholas/three.ws",
+    "evidence": "Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet.",
+    "published_at": "2026-12-18T08:44:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 309,
+      "forks": 92
+    },
+    "score": 66,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f15487a22f04704182e9fb84",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-18T08:50:18.494358+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -14325,34 +14555,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@jackmania-bahlil",
-    "owner_url": "https://github.com/jackmania-bahlil",
-    "url": "https://github.com/jackmania-bahlil/watchdog-arena",
-    "title": "jackmania-bahlil/watchdog-arena",
-    "evidence": "Watchdog Arena — Play the Market prediction game from Long-Tail Watchdog alerts, seeded by MagicBlock VRF on Solana devnet",
-    "published_at": "2026-12-16T01:27:59+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "9366101f9e17cc8b34931727",
-    "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@Smurfetc",
     "owner_url": "https://github.com/Smurfetc",
     "url": "https://github.com/Smurfetc/solana-memecoin-calls-dataset",
@@ -14375,89 +14577,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "3844dfd24b15244d77a732aa",
     "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@cosmicsplendor",
-    "owner_url": "https://github.com/cosmicsplendor",
-    "url": "https://github.com/cosmicsplendor/LongshotArena",
-    "title": "cosmicsplendor/LongshotArena",
-    "evidence": "no loss crypto prediction league. simulate trades. climb the leaderboard. earn prizes in usdc. product of coingecko x superteam longtail hackathon. built on solana.",
-    "published_at": "2026-12-16T12:40:08+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: product",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "1ac9de9f340301a4911b4f86",
-    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@damir1233212",
-    "owner_url": "https://github.com/damir1233212",
-    "url": "https://github.com/damir1233212/dlmm-pro-wallets",
-    "title": "damir1233212/dlmm-pro-wallets",
-    "evidence": "Public directory of Solana wallets interacting with Meteora DLMM Pro (dPro1D5...)",
-    "published_at": "2026-12-16T12:49:17+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "984f1fea4db579099980f45e",
-    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@vedanshio",
-    "owner_url": "https://github.com/vedanshio",
-    "url": "https://github.com/vedanshio/cash-register",
-    "title": "vedanshio/cash-register",
-    "evidence": "CiteSignal — white-label AI-visibility audits for agencies, plus crypto-native tools for solo operators. BTC/ETH/SOL, keyless on-chain confirmation. Live: https://vedanshio.github.io/cash-register/",
-    "published_at": "2026-12-16T12:50:09+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payments, payment",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "311dddecb6b550c92fbfc6b7",
-    "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -14538,90 +14657,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "ce92fe5295fd349f806d26f1",
     "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@viper402dev",
-    "owner_url": "https://github.com/viper402dev",
-    "url": "https://github.com/viper402dev/viper402",
-    "title": "viper402dev/viper402",
-    "evidence": "Solana x402 V2 Pre-Trade Token Safety & Swap Routing API + MCP Server",
-    "published_at": "2026-12-17T01:41:39+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "b385de6b60b8eb7ae94d2e05",
-    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@usainbluntmx",
-    "owner_url": "https://github.com/usainbluntmx",
-    "url": "https://github.com/usainbluntmx/the-vault",
-    "title": "usainbluntmx/the-vault",
-    "evidence": "Trading application created using the MagicBlock stack on Solana",
-    "published_at": "2026-12-17T01:22:23+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "f4f25dfc6737623f33338262",
-    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@PerkOS-xyz",
-    "owner_url": "https://github.com/PerkOS-xyz",
-    "url": "https://github.com/PerkOS-xyz/Tadashi",
-    "title": "PerkOS-xyz/Tadashi",
-    "evidence": "Check a tokenized stock on Solana before you buy it: can a normal wallet buy it, what can the issuer do, and how much you pay over the estimated close. With a receipt anyone can verify. Built by PerkOS.",
-    "published_at": "2026-12-17T01:20:10+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "0c1e06af8e0b53a100b714ac",
-    "first_seen_at": "2026-12-17T01:55:52.437060+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -14924,6 +14959,116 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "1dca6924d07906c4562ea657",
     "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Riansherin",
+    "owner_url": "https://github.com/Riansherin",
+    "url": "https://github.com/Riansherin/candle-clash-magicblock",
+    "title": "Riansherin/candle-clash-magicblock",
+    "evidence": "Candle Clash — 60-second Play the Market game for MagicBlock Solana Blitz v11 (VRF-seeded rounds, Ephemeral Rollup session design)",
+    "published_at": "2026-12-18T08:48:03+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3fd1e4f59260c0ef29b3c1b4",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@damien15-5",
+    "owner_url": "https://github.com/damien15-5",
+    "url": "https://github.com/damien15-5/ray-seeker",
+    "title": "damien15-5/ray-seeker",
+    "evidence": "Ray — highlight any Solana CA in X/Telegram, get a live CoinGecko safety X-ray, and mirror-trade on Devnet via Mobile Wallet Adapter. Solana Mobile Seeker track.",
+    "published_at": "2026-12-18T08:19:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "49ebf6a0edacf2975bb62ad8",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@beacon-web3",
+    "owner_url": "https://github.com/beacon-web3",
+    "url": "https://github.com/beacon-web3/beacon",
+    "title": "beacon-web3/beacon",
+    "evidence": "Books-first discovery and reputation marketplace on Solana, where curators stake conviction behind recommendations and supporters build public discovery history.",
+    "published_at": "2026-12-18T08:48:03+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: marketplace",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c3351a8b087a1f8e8eef3eac",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Achyuth777",
+    "owner_url": "https://github.com/Achyuth777",
+    "url": "https://github.com/Achyuth777/argus-ai",
+    "title": "Achyuth777/argus-ai",
+    "evidence": "Argus AI guardian for Solana DeFi positions",
+    "published_at": "2026-12-18T08:46:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e21fda1452d591a1b459b18b",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
