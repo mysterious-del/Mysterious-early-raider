@@ -403,7 +403,7 @@ def candidate(item):
         return None
 
     score = 35
-        reasons = [
+    reasons = [
         "Project-owner language detected"
         if owner_signal
         else "Launch/token evidence detected without explicit owner wording"
