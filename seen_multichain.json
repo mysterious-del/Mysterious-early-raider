@@ -4180,7 +4180,7 @@
     "repository": "https://github.com/identity-md-launches/goal-3673-https-qubitcats-com-market-nft-claim-qua"
   },
   "22bd413f518288325cf13a13": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344765+00:00",
     "repository": "https://github.com/Shijas786/guildhall"
   },
@@ -4200,12 +4200,12 @@
     "repository": "https://github.com/Madhumitha-v-66/Blockchain-Milestone-based-Crowdfunding-Platform-"
   },
   "4c3ad5c49b0abe6907c68db6": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344773+00:00",
     "repository": "https://github.com/ivanmolto/understudy"
   },
   "174dd03117ffc48159571cfa": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344775+00:00",
     "repository": "https://github.com/patrick-steve/soter"
   },
@@ -8963,5 +8963,145 @@
     "sent": false,
     "first_seen_at": "2026-12-19T05:00:23.501589+00:00",
     "repository": "https://github.com/ssgkgk1-sketch/bongtu"
+  },
+  "d542c43f0852298c89b76bc7": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486808+00:00",
+    "repository": "https://github.com/novastra-labs/aurora-bot"
+  },
+  "2aa2bf28d7442a010c4d4881": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T11:55:44.486834+00:00",
+    "repository": "https://github.com/Anekenonso/SpendGate"
+  },
+  "c78be6b500d241ba837fc822": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486839+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3811-deliver-modelhub-web-hugging-face-style"
+  },
+  "73ccc8a812a1038bf9d3559d": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486841+00:00",
+    "repository": "https://github.com/SQKhanh/hq-nullalpha"
+  },
+  "4673c8c5c75b30177bb219d4": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486844+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3809-build-modelhub-web-static-ipfs-deployabl"
+  },
+  "ccf6f2fc00e61db454067db0": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T11:55:44.486846+00:00",
+    "repository": "https://github.com/Lean-Client/lean-rattle"
+  },
+  "1727f5a554a3f5a8e85f096d": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486848+00:00",
+    "repository": "https://github.com/israelinxy/liquidity-pool-uniswap-v2"
+  },
+  "26315e642c6bc5783e7694ff": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486851+00:00",
+    "repository": "https://github.com/Ivantech21/CryptoNFTEscrow"
+  },
+  "e30aa3aae93c2ff4cfe8c182": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T11:55:44.486853+00:00",
+    "repository": "https://github.com/lopeselio/seeker-three"
+  },
+  "35a89cdca5c136f695b62083": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T11:55:44.486855+00:00",
+    "repository": "https://github.com/brouiht-ui/wraith"
+  },
+  "dc4a532a647fe05929ca1421": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T11:55:44.486858+00:00",
+    "repository": "https://github.com/ajfaysal/guardrailpay"
+  },
+  "a2a38ed18868f81877e84aa4": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486860+00:00",
+    "repository": "https://github.com/Marindra2001/TokenNFTAuth"
+  },
+  "69c554967d3646dc20b05849": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486862+00:00",
+    "repository": "https://github.com/CempakaAceh/longtail-scout-solana-agent"
+  },
+  "5419c984b118ed61ee6b69b8": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486865+00:00",
+    "repository": "https://github.com/ritanurwahyuni/NeuralNFTAuth"
+  },
+  "7e9e96145a1b0e30ee0f12a0": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486867+00:00",
+    "repository": "https://github.com/Marindra2001/BlockNFTAuth"
+  },
+  "00d87f0026c78a492aeb137b": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486869+00:00",
+    "repository": "https://github.com/Ivantech21/TokenNFTIdentity"
+  },
+  "af418c2152bcb282b36721e0": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486873+00:00",
+    "repository": "https://github.com/ledgerform/ledgerform"
+  },
+  "7ec600fbae1ff4fe76ed2de1": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486877+00:00",
+    "repository": "https://github.com/0xpochita/claire"
+  },
+  "c67dadcb457258c113627c83": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486880+00:00",
+    "repository": "https://github.com/Sarvagya1405/ChainTrust-AI"
+  },
+  "1677e4b8f6ded91e70b4eac6": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486902+00:00",
+    "repository": "https://github.com/Zerovant-Labs/orbitra"
+  },
+  "ad46646fc198553300b43a19": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486904+00:00",
+    "repository": "https://github.com/Rush69/shielded-agent-rpc"
+  },
+  "bf921676747e012406cd7d2e": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486907+00:00",
+    "repository": "https://github.com/fatimaaikramm/NUSTSwap"
+  },
+  "3a593321407b28d3921fab17": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486910+00:00",
+    "repository": "https://github.com/n-a-n-d-a-n/ScholarStream"
+  },
+  "2fbdf1311f0c201aed8a3071": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486913+00:00",
+    "repository": "https://github.com/eth-base-bridge/eth-to-base-bridge"
+  },
+  "b0198f4a84c41df5fde74adc": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486916+00:00",
+    "repository": "https://github.com/LaxmanSRawat/quarters"
+  },
+  "b466bcd33a036e97aa931bf2": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486919+00:00",
+    "repository": "https://github.com/quantumkets385/eth-pq-exposure"
+  },
+  "303e853453787faf007128ad": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486921+00:00",
+    "repository": "https://github.com/DontFoldBB/rescue-usdc-permit"
+  },
+  "591f2ad018640170a74d533d": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T11:55:44.486924+00:00",
+    "repository": "https://github.com/sidecoo/quietmark"
   }
 }
