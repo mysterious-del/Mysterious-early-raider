@@ -297,53 +297,150 @@ def sorsa_search(stats):
         return []
 
 
+
 def candidate(item):
     handle = get_handle(item.get("url", ""))
     if not handle:
         return None
-    evidence = clean(item.get("title", "") + " " + item.get("snippet", ""))
+
+    evidence = clean(
+        item.get("title", "") + " " + item.get("snippet", "")
+    )
     lower = evidence.lower()
-    if any(word in lower for word in NOISE):
+    handle_lower = handle.lower()
+
+    # Reject obvious noise and third-party promotion.
+    promo_signals = [
+        "top crypto projects", "best crypto projects",
+        "check out this project", "don't miss this",
+        "alpha call", "gem alert", "signals",
+        "airdrop hunters", "listing alert",
+        "presale list", "launchpad listing",
+        "token launches today", "new launches today",
+        "retweet to win", "follow and retweet"
+    ]
+
+    if any(word in lower for word in NOISE + promo_signals):
         return None
+
+    # Avoid major platforms, listing services and news accounts.
+    excluded_handles = {
+        "gempad_app", "coinradarnews", "solana",
+        "ethereum", "base", "bnbchain", "sui",
+        "arbitrum", "optimism", "avax", "0xpolygon",
+        "pumpfun", "raydium", "jupiterexchange"
+    }
+
+    if handle_lower in excluded_handles:
+        return None
+
+    followers = item.get("followers")
+    if isinstance(followers, int) and followers > 10000:
+        return None
+
     launch = [word for word in LAUNCH_WORDS if word in lower]
     utility = [word for word in UTILITY_WORDS if word in lower]
+
     token_terms = [
-        word for word in ["token", "memecoin", "meme coin", "ticker", "contract address",
-                          "ca soon", "presale", "tge", "tokenomics"] if word in lower
+        word for word in [
+            "token", "memecoin", "meme coin", "ticker",
+            "contract address", "ca soon", "presale",
+            "tge", "tokenomics"
+        ] if word in lower
     ]
+
     chains = [word for word in CHAIN_WORDS if word in lower]
-    if not (launch or utility) or not any(word in lower for word in PROJECT_WORDS):
+
+    if not (launch or utility):
         return None
-    score = 30
-    reasons = []
-    followers = item.get("followers")
+
+    if not any(word in lower for word in PROJECT_WORDS):
+        return None
+
+    # Look for signs the account is speaking for its own project.
+    owner_signals = [
+        "our token", "our project", "our presale",
+        "our launch", "our tge", "our contract",
+        "we are launching", "we're launching",
+        "we will launch", "we'll launch",
+        "we are building", "we're building",
+        "we are preparing", "we're preparing",
+        "announcing our", "introducing our",
+        "we built", "our tokenomics",
+        "official launch", "official account"
+    ]
+
+    owner_signal = any(word in lower for word in owner_signals)
+
+    # Reject commentary accounts unless the post has project-owner evidence.
+    third_party_signals = [
+        "they are launching", "they're launching",
+        "this project is launching",
+        "check their profile", "follow them",
+        "the team announced", "dev announced",
+        "another project", "someone launched"
+    ]
+
+    if any(word in lower for word in third_party_signals):
+        if not owner_signal:
+            return None
+
+    # Require stronger evidence for a low-noise project lead.
+    if not owner_signal:
+        return None
+
+    score = 35
+    reasons = ["Project-owner language detected in source evidence"]
+
     if isinstance(followers, int):
         if followers <= 200:
-            score += 8
-            reasons.append(f"Low-visibility account: {followers} followers reported by source")
+            score += 25
+            reasons.append(
+                f"Very low visibility: {followers} followers"
+            )
         elif followers <= 500:
-            score += 4
-            reasons.append(f"Small account: {followers} followers reported by source")
+            score += 18
+            reasons.append(
+                f"Low visibility: {followers} followers"
+            )
+        elif followers <= 2000:
+            score += 8
+            reasons.append(
+                f"Smaller account: {followers} followers"
+            )
+
     if launch:
-        score += min(30, 10 + 4 * len(launch))
-        reasons.append("Launch or memecoin language in post evidence")
+        score += min(25, 10 + 3 * len(launch))
+        reasons.append("Token launch evidence detected")
+
     if utility:
         score += 15
-        reasons.append("Possible utility project with a token/TGE signal")
+        reasons.append("Possible utility project with token/TGE evidence")
+
     if token_terms:
-        score += min(15, 4 * len(token_terms))
-        reasons.append("Token-related evidence")
+        score += min(12, 3 * len(token_terms))
+        reasons.append("Token-related evidence detected")
+
     if chains:
         score += 5
-        reasons.append("Ecosystem mentioned: " + ", ".join(sorted(set(chains))))
+        reasons.append(
+            "Ecosystem: " + ", ".join(sorted(set(chains)))
+        )
+
     post_url = original_url(item.get("url", ""))
+
     if "/status/" in post_url:
-        reasons.append("Direct X post URL")
+        reasons.append("Direct X post evidence")
+
     return {
-        "id": hashlib.sha256(handle.lower().encode()).hexdigest()[:24],
+        "id": hashlib.sha256(
+            handle.lower().encode()
+        ).hexdigest()[:24],
         "x_handle": handle,
         "x_profile": "https://x.com/" + handle,
-        "source_post": post_url if "/status/" in post_url else None,
+        "source_post": (
+            post_url if "/status/" in post_url else None
+        ),
         "evidence": evidence[:700],
         "search_date": item.get("date") or None,
         "ecosystems": sorted(set(chains)),
@@ -355,8 +452,13 @@ def candidate(item):
         "reasons": reasons,
         "first_seen": now(),
         "status": "PENDING",
-        "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+        "note": (
+            "Candidate identified through public search/API evidence. "
+            "Project ownership, account age, token authenticity and "
+            "launch status require manual verification."
+        )
     }
+
 
 
 def send(lead):
