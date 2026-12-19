@@ -4493,14 +4493,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:25.196357+00:00"
   },
   "b7196c8fa0c15b6268a67bd8": {
     "url": "https://github.com/blixtrade/memecoin-bundle-checker",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:25.343994+00:00"
   },
   "96689a49c76cf921f1a0d74b": {
     "url": "https://github.com/blixtrade/memecoin-paper-trading",
@@ -4543,28 +4545,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:25.493179+00:00"
   },
   "693c805461ab90ebb4f2d70a": {
     "url": "https://github.com/adhais23/adhais23-labs",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:25.624191+00:00"
   },
   "e6ebe499a2184c5e3d4b510e": {
     "url": "https://github.com/rullyx1140/boost-x-entry-20261219",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:25.764212+00:00"
   },
   "a8883e07e8d613c4801b5741": {
     "url": "https://github.com/Rustem38/insiders-bot",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:25.899055+00:00"
   },
   "acc1d0e591d6c87e8e12d567": {
     "url": "https://github.com/uyscuttyy/nesrt",
@@ -4578,6 +4584,78 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "f64ff0b9b79a121385124e43": {
+    "url": "https://github.com/AhaWissenschaft/longtail-solana-sentinel",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:24.878999+00:00"
+  },
+  "2320566c8ede0ac28f29a51b": {
+    "url": "https://github.com/ophis-fi/ophis",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T14:39:25.022588+00:00"
+  },
+  "62a8db568565826b9259a0d1": {
+    "url": "https://github.com/Patrick-Ehimen/foresight",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e28df977e7b8ab0465b12f55": {
+    "url": "https://github.com/shariqazeem/nacvik",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6540e07bedc42b15ee661fa1": {
+    "url": "https://github.com/gowthamchoudhary/TARIFF",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "48f505cc0ac4e9ca78dca2d1": {
+    "url": "https://github.com/peirikara/wallet-balance-scanner",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6275c33d358f863cfefc0311": {
+    "url": "https://github.com/hikonto/wallet-balance-checker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e06ff8b1e58daed9faed1684": {
+    "url": "https://github.com/j256526/phantom-keypair-recovery",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "de00990cd5a3a23507bda4fc": {
+    "url": "https://github.com/dravendzu/solana-wallet-recovery",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4ab3066ae3a8f5575a0f2c73": {
+    "url": "https://github.com/neocarvajal/solana-workflow",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
