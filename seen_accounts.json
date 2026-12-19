@@ -957,7 +957,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
     "score": 58,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:36.550842+00:00"
   },
   "c6b8bf06e289dce887c93564": {
     "url": "https://github.com/adarshapadhan/padhan-paper-desk",
@@ -4671,7 +4672,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.912602+00:00"
   },
   "653bc22a5b1f899ab3099e9b": {
     "url": "https://github.com/ech2corrosionrrd/w3ir-browser",
@@ -4686,5 +4688,53 @@
     "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "f029e7a63f370219185023a6": {
+    "url": "https://github.com/0xNyk/solana-pq-readiness",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:34.974382+00:00"
+  },
+  "65b2e9052fb85e87dfbc239d": {
+    "url": "https://github.com/AiFinPay/sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.203346+00:00"
+  },
+  "e9a88270af5c0e540bdf4cd0": {
+    "url": "https://github.com/SAVER-Solana/solsaver-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.454417+00:00"
+  },
+  "ab48f0fc29a91cbacdd7320b": {
+    "url": "https://github.com/SAVER-Solana/solsaver-cli",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.710769+00:00"
+  },
+  "4be857d400ba49d17f18bb13": {
+    "url": "https://github.com/kodcoin/pumpgrok-paper-desk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:36.141772+00:00"
+  },
+  "ddbdd9d74d06ee6a1932a24c": {
+    "url": "https://github.com/clarkai966/Awesome-Telegram-Crypto-AI-Tech-Channels",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:36.353556+00:00"
   }
 }

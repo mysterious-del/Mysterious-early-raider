@@ -14509,8 +14509,213 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "931a541d2783c512114c2e81",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:36.550842+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ktsourdi",
+    "owner_url": "https://github.com/ktsourdi",
+    "url": "https://github.com/ktsourdi/firebell-replay",
+    "title": "ktsourdi/firebell-replay",
+    "evidence": "Replay simulated Solana wallet rejections and late confirmations in TypeScript. Zero dependencies. MIT.",
+    "published_at": "2026-12-19T18:13:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a5b59e19ba32f4aa87a146ea",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.912602+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@0xNyk",
+    "owner_url": "https://github.com/0xNyk",
+    "url": "https://github.com/0xNyk/solana-pq-readiness",
+    "title": "0xNyk/solana-pq-readiness",
+    "evidence": "Automated post-quantum (ML-DSA-44 / TxV2) readiness index for 30 top Solana protocols, wallets, and SDKs.",
+    "published_at": "2026-12-19T21:53:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet, dex, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f029e7a63f370219185023a6",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:34.974382+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@AiFinPay",
+    "owner_url": "https://github.com/AiFinPay",
+    "url": "https://github.com/AiFinPay/sdk",
+    "title": "AiFinPay/sdk",
+    "evidence": "",
+    "published_at": "2026-12-19T22:00:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 3,
+      "forks": 1
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "65b2e9052fb85e87dfbc239d",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.203346+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@SAVER-Solana",
+    "owner_url": "https://github.com/SAVER-Solana",
+    "url": "https://github.com/SAVER-Solana/solsaver-sdk",
+    "title": "SAVER-Solana/solsaver-sdk",
+    "evidence": "JavaScript and TypeScript SDK for Solana wallet recovery scans. Find potential SOL refunds from empty token accounts and excess rent using a public address.",
+    "published_at": "2026-12-19T21:33:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e9a88270af5c0e540bdf4cd0",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.454417+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@SAVER-Solana",
+    "owner_url": "https://github.com/SAVER-Solana",
+    "url": "https://github.com/SAVER-Solana/solsaver-cli",
+    "title": "SAVER-Solana/solsaver-cli",
+    "evidence": "Open-source Solana CLI for bulk token account cleanup, SOL rent recovery and excess rent withdrawal. Built for traders, bots and market makers. Local signing and transaction verification.",
+    "published_at": "2026-12-19T21:33:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ab48f0fc29a91cbacdd7320b",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:35.710769+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@kodcoin",
+    "owner_url": "https://github.com/kodcoin",
+    "url": "https://github.com/kodcoin/pumpgrok-paper-desk",
+    "title": "kodcoin/pumpgrok-paper-desk",
+    "evidence": "PAPER ONLY Solana memecoin paper desk (no wallet, no real trades)",
+    "published_at": "2026-12-19T21:52:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4be857d400ba49d17f18bb13",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:36.141772+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@clarkai966",
+    "owner_url": "https://github.com/clarkai966",
+    "url": "https://github.com/clarkai966/Awesome-Telegram-Crypto-AI-Tech-Channels",
+    "title": "clarkai966/Awesome-Telegram-Crypto-AI-Tech-Channels",
+    "evidence": "Curated directory of active Telegram channels & groups for Crypto/Solana/TON, AI Agents, Coding, and Cloud Files — verified with fake-subscriber audits via TeleFindr (@TeleFindrBot)",
+    "published_at": "2026-12-19T21:28:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ddbdd9d74d06ee6a1932a24c",
+    "first_seen_at": "2026-12-19T22:05:34.376738+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T22:05:36.353556+00:00"
   },
   {
     "source": "GitHub",
@@ -16135,34 +16340,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "2246b7fc8f9df0c98fa2f653",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@ktsourdi",
-    "owner_url": "https://github.com/ktsourdi",
-    "url": "https://github.com/ktsourdi/firebell-replay",
-    "title": "ktsourdi/firebell-replay",
-    "evidence": "Replay simulated Solana wallet rejections and late confirmations in TypeScript. Zero dependencies. MIT.",
-    "published_at": "2026-12-19T18:13:21+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "a5b59e19ba32f4aa87a146ea",
-    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
