@@ -173,7 +173,7 @@ def search(query, stats):
             "bing_http_" + str(response.status_code), 0
         ) + 1
         rows = parse_rss(response.text) if response.status_code == 200 else []
-                if rows and stats.get("debug_samples", 0) < 5:
+        if rows and stats.get("debug_samples", 0) < 5:
             for row in rows[:5]:
                 print("DEBUG BING:", json.dumps(row, ensure_ascii=False))
             stats["debug_samples"] = stats.get("debug_samples", 0) + 1
