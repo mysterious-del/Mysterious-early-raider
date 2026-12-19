@@ -8,6 +8,7 @@ SEEN = os.path.join(ROOT, "seen_x_projects.json")
 LEADS = os.path.join(ROOT, "x_project_leads.json")
 BOT = os.getenv("BOT_TOKEN", "")
 CHAT = os.getenv("CHAT_ID", "")
+SORSA_API_KEY = os.getenv("SORSA_API_KEY", "").strip()
 MAX = int(os.getenv("MAX_ALERTS_PER_RUN", "8"))
 S = requests.Session()
 S.headers.update({"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"})
@@ -144,7 +145,8 @@ def parse_rss(content):
                 "title": clean(item.findtext("title")),
                 "url": original_url(clean(item.findtext("link"))),
                 "snippet": clean(item.findtext("description")),
-                "date": clean(item.findtext("pubDate"))
+                "date": clean(item.findtext("pubDate")),
+                "source": "Bing RSS"
             })
         return results
     except ET.ParseError:
@@ -168,7 +170,7 @@ def parse_ddg(content):
             block, re.I
         )
         snippet = clean(re.sub(r"<[^>]+>", " ", snippet_match.group(1))) if snippet_match else ""
-        results.append({"title": title, "url": url, "snippet": snippet, "date": ""})
+        results.append({"title": title, "url": url, "snippet": snippet, "date": "", "source": "DuckDuckGo"})
     return results
 
 
@@ -204,6 +206,8 @@ def search(query, stats):
             )
             code_key = "ddg_http_" + str(response.status_code)
             stats[code_key] = stats.get(code_key, 0) + 1
+            if response.status_code == 202:
+                stats["ddg_challenges"] += 1
             ddg_rows = parse_ddg(response.text) if response.status_code == 200 else []
             stats["ddg_results"] += len(ddg_rows)
             rows.extend(ddg_rows)
@@ -211,6 +215,86 @@ def search(query, stats):
             stats["ddg_errors"] += 1
             print("DuckDuckGo request failed:", str(error)[:180])
     return rows
+
+
+def sorsa_search(stats):
+    """Bounded X-native search; scheduled runs use at most two free requests per day."""
+    if not SORSA_API_KEY:
+        stats["sorsa_skipped_no_key"] = 1
+        return []
+    # The workflow runs every two hours. Limit Sorsa to 00:23 and 12:23 UTC
+    # on scheduled runs so the 100-request free allowance lasts about 50 days.
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and datetime.now(timezone.utc).hour not in (0, 12):
+        stats["sorsa_skipped_schedule_interval"] = 1
+        return []
+
+    query = (
+        '("CA soon" OR "contract address soon" OR "ticker soon" OR '
+        '"fair launch" OR "stealth launch" OR "launching soon" OR '
+        '"launching this week" OR presale OR tokenomics OR TGE OR '
+        '"upcoming token") '
+        '(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR '
+        'Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR '
+        'Berachain OR Aptos) -filter:replies'
+    )
+    try:
+        response = S.post(
+            "https://api.sorsa.io/v3/search-tweets",
+            headers={"ApiKey": SORSA_API_KEY, "Content-Type": "application/json"},
+            json={"query": query, "order": "latest"},
+            timeout=25
+        )
+        code_key = "sorsa_http_" + str(response.status_code)
+        stats[code_key] = stats.get(code_key, 0) + 1
+        if response.status_code != 200:
+            print("Sorsa search response:", response.status_code, response.text[:250])
+            if response.status_code == 402:
+                print("Sorsa free request allowance may be exhausted; no paid fallback is configured.")
+            return []
+
+        payload = response.json()
+        if not isinstance(payload, dict):
+            stats["sorsa_errors"] += 1
+            print("Sorsa returned an unexpected response format.")
+            return []
+        if payload.get("ok") is False:
+            stats["sorsa_errors"] += 1
+            print("Sorsa API error:", str(payload.get("error", {}))[:250])
+            return []
+
+        data = payload.get("data")
+        tweets = payload.get("tweets") or (data.get("tweets") if isinstance(data, dict) else []) or []
+        stats["sorsa_tweets_received"] += len(tweets)
+        rows = []
+        for tweet in tweets:
+            user = tweet.get("user") or tweet.get("author") or {}
+            handle = user.get("username") or user.get("screen_name") or ""
+            tweet_id = tweet.get("id") or tweet.get("id_str")
+            if not handle or not re.fullmatch(r"[A-Za-z0-9_]{1,15}", str(handle)):
+                continue
+            post_url = tweet.get("url") or tweet.get("tweet_url")
+            if not post_url and tweet_id:
+                post_url = f"https://x.com/{handle}/status/{tweet_id}"
+            text = clean(tweet.get("full_text") or tweet.get("text") or "")
+            followers = user.get("followers_count", user.get("followers"))
+            try:
+                followers = int(followers) if followers is not None else None
+            except (TypeError, ValueError):
+                followers = None
+            rows.append({
+                "title": text,
+                "url": post_url or f"https://x.com/{handle}",
+                "snippet": text,
+                "date": tweet.get("created_at") or tweet.get("created_at_datetime") or "",
+                "followers": followers,
+                "source": "Sorsa X search"
+            })
+        stats["sorsa_results"] += len(rows)
+        return rows
+    except (requests.RequestException, ValueError) as error:
+        stats["sorsa_errors"] += 1
+        print("Sorsa request failed:", str(error)[:200])
+        return []
 
 
 def candidate(item):
@@ -232,9 +316,17 @@ def candidate(item):
         return None
     score = 30
     reasons = []
+    followers = item.get("followers")
+    if isinstance(followers, int):
+        if followers <= 200:
+            score += 8
+            reasons.append(f"Low-visibility account: {followers} followers reported by source")
+        elif followers <= 500:
+            score += 4
+            reasons.append(f"Small account: {followers} followers reported by source")
     if launch:
         score += min(30, 10 + 4 * len(launch))
-        reasons.append("Launch or memecoin language in indexed result")
+        reasons.append("Launch or memecoin language in post evidence")
     if utility:
         score += 15
         reasons.append("Possible utility project with a token/TGE signal")
@@ -246,7 +338,7 @@ def candidate(item):
         reasons.append("Ecosystem mentioned: " + ", ".join(sorted(set(chains))))
     post_url = original_url(item.get("url", ""))
     if "/status/" in post_url:
-        reasons.append("Indexed X post URL")
+        reasons.append("Direct X post URL")
     return {
         "id": hashlib.sha256(handle.lower().encode()).hexdigest()[:24],
         "x_handle": handle,
@@ -255,13 +347,15 @@ def candidate(item):
         "evidence": evidence[:700],
         "search_date": item.get("date") or None,
         "ecosystems": sorted(set(chains)),
+        "followers": followers if isinstance(followers, int) else None,
+        "discovery_source": item.get("source") or "Public search index",
         "launch_signals": launch,
         "utility_token_signals": utility,
         "score": min(score, 100),
         "reasons": reasons,
         "first_seen": now(),
         "status": "PENDING",
-        "note": "Public search-index candidate only. Account age, followers, ownership and launch authenticity are not verified. Manually verify before outreach."
+        "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
     }
 
 
@@ -273,6 +367,8 @@ def send(lead):
         "MYSTERIOUS X HUNTER - EARLY TOKEN PROJECT\n\n"
         f"Priority: {lead['score']}/100\nAccount: @{lead['x_handle']}\n"
         f"X: {lead['x_profile']}\nPost: {lead.get('source_post') or 'Not available'}\n"
+        f"Followers: {lead.get('followers') if lead.get('followers') is not None else 'Unavailable'}\n"
+        f"Source: {lead.get('discovery_source') or 'Unknown'}\n"
         f"Ecosystem: {', '.join(lead['ecosystems']) or 'Unknown'}\n"
         f"Launch signals: {', '.join(lead['launch_signals']) or 'None'}\n"
         f"Utility-token signals: {', '.join(lead['utility_token_signals']) or 'None'}\n"
@@ -304,11 +400,31 @@ def main():
     found = {}
     stats = {
         "bing_results": 0, "ddg_results": 0, "bing_errors": 0,
-        "ddg_errors": 0, "x_urls_extracted": 0, "non_x_results": 0,
+        "ddg_errors": 0, "ddg_challenges": 0,
+        "sorsa_results": 0, "sorsa_tweets_received": 0, "sorsa_errors": 0,
+        "sorsa_skipped_no_key": 0, "x_urls_extracted": 0, "non_x_results": 0,
         "candidate_rejections": 0, "qualified_candidates": 0
     }
     search_list = queries()
     print("Search queries:", len(search_list))
+
+    # Sorsa uses one request per run. It never switches to a paid plan automatically.
+    sorsa_rows = sorsa_search(stats)
+    for item in sorsa_rows:
+        handle = get_handle(item.get("url", ""))
+        if not handle:
+            stats["non_x_results"] += 1
+            continue
+        stats["x_urls_extracted"] += 1
+        lead = candidate(item)
+        if lead:
+            stats["qualified_candidates"] += 1
+            key = lead["x_handle"].lower()
+            if key not in found or lead["score"] > found[key]["score"]:
+                found[key] = lead
+        else:
+            stats["candidate_rejections"] += 1
+
     for index, query in enumerate(search_list, 1):
         for item in search(query, stats):
             handle = get_handle(item.get("url", ""))
@@ -325,7 +441,7 @@ def main():
             else:
                 stats["candidate_rejections"] += 1
         if index % 10 == 0:
-            total = stats["bing_results"] + stats["ddg_results"]
+            total = stats["bing_results"] + stats["ddg_results"] + stats["sorsa_results"]
             print(f"Queries {index}/{len(search_list)}; search results {total}; X URLs {stats['x_urls_extracted']}; unique accounts {len(found)}")
         time.sleep(0.25)
 
@@ -351,9 +467,8 @@ def main():
     save(LEADS, list(old.values())[-5000:])
     print("Search diagnostics:", json.dumps(stats, sort_keys=True))
     print(f"Unique accounts: {len(found)} | Fresh: {len(fresh)} | Pending: {len(pending)} | Sent: {sent}")
-    print("Public search-index discovery only; not full X API coverage.")
+    print("Public search/API discovery only; not full X API coverage.")
 
 
 if __name__ == "__main__":
     main()
-
