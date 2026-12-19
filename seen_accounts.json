@@ -4335,7 +4335,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T02:45:17.459851+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:21.135963+00:00"
   },
   "f15487a22f04704182e9fb84": {
     "url": "https://github.com/nirholas/three.ws",
@@ -4350,14 +4351,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:21.329242+00:00"
   },
   "49ebf6a0edacf2975bb62ad8": {
     "url": "https://github.com/damien15-5/ray-seeker",
     "source": "GitHub",
     "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:21.519599+00:00"
   },
   "c3351a8b087a1f8e8eef3eac": {
     "url": "https://github.com/beacon-web3/beacon",
@@ -4408,6 +4411,116 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "136a808b150521fe155f744f": {
+    "url": "https://github.com/arkaduush-code/vanbornlabs-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:20.143669+00:00"
+  },
+  "5ba94ec513f2e3fbbff7d277": {
+    "url": "https://github.com/madin-ll/web3-bounty-creator-os",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:20.338547+00:00"
+  },
+  "a67d0764178edb308d22bdbe": {
+    "url": "https://github.com/blixtrade/memecoin-api-python",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:20.530835+00:00"
+  },
+  "063dced6687b7c15ad5abcba": {
+    "url": "https://github.com/blixtrade/memecoin-api",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:20.745047+00:00"
+  },
+  "770cbce98a612eb7175a5b57": {
+    "url": "https://github.com/Project-Solutions-2026/Vault",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T02:40:20.952990+00:00"
+  },
+  "62752b6c4c79553e0dccce85": {
+    "url": "https://github.com/blixtrade/smart-money-tracker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "124a064e93fb395dff6c8828": {
+    "url": "https://github.com/blixtrade/pumpfun-sniper-checker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d47f594032680cbbd2b9f26e": {
+    "url": "https://github.com/blixtrade/pumpfun-api",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "2455e4997a5a7b5ab97855dd": {
+    "url": "https://github.com/blixtrade/memecoin-portfolio-tracker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "80b4905c306d43a4f6245a19": {
+    "url": "https://github.com/blixtrade/memecoin-holders",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b7196c8fa0c15b6268a67bd8": {
+    "url": "https://github.com/blixtrade/memecoin-bundle-checker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "96689a49c76cf921f1a0d74b": {
+    "url": "https://github.com/blixtrade/memecoin-paper-trading",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "ecfaa70bca40af4fe41fe5d2": {
+    "url": "https://github.com/blixtrade/pump-fun-tracker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "ce1287ac9e01ebc4abb6a9ed": {
+    "url": "https://github.com/blixtrade/solana-pnl-tracker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "51c33fa7d35265680a493c91": {
+    "url": "https://github.com/blixtrade/solana-wallet-tracker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
