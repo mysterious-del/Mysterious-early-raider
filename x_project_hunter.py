@@ -12,33 +12,34 @@ MAX = int(os.getenv("MAX_ALERTS_PER_RUN", "8"))
 S = requests.Session()
 S.headers.update({"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"})
 
-CHAINS = [
-    '"Solana" OR "$SOL"', '"Base chain" OR "Base network"', '"Ethereum" OR "$ETH"',
-    '"BNB Chain" OR "BSC"', '"Sui" OR "$SUI"', '"TON" OR "The Open Network"',
-    '"Arbitrum" OR "Optimism"', '"Avalanche" OR "Polygon"',
-    '"Monad" OR "Berachain" OR "Aptos"'
+NOISE = [
+    "job", "hiring", "course", "tutorial", "giveaway only", "airdrop checker",
+    "price prediction", "signals group", "trading bot", "bounty submission",
+    "sdk", "software library", "developer documentation", "coding tutorial"
 ]
-LAUNCH_GROUP = '("memecoin" OR "meme coin" OR "fair launch" OR "stealth launch" OR "token launch" OR "CA soon" OR presale OR "launching soon")'
-UTILITY_GROUP = '("TGE" OR "tokenomics" OR "utility token" OR "upcoming token" OR "token coming" OR "will launch a token")'
-NOISE = ["job", "hiring", "course", "tutorial", "giveaway only", "airdrop checker",
-         "price prediction", "signals group", "trading bot", "bounty submission"]
 LAUNCH_WORDS = [
     "launching soon", "token launch", "fair launch", "stealth launch", "ca soon",
     "contract address", "presale", "launch date", "memecoin", "meme coin",
     "launching today", "launching this week", "token is live", "token goes live",
-    "ticker soon", "coin launch", "coming soon"
+    "ticker soon", "coin launch", "coming soon", "launch soon"
 ]
 UTILITY_WORDS = [
     "utility token", "tge", "token generation event", "token coming",
     "token planned", "will launch a token", "tokenomics", "upcoming token"
 ]
-PROJECT_WORDS = ["project", "token", "memecoin", "meme coin", "protocol", "app",
-                 "platform", "community", "presale", "launch", "building"]
-CHAIN_WORDS = ["solana", "base", "ethereum", "bnb", "bsc", "sui", "ton", "arbitrum",
-               "optimism", "avalanche", "polygon", "monad", "berachain", "aptos"]
+PROJECT_WORDS = [
+    "project", "token", "memecoin", "meme coin", "protocol", "app",
+    "platform", "community", "presale", "launch", "building"
+]
+CHAIN_WORDS = [
+    "solana", "base", "ethereum", "bnb", "bsc", "sui", "ton", "arbitrum",
+    "optimism", "avalanche", "polygon", "monad", "berachain", "aptos", "cosmos", "near"
+]
+
 
 def now():
     return datetime.now(timezone.utc).isoformat()
+
 
 def load(path, default):
     try:
@@ -47,17 +48,20 @@ def load(path, default):
     except (OSError, ValueError):
         return default
 
+
 def save(path, data):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
     os.replace(tmp, path)
 
+
 def clean(value):
     return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
 
+
 def original_url(raw):
-    """Unwrap common search-engine redirects and recover embedded X URLs."""
+    """Unwrap common search redirects and recover embedded X/Twitter URLs."""
     raw = html.unescape(raw or "").strip()
     for _ in range(3):
         try:
@@ -88,6 +92,7 @@ def original_url(raw):
     match = re.search(r"https?://(?:www\.)?(?:x|twitter)\.com/[^\s&<>\"']+", raw, re.I)
     return match.group(0).rstrip(").,]") if match else raw
 
+
 def get_handle(raw_url):
     try:
         parsed = urlparse(original_url(raw_url))
@@ -108,23 +113,27 @@ def get_handle(raw_url):
     except Exception:
         return None
 
+
 def queries():
+    """High-intent public searches aimed at project launch posts, not generic Web3."""
+    ecosystems = [
+        "Solana", "Base", "Ethereum", "BNB Chain", "Sui", "TON",
+        "Arbitrum", "Optimism", "Avalanche", "Polygon", "Cosmos",
+        "Near", "Monad", "Berachain", "Aptos"
+    ]
     output = []
-    for chain in CHAINS:
-        output.append(f"site:x.com {LAUNCH_GROUP} ({chain})")
-        output.append(f"site:twitter.com {LAUNCH_GROUP} ({chain})")
-        output.append(f"site:x.com {UTILITY_GROUP} ({chain})")
+    for chain in ecosystems:
+        output.append(f'site:x.com "CA soon" "{chain}"')
+        output.append(f'site:x.com "launching soon" "{chain}"')
     output.extend([
-        'site:x.com crypto ("memecoin" OR "meme coin") ("launching soon" OR presale OR "fair launch")',
-        'site:x.com crypto ("CA soon" OR "contract address soon" OR "ticker soon")',
-        'site:x.com ("stealth launch" OR "fair launch") token',
-        'site:x.com ("TGE" OR "tokenomics") ("upcoming token" OR "token coming")',
-        'site:twitter.com crypto ("memecoin" OR "meme coin") launch',
-        'site:twitter.com ("CA soon" OR "presale" OR "fair launch") token',
-        'site:x.com "launching today" crypto token',
-        'site:x.com "launching this week" crypto token'
+        'site:x.com "fair launch" token crypto',
+        'site:x.com "stealth launch" token crypto',
+        'site:x.com "contract address soon" crypto',
+        'site:x.com "tokenomics" "TGE" project',
+        'site:x.com "upcoming token" utility project'
     ])
     return output
+
 
 def parse_rss(content):
     try:
@@ -141,14 +150,15 @@ def parse_rss(content):
     except ET.ParseError:
         return []
 
+
 def parse_ddg(content):
     """Best-effort parser for DuckDuckGo public HTML search results."""
     results = []
-    blocks = re.findall(r'<div class="result[^"]*"[\s\S]*?</div>\s*</div>', content, re.I)
+    blocks = re.findall(r'<div class="result[^\"]*"[\s\S]*?</div>\s*</div>', content, re.I)
     if not blocks:
-        blocks = re.findall(r'<div class="web-result[^"]*"[\s\S]*?</div>', content, re.I)
+        blocks = re.findall(r'<div class="web-result[^\"]*"[\s\S]*?</div>', content, re.I)
     for block in blocks:
-        link = re.search(r'<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)</a>', block, re.I)
+        link = re.search(r'<a[^>]+href="([^\"]+)"[^>]*>([\s\S]*?)</a>', block, re.I)
         if not link:
             continue
         url = original_url(html.unescape(link.group(1)))
@@ -161,42 +171,47 @@ def parse_ddg(content):
         results.append({"title": title, "url": url, "snippet": snippet, "date": ""})
     return results
 
+
 def search(query, stats):
-    # Bing RSS first; DuckDuckGo HTML is a fallback when RSS is empty or blocked.
+    """Use Bing first; try DDG whenever Bing supplies no usable X profile/post URL."""
+    rows = []
     try:
         response = S.get(
             "https://www.bing.com/search",
             params={"format": "rss", "q": query},
             timeout=18
         )
-        stats["bing_http_" + str(response.status_code)] = stats.get(
-            "bing_http_" + str(response.status_code), 0
-        ) + 1
-        rows = parse_rss(response.text) if response.status_code == 200 else []
-        if rows and stats.get("debug_samples", 0) < 5:
-            for row in rows[:5]:
+        code_key = "bing_http_" + str(response.status_code)
+        stats[code_key] = stats.get(code_key, 0) + 1
+        bing_rows = parse_rss(response.text) if response.status_code == 200 else []
+        stats["bing_results"] += len(bing_rows)
+        rows.extend(bing_rows)
+        if bing_rows and stats.get("debug_samples", 0) < 3:
+            for row in bing_rows[:4]:
                 print("DEBUG BING:", json.dumps(row, ensure_ascii=False))
             stats["debug_samples"] = stats.get("debug_samples", 0) + 1
-        if rows:
-            stats["bing_results"] += len(rows)
-            return rows
-    except requests.RequestException:
+    except requests.RequestException as error:
         stats["bing_errors"] += 1
-    try:
-        response = S.get(
-            "https://html.duckduckgo.com/html/",
-            params={"q": query},
-            timeout=18
-        )
-        stats["ddg_http_" + str(response.status_code)] = stats.get(
-            "ddg_http_" + str(response.status_code), 0
-        ) + 1
-        rows = parse_ddg(response.text) if response.status_code == 200 else []
-        stats["ddg_results"] += len(rows)
-        return rows
-    except requests.RequestException:
-        stats["ddg_errors"] += 1
-        return []
+        print("Bing request failed:", str(error)[:180])
+
+    # Do not let unrelated Bing results suppress the free fallback.
+    if not any(get_handle(item.get("url", "")) for item in rows):
+        try:
+            response = S.get(
+                "https://html.duckduckgo.com/html/",
+                params={"q": query},
+                timeout=15
+            )
+            code_key = "ddg_http_" + str(response.status_code)
+            stats[code_key] = stats.get(code_key, 0) + 1
+            ddg_rows = parse_ddg(response.text) if response.status_code == 200 else []
+            stats["ddg_results"] += len(ddg_rows)
+            rows.extend(ddg_rows)
+        except requests.RequestException as error:
+            stats["ddg_errors"] += 1
+            print("DuckDuckGo request failed:", str(error)[:180])
+    return rows
+
 
 def candidate(item):
     handle = get_handle(item.get("url", ""))
@@ -246,15 +261,16 @@ def candidate(item):
         "reasons": reasons,
         "first_seen": now(),
         "status": "PENDING",
-        "note": "Public search-index candidate only. Account age, followers, ownership and launch authenticity are not verified."
+        "note": "Public search-index candidate only. Account age, followers, ownership and launch authenticity are not verified. Manually verify before outreach."
     }
+
 
 def send(lead):
     if not BOT or not CHAT:
         print("Telegram secrets missing")
         return False
     message = (
-        "MYSTERIOUS X HUNTER â EARLY TOKEN PROJECT\n\n"
+        "MYSTERIOUS X HUNTER - EARLY TOKEN PROJECT\n\n"
         f"Priority: {lead['score']}/100\nAccount: @{lead['x_handle']}\n"
         f"X: {lead['x_profile']}\nPost: {lead.get('source_post') or 'Not available'}\n"
         f"Ecosystem: {', '.join(lead['ecosystems']) or 'Unknown'}\n"
@@ -275,6 +291,7 @@ def send(lead):
         print("Telegram failed:", error)
         return False
 
+
 def main():
     seen = load(SEEN, {})
     history = load(LEADS, [])
@@ -285,20 +302,33 @@ def main():
     old = {item.get("id"): item for item in history
            if isinstance(item, dict) and item.get("id")}
     found = {}
-    stats = {"bing_results": 0, "ddg_results": 0, "bing_errors": 0, "ddg_errors": 0}
+    stats = {
+        "bing_results": 0, "ddg_results": 0, "bing_errors": 0,
+        "ddg_errors": 0, "x_urls_extracted": 0, "non_x_results": 0,
+        "candidate_rejections": 0, "qualified_candidates": 0
+    }
     search_list = queries()
     print("Search queries:", len(search_list))
     for index, query in enumerate(search_list, 1):
         for item in search(query, stats):
+            handle = get_handle(item.get("url", ""))
+            if not handle:
+                stats["non_x_results"] += 1
+                continue
+            stats["x_urls_extracted"] += 1
             lead = candidate(item)
             if lead:
+                stats["qualified_candidates"] += 1
                 key = lead["x_handle"].lower()
                 if key not in found or lead["score"] > found[key]["score"]:
                     found[key] = lead
+            else:
+                stats["candidate_rejections"] += 1
         if index % 10 == 0:
             total = stats["bing_results"] + stats["ddg_results"]
-            print(f"Queries {index}/{len(search_list)}; search results {total}; unique accounts {len(found)}")
+            print(f"Queries {index}/{len(search_list)}; search results {total}; X URLs {stats['x_urls_extracted']}; unique accounts {len(found)}")
         time.sleep(0.25)
+
     fresh = [lead for key, lead in found.items() if key not in seen]
     for lead in fresh:
         old[lead["id"]] = lead
@@ -323,5 +353,7 @@ def main():
     print(f"Unique accounts: {len(found)} | Fresh: {len(fresh)} | Pending: {len(pending)} | Sent: {sent}")
     print("Public search-index discovery only; not full X API coverage.")
 
+
 if __name__ == "__main__":
     main()
+
