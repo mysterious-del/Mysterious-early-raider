@@ -4607,55 +4607,84 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:28.985350+00:00"
   },
   "e28df977e7b8ab0465b12f55": {
     "url": "https://github.com/shariqazeem/nacvik",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.154929+00:00"
   },
   "6540e07bedc42b15ee661fa1": {
     "url": "https://github.com/gowthamchoudhary/TARIFF",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.338546+00:00"
   },
   "48f505cc0ac4e9ca78dca2d1": {
     "url": "https://github.com/peirikara/wallet-balance-scanner",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.526423+00:00"
   },
   "6275c33d358f863cfefc0311": {
     "url": "https://github.com/hikonto/wallet-balance-checker",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.821379+00:00"
   },
   "e06ff8b1e58daed9faed1684": {
     "url": "https://github.com/j256526/phantom-keypair-recovery",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:30.000989+00:00"
   },
   "de00990cd5a3a23507bda4fc": {
     "url": "https://github.com/dravendzu/solana-wallet-recovery",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:30.194883+00:00"
   },
   "4ab3066ae3a8f5575a0f2c73": {
     "url": "https://github.com/neocarvajal/solana-workflow",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
     "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:30.399058+00:00"
+  },
+  "a5b59e19ba32f4aa87a146ea": {
+    "url": "https://github.com/ktsourdi/firebell-replay",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "653bc22a5b1f899ab3099e9b": {
+    "url": "https://github.com/ech2corrosionrrd/w3ir-browser",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "423345f591e15dfd9ed3879a": {
+    "url": "https://github.com/jumpstreet25/OnlyMonkes",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }

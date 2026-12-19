@@ -14256,6 +14256,237 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Patrick-Ehimen",
+    "owner_url": "https://github.com/Patrick-Ehimen",
+    "url": "https://github.com/Patrick-Ehimen/foresight",
+    "title": "Patrick-Ehimen/foresight",
+    "evidence": "On-chain prediction market on Solana (Anchor, LMSR, optimistic resolution) with a Next.js trading frontend",
+    "published_at": "2026-12-19T14:27:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "62a8db568565826b9259a0d1",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:28.985350+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@shariqazeem",
+    "owner_url": "https://github.com/shariqazeem",
+    "url": "https://github.com/shariqazeem/nacvik",
+    "title": "shariqazeem/nacvik",
+    "evidence": "Learn perps on real money. Train the agent that trades for you. Live on Solana mainnet.",
+    "published_at": "2026-12-19T14:17:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e28df977e7b8ab0465b12f55",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.154929+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@gowthamchoudhary",
+    "owner_url": "https://github.com/gowthamchoudhary",
+    "url": "https://github.com/gowthamchoudhary/TARIFF",
+    "title": "gowthamchoudhary/TARIFF",
+    "evidence": "TARRRIF is a real-time multiplayer geopolitical strategy game built on Solana using Anchor and MagicBlock Ephemeral Rollups, featuring dynamic resource markets, bilateral trade, configurable tariffs, technology progression, VRF-powered economic events, and on-chain NFT rewards.",
+    "published_at": "2026-12-19T14:14:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6540e07bedc42b15ee661fa1",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.338546+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@peirikara",
+    "owner_url": "https://github.com/peirikara",
+    "url": "https://github.com/peirikara/wallet-balance-scanner",
+    "title": "peirikara/wallet-balance-scanner",
+    "evidence": "Bulk wallet balance scanner: query native and token balances for large address lists across EVM chains, Bitcoin and Solana in parallel, cache results and export a sortable CSV with totals and non-zero filtering.",
+    "published_at": "2026-12-19T14:13:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "48f505cc0ac4e9ca78dca2d1",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.526423+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@hikonto",
+    "owner_url": "https://github.com/hikonto",
+    "url": "https://github.com/hikonto/wallet-balance-checker",
+    "title": "hikonto/wallet-balance-checker",
+    "evidence": "Multi-chain wallet balance checker CLI. Paste a list of addresses or watch-only xpubs and get native and token balances across EVM chains, Bitcoin and Solana, with CSV and JSON output, block explorer links and batch scanning of thousands of wallets.",
+    "published_at": "2026-12-19T14:11:44+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6275c33d358f863cfefc0311",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:29.821379+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@j256526",
+    "owner_url": "https://github.com/j256526",
+    "url": "https://github.com/j256526/phantom-keypair-recovery",
+    "title": "j256526/phantom-keypair-recovery",
+    "evidence": "Phantom keypair recovery for Solana: decrypt the local vault, restore the ed25519 keypair and export it as base58 or JSON. A keystore plane tool, separate from the Phantom mnemonic word-level recovery toolkit.",
+    "published_at": "2026-12-19T14:09:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e06ff8b1e58daed9faed1684",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:30.000989+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dravendzu",
+    "owner_url": "https://github.com/dravendzu",
+    "url": "https://github.com/dravendzu/solana-wallet-recovery",
+    "title": "dravendzu/solana-wallet-recovery",
+    "evidence": "Recover access to a Solana wallet: seed phrase recovery, keypair recovery, private key extraction and keystore decryptor for Phantom and Solana CLI wallets, fully offline.",
+    "published_at": "2026-12-19T14:07:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "de00990cd5a3a23507bda4fc",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:30.194883+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@neocarvajal",
+    "owner_url": "https://github.com/neocarvajal",
+    "url": "https://github.com/neocarvajal/solana-workflow",
+    "title": "neocarvajal/solana-workflow",
+    "evidence": "Solana Workflow is a platform that allows users to create, manage, and execute automated workflows on Solana without writing code. Users describe what they want to automate in plain language, and the platform transforms those instructions into structured workflows that can be monitored and executed automatically.",
+    "published_at": "2026-12-19T14:19:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform, users",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4ab3066ae3a8f5575a0f2c73",
+    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T18:50:30.399058+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -15909,12 +16140,12 @@
   },
   {
     "source": "GitHub",
-    "handle": "@Patrick-Ehimen",
-    "owner_url": "https://github.com/Patrick-Ehimen",
-    "url": "https://github.com/Patrick-Ehimen/foresight",
-    "title": "Patrick-Ehimen/foresight",
-    "evidence": "On-chain prediction market on Solana (Anchor, LMSR, optimistic resolution) with a Next.js trading frontend",
-    "published_at": "2026-12-19T14:27:49+00:00",
+    "handle": "@ktsourdi",
+    "owner_url": "https://github.com/ktsourdi",
+    "url": "https://github.com/ktsourdi/firebell-replay",
+    "title": "ktsourdi/firebell-replay",
+    "evidence": "Replay simulated Solana wallet rejections and late confirmations in TypeScript. Zero dependencies. MIT.",
+    "published_at": "2026-12-19T18:13:21+00:00",
     "followers": null,
     "engagement": {
       "stars": 0,
@@ -15924,209 +16155,68 @@
     "reasons": [
       "Solana relevance",
       "Published within 24 hours",
-      "Product/build signals: defi",
+      "Product/build signals: wallet",
       "Repository updated within 3 days",
       "Recently created repository",
       "Low-star early-stage repository"
     ],
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "62a8db568565826b9259a0d1",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "id": "a5b59e19ba32f4aa87a146ea",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
   {
     "source": "GitHub",
-    "handle": "@shariqazeem",
-    "owner_url": "https://github.com/shariqazeem",
-    "url": "https://github.com/shariqazeem/nacvik",
-    "title": "shariqazeem/nacvik",
-    "evidence": "Learn perps on real money. Train the agent that trades for you. Live on Solana mainnet.",
-    "published_at": "2026-12-19T14:17:22+00:00",
+    "handle": "@ech2corrosionrrd",
+    "owner_url": "https://github.com/ech2corrosionrrd",
+    "url": "https://github.com/ech2corrosionrrd/w3ir-browser",
+    "title": "ech2corrosionrrd/w3ir-browser",
+    "evidence": "W3IR Browser — приватний браузер для Windows на Chromium (Electron): вбудований гаманець EVM і Solana з розбором підписів і симуляцією, захист від шахрайства, локальний ШІ-помічник, 6 мов (MIT)",
+    "published_at": "2026-12-19T18:45:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "653bc22a5b1f899ab3099e9b",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jumpstreet25",
+    "owner_url": "https://github.com/jumpstreet25",
+    "url": "https://github.com/jumpstreet25/OnlyMonkes",
+    "title": "jumpstreet25/OnlyMonkes",
+    "evidence": "A messaging and All-In One App for Saga Monkes",
+    "published_at": "2026-12-19T18:44:42+00:00",
     "followers": null,
     "engagement": {
       "stars": 1,
       "forks": 0
     },
-    "score": 60,
+    "score": 56,
     "reasons": [
       "Solana relevance",
       "Published within 24 hours",
-      "Product/build signals: mainnet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e28df977e7b8ab0465b12f55",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@gowthamchoudhary",
-    "owner_url": "https://github.com/gowthamchoudhary",
-    "url": "https://github.com/gowthamchoudhary/TARIFF",
-    "title": "gowthamchoudhary/TARIFF",
-    "evidence": "TARRRIF is a real-time multiplayer geopolitical strategy game built on Solana using Anchor and MagicBlock Ephemeral Rollups, featuring dynamic resource markets, bilateral trade, configurable tariffs, technology progression, VRF-powered economic events, and on-chain NFT rewards.",
-    "published_at": "2026-12-19T14:14:22+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6540e07bedc42b15ee661fa1",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@peirikara",
-    "owner_url": "https://github.com/peirikara",
-    "url": "https://github.com/peirikara/wallet-balance-scanner",
-    "title": "peirikara/wallet-balance-scanner",
-    "evidence": "Bulk wallet balance scanner: query native and token balances for large address lists across EVM chains, Bitcoin and Solana in parallel, cache results and export a sortable CSV with totals and non-zero filtering.",
-    "published_at": "2026-12-19T14:13:02+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "48f505cc0ac4e9ca78dca2d1",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@hikonto",
-    "owner_url": "https://github.com/hikonto",
-    "url": "https://github.com/hikonto/wallet-balance-checker",
-    "title": "hikonto/wallet-balance-checker",
-    "evidence": "Multi-chain wallet balance checker CLI. Paste a list of addresses or watch-only xpubs and get native and token balances across EVM chains, Bitcoin and Solana, with CSV and JSON output, block explorer links and batch scanning of thousands of wallets.",
-    "published_at": "2026-12-19T14:11:44+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6275c33d358f863cfefc0311",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@j256526",
-    "owner_url": "https://github.com/j256526",
-    "url": "https://github.com/j256526/phantom-keypair-recovery",
-    "title": "j256526/phantom-keypair-recovery",
-    "evidence": "Phantom keypair recovery for Solana: decrypt the local vault, restore the ed25519 keypair and export it as base58 or JSON. A keystore plane tool, separate from the Phantom mnemonic word-level recovery toolkit.",
-    "published_at": "2026-12-19T14:09:57+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e06ff8b1e58daed9faed1684",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@dravendzu",
-    "owner_url": "https://github.com/dravendzu",
-    "url": "https://github.com/dravendzu/solana-wallet-recovery",
-    "title": "dravendzu/solana-wallet-recovery",
-    "evidence": "Recover access to a Solana wallet: seed phrase recovery, keypair recovery, private key extraction and keystore decryptor for Phantom and Solana CLI wallets, fully offline.",
-    "published_at": "2026-12-19T14:07:56+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "de00990cd5a3a23507bda4fc",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@neocarvajal",
-    "owner_url": "https://github.com/neocarvajal",
-    "url": "https://github.com/neocarvajal/solana-workflow",
-    "title": "neocarvajal/solana-workflow",
-    "evidence": "Solana Workflow is a platform that allows users to create, manage, and execute automated workflows on Solana without writing code. Users describe what they want to automate in plain language, and the platform transforms those instructions into structured workflows that can be monitored and executed automatically.",
-    "published_at": "2026-12-19T14:19:50+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: platform, users",
+      "Product/build signals: app",
       "Repository updated within 3 days",
       "Low-star early-stage repository"
     ],
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4ab3066ae3a8f5575a0f2c73",
-    "first_seen_at": "2026-12-19T14:39:24.518060+00:00",
+    "id": "423345f591e15dfd9ed3879a",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
