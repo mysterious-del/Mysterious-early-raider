@@ -372,8 +372,8 @@ def candidate(item):
 
     owner_signal = any(word in lower for word in owner_signals)
 
-    # Reject commentary accounts unless the post has project-owner evidence.
-        third_party_signals = [
+        # Reject commentary accounts unless the post has project-owner evidence.
+    third_party_signals = [
         "they are launching", "they're launching",
         "this project is launching",
         "check their profile", "follow them",
@@ -395,8 +395,9 @@ def candidate(item):
         or names_another_account
     ):
         return None
+
     # Require stronger evidence for a low-noise project lead.
-        if not owner_signal and not (
+    if not owner_signal and not (
         (launch and token_terms) or
         (utility and token_terms)
     ):
@@ -408,7 +409,6 @@ def candidate(item):
         if owner_signal
         else "Launch/token evidence detected without explicit owner wording"
     ]
-
     if isinstance(followers, int):
         if followers <= 200:
             score += 25
