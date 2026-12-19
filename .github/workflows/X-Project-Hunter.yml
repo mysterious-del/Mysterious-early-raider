@@ -26,6 +26,7 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          SORSA_API_KEY: ${{ secrets.SORSA_API_KEY }}
           MAX_ALERTS_PER_RUN: "8"
         run: python x_project_hunter.py
       - name: Save hunter history
