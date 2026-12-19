@@ -4210,7 +4210,7 @@
     "repository": "https://github.com/patrick-steve/soter"
   },
   "018c4dd2d5bb6049dbb062ec": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344776+00:00",
     "repository": "https://github.com/Everleafapp/quantum-index"
   },
@@ -4220,7 +4220,7 @@
     "repository": "https://github.com/cuongnguyen789/DragonMarket"
   },
   "dd952355b650328f0c79b4f0": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344780+00:00",
     "repository": "https://github.com/MukulKolpe/elder-wand"
   },
@@ -4230,7 +4230,7 @@
     "repository": "https://github.com/AyzRuoshui/agentrep"
   },
   "06e8d98a86dbb22d03346fc9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344783+00:00",
     "repository": "https://github.com/cjc-0/alpha402-agent"
   },
@@ -9248,5 +9248,120 @@
     "sent": false,
     "first_seen_at": "2026-12-19T16:57:43.887206+00:00",
     "repository": "https://github.com/israelinxy/presale-token"
+  },
+  "7941d5ceb30004a69f35eeb4": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T21:12:27.855882+00:00",
+    "repository": "https://github.com/successaje/signet"
+  },
+  "e44a6d8c5f38a95faae72589": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855904+00:00",
+    "repository": "https://github.com/Ghost403-ux/404agent"
+  },
+  "f02edcc461c123d02718e1d3": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T21:12:27.855909+00:00",
+    "repository": "https://github.com/SquelchAlerts/solana-mint-authority-snapshot"
+  },
+  "afe5a4f4a04250b114593854": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855912+00:00",
+    "repository": "https://github.com/mardelholdings-lab/solidity-contract-pack-02"
+  },
+  "b8016286fd5061b8f3dc0cdc": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855915+00:00",
+    "repository": "https://github.com/Mulaydm10/fiducia"
+  },
+  "7162f332cbd7a7cd1314f246": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855918+00:00",
+    "repository": "https://github.com/oxbfnohom/nullcap"
+  },
+  "48a051cf5176fcd43ea100e2": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855920+00:00",
+    "repository": "https://github.com/linhkinh4-hub/neonforge-x402-node"
+  },
+  "33c254539a1d251d9927c48c": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855922+00:00",
+    "repository": "https://github.com/Mzee04/stall-dash"
+  },
+  "1cb8085adffc1679f2e9d7e6": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855924+00:00",
+    "repository": "https://github.com/ghinaeyewear/veillaunch"
+  },
+  "a21bde66a19d18b6ebdb34f0": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855927+00:00",
+    "repository": "https://github.com/Zephiron0247/Float"
+  },
+  "a9e81c14c6fe8796c7c549a8": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855930+00:00",
+    "repository": "https://github.com/legend-2134/dauntless"
+  },
+  "0030185b3b91962d66598b67": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T21:12:27.855933+00:00",
+    "repository": "https://github.com/ijgc1020/ultrathink-decision-desk"
+  },
+  "98599398a4d504f47363989d": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T21:12:27.855934+00:00",
+    "repository": "https://github.com/z0r0z/starfish-beta"
+  },
+  "07b76c96f7e0e63759ee0f8f": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855938+00:00",
+    "repository": "https://github.com/mardelholdings-lab/flash-loan-ai-app"
+  },
+  "4045a682c8426b2a5c5ef925": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T21:12:27.855939+00:00",
+    "repository": "https://github.com/chauhanzeel2401-cloud/WEYVORA"
+  },
+  "d464661e3e73f6be09309161": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855942+00:00",
+    "repository": "https://github.com/mardelholdings-lab/solidity-contract-pack-01"
+  },
+  "72c423dcf0e9e00235d47faa": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855946+00:00",
+    "repository": "https://github.com/steady-auditor-93/veilpay-copilot"
+  },
+  "726260ef3202698d610ca8f6": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855949+00:00",
+    "repository": "https://github.com/Zak-bo/Crypto-Intelligence"
+  },
+  "46b6e934556597f7922c8d43": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855952+00:00",
+    "repository": "https://github.com/kaijj888/mizu-wallet"
+  },
+  "0d750ecdeeb3e600c14113d9": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855956+00:00",
+    "repository": "https://github.com/rossoman/chandler-wallet-balance-checker"
+  },
+  "13ba678d0b8578f7a9287707": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855959+00:00",
+    "repository": "https://github.com/bitpont/fill-check"
+  },
+  "bbc00dbc0ae22b6ecd08384b": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855962+00:00",
+    "repository": "https://github.com/ta77130/private-petropay"
+  },
+  "0ad81fa317569f314e7c15ad": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T21:12:27.855964+00:00",
+    "repository": "https://github.com/bbddde/eip55-checksum"
   }
 }
