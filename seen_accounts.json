@@ -4397,21 +4397,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.480978+00:00"
   },
   "df3b4cb76d113ee680db1e39": {
     "url": "https://github.com/cozmarazvan12-rgb/solana-desk-app",
     "source": "GitHub",
     "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.645628+00:00"
   },
   "14b308c7c3c1be1ed8f72acb": {
     "url": "https://github.com/quantbloc/quantbloc-skill",
     "source": "GitHub",
     "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.833916+00:00"
   },
   "136a808b150521fe155f744f": {
     "url": "https://github.com/arkaduush-code/vanbornlabs-mcp",
@@ -4458,28 +4461,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.002148+00:00"
   },
   "124a064e93fb395dff6c8828": {
     "url": "https://github.com/blixtrade/pumpfun-sniper-checker",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.185417+00:00"
   },
   "d47f594032680cbbd2b9f26e": {
     "url": "https://github.com/blixtrade/pumpfun-api",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.366942+00:00"
   },
   "2455e4997a5a7b5ab97855dd": {
     "url": "https://github.com/blixtrade/memecoin-portfolio-tracker",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.548238+00:00"
   },
   "80b4905c306d43a4f6245a19": {
     "url": "https://github.com/blixtrade/memecoin-holders",
@@ -4520,6 +4527,56 @@
     "url": "https://github.com/blixtrade/solana-wallet-tracker",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "c4a9f97d6434fcb2a6866503": {
+    "url": "https://github.com/qntx/r402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "score": 70,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.306812+00:00"
+  },
+  "a92c8f963eace7ed5187b8da": {
+    "url": "https://github.com/andrzejsantocki/solana-dice-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "693c805461ab90ebb4f2d70a": {
+    "url": "https://github.com/adhais23/adhais23-labs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e6ebe499a2184c5e3d4b510e": {
+    "url": "https://github.com/rullyx1140/boost-x-entry-20261219",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a8883e07e8d613c4801b5741": {
+    "url": "https://github.com/Rustem38/insiders-bot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "acc1d0e591d6c87e8e12d567": {
+    "url": "https://github.com/uyscuttyy/nesrt",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "2246b7fc8f9df0c98fa2f653": {
+    "url": "https://github.com/SolixDB/app",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }

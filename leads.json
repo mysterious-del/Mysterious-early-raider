@@ -13794,6 +13794,237 @@
   },
   {
     "source": "GitHub",
+    "handle": "@subhdotsol",
+    "owner_url": "https://github.com/subhdotsol",
+    "url": "https://github.com/subhdotsol/solana-ml-dsa-quest",
+    "title": "subhdotsol/solana-ml-dsa-quest",
+    "evidence": "maybe we turn it into a wallet",
+    "published_at": "2026-12-18T23:40:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f10db1a6359d774eb156ee46",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.480978+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cozmarazvan12-rgb",
+    "owner_url": "https://github.com/cozmarazvan12-rgb",
+    "url": "https://github.com/cozmarazvan12-rgb/solana-desk-app",
+    "title": "cozmarazvan12-rgb/solana-desk-app",
+    "evidence": "Solana copy-trading desk phone app",
+    "published_at": "2026-12-18T23:41:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "df3b4cb76d113ee680db1e39",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.645628+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@quantbloc",
+    "owner_url": "https://github.com/quantbloc",
+    "url": "https://github.com/quantbloc/quantbloc-skill",
+    "title": "quantbloc/quantbloc-skill",
+    "evidence": "Claude skill for the QuantBloc MCP connector: Solana pump.fun wallet research",
+    "published_at": "2026-12-18T23:05:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "14b308c7c3c1be1ed8f72acb",
+    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.833916+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@blixtrade",
+    "owner_url": "https://github.com/blixtrade",
+    "url": "https://github.com/blixtrade/smart-money-tracker",
+    "title": "blixtrade/smart-money-tracker",
+    "evidence": "Smart money tracker for Solana memecoins: follow any wallets and see every pump.fun and memecoin buy and sell they make, live in your terminal. Copy-trading signals without a browser. memecoinapi.com",
+    "published_at": "2026-12-19T02:34:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 4,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "62752b6c4c79553e0dccce85",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.002148+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@blixtrade",
+    "owner_url": "https://github.com/blixtrade",
+    "url": "https://github.com/blixtrade/pumpfun-sniper-checker",
+    "title": "blixtrade/pumpfun-sniper-checker",
+    "evidence": "See the first wallets that bought any pump.fun coin, in order: SOL paid, share of supply and how many slots after launch. Spot snipers and insiders. Powered by memecoinapi.com.",
+    "published_at": "2026-12-19T02:34:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "124a064e93fb395dff6c8828",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.185417+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@blixtrade",
+    "owner_url": "https://github.com/blixtrade",
+    "url": "https://github.com/blixtrade/pumpfun-api",
+    "title": "blixtrade/pumpfun-api",
+    "evidence": "pump.fun API client for JavaScript: new launches, bonding curve progress, graduations, dev history, first buyers, bundles, holders and a live WebSocket stream, in one zero-dependency package. memecoinapi.com",
+    "published_at": "2026-12-19T02:33:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 4,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d47f594032680cbbd2b9f26e",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.366942+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@blixtrade",
+    "owner_url": "https://github.com/blixtrade",
+    "url": "https://github.com/blixtrade/memecoin-portfolio-tracker",
+    "title": "blixtrade/memecoin-portfolio-tracker",
+    "evidence": "Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a wallet holds, what each is worth, and the total, live in your terminal. Works for any wallet, no login. memecoinapi.com",
+    "published_at": "2026-12-19T02:33:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 3,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2455e4997a5a7b5ab97855dd",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:31.548238+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@qntx",
+    "owner_url": "https://github.com/qntx",
+    "url": "https://github.com/qntx/r402",
+    "title": "qntx/r402",
+    "evidence": "Rust SDK for the x402 payment protocol.",
+    "published_at": "2026-12-19T08:30:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 155,
+      "forks": 38
+    },
+    "score": 70,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payment, sdk",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c4a9f97d6434fcb2a6866503",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-19T08:36:30.306812+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@arnabbhowmik07",
     "owner_url": "https://github.com/arnabbhowmik07",
     "url": "https://github.com/arnabbhowmik07/Ghost",
@@ -15285,202 +15516,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@subhdotsol",
-    "owner_url": "https://github.com/subhdotsol",
-    "url": "https://github.com/subhdotsol/solana-ml-dsa-quest",
-    "title": "subhdotsol/solana-ml-dsa-quest",
-    "evidence": "maybe we turn it into a wallet",
-    "published_at": "2026-12-18T23:40:52+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "f10db1a6359d774eb156ee46",
-    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@cozmarazvan12-rgb",
-    "owner_url": "https://github.com/cozmarazvan12-rgb",
-    "url": "https://github.com/cozmarazvan12-rgb/solana-desk-app",
-    "title": "cozmarazvan12-rgb/solana-desk-app",
-    "evidence": "Solana copy-trading desk phone app",
-    "published_at": "2026-12-18T23:41:38+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "df3b4cb76d113ee680db1e39",
-    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@quantbloc",
-    "owner_url": "https://github.com/quantbloc",
-    "url": "https://github.com/quantbloc/quantbloc-skill",
-    "title": "quantbloc/quantbloc-skill",
-    "evidence": "Claude skill for the QuantBloc MCP connector: Solana pump.fun wallet research",
-    "published_at": "2026-12-18T23:05:47+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "14b308c7c3c1be1ed8f72acb",
-    "first_seen_at": "2026-12-18T23:41:42.830918+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@blixtrade",
-    "owner_url": "https://github.com/blixtrade",
-    "url": "https://github.com/blixtrade/smart-money-tracker",
-    "title": "blixtrade/smart-money-tracker",
-    "evidence": "Smart money tracker for Solana memecoins: follow any wallets and see every pump.fun and memecoin buy and sell they make, live in your terminal. Copy-trading signals without a browser. memecoinapi.com",
-    "published_at": "2026-12-19T02:34:15+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 4,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "62752b6c4c79553e0dccce85",
-    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@blixtrade",
-    "owner_url": "https://github.com/blixtrade",
-    "url": "https://github.com/blixtrade/pumpfun-sniper-checker",
-    "title": "blixtrade/pumpfun-sniper-checker",
-    "evidence": "See the first wallets that bought any pump.fun coin, in order: SOL paid, share of supply and how many slots after launch. Spot snipers and insiders. Powered by memecoinapi.com.",
-    "published_at": "2026-12-19T02:34:11+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "124a064e93fb395dff6c8828",
-    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@blixtrade",
-    "owner_url": "https://github.com/blixtrade",
-    "url": "https://github.com/blixtrade/pumpfun-api",
-    "title": "blixtrade/pumpfun-api",
-    "evidence": "pump.fun API client for JavaScript: new launches, bonding curve progress, graduations, dev history, first buyers, bundles, holders and a live WebSocket stream, in one zero-dependency package. memecoinapi.com",
-    "published_at": "2026-12-19T02:33:47+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 4,
-      "forks": 1
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "d47f594032680cbbd2b9f26e",
-    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@blixtrade",
-    "owner_url": "https://github.com/blixtrade",
-    "url": "https://github.com/blixtrade/memecoin-portfolio-tracker",
-    "title": "blixtrade/memecoin-portfolio-tracker",
-    "evidence": "Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a wallet holds, what each is worth, and the total, live in your terminal. Works for any wallet, no login. memecoinapi.com",
-    "published_at": "2026-12-19T02:33:26+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 3,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "2455e4997a5a7b5ab97855dd",
-    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@blixtrade",
     "owner_url": "https://github.com/blixtrade",
     "url": "https://github.com/blixtrade/memecoin-holders",
@@ -15640,6 +15675,172 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "51c33fa7d35265680a493c91",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@andrzejsantocki",
+    "owner_url": "https://github.com/andrzejsantocki",
+    "url": "https://github.com/andrzejsantocki/solana-dice-wallet",
+    "title": "andrzejsantocki/solana-dice-wallet",
+    "evidence": "Offline Solana wallet from physical dice on M5Stack Cardputer: Von Neumann / fair-dice / dice+HWRNG entropy, BIP39 24 words, SLIP-0010, QR address, reproducible builds",
+    "published_at": "2026-12-19T08:29:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a92c8f963eace7ed5187b8da",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@adhais23",
+    "owner_url": "https://github.com/adhais23",
+    "url": "https://github.com/adhais23/adhais23-labs",
+    "title": "adhais23/adhais23-labs",
+    "evidence": "adhais23 Labs — Solana Fee Lens, AgentTools SDK, KlinikLine",
+    "published_at": "2026-12-19T08:24:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "693c805461ab90ebb4f2d70a",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@rullyx1140",
+    "owner_url": "https://github.com/rullyx1140",
+    "url": "https://github.com/rullyx1140/boost-x-entry-20261219",
+    "title": "rullyx1140/boost-x-entry-20261219",
+    "evidence": "Boost X — TypeScript entry; owner wallet in owner.json",
+    "published_at": "2026-12-19T08:07:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e6ebe499a2184c5e3d4b510e",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Rustem38",
+    "owner_url": "https://github.com/Rustem38",
+    "url": "https://github.com/Rustem38/insiders-bot",
+    "title": "Rustem38/insiders-bot",
+    "evidence": "Solana insiders wallet bot (alleen testmodus, geen echte trades)",
+    "published_at": "2026-12-19T08:36:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a8883e07e8d613c4801b5741",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@uyscuttyy",
+    "owner_url": "https://github.com/uyscuttyy",
+    "url": "https://github.com/uyscuttyy/nesrt",
+    "title": "uyscuttyy/nesrt",
+    "evidence": "One-click yield for tokenized equities on Solana deposit TSLAx, earn lending yield, withdraw anytime.",
+    "published_at": "2026-12-19T08:21:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: lending",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "acc1d0e591d6c87e8e12d567",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@SolixDB",
+    "owner_url": "https://github.com/SolixDB",
+    "url": "https://github.com/SolixDB/app",
+    "title": "SolixDB/app",
+    "evidence": "Website for SolixDB, the open-source Rust data layer for blockchains, now on Stellar: landing page and pitch.",
+    "published_at": "2026-12-19T08:12:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2246b7fc8f9df0c98fa2f653",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
