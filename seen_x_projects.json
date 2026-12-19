@@ -41,7 +41,7 @@
   },
   "gempad_app": {
     "first_seen": "2026-12-19T16:19:30.521633+00:00",
-    "sent": false
+    "sent": true
   },
   "timegpt_io": {
     "first_seen": "2026-12-19T16:19:30.521699+00:00",
