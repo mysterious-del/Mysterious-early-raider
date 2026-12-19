@@ -1,1 +1,490 @@
-[]
+[
+  {
+    "id": "64594de871d9f517fe3ee65c",
+    "x_handle": "Andyhzord",
+    "x_profile": "https://x.com/Andyhzord",
+    "source_post": "https://x.com/Andyhzord/status/2134322392046465496",
+    "evidence": "TGE news from @timegpt_io: the token launches on @solana, and details are coming soon. if you want a spot on the leaderboard before it happens, the TimeGPT campaign on @rarelistio is still live. things move fast now, so don't wait for the launch details to start. be positioned in what's you believe in. ✅ TGE news from @timegpt_io: the token launches on @solana, and details are coming soon. if you want a spot on the leaderboard before it happens, the TimeGPT campaign on @rarelistio is still live. things move fast now, so don't wait for the launch details to start. be positioned in what's you believe in. ✅",
+    "search_date": "Sat Dec 19 16:18:06 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 580,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "token launch",
+      "coming soon"
+    ],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 76,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.520661+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "9d75d891ab679a7b38b722e4",
+    "x_handle": "1nxnn__",
+    "x_profile": "https://x.com/1nxnn__",
+    "source_post": "https://x.com/1nxnn__/status/2134322178166509958",
+    "evidence": "@timegpt_io is preparing to launch $TIMEGPT on Solana. I'm curious to see how the token's utility will connect with the TimeGPT ecosystem and support its continued development. Waiting for the official TGE details. @timegpt_io is preparing to launch $TIMEGPT on Solana. I'm curious to see how the token's utility will connect with the TimeGPT ecosystem and support its continued development. Waiting for the official TGE details.",
+    "search_date": "Sat Dec 19 16:17:15 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 40146,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 58,
+    "reasons": [
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.520737+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "6c8dd3990f3992732640c45c",
+    "x_handle": "Basic_yz",
+    "x_profile": "https://x.com/Basic_yz",
+    "source_post": "https://x.com/Basic_yz/status/2134322158612656531",
+    "evidence": "TGE coming Soon @timegpt_io token coming on @solana More details on the way Stay tuned. TGE coming Soon @timegpt_io token coming on @solana More details on the way Stay tuned.",
+    "search_date": "Sat Dec 19 16:17:11 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 275,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "coming soon"
+    ],
+    "utility_token_signals": [
+      "tge",
+      "token coming"
+    ],
+    "score": 76,
+    "reasons": [
+      "Small account: 275 followers reported by source",
+      "Launch or memecoin language in post evidence",
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.520783+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "82b91861cd877bcca747e279",
+    "x_handle": "svbrother211",
+    "x_profile": "https://x.com/svbrother211",
+    "source_post": "https://x.com/svbrother211/status/2134321985102758105",
+    "evidence": "Big news from @timegpt_io $TIMEGPT is moving closer to its token launch on @solana . What makes this interesting is that the token is designed to bring real utility across the Timegpt_io ecosystem while also supporting ongoing development. The exact TGE date and tokenomics are yet to be revealed, so I'm looking forward to the next official updates. Exciting things ahead.@rarelistio Big news from @timegpt_io $TIMEGPT is moving closer to its token launch on @solana . What makes this interesting is that the token is designed to bring real utility across the Timegpt_io ecosystem while also supporting ongoing development. The exact TGE date and tokenomics are yet to be revealed, so I'm looking fo",
+    "search_date": "Sat Dec 19 16:16:29 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 19347,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "token launch"
+    ],
+    "utility_token_signals": [
+      "tge",
+      "tokenomics"
+    ],
+    "score": 76,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.520853+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "32143283047b6acdda85d3a2",
+    "x_handle": "Vikrant77457289",
+    "x_profile": "https://x.com/Vikrant77457289",
+    "source_post": "https://x.com/Vikrant77457289/status/2134321690360623345",
+    "evidence": "I've been using Probly, the prediction market on @TxFlow_L1, and so far, the experience has been pretty good. It's fast and smooth, and I've traded a decent amount of volume on the 5-minute BTC up/down markets. The main issue I've personally faced is liquidity. I think TxFlow has built a solid foundation, especially considering how early it is. There are a few areas where I think the team could improve as the ecosystem grows. • Accessibility: I understand the reasoning behind invite-only access during the early stages, but gradually opening it up could help attract more organic users. • Trust: More transparency around the team, validators, security audits and decentralization roadmap would g",
+    "search_date": "Sat Dec 19 16:15:19 +0000 2026",
+    "ecosystems": [
+      "base"
+    ],
+    "followers": 764,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tokenomics"
+    ],
+    "score": 58,
+    "reasons": [
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: base",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521212+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "adff69997d3de4abd109abdc",
+    "x_handle": "txd102023",
+    "x_profile": "https://x.com/txd102023",
+    "source_post": "https://x.com/txd102023/status/2134321132602077690",
+    "evidence": "@timegpt_io just confirmed the TGE path. $TIMEGPT is launching on Solana, designed to carry practical utility inside their forecasting ecosystem while also funding ongoing development. The zero-shot foundation model and uncertainty quantification approach they’ve been building makes this step feel more deliberate than typical AI crypto token launches. Still waiting on the specific launch details. Worth watching. @timegpt_io just confirmed the TGE path. $TIMEGPT is launching on Solana, designed to carry practical utility inside their forecasting ecosystem while also funding ongoing development. The zero-shot foundation model and uncertainty quantification approach they’ve been building makes ",
+    "search_date": "Sat Dec 19 16:13:06 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 5399,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "token launch"
+    ],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 72,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521307+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "94da062fe34347e2acf8ab27",
+    "x_handle": "MSajjad28970",
+    "x_profile": "https://x.com/MSajjad28970",
+    "source_post": "https://x.com/MSajjad28970/status/2134321048590188779",
+    "evidence": "Tge announcement @timegpt_io This will launch a token on Solana very soon. Anyway, it should be good—stay tuned, everyone! Tge announcement @timegpt_io This will launch a token on Solana very soon. Anyway, it should be good—stay tuned, everyone!",
+    "search_date": "Sat Dec 19 16:12:46 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 2372,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tge",
+      "will launch a token"
+    ],
+    "score": 58,
+    "reasons": [
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521352+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "02da5d24cf5678f17a6f14d7",
+    "x_handle": "anahighper",
+    "x_profile": "https://x.com/anahighper",
+    "source_post": "https://x.com/anahighper/status/2134320936815849831",
+    "evidence": "Wrong network. Fake approvals. Lost seed phrase. Enough. 🛡️ Presale opens tomorrow, Dec 20. $0.50 per token, +100% bonus for the first 1,000 buyers. Crypto is risky. DYOR. #俺たちの箱根駅伝 #BNB #Crypto #TayNewPolcasaninVietnam https://video.twimg.com/amplify_video/2134320887633518592/vid/avc1/720x1280/UkigbR8MVgAJOMKF.mp4?tag=29 Wrong network. Fake approvals. Lost seed phrase. Enough. 🛡️ Presale opens tomorrow, Dec 20. $0.50 per token, +100% bonus for the first 1,000 buyers. Crypto is risky. DYOR. #俺たちの箱根駅伝 #BNB #Crypto #TayNewPolcasaninVietnam https://video.twimg.com/amplify_video/2134320887633518592/vid/avc1/720x1280/UkigbR8MVgAJOMKF.mp4?tag=29",
+    "search_date": "Sat Dec 19 16:12:19 +0000 2026",
+    "ecosystems": [
+      "bnb"
+    ],
+    "followers": 51,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 65,
+    "reasons": [
+      "Low-visibility account: 51 followers reported by source",
+      "Launch or memecoin language in post evidence",
+      "Token-related evidence",
+      "Ecosystem mentioned: bnb",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521424+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "1721740f1dc1cecfb47705f8",
+    "x_handle": "Yube_1",
+    "x_profile": "https://x.com/Yube_1",
+    "source_post": "https://x.com/Yube_1/status/2134320910073037258",
+    "evidence": "TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana. $TIMEGPT is designed to provide practical utility across the TimeGPT ecosystem. It will also help fund ongoing development. Stay tuned for launch details. @rarelistio https://pbs.twimg.com/media/HZ6hhYbWQAA_pk2.jpg TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana. $TIMEGPT is designed to provide practical utility across the TimeGPT ecosystem. It will also help fund ongoing development. Stay tuned for launch details. @rarelistio https://pbs.twimg.com/media/HZ6hhYbWQAA_pk2.jpg",
+    "search_date": "Sat Dec 19 16:12:13 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 1501,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "token launch"
+    ],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 72,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521494+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "4201e9fa11eb43203856191b",
+    "x_handle": "konig0000",
+    "x_profile": "https://x.com/konig0000",
+    "source_post": "https://x.com/konig0000/status/2134320078237892624",
+    "evidence": "The $ELSE airdrop has begun. First 555 wallets: 100,000 $ELSE Join the presale: https://elseonbnb.com Retweet and like the pinned tweet 📌 Leave your #BNB address below 👇 Retweet ♻️ S The $ELSE airdrop has begun. First 555 wallets: 100,000 $ELSE Join the presale: https://elseonbnb.com Retweet and like the pinned tweet 📌 Leave your #BNB address below 👇 Retweet ♻️ S",
+    "search_date": "Sat Dec 19 16:08:55 +0000 2026",
+    "ecosystems": [
+      "bnb"
+    ],
+    "followers": 63007,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 53,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Token-related evidence",
+      "Ecosystem mentioned: bnb",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521545+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "73926235ba9484b953c167b4",
+    "x_handle": "gempad_app",
+    "x_profile": "https://x.com/gempad_app",
+    "source_post": "https://x.com/gempad_app/status/2134319982490128654",
+    "evidence": "📣 New presale alert! 0xMarket ($MARKET) is a Web3 prediction market and crypto casino combining competitive gaming, cryptocurrency wagering, staking and platform revenue sharing into one ecosystem, developed by the creators of @RhythmBSC 🔥 Their presale starts on the 6th of January 3pm UTC on @ethereum network 👇 https://gempad.app/presale/0xd2ac171d482d45890dB5BffE49508882fAa44786?network=Ethereum ✅ We wish the team the best of success! - Disclaimer: Nothing on this account is financial advice or an endorsement. Do your own research and invest at your own risk! 📣 New presale alert! 0xMarket ($MARKET) is a Web3 prediction market and crypto casino combining competitive gaming, cryptocurrency w",
+    "search_date": "Sat Dec 19 16:08:32 +0000 2026",
+    "ecosystems": [
+      "bsc",
+      "ethereum"
+    ],
+    "followers": 30464,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 53,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Token-related evidence",
+      "Ecosystem mentioned: bsc, ethereum",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521633+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "9e19006cb30eaf6be4d9f7a5",
+    "x_handle": "timegpt_io",
+    "x_profile": "https://x.com/timegpt_io",
+    "source_post": "https://x.com/timegpt_io/status/2134319524908274045",
+    "evidence": "TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana. $TIMEGPT is designed to provide practical utility across the TimeGPT ecosystem. It will also help fund ongoing development. Stay tuned for launch details. https://video.twimg.com/amplify_video/2134318966491234304/vid/avc1/1920x1080/iLgQQAZmLlqfU0ct.mp4?tag=29 TGE Announcement We’re pleased to announce that we’ll soon move forward with our token launch on @solana. $TIMEGPT is designed to provide practical utility across the TimeGPT ecosystem. It will also help fund ongoing development. Stay tuned for launch details. https://video.twimg.com/amplify_video/2134318966491234304/vid/avc1/1920x1",
+    "search_date": "Sat Dec 19 16:06:43 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 1153,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "token launch"
+    ],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 72,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521699+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "1fb3cb98b83dfffaddda1ab1",
+    "x_handle": "Cryptokasogon",
+    "x_profile": "https://x.com/Cryptokasogon",
+    "source_post": "https://x.com/Cryptokasogon/status/2134318624173113836",
+    "evidence": "INK is looking increasingly interesting. 50% of its entire token supply is reportedly allocated to an ecosystem airdrop. That's a massive commitment to community distribution. Here's why the project deserves attention: In September 2026, Nasdaq Ventures reportedly invested $100 million in Payward, valuing the company at approximately $21 billion post-investment. That gives INK a notable institutional connection. Consider the L2 landscape: ▌ INK — Backed by the Kraken ecosystem, with 50% of its token supply allocated to an ecosystem airdrop. ▌ Robinhood Chain — Backed by Robinhood, a company with a reported $58B market cap. ▌ Base — Backed by Coinbase, a company with a reported $23B market ca",
+    "search_date": "Sat Dec 19 16:03:08 +0000 2026",
+    "ecosystems": [
+      "base"
+    ],
+    "followers": 4595,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 58,
+    "reasons": [
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: base",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521864+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "9f3406f27c784b0b71e1ce99",
+    "x_handle": "phew_pro",
+    "x_profile": "https://x.com/phew_pro",
+    "source_post": "https://x.com/phew_pro/status/2134318296069468581",
+    "evidence": "🚨 ONLY 2 HOURS LEFT! 🚨 The final countdown is on! ⏳ 🔥 $PHEW PRESALE ENDS IN JUST 2 HOURS! This is your last chance to secure your $PHEW before the presale officially closes. Don't miss out on the final opportunity! 🚀 JOIN NOW: https://phewtoken.xyz/presale $PHEW — THE COUNTDOWN IS ON! #phew #phewpro #presale #crypto #bestpresale #solana #bnb #eth #usdt #usdc #initialcoinoffering #ico #ethereum #sol 🚨 ONLY 2 HOURS LEFT! 🚨 The final countdown is on! ⏳ 🔥 $PHEW PRESALE ENDS IN JUST 2 HOURS! This is your last chance to secure your $PHEW before the presale officially closes. Don't miss out on the final opportunity! 🚀 JOIN NOW: https://phewtoken.xyz/presale $PHEW — THE COUNTDOWN IS ON! #phew #phewp",
+    "search_date": "Sat Dec 19 16:01:50 +0000 2026",
+    "ecosystems": [
+      "bnb",
+      "ethereum",
+      "solana"
+    ],
+    "followers": 8731,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 57,
+    "reasons": [
+      "Launch or memecoin language in post evidence",
+      "Token-related evidence",
+      "Ecosystem mentioned: bnb, ethereum, solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.521932+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "403a873e6873d703dc157a4f",
+    "x_handle": "kaivornxbt",
+    "x_profile": "https://x.com/kaivornxbt",
+    "source_post": "https://x.com/kaivornxbt/status/2134316561401843755",
+    "evidence": "the $XPAY community sale closed yesterday, and the number landed almost exactly on the line → target: $1,000,000 → committed: just over $1M in USDC + USDT on Base → subscription 1.00x, so every purchase is filled at 100%, no pro rata cut back on Dec 2 I posted the whitelist steps for @xpayllc. didn't expect a sale to size itself this precisely what happens next: → final allocations show on the sale page → the 5% referral reward is paid in $XPAY after settlement, on each referred buyer's final allocation → TGE planned for late December if you took part, check your allocation here: https://sales.x-pay.llc/?ref=aAyQGhDm still the part I like most: the network settles in stablecoins, nobody need",
+    "search_date": "Sat Dec 19 15:54:56 +0000 2026",
+    "ecosystems": [
+      "base",
+      "bsc"
+    ],
+    "followers": 16711,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 58,
+    "reasons": [
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: base, bsc",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.522069+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "80f65adb1b616239faf7a92e",
+    "x_handle": "CoinRadarNews",
+    "x_profile": "https://x.com/CoinRadarNews",
+    "source_post": "https://x.com/CoinRadarNews/status/2134315815075770570",
+    "evidence": "🟣 solana:HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p – BRINGING THE BITCOIN VISION TO THE SOLANA ECOSYSTEM! 🚀@purple_bitcoin_ What if the scarcity principles behind Bitcoin could meet the speed and accessibility of Solana? Meet Purple Bitcoin – a community-driven project combining Bitcoin-inspired tokenomics with the efficiency of the Solana blockchain. With a maximum supply of 21 million tokens and a deflationary burn mechanism, PBTC embraces the concept of digital scarcity while building its own identity within the Solana ecosystem. What makes this project particularly interesting is its focus on transparency, decentralized ownership, and community participation. Rather than simply relyin",
+    "search_date": "Sat Dec 19 15:51:58 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 237378,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tokenomics"
+    ],
+    "score": 58,
+    "reasons": [
+      "Possible utility project with a token/TGE signal",
+      "Token-related evidence",
+      "Ecosystem mentioned: solana",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.522212+00:00",
+    "status": "PENDING",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "33537730e172dc93c22c0855",
+    "x_handle": "blueeberryb",
+    "x_profile": "https://x.com/blueeberryb",
+    "source_post": "https://x.com/blueeberryb/status/2134314231092969718",
+    "evidence": "wts or want to sell ticket bigbang xx cosmos in jakarta DAY 1 1 tix ultimate VIP B qn 3x 💰 https://1x.xxx.xxx 1 tix cat 3 presale 💰3.788.000 fullpay only, diurus sampai tiket fisik, all proof ✅ testi on pinned 📌 wts or want to sell ticket bigbang xx cosmos in jakarta DAY 1 1 tix ultimate VIP B qn 3x 💰 https://1x.xxx.xxx 1 tix cat 3 presale 💰3.788.000 fullpay only, diurus sampai tiket fisik, all proof ✅ testi on pinned 📌",
+    "search_date": "Sat Dec 19 15:45:40 +0000 2026",
+    "ecosystems": [
+      "cosmos"
+    ],
+    "followers": 13,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 61,
+    "reasons": [
+      "Low-visibility account: 13 followers reported by source",
+      "Launch or memecoin language in post evidence",
+      "Token-related evidence",
+      "Ecosystem mentioned: cosmos",
+      "Direct X post URL"
+    ],
+    "first_seen": "2026-12-19T16:19:30.522314+00:00",
+    "status": "SENT",
+    "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  }
+]
