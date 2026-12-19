@@ -4130,7 +4130,7 @@
     "repository": "https://github.com/portley-0/dexter"
   },
   "e9694a939b98e0bc54583a4a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344744+00:00",
     "repository": "https://github.com/criptonlabs/agent-apis-sdk"
   },
@@ -4145,7 +4145,7 @@
     "repository": "https://github.com/DimaDoe/yayfi-dapp"
   },
   "b78cdc769345f2376e6bb26c": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344751+00:00",
     "repository": "https://github.com/Intellihackz/porter-launchpad"
   },
@@ -4160,7 +4160,7 @@
     "repository": "https://github.com/danielopezr/sepolia-lottery-dapp"
   },
   "d55f66cd4fb015d878151a62": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344756+00:00",
     "repository": "https://github.com/SuryaSan24x7/aurum-staking"
   },
@@ -8858,5 +8858,110 @@
     "sent": false,
     "first_seen_at": "2026-12-18T21:54:02.057083+00:00",
     "repository": "https://github.com/zinebchaq/DiplomaVerification-Blockchain"
+  },
+  "cc7a95db87fc9667ebfad720": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T05:00:23.501513+00:00",
+    "repository": "https://github.com/gaiaprotocol/platform"
+  },
+  "5cd4cf90ade2725ee651b2be": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501541+00:00",
+    "repository": "https://github.com/SecretArrow/dVPN-Desktop"
+  },
+  "eb226a59091f7199df2f20cc": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T05:00:23.501544+00:00",
+    "repository": "https://github.com/qubtcoin/README.md"
+  },
+  "6d8f290538466214b16e64a2": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501547+00:00",
+    "repository": "https://github.com/vedant-4747/chainwatch"
+  },
+  "7927b1348d0cfc911eea00b0": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T05:00:23.501549+00:00",
+    "repository": "https://github.com/tactveil/tactveil-program"
+  },
+  "33e1c1348b98d417199d6dbb": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501551+00:00",
+    "repository": "https://github.com/Losky-dotcom/TP3-NFT-Fonctionnement-Applications-Limites"
+  },
+  "62aec0ad07b6d1ac7e673f77": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501553+00:00",
+    "repository": "https://github.com/XRPLNick/superdex"
+  },
+  "e70ea7911d20fb87a9e4f20a": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501555+00:00",
+    "repository": "https://github.com/Dragonfly-Technologies/ProofMesh"
+  },
+  "e3488faf2a2d0cb04f334e27": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501558+00:00",
+    "repository": "https://github.com/solana-dad/router"
+  },
+  "461f397f2e69789be22dfa15": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501560+00:00",
+    "repository": "https://github.com/bsc-to-solana-bridge/binance-smart-chain-to-solana-bridge"
+  },
+  "b090587cefa7df04b6676ee2": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T05:00:23.501563+00:00",
+    "repository": "https://github.com/blixtrade/memecoin-api-python"
+  },
+  "7caa754d59e9236c1f48ae86": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501565+00:00",
+    "repository": "https://github.com/hchengrui9-del/solana-token-survival-index"
+  },
+  "7c12b8110c970263f752d7e4": {
+    "sent": true,
+    "first_seen_at": "2026-12-19T05:00:23.501567+00:00",
+    "repository": "https://github.com/danielblushteinjr-dotcom/meteora-dlmm-bot"
+  },
+  "1c624fdf2b55701d4abe7d9d": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501569+00:00",
+    "repository": "https://github.com/claudbinance/bnb-agent-id-projects"
+  },
+  "d309ed56a934375daa4b2a3a": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501571+00:00",
+    "repository": "https://github.com/etherblobs/blobmind"
+  },
+  "a6c9e04614540e57198476ab": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501573+00:00",
+    "repository": "https://github.com/CipherShadoww/federated-robot-audit"
+  },
+  "9f50dc44d2e60d569bbced82": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501576+00:00",
+    "repository": "https://github.com/mragapranathi/TrustLend"
+  },
+  "18c18d21963ceca732e9970e": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501579+00:00",
+    "repository": "https://github.com/identity-md-launches/goal-3798-build-python-3-11-cli"
+  },
+  "2f122b9ce914763dc054fd1c": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501584+00:00",
+    "repository": "https://github.com/matrixneoaiagent/poidh-agent-activity-december-2026"
+  },
+  "47b0666c7adaa88034fa24d1": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501587+00:00",
+    "repository": "https://github.com/charry99/milestone-escrow-arbitrum"
+  },
+  "b73abcb0df27707b1a88ae5f": {
+    "sent": false,
+    "first_seen_at": "2026-12-19T05:00:23.501589+00:00",
+    "repository": "https://github.com/ssgkgk1-sketch/bongtu"
   }
 }
