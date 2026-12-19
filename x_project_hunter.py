@@ -373,24 +373,41 @@ def candidate(item):
     owner_signal = any(word in lower for word in owner_signals)
 
     # Reject commentary accounts unless the post has project-owner evidence.
-    third_party_signals = [
+        third_party_signals = [
         "they are launching", "they're launching",
         "this project is launching",
         "check their profile", "follow them",
         "the team announced", "dev announced",
-        "another project", "someone launched"
+        "another project", "someone launched",
+        "news from @", "big news from @",
+        "tge news from @", "update from @",
+        "announcement from @"
     ]
 
-    if any(word in lower for word in third_party_signals):
-        if not owner_signal:
-            return None
+    # Catch posts explicitly describing another account's launch.
+    names_another_account = bool(re.search(
+        r"@\w+\s+(?:is|are)\s+(?:preparing|launching|moving closer)",
+        lower
+    ))
 
+    if not owner_signal and (
+        any(word in lower for word in third_party_signals)
+        or names_another_account
+    ):
+        return None
     # Require stronger evidence for a low-noise project lead.
-    if not owner_signal:
+        if not owner_signal and not (
+        (launch and token_terms) or
+        (utility and token_terms)
+    ):
         return None
 
     score = 35
-    reasons = ["Project-owner language detected in source evidence"]
+        reasons = [
+        "Project-owner language detected"
+        if owner_signal
+        else "Launch/token evidence detected without explicit owner wording"
+    ]
 
     if isinstance(followers, int):
         if followers <= 200:
