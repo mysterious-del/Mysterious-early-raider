@@ -4801,5 +4801,76 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-20T06:15:47.664564+00:00"
+  },
+  "93f4439867487a9f52a88858": {
+    "url": "https://github.com/routerhouse/routerhouse-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.028755+00:00"
+  },
+  "f043d6a40d0d653a5d54d88f": {
+    "url": "https://github.com/ezc925/SeekR-Analytics-MCP",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.215858+00:00"
+  },
+  "be1b0836f1deeebbc3e03808": {
+    "url": "https://github.com/fogvale/launch-survival",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.429026+00:00"
+  },
+  "7e8b3beea6094ced1dc7f6fb": {
+    "url": "https://github.com/bigdreamsweb3/trustlink-pay",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.652035+00:00"
+  },
+  "995686232f64ddca7ceca408": {
+    "url": "https://github.com/mocatob/packflip-arena",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.851796+00:00"
+  },
+  "a4ca7c08b644f4e51618fa09": {
+    "url": "https://github.com/insub/awesome-faucets",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:18.040677+00:00"
+  },
+  "eff52ea0f46254ef25faff53": {
+    "url": "https://github.com/simomistralii/orchestra-lab",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:18.230612+00:00"
+  },
+  "787d444a7393d73f52bf7181": {
+    "url": "https://github.com/dangermouse77/wGRC-bridge",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:18.415915+00:00"
+  },
+  "1d50bb01148958ec3664573b": {
+    "url": "https://github.com/federal216/decentralized-ai",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }

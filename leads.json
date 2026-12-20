@@ -15166,6 +15166,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@routerhouse",
+    "owner_url": "https://github.com/routerhouse",
+    "url": "https://github.com/routerhouse/routerhouse-sdk",
+    "title": "routerhouse/routerhouse-sdk",
+    "evidence": "RouterHouse SDK, CLI, React, widget, React Native and MCP packages.",
+    "published_at": "2026-12-20T12:01:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "93f4439867487a9f52a88858",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.028755+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ezc925",
+    "owner_url": "https://github.com/ezc925",
+    "url": "https://github.com/ezc925/SeekR-Analytics-MCP",
+    "title": "ezc925/SeekR-Analytics-MCP",
+    "evidence": "SeekR Analytics remote MCP server & Proof-of-Alpha telemetry API with Solana x402 micropayments",
+    "published_at": "2026-12-20T11:50:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f043d6a40d0d653a5d54d88f",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.215858+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fogvale",
+    "owner_url": "https://github.com/fogvale",
+    "url": "https://github.com/fogvale/launch-survival",
+    "title": "fogvale/launch-survival",
+    "evidence": "How many new Solana tokens are still trading 1, 6 and 24 hours after launch, by launchpad. Data from the CoinGecko onchain API.",
+    "published_at": "2026-12-20T11:32:43+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "be1b0836f1deeebbc3e03808",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.429026+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bigdreamsweb3",
+    "owner_url": "https://github.com/bigdreamsweb3",
+    "url": "https://github.com/bigdreamsweb3/trustlink-pay",
+    "title": "bigdreamsweb3/trustlink-pay",
+    "evidence": "TrustLink Pay is an identity-first Solana payment system that lets users send and receive crypto using phone numbers and 10-digit TINs instead of wallet addresses. WhatsApp handles authentication, business verification, and payment notifications, while TSN settles payments through privacy-preserving vault routing.",
+    "published_at": "2026-12-20T11:55:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 6,
+      "forks": 2
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dapp, app, wallet, payments",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7e8b3beea6094ced1dc7f6fb",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.652035+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mocatob",
+    "owner_url": "https://github.com/mocatob",
+    "url": "https://github.com/mocatob/packflip-arena",
+    "title": "mocatob/packflip-arena",
+    "evidence": "Solana Blitz v11, pack rip game with MagicBlock VRF architecture",
+    "published_at": "2026-12-20T12:15:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "995686232f64ddca7ceca408",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:17.851796+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@insub",
+    "owner_url": "https://github.com/insub",
+    "url": "https://github.com/insub/awesome-faucets",
+    "title": "insub/awesome-faucets",
+    "evidence": "Curated, daily-verified list of active crypto testnet faucets (Ethereum Sepolia, Hoodi, Base, Arbitrum, Optimism, Polygon, BSC, Solana & more)",
+    "published_at": "2026-12-20T11:52:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a4ca7c08b644f4e51618fa09",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:18.040677+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@simomistralii",
+    "owner_url": "https://github.com/simomistralii",
+    "url": "https://github.com/simomistralii/orchestra-lab",
+    "title": "simomistralii/orchestra-lab",
+    "evidence": "One command starts Bitcoin Core (regtest), geth --dev, a Solana test validator, rpc-mesh and indexer-lab; a demo proves they all see the same transactions. Docker Compose and Kubernetes.",
+    "published_at": "2026-12-20T11:26:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "eff52ea0f46254ef25faff53",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:18.230612+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dangermouse77",
+    "owner_url": "https://github.com/dangermouse77",
+    "url": "https://github.com/dangermouse77/wGRC-bridge",
+    "title": "dangermouse77/wGRC-bridge",
+    "evidence": "Bridge for wGRC tokens on Solana - wrapped gridcoins",
+    "published_at": "2026-12-20T12:06:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, bridge",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "787d444a7393d73f52bf7181",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T12:22:18.415915+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -16603,6 +16832,33 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "04e38acb3974a8ed17339a66",
     "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@federal216",
+    "owner_url": "https://github.com/federal216",
+    "url": "https://github.com/federal216/decentralized-ai",
+    "title": "federal216/decentralized-ai",
+    "evidence": "Decentralized AI Mesh ($DEAIM) - Open-Source DePIN AI, CPU Rental & 3D Render Testnet on Solana Devnet",
+    "published_at": "2026-12-20T12:19:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1d50bb01148958ec3664573b",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
