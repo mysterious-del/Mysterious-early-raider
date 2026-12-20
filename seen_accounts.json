@@ -2110,7 +2110,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.274145+00:00"
   },
   "8992daed3d784110f77e4ec9": {
     "url": "https://github.com/tubloko/defi-keeper-analytics",
@@ -2348,7 +2349,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.420586+00:00"
   },
   "f0d506dd1116473f9905f46b": {
     "url": "https://github.com/kansel-dev/solana-nft-sniper",
@@ -2418,14 +2420,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.568406+00:00"
   },
   "99b1176c1cc68124ba24a3c5": {
     "url": "https://github.com/chunli0x/capture_public",
     "source": "GitHub",
     "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.738432+00:00"
   },
   "eab2a706f04df9905e052bf9": {
     "url": "https://github.com/deskcrew-io/try-x402",
@@ -4944,5 +4948,44 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-20T20:44:40.773142+00:00"
+  },
+  "2b88328f7a6dad200017a4dc": {
+    "url": "https://github.com/adaption-studio/otaku-app-backend",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:23.517389+00:00"
+  },
+  "06cd0dfd43bfca0999fc1e33": {
+    "url": "https://github.com/staccDOTsol/savings-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:23.677549+00:00"
+  },
+  "94e01d23f87f2fa685813d0b": {
+    "url": "https://github.com/xElvolution/kova",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:23.855439+00:00"
+  },
+  "3b5b33694c0be4c6c7b34159": {
+    "url": "https://github.com/dzianisv/CryptoPayments",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.057301+00:00"
+  },
+  "980970e60774dfe6303167bc": {
+    "url": "https://github.com/ItsNotAILABS/Senda",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }

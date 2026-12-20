@@ -15851,6 +15851,233 @@
   },
   {
     "source": "GitHub",
+    "handle": "@DASMAC-com",
+    "owner_url": "https://github.com/DASMAC-com",
+    "url": "https://github.com/DASMAC-com/dropset",
+    "title": "DASMAC-com/dropset",
+    "evidence": "Open and efficient national currency exchange through the power of blockchain. Forex at the speed of Solana",
+    "published_at": "2026-12-03T01:04:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: exchange",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c8a67ae08b833cda5ea71114",
+    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.274145+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@maxxexee",
+    "owner_url": "https://github.com/maxxexee",
+    "url": "https://github.com/maxxexee/pulse-markets",
+    "title": "maxxexee/pulse-markets",
+    "evidence": "Resolution layer for pm-AMM: attention-index prediction markets on Solana (devnet)",
+    "published_at": "2026-12-04T21:26:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b8a966f28bb291d7d6d11c00",
+    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.420586+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@LarynaB",
+    "owner_url": "https://github.com/LarynaB",
+    "url": "https://github.com/LarynaB/arcanumfleet-mcp-server",
+    "title": "LarynaB/arcanumfleet-mcp-server",
+    "evidence": "MCP server bridge for ArcanumFleet x402 Solana trading signals, token audits, and engrams",
+    "published_at": "2026-12-05T02:59:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "cc4fabf42ff7a7c13fce76cf",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.568406+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@chunli0x",
+    "owner_url": "https://github.com/chunli0x",
+    "url": "https://github.com/chunli0x/capture_public",
+    "title": "chunli0x/capture_public",
+    "evidence": "RLHF on Solana. Reviewers create a preference dataset. Backed by a slashable bond, users prove they're human via liveness check and then are asked to review images from a vision model. ",
+    "published_at": "2026-12-05T03:03:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: users",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "99b1176c1cc68124ba24a3c5",
+    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.738432+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@adaption-studio",
+    "owner_url": "https://github.com/adaption-studio",
+    "url": "https://github.com/adaption-studio/otaku-app-backend",
+    "title": "adaption-studio/otaku-app-backend",
+    "evidence": "pure-Bun backend powering the Otaku Solana Seeker mobile wallet.",
+    "published_at": "2026-12-20T23:38:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2b88328f7a6dad200017a4dc",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:23.517389+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@staccDOTsol",
+    "owner_url": "https://github.com/staccDOTsol",
+    "url": "https://github.com/staccDOTsol/savings-wallet",
+    "title": "staccDOTsol/savings-wallet",
+    "evidence": "Non-custodial Solana smart wallet on Swig (swigypWH...) with SIMD-0385 TransactionV1 (0x81) Wallet Standard, free-market xNFT launcher (35 live + 262 on-chain), Ouija Ed25519<->Tor v3 .onion + .stacc resolver, and Holosol RPC.",
+    "published_at": "2026-12-20T23:48:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "06cd0dfd43bfca0999fc1e33",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:23.677549+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@xElvolution",
+    "owner_url": "https://github.com/xElvolution",
+    "url": "https://github.com/xElvolution/kova",
+    "title": "xElvolution/kova",
+    "evidence": "Solana consumer mobile and web wallet experience",
+    "published_at": "2026-12-20T23:27:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "94e01d23f87f2fa685813d0b",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:23.855439+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dzianisv",
+    "owner_url": "https://github.com/dzianisv",
+    "url": "https://github.com/dzianisv/CryptoPayments",
+    "title": "dzianisv/CryptoPayments",
+    "evidence": "Crypto payment processor - accepts USDT/USDC on Base, Ethereum, TON, and Solana. Records payments linked to Telegram user IDs or email.",
+    "published_at": "2026-12-20T23:29:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3b5b33694c0be4c6c7b34159",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T23:52:24.057301+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -16027,33 +16254,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@DASMAC-com",
-    "owner_url": "https://github.com/DASMAC-com",
-    "url": "https://github.com/DASMAC-com/dropset",
-    "title": "DASMAC-com/dropset",
-    "evidence": "Open and efficient national currency exchange through the power of blockchain. Forex at the speed of Solana",
-    "published_at": "2026-12-03T01:04:37+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: exchange",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "c8a67ae08b833cda5ea71114",
-    "first_seen_at": "2026-12-03T01:05:20.279228+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@cake-tech",
     "owner_url": "https://github.com/cake-tech",
     "url": "https://github.com/cake-tech/cake_wallet",
@@ -16080,33 +16280,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@maxxexee",
-    "owner_url": "https://github.com/maxxexee",
-    "url": "https://github.com/maxxexee/pulse-markets",
-    "title": "maxxexee/pulse-markets",
-    "evidence": "Resolution layer for pm-AMM: attention-index prediction markets on Solana (devnet)",
-    "published_at": "2026-12-04T21:26:37+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "b8a966f28bb291d7d6d11c00",
-    "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@kansel-dev",
     "owner_url": "https://github.com/kansel-dev",
     "url": "https://github.com/kansel-dev/solana-nft-sniper",
@@ -16128,60 +16301,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "f0d506dd1116473f9905f46b",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@LarynaB",
-    "owner_url": "https://github.com/LarynaB",
-    "url": "https://github.com/LarynaB/arcanumfleet-mcp-server",
-    "title": "LarynaB/arcanumfleet-mcp-server",
-    "evidence": "MCP server bridge for ArcanumFleet x402 Solana trading signals, token audits, and engrams",
-    "published_at": "2026-12-05T02:59:04+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: bridge",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "cc4fabf42ff7a7c13fce76cf",
-    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@chunli0x",
-    "owner_url": "https://github.com/chunli0x",
-    "url": "https://github.com/chunli0x/capture_public",
-    "title": "chunli0x/capture_public",
-    "evidence": "RLHF on Solana. Reviewers create a preference dataset. Backed by a slashable bond, users prove they're human via liveness check and then are asked to review images from a vision model. ",
-    "published_at": "2026-12-05T03:03:55+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: users",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "99b1176c1cc68124ba24a3c5",
-    "first_seen_at": "2026-12-05T03:05:38.286243+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -17099,6 +17218,33 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "23d443ec38c63ac28c9164da",
     "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ItsNotAILABS",
+    "owner_url": "https://github.com/ItsNotAILABS",
+    "url": "https://github.com/ItsNotAILABS/Senda",
+    "title": "ItsNotAILABS/Senda",
+    "evidence": "The desk all wallets and  names on Solana and all chains. The wallet signs. Jupiter quotes. USDC pays.",
+    "published_at": "2026-12-20T23:26:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "980970e60774dfe6303167bc",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
