@@ -4490,7 +4490,7 @@
     "repository": "https://github.com/sameedurrehman67-ops/FundChain"
   },
   "dd7c1d50896beeda8bfff8fe": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546467+00:00",
     "repository": "https://github.com/vexo-wallet/address-poisoning"
   },
@@ -9918,5 +9918,100 @@
     "sent": false,
     "first_seen_at": "2026-12-20T17:16:18.944015+00:00",
     "repository": "https://github.com/DrVerny/thiqapay"
+  },
+  "2d38ad516f9197bede367032": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933886+00:00",
+    "repository": "https://github.com/Lattivane/quantum-intelligence"
+  },
+  "f48c625a1e541bf675aabc85": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933910+00:00",
+    "repository": "https://github.com/letchyfun/letchy-protocol"
+  },
+  "6836a682e7d19a2a4b8df63c": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933914+00:00",
+    "repository": "https://github.com/meghana-p-vit/Blockchain-Enabled-Secure-Document-Management-with-QR-Verification"
+  },
+  "168600aa9a91ed50da50d75a": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933917+00:00",
+    "repository": "https://github.com/johba37/proof-carrying-contracts"
+  },
+  "741b93ffff8a207a788b6e61": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933921+00:00",
+    "repository": "https://github.com/striveprotocolhq/strive"
+  },
+  "39b3a8b04598a7490144c72a": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T21:30:07.933923+00:00",
+    "repository": "https://github.com/boriszarinski/pump-localnet-oss"
+  },
+  "793c2b2445b46e32610e20de": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T21:30:07.933925+00:00",
+    "repository": "https://github.com/boriszarinski/burn-engine-oss"
+  },
+  "5adafbee214a5c43058e265d": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T21:30:07.933927+00:00",
+    "repository": "https://github.com/boriszarinski/sol-guard-oss"
+  },
+  "f13fe08d2f8be72c61cc6b79": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T21:30:07.933929+00:00",
+    "repository": "https://github.com/boriszarinski/phantom-connect-kit-oss"
+  },
+  "3c424d13f00e3400403cfdd1": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T21:30:07.933932+00:00",
+    "repository": "https://github.com/SolHorizon/solhorizon.github.io"
+  },
+  "4aed63ea835182bfa238ae42": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933934+00:00",
+    "repository": "https://github.com/Bowlana/protocol"
+  },
+  "c3ecbc64d7061015e5fbec36": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T21:30:07.933937+00:00",
+    "repository": "https://github.com/jiayaoqijia/eth-cl-rattle"
+  },
+  "ce57a318b00b51d8597e794d": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933939+00:00",
+    "repository": "https://github.com/rafi-788/dex-activity-dashboard"
+  },
+  "6b7f3b7732f0c75b4c1fd763": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T21:30:07.933941+00:00",
+    "repository": "https://github.com/taufik52/gaji-rahasia"
+  },
+  "fb2e8391ea779562aaa397cf": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933944+00:00",
+    "repository": "https://github.com/Vedrathod21/crowdfilm-decentralized-ai"
+  },
+  "b13eac3bfc63d6f6a1d3f4a8": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933946+00:00",
+    "repository": "https://github.com/aethenguard/aethen"
+  },
+  "2fb5022499fd7ff5eca59cac": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933951+00:00",
+    "repository": "https://github.com/MuhammadAri12/onchain-card"
+  },
+  "c09eaaa09c60ccf9eb9c4c2f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933954+00:00",
+    "repository": "https://github.com/0xddnodes/AgentGuard"
+  },
+  "21c3960dfaa0bfb433949a44": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T21:30:07.933957+00:00",
+    "repository": "https://github.com/pergijauheg/biq-vercel-ai-sdk"
   }
 }
