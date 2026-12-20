@@ -1862,7 +1862,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.978136+00:00"
   },
   "722f6ad11c9fe98625eed630": {
     "url": "https://github.com/ahmedsignate2/kalyx-sign-guard",
@@ -1917,7 +1918,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:41.219428+00:00"
   },
   "c15d82258222fce5b22d70ad": {
     "url": "https://github.com/frosimanuel/solana-wrapped",
@@ -2012,14 +2014,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:41.449681+00:00"
   },
   "ff60d41bbb8cac783add206d": {
     "url": "https://github.com/solucky-games/solucky",
     "source": "GitHub",
     "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:41.679931+00:00"
   },
   "a9b9f3d942e96138e355ad2e": {
     "url": "https://github.com/Rizbartg13/solscope",
@@ -4908,5 +4912,37 @@
     "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "897a319b23fd20a38fad750c": {
+    "url": "https://github.com/Bowlana/protocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.100880+00:00"
+  },
+  "b74f09e2ef3bb072e861f515": {
+    "url": "https://github.com/UNRLZD/blindfill",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.324032+00:00"
+  },
+  "221b13e936de00de17b7704a": {
+    "url": "https://github.com/parklabs-dev/solana-csv-cleaner-free",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.527444+00:00"
+  },
+  "90d3ee8a0782394afcd03448": {
+    "url": "https://github.com/scannybot/scanny-public-preview",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.773142+00:00"
   }
 }

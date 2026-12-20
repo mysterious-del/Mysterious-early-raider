@@ -15622,6 +15622,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@pina-rs",
+    "owner_url": "https://github.com/pina-rs",
+    "url": "https://github.com/pina-rs/reapers",
+    "title": "pina-rs/reapers",
+    "evidence": "An AR game where you are a reaper and dead NFTs are what you hunt. Rust: leptoskit for the game and server, pina for the Solana program.",
+    "published_at": "2026-11-30T03:32:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e207823a8dd9612910788114",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.978136+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bugnet-sh",
+    "owner_url": "https://github.com/bugnet-sh",
+    "url": "https://github.com/bugnet-sh/bugnet",
+    "title": "bugnet-sh/bugnet",
+    "evidence": "Sandbox for AI agents with x402 payment on Solana",
+    "published_at": "2026-12-01T06:06:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 3,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a3f3d8a9f122d30cb4361fa6",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:41.219428+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@0xzcr",
+    "owner_url": "https://github.com/0xzcr",
+    "url": "https://github.com/0xzcr/CRUD-solana",
+    "title": "0xzcr/CRUD-solana",
+    "evidence": "CRUD app on-chain Solana",
+    "published_at": "2026-12-02T02:08:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "675c0bb600c14c3b0d81179c",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:41.449681+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@solucky-games",
+    "owner_url": "https://github.com/solucky-games",
+    "url": "https://github.com/solucky-games/solucky",
+    "title": "solucky-games/solucky",
+    "evidence": "🎰 S☉Lucky: Solana games for degens",
+    "published_at": "2026-12-02T02:01:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ff60d41bbb8cac783add206d",
+    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:41.679931+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Bowlana",
+    "owner_url": "https://github.com/Bowlana",
+    "url": "https://github.com/Bowlana/protocol",
+    "title": "Bowlana/protocol",
+    "evidence": "Bowlana on Solana. Wallet sign-in, Battle Pass payments, ranked payouts, fee calculations and SPL escrow source code.",
+    "published_at": "2026-12-20T20:28:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "897a319b23fd20a38fad750c",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.100880+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@UNRLZD",
+    "owner_url": "https://github.com/UNRLZD",
+    "url": "https://github.com/UNRLZD/blindfill",
+    "title": "UNRLZD/blindfill",
+    "evidence": "Confidential multi-chain spot execution on NEAR Confidential Intents (intents.far) + Fast-Fill Solvers",
+    "published_at": "2026-12-20T20:20:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b74f09e2ef3bb072e861f515",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.324032+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@parklabs-dev",
+    "owner_url": "https://github.com/parklabs-dev",
+    "url": "https://github.com/parklabs-dev/solana-csv-cleaner-free",
+    "title": "parklabs-dev/solana-csv-cleaner-free",
+    "evidence": "Single-file offline Solana CSV & PnL cleaner for Solscan, Phantom, Jupiter, and Helius exports (free, MIT).",
+    "published_at": "2026-12-20T20:15:46+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "221b13e936de00de17b7704a",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.527444+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@scannybot",
+    "owner_url": "https://github.com/scannybot",
+    "url": "https://github.com/scannybot/scanny-public-preview",
+    "title": "scannybot/scanny-public-preview",
+    "evidence": "Public product overview for Scanny's Solana caller feed and token analytics.",
+    "published_at": "2026-12-20T20:14:44+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: product",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "90d3ee8a0782394afcd03448",
+    "first_seen_at": "2026-12-20T20:44:39.520756+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T20:44:40.773142+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -15793,114 +16022,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "c8dac125b81afbc56ddebe1a",
     "first_seen_at": "2026-11-29T22:53:49.338457+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@pina-rs",
-    "owner_url": "https://github.com/pina-rs",
-    "url": "https://github.com/pina-rs/reapers",
-    "title": "pina-rs/reapers",
-    "evidence": "An AR game where you are a reaper and dead NFTs are what you hunt. Rust: leptoskit for the game and server, pina for the Solana program.",
-    "published_at": "2026-11-30T03:32:28+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e207823a8dd9612910788114",
-    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@bugnet-sh",
-    "owner_url": "https://github.com/bugnet-sh",
-    "url": "https://github.com/bugnet-sh/bugnet",
-    "title": "bugnet-sh/bugnet",
-    "evidence": "Sandbox for AI agents with x402 payment on Solana",
-    "published_at": "2026-12-01T06:06:58+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 3,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "a3f3d8a9f122d30cb4361fa6",
-    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@0xzcr",
-    "owner_url": "https://github.com/0xzcr",
-    "url": "https://github.com/0xzcr/CRUD-solana",
-    "title": "0xzcr/CRUD-solana",
-    "evidence": "CRUD app on-chain Solana",
-    "published_at": "2026-12-02T02:08:04+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "675c0bb600c14c3b0d81179c",
-    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@solucky-games",
-    "owner_url": "https://github.com/solucky-games",
-    "url": "https://github.com/solucky-games/solucky",
-    "title": "solucky-games/solucky",
-    "evidence": "🎰 S☉Lucky: Solana games for degens",
-    "published_at": "2026-12-02T02:01:42+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ff60d41bbb8cac783add206d",
-    "first_seen_at": "2026-12-02T02:17:56.725254+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
