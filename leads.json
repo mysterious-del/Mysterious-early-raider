@@ -14741,8 +14741,200 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "c6b8bf06e289dce887c93564",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.723480+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@vaultic-win",
+    "owner_url": "https://github.com/vaultic-win",
+    "url": "https://github.com/vaultic-win/jetstreamer",
+    "title": "vaultic-win/jetstreamer",
+    "evidence": "A Solana project geared towards realtime indexing, research, and backfilling with support for all epochs in the history of Solana mainnet, capable of 4M+ TPS",
+    "published_at": "2026-11-29T07:07:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 8,
+      "forks": 6
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, dex",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "641f857ceba02babdc8d7170",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.053538+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@gemwalletcom",
+    "owner_url": "https://github.com/gemwalletcom",
+    "url": "https://github.com/gemwalletcom/wallet",
+    "title": "gemwalletcom/wallet",
+    "evidence": "Gem Wallet - Open Source iOS and Android Crypto Wallet",
+    "published_at": "2026-11-30T03:40:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 421,
+      "forks": 39
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "81a5e845979e8a252c80fb39",
+    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.168523+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@al-shukran",
+    "owner_url": "https://github.com/al-shukran",
+    "url": "https://github.com/al-shukran/airvault",
+    "title": "al-shukran/airvault",
+    "evidence": "Free, open-source air-gapped crypto wallet for Android. Turn a spare phone into an offline cold wallet that signs by QR code, plus a companion app to send and track. Bitcoin, Ethereum/EVM, Solana, Algorand. QR hardware wallet for MetaMask and Rabby. Ledger-compatible.",
+    "published_at": "2026-12-01T05:42:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 6,
+      "forks": 1
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "33bf031c46ec33b1bfdbea65",
+    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.292128+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ulsreall",
+    "owner_url": "https://github.com/ulsreall",
+    "url": "https://github.com/ulsreall/web3-agent-kit",
+    "title": "ulsreall/web3-agent-kit",
+    "evidence": "Open-source toolkit for building AI agents that interact with blockchains — DeFi, restaking, token sniping, portfolio tracking, bridging, and more.",
+    "published_at": "2026-12-15T05:26:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 23,
+      "forks": 4
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, staking",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "72b288334020177312f31596",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.413662+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@subsquid",
+    "owner_url": "https://github.com/subsquid",
+    "url": "https://github.com/subsquid/pipes-sdk",
+    "title": "subsquid/pipes-sdk",
+    "evidence": "TypeScript SDK for streaming blockchain data: tap SQD Portal sources, decode EVM/Solana/Bitcoin/Tron/Hyperliquid onchain data, handle reorgs, write to Postgres, ClickHouse, BigQuery, or Parquet.",
+    "published_at": "2026-12-17T15:16:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 25,
+      "forks": 7
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex, sdk",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "03f0c1cf167e2ede24f7feff",
+    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.553745+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dataclique",
+    "owner_url": "https://github.com/dataclique",
+    "url": "https://github.com/dataclique/dex-offender",
+    "title": "dataclique/dex-offender",
+    "evidence": "WARNING: registered DEX offenders in the area. txs within two blocks should have 18+ nonce.",
+    "published_at": "2026-12-20T00:51:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 4,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dapp, app, game, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5c8144156b19dbdfb5651472",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:36.801439+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ConcatenaLabs",
+    "owner_url": "https://github.com/ConcatenaLabs",
+    "url": "https://github.com/ConcatenaLabs/compages",
+    "title": "ConcatenaLabs/compages",
+    "evidence": "Compages: a centralized, operator-run bridge into Sequentia from Ethereum (Sepolia), Bitcoin testnet4 (via sbtc-bridge) and Solana devnet, feeding one unified USDC.e. Proof of concept, live at sequentiatestnet.com/bridge/",
+    "published_at": "2026-12-20T00:54:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet, bridge",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "354a5bfad39ab307a92b81e2",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:36.933100+00:00"
   },
   {
     "source": "GitHub",
@@ -15112,32 +15304,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@vaultic-win",
-    "owner_url": "https://github.com/vaultic-win",
-    "url": "https://github.com/vaultic-win/jetstreamer",
-    "title": "vaultic-win/jetstreamer",
-    "evidence": "A Solana project geared towards realtime indexing, research, and backfilling with support for all epochs in the history of Solana mainnet, capable of 4M+ TPS",
-    "published_at": "2026-11-29T07:07:34+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 8,
-      "forks": 6
-    },
-    "score": 58,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: mainnet, dex",
-      "Repository updated within 3 days"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "641f857ceba02babdc8d7170",
-    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@maskarajr",
     "owner_url": "https://github.com/maskarajr",
     "url": "https://github.com/maskarajr/unrl",
@@ -15218,32 +15384,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@gemwalletcom",
-    "owner_url": "https://github.com/gemwalletcom",
-    "url": "https://github.com/gemwalletcom/wallet",
-    "title": "gemwalletcom/wallet",
-    "evidence": "Gem Wallet - Open Source iOS and Android Crypto Wallet",
-    "published_at": "2026-11-30T03:40:40+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 421,
-      "forks": 39
-    },
-    "score": 58,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet, defi",
-      "Repository updated within 3 days"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "81a5e845979e8a252c80fb39",
-    "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@pina-rs",
     "owner_url": "https://github.com/pina-rs",
     "url": "https://github.com/pina-rs/reapers",
@@ -15266,32 +15406,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "e207823a8dd9612910788114",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@al-shukran",
-    "owner_url": "https://github.com/al-shukran",
-    "url": "https://github.com/al-shukran/airvault",
-    "title": "al-shukran/airvault",
-    "evidence": "Free, open-source air-gapped crypto wallet for Android. Turn a spare phone into an offline cold wallet that signs by QR code, plus a companion app to send and track. Bitcoin, Ethereum/EVM, Solana, Algorand. QR hardware wallet for MetaMask and Rabby. Ledger-compatible.",
-    "published_at": "2026-12-01T05:42:18+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 6,
-      "forks": 1
-    },
-    "score": 58,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app, wallet",
-      "Repository updated within 3 days"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "33bf031c46ec33b1bfdbea65",
-    "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -15835,32 +15949,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@ulsreall",
-    "owner_url": "https://github.com/ulsreall",
-    "url": "https://github.com/ulsreall/web3-agent-kit",
-    "title": "ulsreall/web3-agent-kit",
-    "evidence": "Open-source toolkit for building AI agents that interact with blockchains — DeFi, restaking, token sniping, portfolio tracking, bridging, and more.",
-    "published_at": "2026-12-15T05:26:52+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 23,
-      "forks": 4
-    },
-    "score": 58,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi, staking",
-      "Repository updated within 3 days"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "72b288334020177312f31596",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@ijgc1020",
     "owner_url": "https://github.com/ijgc1020",
     "url": "https://github.com/ijgc1020/ultrathink-api-gateway",
@@ -16017,32 +16105,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "ce92fe5295fd349f806d26f1",
     "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@subsquid",
-    "owner_url": "https://github.com/subsquid",
-    "url": "https://github.com/subsquid/pipes-sdk",
-    "title": "subsquid/pipes-sdk",
-    "evidence": "TypeScript SDK for streaming blockchain data: tap SQD Portal sources, decode EVM/Solana/Bitcoin/Tron/Hyperliquid onchain data, handle reorgs, write to Postgres, ClickHouse, BigQuery, or Parquet.",
-    "published_at": "2026-12-17T15:16:33+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 25,
-      "forks": 7
-    },
-    "score": 58,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex, sdk",
-      "Repository updated within 3 days"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "03f0c1cf167e2ede24f7feff",
-    "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -16394,6 +16456,60 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "423345f591e15dfd9ed3879a",
     "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@carbium-sh",
+    "owner_url": "https://github.com/carbium-sh",
+    "url": "https://github.com/carbium-sh/carbium-go",
+    "title": "carbium-sh/carbium-go",
+    "evidence": "Carbium's Go module for Solana",
+    "published_at": "2026-12-20T00:53:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "76f31904cf6524e3ca673647",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@carbium-sh",
+    "owner_url": "https://github.com/carbium-sh",
+    "url": "https://github.com/carbium-sh/carbium-py",
+    "title": "carbium-sh/carbium-py",
+    "evidence": "Carbium's Python package for Solana",
+    "published_at": "2026-12-20T00:53:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "04e38acb3974a8ed17339a66",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

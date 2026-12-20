@@ -965,7 +965,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.723480+00:00"
   },
   "4fed6a9c08899268c525fea8": {
     "url": "https://github.com/bambini-tech/digitaldon-public",
@@ -1606,7 +1607,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "score": 58,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.053538+00:00"
   },
   "abc017ea627369230d24d482": {
     "url": "https://github.com/maskarajr/unrl",
@@ -1842,7 +1844,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-30T04:12:35.566235+00:00",
     "score": 58,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.168523+00:00"
   },
   "e207823a8dd9612910788114": {
     "url": "https://github.com/pina-rs/reapers",
@@ -1896,7 +1899,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-01T06:08:00.494953+00:00",
     "score": 58,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.292128+00:00"
   },
   "a3f3d8a9f122d30cb4361fa6": {
     "url": "https://github.com/bugnet-sh/bugnet",
@@ -3955,7 +3959,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 58,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.413662+00:00"
   },
   "c7a9e84905f1b7dc816de983": {
     "url": "https://github.com/ijgc1020/ultrathink-api-gateway",
@@ -4212,7 +4217,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-17T15:23:03.237827+00:00",
     "score": 58,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:37.553745+00:00"
   },
   "9c202e77e696797cf8e44492": {
     "url": "https://github.com/techleadevelopers/defi-surface-mapper",
@@ -4736,5 +4742,35 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-19T22:05:36.353556+00:00"
+  },
+  "5c8144156b19dbdfb5651472": {
+    "url": "https://github.com/dataclique/dex-offender",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:36.801439+00:00"
+  },
+  "354a5bfad39ab307a92b81e2": {
+    "url": "https://github.com/ConcatenaLabs/compages",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T00:55:36.933100+00:00"
+  },
+  "76f31904cf6524e3ca673647": {
+    "url": "https://github.com/carbium-sh/carbium-go",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "04e38acb3974a8ed17339a66": {
+    "url": "https://github.com/carbium-sh/carbium-py",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
