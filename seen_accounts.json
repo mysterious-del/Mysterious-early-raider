@@ -973,14 +973,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.851870+00:00"
   },
   "848257a1264bb56166e0c0e5": {
     "url": "https://github.com/thisyearnofear/pir8",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.074166+00:00"
   },
   "bbd88d8fe3b258711efc1672": {
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -1200,21 +1202,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.265687+00:00"
   },
   "165d38b7317e617895749129": {
     "url": "https://github.com/Solizardking/OpenClawd-agent-kit",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.462152+00:00"
   },
   "6e4f38521a27cd67064d6fad": {
     "url": "https://github.com/raaruofficial/ore-kingdom",
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.646398+00:00"
   },
   "8d19438e3baf9ad1c33b1f99": {
     "url": "https://github.com/Townsvilledh/fluid-wallet",
@@ -4772,5 +4777,29 @@
     "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "12f75f94252c96cd1b454017": {
+    "url": "https://github.com/dabasedone1/herd-protocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T06:15:46.756964+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.265648+00:00"
+  },
+  "398a7e53746cff8cbb459727": {
+    "url": "https://github.com/j2tdesign/nokycswap-cli",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T06:15:46.756964+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.475219+00:00"
+  },
+  "664dbbe58c5f12070aa55956": {
+    "url": "https://github.com/Zelvf/rift-pacific-heights",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T06:15:46.756964+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.664564+00:00"
   }
 }

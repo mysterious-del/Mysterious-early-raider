@@ -14960,8 +14960,9 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "4fed6a9c08899268c525fea8",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.851870+00:00"
   },
   {
     "source": "GitHub",
@@ -14987,8 +14988,181 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "848257a1264bb56166e0c0e5",
     "first_seen_at": "2026-11-27T12:58:23.066315+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.074166+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@b4chain",
+    "owner_url": "https://github.com/b4chain",
+    "url": "https://github.com/b4chain/b4chain",
+    "title": "b4chain/b4chain",
+    "evidence": "Blockchain Developer — Solidity, Anchor/Rust, AI agents on-chain, Cloud",
+    "published_at": "2026-11-27T18:54:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "153b407b2e6e97ee7d21b60f",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.265687+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Solizardking",
+    "owner_url": "https://github.com/Solizardking",
+    "url": "https://github.com/Solizardking/OpenClawd-agent-kit",
+    "title": "Solizardking/OpenClawd-agent-kit",
+    "evidence": "A Rust toolkit for building agents that operate inside the Solana Virtual Machine (SVM) and across EVM rails. It packages Solana transaction helpers, wallet-scoped signing, a streaming reasoning loop, rig-core tool macros, and an optional HTTP service into one crate.",
+    "published_at": "2026-11-27T18:53:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "165d38b7317e617895749129",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.462152+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@raaruofficial",
+    "owner_url": "https://github.com/raaruofficial",
+    "url": "https://github.com/raaruofficial/ore-kingdom",
+    "title": "raaruofficial/ore-kingdom",
+    "evidence": "Ore Kingdom — the miners' club: capped 1,000-member forum for the Seeker · raaru.app",
+    "published_at": "2026-11-27T18:55:53+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6e4f38521a27cd67064d6fad",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:48.646398+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dabasedone1",
+    "owner_url": "https://github.com/dabasedone1",
+    "url": "https://github.com/dabasedone1/herd-protocol",
+    "title": "dabasedone1/herd-protocol",
+    "evidence": "HERD holder growth protocol — Solana rewards engine, website and devnet testing.",
+    "published_at": "2026-12-20T06:07:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "12f75f94252c96cd1b454017",
+    "first_seen_at": "2026-12-20T06:15:46.756964+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.265648+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@j2tdesign",
+    "owner_url": "https://github.com/j2tdesign",
+    "url": "https://github.com/j2tdesign/nokycswap-cli",
+    "title": "j2tdesign/nokycswap-cli",
+    "evidence": "Zero-KYC, 100% non-custodial cross-chain crypto swap CLI & docs for nokycswap.app (BTC, ZEC, PEARL/PRL, SOL, ETH, USDC, USDT across 30+ chains)",
+    "published_at": "2026-12-20T05:49:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "398a7e53746cff8cbb459727",
+    "first_seen_at": "2026-12-20T06:15:46.756964+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.475219+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Zelvf",
+    "owner_url": "https://github.com/Zelvf",
+    "url": "https://github.com/Zelvf/rift-pacific-heights",
+    "title": "Zelvf/rift-pacific-heights",
+    "evidence": "A multiplayer browser FPS set in a San Francisco-inspired neighborhood, with bot practice, Solana mainnet matches and an experimental Unreal Engine 5.7 client.",
+    "published_at": "2026-12-20T05:35:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "664dbbe58c5f12070aa55956",
+    "first_seen_at": "2026-12-20T06:15:46.756964+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T06:15:47.664564+00:00"
   },
   {
     "source": "GitHub",
@@ -15059,87 +15233,6 @@
     "verification": "Indexed public X result. Confirm profile/post manually.",
     "id": "a4a2d465c55e9fc0b889df1a",
     "first_seen_at": "2026-11-27T14:12:44.813880+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@b4chain",
-    "owner_url": "https://github.com/b4chain",
-    "url": "https://github.com/b4chain/b4chain",
-    "title": "b4chain/b4chain",
-    "evidence": "Blockchain Developer — Solidity, Anchor/Rust, AI agents on-chain, Cloud",
-    "published_at": "2026-11-27T18:54:08+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "153b407b2e6e97ee7d21b60f",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Solizardking",
-    "owner_url": "https://github.com/Solizardking",
-    "url": "https://github.com/Solizardking/OpenClawd-agent-kit",
-    "title": "Solizardking/OpenClawd-agent-kit",
-    "evidence": "A Rust toolkit for building agents that operate inside the Solana Virtual Machine (SVM) and across EVM rails. It packages Solana transaction helpers, wallet-scoped signing, a streaming reasoning loop, rig-core tool macros, and an optional HTTP service into one crate.",
-    "published_at": "2026-11-27T18:53:01+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "165d38b7317e617895749129",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@raaruofficial",
-    "owner_url": "https://github.com/raaruofficial",
-    "url": "https://github.com/raaruofficial/ore-kingdom",
-    "title": "raaruofficial/ore-kingdom",
-    "evidence": "Ore Kingdom — the miners' club: capped 1,000-member forum for the Seeker · raaru.app",
-    "published_at": "2026-11-27T18:55:53+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6e4f38521a27cd67064d6fad",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
