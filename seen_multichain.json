@@ -4370,12 +4370,12 @@
     "repository": "https://github.com/Dhancok007/perppilot"
   },
   "38513107e47f1e75c2e55e9e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546357+00:00",
     "repository": "https://github.com/biggamer123/closeline"
   },
   "160c6d44ac8dff460eb2b64f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546360+00:00",
     "repository": "https://github.com/kunfahrizalmuha/mintseer"
   },
@@ -4415,7 +4415,7 @@
     "repository": "https://github.com/SeemVakFir/longtail-scout"
   },
   "268e61949992cf71792c0541": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546380+00:00",
     "repository": "https://github.com/xomu-xyz/xomu-client"
   },
@@ -4440,7 +4440,7 @@
     "repository": "https://github.com/qubi-protocol/protocol"
   },
   "ff547d5396dceebc3603f459": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546429+00:00",
     "repository": "https://github.com/adityawirawan002/verity-coingecko-agent"
   },
@@ -9663,5 +9663,260 @@
     "sent": false,
     "first_seen_at": "2026-12-20T12:01:59.281354+00:00",
     "repository": "https://github.com/indonlol123/ardan-decentralized-escrow"
+  },
+  "0084626f34f55872c8a0a270": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943831+00:00",
+    "repository": "https://github.com/Neroway-App/contracts"
+  },
+  "55bd8a0cac854b6511ae82a4": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943858+00:00",
+    "repository": "https://github.com/Jfash-cmd/umbra"
+  },
+  "01d3eff9be304d33a5ab03b9": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T17:16:18.943861+00:00",
+    "repository": "https://github.com/0xNyk/solana-pq-pubkey-dedup"
+  },
+  "c8652676032c0837d2777e42": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T17:16:18.943864+00:00",
+    "repository": "https://github.com/blixtrade/memecoin-wallet-pnl"
+  },
+  "5c12cd424fea1f9515bbf7bf": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943867+00:00",
+    "repository": "https://github.com/khyatiupadhye16/Warranty-Registration"
+  },
+  "217a4c0ccc1bdaceeade32c6": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943869+00:00",
+    "repository": "https://github.com/Orelyx-apps/orelyx"
+  },
+  "d90236315a5ed5f4c0f1ca79": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943871+00:00",
+    "repository": "https://github.com/Alter2728/u-vinzsenzo-hourly-solana-trading-5475075b"
+  },
+  "d01e981f4d5e66904271dcd0": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943874+00:00",
+    "repository": "https://github.com/LaunchMyNFT/api-mcp"
+  },
+  "d7d19b9b5c091a3f6080ff49": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T17:16:18.943876+00:00",
+    "repository": "https://github.com/mahofmahof/aegis-intent"
+  },
+  "f1c389d7d54fd1cfeca5bab0": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943878+00:00",
+    "repository": "https://github.com/anshumangot/ProofPress"
+  },
+  "e2c611aaf71436ca1d6d520e": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T17:16:18.943880+00:00",
+    "repository": "https://github.com/mahofmahof/veilflap"
+  },
+  "fd92e852a9a44984e6cdee7c": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943883+00:00",
+    "repository": "https://github.com/texascake/turing-bounty"
+  },
+  "4524102202c386857188b754": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943885+00:00",
+    "repository": "https://github.com/krypteia-apps/krypteia"
+  },
+  "2ae812f9d1d99b171cc1faca": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943887+00:00",
+    "repository": "https://github.com/OrlunaAgentFi/OrlunaAgentFi"
+  },
+  "ff8b4911cb905c1b774915bf": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943889+00:00",
+    "repository": "https://github.com/dabasedone1/herd-protocol"
+  },
+  "926e8cfd8bc4d8b5d05b798a": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943914+00:00",
+    "repository": "https://github.com/OrlunaAgentFi/solana-presale-checklist-2026"
+  },
+  "f1beacdd67cdc1eadcce23eb": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943919+00:00",
+    "repository": "https://github.com/mekleo2/velope"
+  },
+  "9aa4b81d4042881afd93201a": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943922+00:00",
+    "repository": "https://github.com/lawswit/egressproof"
+  },
+  "8dcb556e2bd61a80561086e3": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943926+00:00",
+    "repository": "https://github.com/OrlunaAgentFi/orluna-agentfi-explained"
+  },
+  "eb95b019a0b7382687330e4f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943929+00:00",
+    "repository": "https://github.com/OrlunaAgentFi/orluna-presale-guide"
+  },
+  "342ca2cf97668cee0ab4aa44": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943932+00:00",
+    "repository": "https://github.com/harbourlark/hyperliquid-bridge-cli"
+  },
+  "7117bb57463c7e8b702f81ec": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943935+00:00",
+    "repository": "https://github.com/HoyongNa/GroundPay"
+  },
+  "5ae4b3432aacd7a6327acd6e": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943938+00:00",
+    "repository": "https://github.com/krypteia-apps/verify"
+  },
+  "40f919547a79cbcd42d91230": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943940+00:00",
+    "repository": "https://github.com/krypteia-apps/interfaces"
+  },
+  "2fb73af45c45d24437180a41": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943943+00:00",
+    "repository": "https://github.com/krypteia-apps/docs"
+  },
+  "7b18b258b6ff84cdf0ab81e3": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943947+00:00",
+    "repository": "https://github.com/krypteia-apps/contracts"
+  },
+  "81c56bbe56af88c4d8794c01": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943950+00:00",
+    "repository": "https://github.com/krypteia-apps/api"
+  },
+  "919735fb1d5be5ea2d10ebcc": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943953+00:00",
+    "repository": "https://github.com/Qubrix-apps/verify"
+  },
+  "390effdc7fe1b4ba174e35a5": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943956+00:00",
+    "repository": "https://github.com/Qubrix-apps/qubrix"
+  },
+  "e5f94cf340b2a9d1b75b6e84": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943958+00:00",
+    "repository": "https://github.com/Qubrix-apps/interfaces"
+  },
+  "b939a0ae7c3320ab990f421b": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943960+00:00",
+    "repository": "https://github.com/Qubrix-apps/docs"
+  },
+  "02b1fe8243ac2d6087892ce4": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943964+00:00",
+    "repository": "https://github.com/Qubrix-apps/contracts"
+  },
+  "da94c3d7a54a378ef02825f6": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943967+00:00",
+    "repository": "https://github.com/Qubrix-apps/circuits"
+  },
+  "b18b7d1e555e1af9bded96b5": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943970+00:00",
+    "repository": "https://github.com/Qubrix-apps/api"
+  },
+  "93876fc4c368814cb4560427": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943973+00:00",
+    "repository": "https://github.com/Orelyx-apps/verify"
+  },
+  "d7a25e30f9821d6c6ff34f6f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943975+00:00",
+    "repository": "https://github.com/Orelyx-apps/interfaces"
+  },
+  "0e48f2d01083f26ee183c79d": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943978+00:00",
+    "repository": "https://github.com/Orelyx-apps/docs"
+  },
+  "ba0616e5f2de17af31c992e3": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943980+00:00",
+    "repository": "https://github.com/Orelyx-apps/contracts"
+  },
+  "5d78269a33965cbd3149ac7d": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943983+00:00",
+    "repository": "https://github.com/Orelyx-apps/api"
+  },
+  "5af6b0f84c4b7cec0b5e4499": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943986+00:00",
+    "repository": "https://github.com/Arclune-apps/arclune"
+  },
+  "b9cfe6f9bf681a21e768ee5e": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943989+00:00",
+    "repository": "https://github.com/GoJackzi/sealed-giving"
+  },
+  "fb2b582f0b5306c728ff33cc": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943991+00:00",
+    "repository": "https://github.com/buibuibui9527/aimiracle"
+  },
+  "c4fe416a49dc067b9225c9f0": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943994+00:00",
+    "repository": "https://github.com/debotgenesis/Red-Genesis"
+  },
+  "955ea08bc5ccdb92ff8193c7": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.943998+00:00",
+    "repository": "https://github.com/Bjibjihamza/defi-fraud-detection"
+  },
+  "d6f81fd4efc4a7b2faec3b26": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.944000+00:00",
+    "repository": "https://github.com/TkachenkoVlad/DualBook"
+  },
+  "1509b1b6c6f2504c6261bb5c": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.944003+00:00",
+    "repository": "https://github.com/nguyenhuuthang1206-byte/veilledger-bnb-hinkal"
+  },
+  "871d6314de828ac4b8cbc91f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.944006+00:00",
+    "repository": "https://github.com/sbearc/blindbid"
+  },
+  "388f2f6ed13fcfe77e95dbed": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.944008+00:00",
+    "repository": "https://github.com/nguyenhuuthang1206-byte/pooldesk-bnb"
+  },
+  "d652068af7035f21e525f24f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.944010+00:00",
+    "repository": "https://github.com/pivotecia/mosschain"
+  },
+  "c7184f6d71595814823f3b9f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.944013+00:00",
+    "repository": "https://github.com/Sperax/usds-city"
+  },
+  "90867468611395869c069dc4": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T17:16:18.944015+00:00",
+    "repository": "https://github.com/DrVerny/thiqapay"
   }
 }
