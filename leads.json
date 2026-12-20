@@ -15395,6 +15395,233 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Townsvilledh",
+    "owner_url": "https://github.com/Townsvilledh",
+    "url": "https://github.com/Townsvilledh/fluid-wallet",
+    "title": "Townsvilledh/fluid-wallet",
+    "evidence": "Free, open-source, non-custodial web wallet (PWA). One seed phrase for Bitcoin, Lightning, Ethereum and other EVM chains, Solana, Sui, TON, Algorand and Bitcoin Cash, with built-in cross-chain swaps. No KYC.",
+    "published_at": "2026-11-27T18:33:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 6
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8d19438e3baf9ad1c33b1f99",
+    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.097765+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@superpios",
+    "owner_url": "https://github.com/superpios",
+    "url": "https://github.com/superpios/node-scorecard",
+    "title": "superpios/node-scorecard",
+    "evidence": "Network intelligence & historical diagnostics for Sentinel dVPN nodes. Reliability scores, official SLA test results, lease tracking, \"where to host\" advisor — no backend, fully static.",
+    "published_at": "2026-11-28T01:14:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 4,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6f0be3af1f36efabf7e3d8d9",
+    "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.298632+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@r0ze998",
+    "owner_url": "https://github.com/r0ze998",
+    "url": "https://github.com/r0ze998/wylls",
+    "title": "r0ze998/wylls",
+    "evidence": "Wylls: a shared Civ-like world on Solana with 10-minute turns and sealed marches. The first playable part (M1) ran on a local test chain with 1,000 rule bots; AI citizens, conquest and money are designed or in progress, not built.",
+    "published_at": "2026-11-29T00:00:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "28645142b12cb63e714fdffc",
+    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.472799+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@maskarajr",
+    "owner_url": "https://github.com/maskarajr",
+    "url": "https://github.com/maskarajr/unrl",
+    "title": "maskarajr/unrl",
+    "evidence": "TLD-routed name resolution for ENS, SNS, Base Names, and Unstoppable Domains",
+    "published_at": "2026-11-29T07:06:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "abc017ea627369230d24d482",
+    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.644546+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@403name",
+    "owner_url": "https://github.com/403name",
+    "url": "https://github.com/403name/crypto-dev-helper",
+    "title": "403name/crypto-dev-helper",
+    "evidence": "Cursor/Claude Code skill for Web3 and cryptocurrency development",
+    "published_at": "2026-11-29T16:23:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0b9aa43aa571e7f89bb22beb",
+    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.818233+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pryzm-labs",
+    "owner_url": "https://github.com/pryzm-labs",
+    "url": "https://github.com/pryzm-labs/validator-ledger",
+    "title": "pryzm-labs/validator-ledger",
+    "evidence": "Profit and loss for Solana validators: epoch earnings priced when earned, vote fees, your costs and time, with and without your own stake. Runs locally.",
+    "published_at": "2026-12-20T17:16:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: staking, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "28cc7c18b53ad4bfcf1471f2",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:57.559039+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jesterkeri",
+    "owner_url": "https://github.com/jesterkeri",
+    "url": "https://github.com/jesterkeri/solbrief",
+    "title": "jesterkeri/solbrief",
+    "evidence": "Sol Brief: one notification a day for what matters to you in Solana. Seeker Mobile Apps track.",
+    "published_at": "2026-12-20T17:07:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a19f854bd7b821ebf4f3afbe",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:57.732594+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@blixtrade",
+    "owner_url": "https://github.com/blixtrade",
+    "url": "https://github.com/blixtrade/memecoin-wallet-pnl",
+    "title": "blixtrade/memecoin-wallet-pnl",
+    "evidence": "Profit and loss for any Solana wallet on any memecoin: SOL spent and got back, realized PnL, open position, from the wallet's own trades on chain. Powered by memecoinapi.com.",
+    "published_at": "2026-12-20T17:00:31+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d72834b8b28b12a950e9b85a",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:57.916561+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -15467,33 +15694,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@Townsvilledh",
-    "owner_url": "https://github.com/Townsvilledh",
-    "url": "https://github.com/Townsvilledh/fluid-wallet",
-    "title": "Townsvilledh/fluid-wallet",
-    "evidence": "Free, open-source, non-custodial web wallet (PWA). One seed phrase for Bitcoin, Lightning, Ethereum and other EVM chains, Solana, Sui, TON, Algorand and Bitcoin Cash, with built-in cross-chain swaps. No KYC.",
-    "published_at": "2026-11-27T18:33:32+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 6
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8d19438e3baf9ad1c33b1f99",
-    "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@romankurnovskii",
     "owner_url": "https://github.com/romankurnovskii",
     "url": "https://github.com/romankurnovskii/etemaro",
@@ -15546,33 +15746,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@superpios",
-    "owner_url": "https://github.com/superpios",
-    "url": "https://github.com/superpios/node-scorecard",
-    "title": "superpios/node-scorecard",
-    "evidence": "Network intelligence & historical diagnostics for Sentinel dVPN nodes. Reliability scores, official SLA test results, lease tracking, \"where to host\" advisor — no backend, fully static.",
-    "published_at": "2026-11-28T01:14:48+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 4,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6f0be3af1f36efabf7e3d8d9",
-    "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@Phat1911",
     "owner_url": "https://github.com/Phat1911",
     "url": "https://github.com/Phat1911/Tributary",
@@ -15594,87 +15767,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "27ea890e89f8e095d64f4dc0",
     "first_seen_at": "2026-11-28T10:22:01.857021+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@r0ze998",
-    "owner_url": "https://github.com/r0ze998",
-    "url": "https://github.com/r0ze998/wylls",
-    "title": "r0ze998/wylls",
-    "evidence": "Wylls: a shared Civ-like world on Solana with 10-minute turns and sealed marches. The first playable part (M1) ran on a local test chain with 1,000 rule bots; AI citizens, conquest and money are designed or in progress, not built.",
-    "published_at": "2026-11-29T00:00:45+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 1
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "28645142b12cb63e714fdffc",
-    "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@maskarajr",
-    "owner_url": "https://github.com/maskarajr",
-    "url": "https://github.com/maskarajr/unrl",
-    "title": "maskarajr/unrl",
-    "evidence": "TLD-routed name resolution for ENS, SNS, Base Names, and Unstoppable Domains",
-    "published_at": "2026-11-29T07:06:10+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "abc017ea627369230d24d482",
-    "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@403name",
-    "owner_url": "https://github.com/403name",
-    "url": "https://github.com/403name/crypto-dev-helper",
-    "title": "403name/crypto-dev-helper",
-    "evidence": "Cursor/Claude Code skill for Web3 and cryptocurrency development",
-    "published_at": "2026-11-29T16:23:15+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "0b9aa43aa571e7f89bb22beb",
-    "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -16859,6 +16951,33 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "1d50bb01148958ec3664573b",
     "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@m-yusufuysal",
+    "owner_url": "https://github.com/m-yusufuysal",
+    "url": "https://github.com/m-yusufuysal/x402",
+    "title": "m-yusufuysal/x402",
+    "evidence": "59 x402 APIs & 42 Remote MCP tools across 7 EVM chains (Base, ETH, BSC, ARB, POL, OP, AVAX) + Solana. Token risk, honeypot audits, market-risk radar & 22 deposit rails.",
+    "published_at": "2026-12-20T17:12:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "23d443ec38c63ac28c9164da",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

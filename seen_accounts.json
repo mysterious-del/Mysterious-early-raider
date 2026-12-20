@@ -1226,7 +1226,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-27T18:56:03.658231+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.097765+00:00"
   },
   "20b640b841682ebd7e29ae08": {
     "url": "https://github.com/romankurnovskii/etemaro",
@@ -1327,7 +1328,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-28T01:57:06.662429+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.298632+00:00"
   },
   "e7a4b296c0afc1e59ad00233": {
     "url": "https://github.com/clytjpgemini/agentkit-x402",
@@ -1525,7 +1527,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T00:02:03.465697+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.472799+00:00"
   },
   "829dc8704692d2588fe5ca15": {
     "url": "https://github.com/raesander2832-del/vrdynamics-contracts",
@@ -1620,7 +1623,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T07:21:32.172977+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.644546+00:00"
   },
   "3ad25ea359535a9f140e9c05": {
     "url": "https://github.com/niaragaed/niara-wallet",
@@ -1699,7 +1703,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-11-29T16:30:52.691751+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:58.818233+00:00"
   },
   "dd64e51500846ef31a629727": {
     "url": "https://github.com/openfinance-tech/mcp",
@@ -4870,6 +4875,37 @@
     "url": "https://github.com/federal216/decentralized-ai",
     "source": "GitHub",
     "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "28cc7c18b53ad4bfcf1471f2": {
+    "url": "https://github.com/pryzm-labs/validator-ledger",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:57.559039+00:00"
+  },
+  "a19f854bd7b821ebf4f3afbe": {
+    "url": "https://github.com/jesterkeri/solbrief",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:57.732594+00:00"
+  },
+  "d72834b8b28b12a950e9b85a": {
+    "url": "https://github.com/blixtrade/memecoin-wallet-pnl",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-20T17:29:57.916561+00:00"
+  },
+  "23d443ec38c63ac28c9164da": {
+    "url": "https://github.com/m-yusufuysal/x402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
