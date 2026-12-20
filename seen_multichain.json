@@ -4240,7 +4240,7 @@
     "repository": "https://github.com/Myu1210/agent-daily"
   },
   "002eb6b1dbd65b272429f563": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-06T20:24:54.344787+00:00",
     "repository": "https://github.com/Van7art/u-neon-autonomous-green-checks-broken-everything-f9950d49-entry"
   },
@@ -9363,5 +9363,130 @@
     "sent": false,
     "first_seen_at": "2026-12-19T21:12:27.855964+00:00",
     "repository": "https://github.com/bbddde/eip55-checksum"
+  },
+  "9321cf6c9fb447af36ffc77b": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754732+00:00",
+    "repository": "https://github.com/CyberGuyAnt/telegram-scam-incident-report"
+  },
+  "42d9fb299dfabf31a03d8b39": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754762+00:00",
+    "repository": "https://github.com/valve-tech/titrate"
+  },
+  "fdaeac425f79bc71992ee8df": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754765+00:00",
+    "repository": "https://github.com/AdnanBoot/hourly-solana-sprint"
+  },
+  "ed0e3723b3d56f0fbe6dc75f": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T04:51:19.754767+00:00",
+    "repository": "https://github.com/Confucian-e/intus"
+  },
+  "7b0dfa07898d1a9ba766b039": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754770+00:00",
+    "repository": "https://github.com/cryptorecceh/u-vinzsenzo-hourly-solana-trading-5475075b"
+  },
+  "5989839de77ee29e427112fa": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754772+00:00",
+    "repository": "https://github.com/Jlele12/sol5475-lele"
+  },
+  "0e3214744bb233579a408c70": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T04:51:19.754775+00:00",
+    "repository": "https://github.com/fadliferdian28/solana-hourly-bot-20261220"
+  },
+  "0f8369fb8fe90f5428e27a9d": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T04:51:19.754777+00:00",
+    "repository": "https://github.com/irham3/zatgate"
+  },
+  "340487cd182d7a343fa1c384": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T04:51:19.754780+00:00",
+    "repository": "https://github.com/irham3/kuitansi"
+  },
+  "36bf33bb14232b5c1ee5f7fb": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754783+00:00",
+    "repository": "https://github.com/Cling-1019/solana-hourly-vinz"
+  },
+  "cd72fca9683da0cdf8b2ee75": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T04:51:19.754785+00:00",
+    "repository": "https://github.com/irham3/topeng"
+  },
+  "8e2723c1a6faa66c42254235": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754787+00:00",
+    "repository": "https://github.com/shilihang-cmd/mf-solana-trader-shilihang"
+  },
+  "996790e1cc88c5a86e84fe5c": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T04:51:19.754790+00:00",
+    "repository": "https://github.com/0xNyk/solana-pq-readiness"
+  },
+  "568a65a4383d82976bf5458e": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T04:51:19.754792+00:00",
+    "repository": "https://github.com/0xNyk/solana-pq-sdk-stack"
+  },
+  "b0f036ada54c9adb3b3a826c": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754794+00:00",
+    "repository": "https://github.com/valdodamanik12-blip/hourly-momentum-rotator"
+  },
+  "e541ed9a5959319ec7fa4709": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754796+00:00",
+    "repository": "https://github.com/simomistralii/hd-wallet-lab"
+  },
+  "55ad80bda5ec3832c66d50af": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754800+00:00",
+    "repository": "https://github.com/apexfaucet-hub/apex-gas-rescue"
+  },
+  "34b17923495e656624167111": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754804+00:00",
+    "repository": "https://github.com/rahaman786mys/envel"
+  },
+  "83c5ff6470e832103f8ec9b3": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754807+00:00",
+    "repository": "https://github.com/shady2501/olivechain"
+  },
+  "4b0c99debe961421b3886fad": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754809+00:00",
+    "repository": "https://github.com/Ghost403-ux/404meme"
+  },
+  "16df711ce37d5efa0705504b": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754812+00:00",
+    "repository": "https://github.com/musestudio-ops/blockchainiq-vercel-ai-sdk"
+  },
+  "c8d20a06957da587e2eac7a1": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754814+00:00",
+    "repository": "https://github.com/Ghost403-ux/404launch"
+  },
+  "5c7d26512a0f9f3f59a2140a": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754818+00:00",
+    "repository": "https://github.com/Ghost403-ux/sembunyipay"
+  },
+  "c40b97c1459095ddaabed82b": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754821+00:00",
+    "repository": "https://github.com/Ghost403-ux/404zec"
+  },
+  "7e1a121cbc8560bc45336c53": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T04:51:19.754823+00:00",
+    "repository": "https://github.com/DoeDai/onchain-payroll"
   }
 }
