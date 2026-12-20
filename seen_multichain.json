@@ -4290,7 +4290,7 @@
     "repository": "https://github.com/onykwai/lite-multisig"
   },
   "981564ebdc05c1581bb9d9aa": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T02:29:40.839321+00:00",
     "repository": "https://github.com/xi-kki/gidiup"
   },
@@ -4305,7 +4305,7 @@
     "repository": "https://github.com/uiriamuzu/fair-exit-pocket"
   },
   "b2d18c44a2a3b29e8c92b882": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T02:29:40.839330+00:00",
     "repository": "https://github.com/0xcf02/brot-markets-hackathon"
   },
@@ -4325,7 +4325,7 @@
     "repository": "https://github.com/jhonymiler/lucid-wallet"
   },
   "29492b0c1f33987c0bf2b262": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T02:29:40.839343+00:00",
     "repository": "https://github.com/pjrpjr/evm-patch-drift-oracle"
   },
@@ -4355,12 +4355,12 @@
     "repository": "https://github.com/jl1427/FlightOn"
   },
   "9029baec7d1d507360b0ad4d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546324+00:00",
     "repository": "https://github.com/tinted-trade/tinted"
   },
   "b0423f3d3c751cd4d1bd6858": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546351+00:00",
     "repository": "https://github.com/RohanGlitched/if-only"
   },
@@ -9488,5 +9488,180 @@
     "sent": false,
     "first_seen_at": "2026-12-20T04:51:19.754823+00:00",
     "repository": "https://github.com/DoeDai/onchain-payroll"
+  },
+  "9b03a0763d321c250623594b": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T12:01:59.281233+00:00",
+    "repository": "https://github.com/routerhouse/routerhouse-sdk"
+  },
+  "2296cb96c5d2fa0adfcc6f85": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281260+00:00",
+    "repository": "https://github.com/tobias-volckmann162/slatechain"
+  },
+  "bf5f15953c4b543d21966c52": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281264+00:00",
+    "repository": "https://github.com/ezc925/SeekR-Analytics-MCP"
+  },
+  "08e1dca4018d125aacb4b049": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281267+00:00",
+    "repository": "https://github.com/chenhw769/py-evm-wallet-from-scratch"
+  },
+  "81717ce2f911367a106273eb": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281271+00:00",
+    "repository": "https://github.com/harbourlark/hyperliquid-viem-kit"
+  },
+  "242b25295ca5a52b535e2d23": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281273+00:00",
+    "repository": "https://github.com/simomistralii/orchestra-lab"
+  },
+  "c6f246a6cd7028b81e777976": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281276+00:00",
+    "repository": "https://github.com/Salmooooon/solana-hourly-rotation"
+  },
+  "4217c7ee03cdc60166d747a2": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281279+00:00",
+    "repository": "https://github.com/ocoot/hourly-solana-washout-bot"
+  },
+  "daa880acdca0c8057ace5087": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T12:01:59.281281+00:00",
+    "repository": "https://github.com/Coder-bel/nft-mint-dapp"
+  },
+  "cf49f1a853350eeb9cbb181a": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281285+00:00",
+    "repository": "https://github.com/fernandorototech/blockbeacon"
+  },
+  "96119d15e4afc290e0dd115c": {
+    "sent": true,
+    "first_seen_at": "2026-12-20T12:01:59.281287+00:00",
+    "repository": "https://github.com/nguyenhuuthang1206-byte/shieldslip-anomapay"
+  },
+  "0812a71d5b8468e2efa91d21": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281289+00:00",
+    "repository": "https://github.com/matrizsistemas18/blockbazaar"
+  },
+  "b2201792f8a553ee10a99a76": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281291+00:00",
+    "repository": "https://github.com/jikeyi/crypto-payment-gateway"
+  },
+  "c67421c809efb1dc330b2e49": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281294+00:00",
+    "repository": "https://github.com/ktsourdi/firebell-replay"
+  },
+  "1a2d96825d43da87df01237c": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281296+00:00",
+    "repository": "https://github.com/simomistralii/walletlab"
+  },
+  "0007a1c0b1d74cf6df89809c": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281298+00:00",
+    "repository": "https://github.com/swarmdeepsea/poidh-wrapped"
+  },
+  "12544caf61cf3113756ce4e5": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281302+00:00",
+    "repository": "https://github.com/sinaaghasharifian-eng/XRGV"
+  },
+  "a4b9815ce5ce2a466c6b8386": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281306+00:00",
+    "repository": "https://github.com/nguyenhuuthang1206-byte/mixgate-bnb-nym"
+  },
+  "98f0fc164452660c30c03360": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281309+00:00",
+    "repository": "https://github.com/wilvislee/BlindBid"
+  },
+  "8528e3db6215ed0ebd8d433a": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281312+00:00",
+    "repository": "https://github.com/dovafy-labs/aave-liquidation-telegram-bot"
+  },
+  "2911f6501202404b81091c6f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281315+00:00",
+    "repository": "https://github.com/tuanha-98/rpc-inspector"
+  },
+  "cfffce235e45c25edf03510c": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281318+00:00",
+    "repository": "https://github.com/WPPlugins/tavarov-pay"
+  },
+  "fb251a30de4007b36de007f3": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281321+00:00",
+    "repository": "https://github.com/joestarChan/defiprotocolsdk"
+  },
+  "83036b0c9fb6fa8c4a7d4299": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281323+00:00",
+    "repository": "https://github.com/talkingape/mixguard-bnb-agent"
+  },
+  "290a5fdd41bacdec03204325": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281326+00:00",
+    "repository": "https://github.com/levyflux/txfence"
+  },
+  "f205f1c9a88f88936036dd5f": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281328+00:00",
+    "repository": "https://github.com/nguyenhuuthang1206-byte/sealedticker"
+  },
+  "8a2d379129b901e4625d1662": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281331+00:00",
+    "repository": "https://github.com/SeniorOvercome/yvewpl"
+  },
+  "77d833411f9b3214cc3657e6": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281334+00:00",
+    "repository": "https://github.com/AsianManiac/coinvoy-checkout"
+  },
+  "5e6b8089c4178d0bc5dbadbb": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281336+00:00",
+    "repository": "https://github.com/AsianManiac/coinvoy-laravel"
+  },
+  "7aea38038e2fbcf033d86295": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281339+00:00",
+    "repository": "https://github.com/chenhw769/chenhw769"
+  },
+  "826c6e31fa1ee8068272c7a7": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281341+00:00",
+    "repository": "https://github.com/mnbvcxzz1375/blockchainiq-vercel-ai-sdk"
+  },
+  "1c8b883218752506ec9e07ac": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281344+00:00",
+    "repository": "https://github.com/BenGillen1998/stablecoin-wallet-data"
+  },
+  "81f4a8fd2a1beabe026a78e1": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281347+00:00",
+    "repository": "https://github.com/8BAMbal/Blockchain-Crowdfunding"
+  },
+  "7b5618cb822532c1a596ebdb": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281350+00:00",
+    "repository": "https://github.com/kentsmallt/agentvault-pay"
+  },
+  "6aca787a7869f508591b3411": {
+    "sent": false,
+    "first_seen_at": "2026-12-20T12:01:59.281354+00:00",
+    "repository": "https://github.com/indonlol123/ardan-decentralized-escrow"
   }
 }
