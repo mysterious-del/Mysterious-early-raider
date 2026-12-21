@@ -16308,6 +16308,239 @@
   },
   {
     "source": "GitHub",
+    "handle": "@EstebanHartman68",
+    "owner_url": "https://github.com/EstebanHartman68",
+    "url": "https://github.com/EstebanHartman68/solana-security-kit",
+    "title": "EstebanHartman68/solana-security-kit",
+    "evidence": "Production Agent Skills for Solana & Security Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "published_at": "2026-12-21T13:01:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 277,
+      "forks": 0
+    },
+    "score": 74,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, dex, product",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b327c45c87f4511659aa15d1",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.251197+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@callback22",
+    "owner_url": "https://github.com/callback22",
+    "url": "https://github.com/callback22/solana-anchor-rust-kit",
+    "title": "callback22/solana-anchor-rust-kit",
+    "evidence": "Solana Programs, Anchor Framework & SPL Token Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+    "published_at": "2026-12-21T13:01:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 277,
+      "forks": 0
+    },
+    "score": 74,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, game, dex",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7c0bf2338808209471323b1d",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.380067+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@vendoredverdigris",
+    "owner_url": "https://github.com/vendoredverdigris",
+    "url": "https://github.com/vendoredverdigris/solidity-foundry-kit",
+    "title": "vendoredverdigris/solidity-foundry-kit",
+    "evidence": "Web3 and smart contract engineering Agent Skills for Solidity, Foundry fuzz testing, Viem/Wagmi dApps, Solana Anchor programs, and DeFi security.",
+    "published_at": "2026-12-21T13:01:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 277,
+      "forks": 0
+    },
+    "score": 74,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: dapp, protocol, app, defi",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0080cece6ac06bd28a8dfc17",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.509627+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Misterio070",
+    "owner_url": "https://github.com/Misterio070",
+    "url": "https://github.com/Misterio070/scanpay",
+    "title": "Misterio070/scanpay",
+    "evidence": "Deterministic code security scanner with x402 v2 micropayments. Scans Python and JS/TS for 45 vulnerability patterns using AST analysis. No code execution, no AI inference.",
+    "published_at": "2026-12-21T13:21:59+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "30a051138398d1898cad0488",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.645813+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@masterailabs",
+    "owner_url": "https://github.com/masterailabs",
+    "url": "https://github.com/masterailabs/agentic-store",
+    "title": "masterailabs/agentic-store",
+    "evidence": "Agentic store for software agents: 20 business services with live USD prices, read-only remote MCP server, A2A card, agents.json and llms.txt. Request first, pay USDC (Solana or x402) after the offer. Listing page only, no code.",
+    "published_at": "2026-12-21T13:15:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d3280945335be50fe7c40443",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.770264+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dovidmoishe",
+    "owner_url": "https://github.com/dovidmoishe",
+    "url": "https://github.com/dovidmoishe/dapp-store-publish",
+    "title": "dovidmoishe/dapp-store-publish",
+    "evidence": "GitHub Action that builds, signs and submits Android app updates to the Solana dApp Store",
+    "published_at": "2026-12-21T12:59:29+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dapp, app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ceaf665648c41b88a2bc419a",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.899622+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dreddxyz",
+    "owner_url": "https://github.com/dreddxyz",
+    "url": "https://github.com/dreddxyz/predict-anywhere-blitz",
+    "title": "dreddxyz/predict-anywhere-blitz",
+    "evidence": "Predict Anywhere · Mystery Market. A six-round prediction game powered by MagicBlock VRF on Solana Devnet. Solana Blitz v11.",
+    "published_at": "2026-12-21T13:30:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "587da25da78886b33d441978",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:56.031150+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ShalyX",
+    "owner_url": "https://github.com/ShalyX",
+    "url": "https://github.com/ShalyX/beat-my-exit",
+    "title": "ShalyX/beat-my-exit",
+    "evidence": "You sold too early. Prove it. A 30-second chart game for 2–5 friends, with MagicBlock VRF on Solana devnet.",
+    "published_at": "2026-12-21T13:14:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b9b5a8f5cd01113c74670d82",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:56.162211+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -17447,6 +17680,143 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "2ac6cf89f44800eb5b1306f8",
     "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nickthelegend",
+    "owner_url": "https://github.com/nickthelegend",
+    "url": "https://github.com/nickthelegend/crasho",
+    "title": "nickthelegend/crasho",
+    "evidence": "CRASHO: a 3D brainrot heist game on Solana devnet with MagicBlock (private rollup, VRF, session keys, Magic Actions)",
+    "published_at": "2026-12-21T13:14:16+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ef26e46f570aa28559d968c8",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@lopeselio",
+    "owner_url": "https://github.com/lopeselio",
+    "url": "https://github.com/lopeselio/sushi-sabotage-blitz",
+    "title": "lopeselio/sushi-sabotage-blitz",
+    "evidence": "Sushi Sabotage on MagicBlock Private Ephemeral Rollups: a staked sushi-kitchen duel with secret sabotage, VRF hands and oracle-priced items. Solana Blitz v11.",
+    "published_at": "2026-12-21T13:29:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "30e02298e0dae1e91d0ba046",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thenamespace",
+    "owner_url": "https://github.com/thenamespace",
+    "url": "https://github.com/thenamespace/namera",
+    "title": "thenamespace/namera",
+    "evidence": "Wallets for AI agents with permissions built in.",
+    "published_at": "2026-12-21T13:29:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0f4591c795798ff0512bcc54",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@predgeAI",
+    "owner_url": "https://github.com/predgeAI",
+    "url": "https://github.com/predgeAI/predge-settle-watch",
+    "title": "predgeAI/predge-settle-watch",
+    "evidence": "Settle Watch: Android alerts and on-device verification for Polymarket settlement, with Solana Mobile Wallet Adapter receipts. Clock In hackathon.",
+    "published_at": "2026-12-21T13:20:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8014b9c7cb5bd6a8b234de32",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@masterputra169",
+    "owner_url": "https://github.com/masterputra169",
+    "url": "https://github.com/masterputra169/MasterMint",
+    "title": "masterputra169/MasterMint",
+    "evidence": "100% pure-Rust multi-chain NFT minting suite (EVM, Solana, Bitcoin Ordinals) with desktop GUI, CLI, MCP AI-agent server, dry-run simulation, and MEV/gas-war tooling.",
+    "published_at": "2026-12-21T13:12:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1f60693f73e37e3200a196bc",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

@@ -5044,5 +5044,104 @@
     "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
     "score": 54,
     "delivery_state": "PENDING"
+  },
+  "b327c45c87f4511659aa15d1": {
+    "url": "https://github.com/EstebanHartman68/solana-security-kit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 74,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.251197+00:00"
+  },
+  "7c0bf2338808209471323b1d": {
+    "url": "https://github.com/callback22/solana-anchor-rust-kit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 74,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.380067+00:00"
+  },
+  "0080cece6ac06bd28a8dfc17": {
+    "url": "https://github.com/vendoredverdigris/solidity-foundry-kit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 74,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.509627+00:00"
+  },
+  "30a051138398d1898cad0488": {
+    "url": "https://github.com/Misterio070/scanpay",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.645813+00:00"
+  },
+  "d3280945335be50fe7c40443": {
+    "url": "https://github.com/masterailabs/agentic-store",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.770264+00:00"
+  },
+  "ceaf665648c41b88a2bc419a": {
+    "url": "https://github.com/dovidmoishe/dapp-store-publish",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:55.899622+00:00"
+  },
+  "587da25da78886b33d441978": {
+    "url": "https://github.com/dreddxyz/predict-anywhere-blitz",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:56.031150+00:00"
+  },
+  "b9b5a8f5cd01113c74670d82": {
+    "url": "https://github.com/ShalyX/beat-my-exit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T13:32:56.162211+00:00"
+  },
+  "ef26e46f570aa28559d968c8": {
+    "url": "https://github.com/nickthelegend/crasho",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "30e02298e0dae1e91d0ba046": {
+    "url": "https://github.com/lopeselio/sushi-sabotage-blitz",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0f4591c795798ff0512bcc54": {
+    "url": "https://github.com/thenamespace/namera",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "8014b9c7cb5bd6a8b234de32": {
+    "url": "https://github.com/predgeAI/predge-settle-watch",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "1f60693f73e37e3200a196bc": {
+    "url": "https://github.com/masterputra169/MasterMint",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
