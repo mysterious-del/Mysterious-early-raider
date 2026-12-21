@@ -4580,7 +4580,7 @@
     "repository": "https://github.com/guttasireesha07/DevVerify-Blockchain-Credential-Verification"
   },
   "70cd4f8927e2d5c09d7929b4": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546520+00:00",
     "repository": "https://github.com/theluckystrike/sushiswap-multichain-dex-tokens-mcp"
   },
@@ -4590,12 +4590,12 @@
     "repository": "https://github.com/gu-muse-bot/agent-id-dca"
   },
   "fc67f79af3a5869a24bd3112": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546525+00:00",
     "repository": "https://github.com/Investorquab/FairSeat"
   },
   "43be0611126a67d450abdb96": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546528+00:00",
     "repository": "https://github.com/DiamondzShadow/crypto-4-a-cause"
   },
@@ -10173,5 +10173,250 @@
     "sent": false,
     "first_seen_at": "2026-12-21T05:25:50.801249+00:00",
     "repository": "https://github.com/driftwork-dev/hushgate-openfour"
+  },
+  "643605bac4c0c771cfe2e94e": {
+    "sent": true,
+    "first_seen_at": "2026-12-21T14:59:47.282247+00:00",
+    "repository": "https://github.com/vendoredverdigris/solidity-foundry-kit"
+  },
+  "be714b82e4eaad8ddfa69b2e": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282267+00:00",
+    "repository": "https://github.com/rautsuyash376-ops/FairLock-"
+  },
+  "6e15b8298a630a975517c868": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282270+00:00",
+    "repository": "https://github.com/octaquant/intentproof"
+  },
+  "ccc470c12a2e7e635d733116": {
+    "sent": true,
+    "first_seen_at": "2026-12-21T14:59:47.282273+00:00",
+    "repository": "https://github.com/longtokit/longtokit"
+  },
+  "3c4b4824f1630985eccd80ba": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282274+00:00",
+    "repository": "https://github.com/astrorehan/beat-the-ask"
+  },
+  "8bcbbf76133b28aabb0011c6": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282277+00:00",
+    "repository": "https://github.com/GraphHoopoeVelocity5/blockcypher-crypto-wallet-tracker"
+  },
+  "996a22e175e377127c02fb3c": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282279+00:00",
+    "repository": "https://github.com/xpmp-fun/XPMP-MCP"
+  },
+  "5c15dacb40860585cc0197cf": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282281+00:00",
+    "repository": "https://github.com/noirchain/psc"
+  },
+  "8a0e3e42b1bcc92f1d4a3417": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282284+00:00",
+    "repository": "https://github.com/QuirkyTurtle11/veltra-examples"
+  },
+  "f248549d3687a1b086391d47": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282286+00:00",
+    "repository": "https://github.com/Richkys1/sol-1h-paper-sprint-dec21"
+  },
+  "013c5eb18b947e50edb88c37": {
+    "sent": true,
+    "first_seen_at": "2026-12-21T14:59:47.282289+00:00",
+    "repository": "https://github.com/heymike777/waddle-farm"
+  },
+  "a72949241981671e3d722823": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282291+00:00",
+    "repository": "https://github.com/Unicatsolana/solana-1h-bar-1071b92d-e4fresh"
+  },
+  "d36a91bbc704eb1bfe0988ab": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282293+00:00",
+    "repository": "https://github.com/yihow1337/mf-sol-1h-sprint-1071b92d"
+  },
+  "da80955a503577cb5c0feae3": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282295+00:00",
+    "repository": "https://github.com/rhythmanbusnips/gxqaih"
+  },
+  "eaf7dd3338fc9c11b4c2d3d8": {
+    "sent": true,
+    "first_seen_at": "2026-12-21T14:59:47.282298+00:00",
+    "repository": "https://github.com/Stayfinmatch/solana-agent-preflight-guard"
+  },
+  "6645ebdb1350fb21d9df7fe3": {
+    "sent": true,
+    "first_seen_at": "2026-12-21T14:59:47.282300+00:00",
+    "repository": "https://github.com/akoita/lendprint"
+  },
+  "eca294ec96477dfadb421acd": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282303+00:00",
+    "repository": "https://github.com/Devfina05/u-bryanphan-solana-1h-bar-paper-1071b92d"
+  },
+  "a4e1560a9ead496414fee5a1": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282305+00:00",
+    "repository": "https://github.com/ButterflyDive/zzrouo"
+  },
+  "161aa352a6b7257c4bef0a99": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282308+00:00",
+    "repository": "https://github.com/jagadaleshrushti-sudo/CarbonLedger"
+  },
+  "dab01379c3c17b20fa4ed858": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282310+00:00",
+    "repository": "https://github.com/jagadaleshrushti-sudo/CarbonLedger-Blockchain-Project"
+  },
+  "496a3046fb5b77c359159020": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282313+00:00",
+    "repository": "https://github.com/ravindujayy/arb-lab"
+  },
+  "25c68fdd8113105d9a9f2646": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282316+00:00",
+    "repository": "https://github.com/1310anuragtanpure-sketch/LAND-CHAIN"
+  },
+  "e19ab33735c91862f32c53fc": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282317+00:00",
+    "repository": "https://github.com/oursmemeg-dev/agentkit-oursmeme"
+  },
+  "29b6b0e77ff92ac9257749f6": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282320+00:00",
+    "repository": "https://github.com/KaelOnRa/kaelon-preswap-guard"
+  },
+  "1509894ad6b92f3bf59cc540": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282322+00:00",
+    "repository": "https://github.com/gahlautabhinav/uniswap-lp-lvr"
+  },
+  "74023805fbe2d0c5ae6159df": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282324+00:00",
+    "repository": "https://github.com/Habib54y/multichain-wallet-checker"
+  },
+  "0c412dc6d9b4eb090cca209d": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282327+00:00",
+    "repository": "https://github.com/PinkMidgeTrellis/oppvkz"
+  },
+  "77430a17177c223860f0c45e": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282330+00:00",
+    "repository": "https://github.com/CrossProductionSense/sytquv"
+  },
+  "0e9a7326fd064868eecf728b": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282332+00:00",
+    "repository": "https://github.com/FighterImagine/rtifrm"
+  },
+  "959b6beb743798a0d1a03bbc": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282335+00:00",
+    "repository": "https://github.com/jiayaoqijia/slashing-protection-rattle"
+  },
+  "76deedb60c60c68b758831ea": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282337+00:00",
+    "repository": "https://github.com/PhiBao/veilline"
+  },
+  "205c9c7f8cb03261a159f5a9": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282340+00:00",
+    "repository": "https://github.com/stafiel/stafiel-solidity-contracts"
+  },
+  "8a66b260da719d5c893b28af": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282342+00:00",
+    "repository": "https://github.com/vallepuvamsi2003/Blockchain-Based-Secure-Issuance-and-Verification-of-Provisional-Certificates"
+  },
+  "9b84274e9a2d46dd9142b236": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282345+00:00",
+    "repository": "https://github.com/UltraNecromancer/rzyxfb"
+  },
+  "dba25223cd1627de98419977": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282347+00:00",
+    "repository": "https://github.com/adeliusa486/GlucoSense-NIR"
+  },
+  "81abfa5888c9bc6440e75583": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282349+00:00",
+    "repository": "https://github.com/afterlife0x/nearby_protocol"
+  },
+  "e37f2c0aff5b88b577415818": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282351+00:00",
+    "repository": "https://github.com/pratiyadav/TrustLedger"
+  },
+  "f05eece71f64a2e608c9af22": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282354+00:00",
+    "repository": "https://github.com/Sagustiar12/veilpay"
+  },
+  "38bc1fff0082ecde68e7f13e": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282356+00:00",
+    "repository": "https://github.com/forcescreenconceal83/ofoykh"
+  },
+  "8689d0cc2f00dd79a7e05399": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282358+00:00",
+    "repository": "https://github.com/robinhood-to-base-bridge/best-bridge"
+  },
+  "c2e831dffd90998e644220a8": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282359+00:00",
+    "repository": "https://github.com/robinhood-to-base-bridge/robinhood-eth-alternatives"
+  },
+  "b4f768a2470802799fb7a9b5": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282362+00:00",
+    "repository": "https://github.com/Thabiiey411beta/shieldpay-agent"
+  },
+  "54ed323bd10661f622be2518": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282364+00:00",
+    "repository": "https://github.com/eiekfw/rumo-protocol"
+  },
+  "8e4eeaae431095513a95e0d8": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282366+00:00",
+    "repository": "https://github.com/SarahhhBuilds/privacy-or-public"
+  },
+  "8b296a82a1b14abbf74a5a43": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282368+00:00",
+    "repository": "https://github.com/duayahya11/DeFiGuard"
+  },
+  "478eb94463520f0d49bff5e0": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282371+00:00",
+    "repository": "https://github.com/bnb-chain-base/bsc-to-base-bridge"
+  },
+  "4579df1979f43708af71ab6d": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282374+00:00",
+    "repository": "https://github.com/bnb-chain-base/bridge-bsc-to-base"
+  },
+  "3cf973ea732199963a090ebf": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282376+00:00",
+    "repository": "https://github.com/bnb-chain-base/bsc-to-base-bridge-app"
+  },
+  "46682cf0eae7d2fe8a268586": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T14:59:47.282379+00:00",
+    "repository": "https://github.com/SathwikYadav-dev/supply-chain-blockchain"
   }
 }
