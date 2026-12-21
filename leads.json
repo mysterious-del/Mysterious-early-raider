@@ -16078,6 +16078,236 @@
   },
   {
     "source": "GitHub",
+    "handle": "@devx-agent",
+    "owner_url": "https://github.com/devx-agent",
+    "url": "https://github.com/devx-agent/multichain-balances",
+    "title": "devx-agent/multichain-balances",
+    "evidence": "Wallet balances on 7 EVM chains + Solana + Tron in one call. Free CLI/MCP, hosted x402 API (0.002 USDC).",
+    "published_at": "2026-12-05T11:37:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6d7d047bf8669a7d5664806b",
+    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.641292+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@successaje",
+    "owner_url": "https://github.com/successaje",
+    "url": "https://github.com/successaje/bearer",
+    "title": "successaje/bearer",
+    "evidence": "The card is the wallet: a NEAR NFT that controls native Bitcoin, Base and Solana addresses, verifiably sealed.",
+    "published_at": "2026-12-06T10:10:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c71f365a56b2479a093caea2",
+    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.820595+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@rebasedag",
+    "owner_url": "https://github.com/rebasedag",
+    "url": "https://github.com/rebasedag/rebase-protocol",
+    "title": "rebasedag/rebase-protocol",
+    "evidence": "Elastic supply and permissionless SOL farming on Solana. Rust programs for Meteora DAMM v2 and an unsigned Python keeper client.",
+    "published_at": "2026-12-21T05:13:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dd79eb7e476d951fb7dfe735",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:06.547648+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Mesub-io",
+    "owner_url": "https://github.com/Mesub-io",
+    "url": "https://github.com/Mesub-io/mcp",
+    "title": "Mesub-io/mcp",
+    "evidence": "The Mesub MCP server: lets an AI agent read and act on a Mesub project.",
+    "published_at": "2026-12-21T05:27:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f01ef7c956146a5b27b056fa",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:06.736168+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Rhythm587",
+    "owner_url": "https://github.com/Rhythm587",
+    "url": "https://github.com/Rhythm587/blitz-market",
+    "title": "Rhythm587/blitz-market",
+    "evidence": "Blitz Market — verifiably-fair play-the-market game on Solana with MagicBlock VRF + Ephemeral Rollup (Solana Blitz V11)",
+    "published_at": "2026-12-21T05:29:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1d4316a2a34837d691014dac",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:06.915593+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ch4itu",
+    "owner_url": "https://github.com/ch4itu",
+    "url": "https://github.com/ch4itu/foreverarcade",
+    "title": "ch4itu/foreverarcade",
+    "evidence": "Forever Arcade: games that keep running without their makers. Sign in with a name and a password. Solana + MagicBlock, hosted on Arweave.",
+    "published_at": "2026-12-21T05:09:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f6f6acb75509456f2f34a9f9",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.098763+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@MrBladeX2",
+    "owner_url": "https://github.com/MrBladeX2",
+    "url": "https://github.com/MrBladeX2/axiom-signal-dot",
+    "title": "MrBladeX2/axiom-signal-dot",
+    "evidence": "Chrome side-panel BUY / WAIT / SELL dot for the Solana coin you are viewing, with a pooled learner, pump explanations and a mistake review.",
+    "published_at": "2026-12-21T04:44:36+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "28007bf8f28ab3a281411efd",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.282768+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sumjainceo",
+    "owner_url": "https://github.com/sumjainceo",
+    "url": "https://github.com/sumjainceo/bitcode",
+    "title": "sumjainceo/bitcode",
+    "evidence": "Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1 balances, BTC-quoted pairs and Bitcoin-anchored records. Rust core, Anchor program, TypeScript SDK.",
+    "published_at": "2026-12-21T04:40:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 124,
+      "forks": 0
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "333568885d61a07f0c55496c",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.464703+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -16301,60 +16531,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "f0d506dd1116473f9905f46b",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@devx-agent",
-    "owner_url": "https://github.com/devx-agent",
-    "url": "https://github.com/devx-agent/multichain-balances",
-    "title": "devx-agent/multichain-balances",
-    "evidence": "Wallet balances on 7 EVM chains + Solana + Tron in one call. Free CLI/MCP, hosted x402 API (0.002 USDC).",
-    "published_at": "2026-12-05T11:37:35+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6d7d047bf8669a7d5664806b",
-    "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@successaje",
-    "owner_url": "https://github.com/successaje",
-    "url": "https://github.com/successaje/bearer",
-    "title": "successaje/bearer",
-    "evidence": "The card is the wallet: a NEAR NFT that controls native Bitcoin, Base and Solana addresses, verifiably sealed.",
-    "published_at": "2026-12-06T10:10:00+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 1
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "c71f365a56b2479a093caea2",
-    "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -17245,6 +17421,32 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "980970e60774dfe6303167bc",
     "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@orrery-node",
+    "owner_url": "https://github.com/orrery-node",
+    "url": "https://github.com/orrery-node/orrery",
+    "title": "orrery-node/orrery",
+    "evidence": "AI inference, peer to peer. A router on your computer pays providers directly on Solana. Zero cut in between.",
+    "published_at": "2026-12-21T05:18:31+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 8,
+      "forks": 2
+    },
+    "score": 54,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2ac6cf89f44800eb5b1306f8",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

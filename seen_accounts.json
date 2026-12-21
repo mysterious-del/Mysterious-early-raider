@@ -2564,7 +2564,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-05T11:52:37.094909+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.641292+00:00"
   },
   "e8f53fc191eb1ed6eb781e49": {
     "url": "https://github.com/Paulos-ui/velora",
@@ -2803,7 +2804,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-06T10:19:26.254677+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.820595+00:00"
   },
   "6fcf70f2697cab078aeab016": {
     "url": "https://github.com/devbox-zero-ops/x402-data-worker",
@@ -4986,6 +4988,61 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "dd79eb7e476d951fb7dfe735": {
+    "url": "https://github.com/rebasedag/rebase-protocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:06.547648+00:00"
+  },
+  "f01ef7c956146a5b27b056fa": {
+    "url": "https://github.com/Mesub-io/mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:06.736168+00:00"
+  },
+  "1d4316a2a34837d691014dac": {
+    "url": "https://github.com/Rhythm587/blitz-market",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:06.915593+00:00"
+  },
+  "f6f6acb75509456f2f34a9f9": {
+    "url": "https://github.com/ch4itu/foreverarcade",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.098763+00:00"
+  },
+  "28007bf8f28ab3a281411efd": {
+    "url": "https://github.com/MrBladeX2/axiom-signal-dot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.282768+00:00"
+  },
+  "333568885d61a07f0c55496c": {
+    "url": "https://github.com/sumjainceo/bitcode",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "score": 58,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T05:33:07.464703+00:00"
+  },
+  "2ac6cf89f44800eb5b1306f8": {
+    "url": "https://github.com/orrery-node/orrery",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }
