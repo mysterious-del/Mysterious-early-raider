@@ -4505,22 +4505,22 @@
     "repository": "https://github.com/maliawan0/election-voting-dapp-solidity"
   },
   "bd7777ed09a086ccd14996ee": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546477+00:00",
     "repository": "https://github.com/vellum64/ston-fi-ton-sniper"
   },
   "762aa67c83da07db6b66222b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546480+00:00",
     "repository": "https://github.com/e2289450629/web3guard-telegram-bot"
   },
   "6b37b4febf85b10edcd8bc1f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546483+00:00",
     "repository": "https://github.com/vexo-wallet/cosmos-proto-lite"
   },
   "9f6dd9fc11d8842d12b8865d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546486+00:00",
     "repository": "https://github.com/yuvrajdhanik/VASPTrace"
   },
@@ -4535,7 +4535,7 @@
     "repository": "https://github.com/IntentGuardLabs/one-time-key-safe"
   },
   "c9000fc0a1d49999e627b43e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546496+00:00",
     "repository": "https://github.com/aElliott874/aero-slipstream-base-sniper"
   },
@@ -4565,7 +4565,7 @@
     "repository": "https://github.com/vijaydurga-io/Land-chain-ai"
   },
   "96e768bb17571c977ada6f83": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-07T13:08:49.546511+00:00",
     "repository": "https://github.com/RegistryChain/universe-agents"
   },
@@ -10013,5 +10013,165 @@
     "sent": false,
     "first_seen_at": "2026-12-20T21:30:07.933957+00:00",
     "repository": "https://github.com/pergijauheg/biq-vercel-ai-sdk"
+  },
+  "4ac76b83dc02a0f8be762073": {
+    "sent": true,
+    "first_seen_at": "2026-12-21T05:25:50.801104+00:00",
+    "repository": "https://github.com/sumjainceo/bitcode"
+  },
+  "b3019fdc05c6da5081f2805a": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801133+00:00",
+    "repository": "https://github.com/robinhood-to-ethereum-bridge/robinhood-eth-comparison"
+  },
+  "6579f78622d438dab2ef1666": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801137+00:00",
+    "repository": "https://github.com/Masterreposts/launch-radar"
+  },
+  "01a1dc7d9d483a7de91342d4": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801140+00:00",
+    "repository": "https://github.com/robinhood-to-ethereum-bridge/transfer-robinhood-eth"
+  },
+  "372cae018b3153faba58cb44": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801143+00:00",
+    "repository": "https://github.com/lawswit/fherminal"
+  },
+  "175506e46d309008c416847f": {
+    "sent": true,
+    "first_seen_at": "2026-12-21T05:25:50.801146+00:00",
+    "repository": "https://github.com/rebasedag/rebase-protocol"
+  },
+  "70fa9fb60eb3219639c81909": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801149+00:00",
+    "repository": "https://github.com/ch4itu/foreverarcade"
+  },
+  "7d4d2d96f65c09311e6e102c": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801151+00:00",
+    "repository": "https://github.com/robinhood-to-ethereum-bridge/robinhood-eth-swap"
+  },
+  "80d40b36cc25673461102051": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801154+00:00",
+    "repository": "https://github.com/MrBladeX2/axiom-signal-dot"
+  },
+  "c307077309f28ccf49847615": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801156+00:00",
+    "repository": "https://github.com/Marcransom1k/microsoft-foundry-mcp-agent"
+  },
+  "643671734d127160f2abf041": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801158+00:00",
+    "repository": "https://github.com/rapid-falcon-16-9117/solana-hourly-1221"
+  },
+  "16fe20d9ca25ef2bd27d7f9e": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801160+00:00",
+    "repository": "https://github.com/eth-base-routes/eth-to-base-bridge-walkthrough"
+  },
+  "587f5f9e34c10e01f85bd346": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801162+00:00",
+    "repository": "https://github.com/eth-base-routes/ethereum-to-base-bridge"
+  },
+  "ae3a9b480610e502becceb9f": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801165+00:00",
+    "repository": "https://github.com/eth-base-routes/bridge-eth-to-base"
+  },
+  "fc224f5b4ec6338636ec2d5b": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801167+00:00",
+    "repository": "https://github.com/sunilkuri804-lab/territoryxlive"
+  },
+  "31ffb7bd8657d5ea9bd2823f": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801170+00:00",
+    "repository": "https://github.com/eth-base-routes/eth-to-base-bridge-alternatives"
+  },
+  "54c9619844a9a0d7bc3326c0": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801175+00:00",
+    "repository": "https://github.com/ArwaniSuhud/snooze-excuse-462a1403"
+  },
+  "dc226d63602866a9a978d70d": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801178+00:00",
+    "repository": "https://github.com/eth-base-routes/eth-to-base-bridge"
+  },
+  "55e427fec9c33dbcfe4bf2a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801181+00:00",
+    "repository": "https://github.com/SarahhhBuilds/rug-radar-arena"
+  },
+  "033077c4efa3ce96b44ba3a0": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801184+00:00",
+    "repository": "https://github.com/zimobyte/zimo-ledger"
+  },
+  "43b6cc665a61a21550536b8d": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801187+00:00",
+    "repository": "https://github.com/Devinricho22/hushclub"
+  },
+  "7e7dd4bed441cf158ea755b5": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801190+00:00",
+    "repository": "https://github.com/eogrdmin-ops/shieldaudit"
+  },
+  "c292d0200019d0f223de17fc": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801193+00:00",
+    "repository": "https://github.com/miprojt-ui/poidh-telephone"
+  },
+  "a27a553142879cc05fc37c8c": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801197+00:00",
+    "repository": "https://github.com/addmorddwssd/quantelligence-vault"
+  },
+  "20d218dd848908e8f2a0e7a9": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801199+00:00",
+    "repository": "https://github.com/promptbiblejp/sotto"
+  },
+  "6335d75394d96effb7c60801": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801202+00:00",
+    "repository": "https://github.com/driftwork-dev/usdg-clearrail"
+  },
+  "c5d2eb5075fcf9e9ebca74e8": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801205+00:00",
+    "repository": "https://github.com/KaviLI-prog/launchleak-fourmeme"
+  },
+  "ef68b67dde39c140cbea1091": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801208+00:00",
+    "repository": "https://github.com/shashank25sha/KAPS-DCHAT-WEB"
+  },
+  "8c6ba69ab949952c4d63b8ff": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801211+00:00",
+    "repository": "https://github.com/ibanginto14-design/loss-ledger-mcp"
+  },
+  "6352e1dc26c0ea3b96550448": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801215+00:00",
+    "repository": "https://github.com/Tiktodz/poidh-wrapped-2026"
+  },
+  "089cdbbab5b30a258869ae1b": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801218+00:00",
+    "repository": "https://github.com/driftwork-dev/quietproof-bsc"
+  },
+  "70c973b10d4a3b6804d8c0ac": {
+    "sent": false,
+    "first_seen_at": "2026-12-21T05:25:50.801249+00:00",
+    "repository": "https://github.com/driftwork-dev/hushgate-openfour"
   }
 }
