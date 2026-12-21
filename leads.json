@@ -16541,6 +16541,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@nickthelegend",
+    "owner_url": "https://github.com/nickthelegend",
+    "url": "https://github.com/nickthelegend/crasho",
+    "title": "nickthelegend/crasho",
+    "evidence": "CRASHO: a 3D brainrot heist game on Solana devnet with MagicBlock (private rollup, VRF, session keys, Magic Actions)",
+    "published_at": "2026-12-21T13:14:16+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ef26e46f570aa28559d968c8",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:10.677480+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@lopeselio",
+    "owner_url": "https://github.com/lopeselio",
+    "url": "https://github.com/lopeselio/sushi-sabotage-blitz",
+    "title": "lopeselio/sushi-sabotage-blitz",
+    "evidence": "Sushi Sabotage on MagicBlock Private Ephemeral Rollups: a staked sushi-kitchen duel with secret sabotage, VRF hands and oracle-priced items. Solana Blitz v11.",
+    "published_at": "2026-12-21T13:29:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "30e02298e0dae1e91d0ba046",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:10.843592+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Onchain-Matrix",
+    "owner_url": "https://github.com/Onchain-Matrix",
+    "url": "https://github.com/Onchain-Matrix/matrix-platform",
+    "title": "Onchain-Matrix/matrix-platform",
+    "evidence": "Hybrid credit platform for Onchain Matrix — isolated lending markets (Morpho-style) with ERC4626 vaults, ConnectKit + Wagmi multi-chain frontend (ETH, BNB, Base, Robinhood Chain), Solana adapter, and Foundry tests.",
+    "published_at": "2026-12-21T21:15:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform, lending",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c42655f555f8e27dd7adc5d5",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:10.508923+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Shah-Limon",
+    "owner_url": "https://github.com/Shah-Limon",
+    "url": "https://github.com/Shah-Limon/devcrypto-hub",
+    "title": "Shah-Limon/devcrypto-hub",
+    "evidence": "Free zero-tracker client-side Web3, Solana, EVM, MCP & Local AI micro-tools, security research & royalty-free audio packs.",
+    "published_at": "2026-12-21T21:51:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e2a6d11fbebec714624b40b4",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.005576+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@RunTimeAdmin",
+    "owner_url": "https://github.com/RunTimeAdmin",
+    "url": "https://github.com/RunTimeAdmin/fatemap",
+    "title": "RunTimeAdmin/fatemap",
+    "evidence": "Find which of your \"independent\" Solana RPC providers would fail together. Self-hosted CLI: maps endpoints to node identities and hosting networks (ASNs). Apache-2.0.",
+    "published_at": "2026-12-21T21:43:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c5509cf8573c80d6798107e3",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.177828+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Alike001",
+    "owner_url": "https://github.com/Alike001",
+    "url": "https://github.com/Alike001/menko",
+    "title": "Alike001/menko",
+    "evidence": "Pack battles on live crypto prices. Open the same pack, slam a card, the market picks the winner. Built on MagicBlock Ephemeral Rollups, VRF and the Pricing Oracle.",
+    "published_at": "2026-12-21T21:40:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6d705d9bedfe3c4df2785e24",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.360886+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pachecoluciano964-lab",
+    "owner_url": "https://github.com/pachecoluciano964-lab",
+    "url": "https://github.com/pachecoluciano964-lab/u10-solana-shield",
+    "title": "pachecoluciano964-lab/u10-solana-shield",
+    "evidence": "Free, non-custodial <1s Solana & Pump.fun anti-rug risk scanner + hourly open JSON/RSS threat feeds (bot-holder %, wash-trading, top-10 concentration, RugCheck). Zero-spam Telegram bot @u10_shield_bot.",
+    "published_at": "2026-12-21T21:39:36+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "cc49651ca8346649fe629aae",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.528926+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@gwaklabs",
+    "owner_url": "https://github.com/gwaklabs",
+    "url": "https://github.com/gwaklabs/chart-rider",
+    "title": "gwaklabs/chart-rider",
+    "evidence": "Ride live SOL and BTC charts in a 3D arcade game built with Three.js, Solana and MagicBlock.",
+    "published_at": "2026-12-21T21:24:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "88cf8f034c3b384148e0f2a9",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.700172+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -17685,62 +17917,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@nickthelegend",
-    "owner_url": "https://github.com/nickthelegend",
-    "url": "https://github.com/nickthelegend/crasho",
-    "title": "nickthelegend/crasho",
-    "evidence": "CRASHO: a 3D brainrot heist game on Solana devnet with MagicBlock (private rollup, VRF, session keys, Magic Actions)",
-    "published_at": "2026-12-21T13:14:16+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ef26e46f570aa28559d968c8",
-    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@lopeselio",
-    "owner_url": "https://github.com/lopeselio",
-    "url": "https://github.com/lopeselio/sushi-sabotage-blitz",
-    "title": "lopeselio/sushi-sabotage-blitz",
-    "evidence": "Sushi Sabotage on MagicBlock Private Ephemeral Rollups: a staked sushi-kitchen duel with secret sabotage, VRF hands and oracle-priced items. Solana Blitz v11.",
-    "published_at": "2026-12-21T13:29:13+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "30e02298e0dae1e91d0ba046",
-    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@thenamespace",
     "owner_url": "https://github.com/thenamespace",
     "url": "https://github.com/thenamespace/namera",
@@ -17817,6 +17993,90 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "1f60693f73e37e3200a196bc",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Reeeseees",
+    "owner_url": "https://github.com/Reeeseees",
+    "url": "https://github.com/Reeeseees/TWO-GAMES",
+    "title": "Reeeseees/TWO-GAMES",
+    "evidence": "game for solana",
+    "published_at": "2026-12-21T21:22:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7cc12f3882284c162f5083fa",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sakshamuniyal",
+    "owner_url": "https://github.com/sakshamuniyal",
+    "url": "https://github.com/sakshamuniyal/dive",
+    "title": "sakshamuniyal/dive",
+    "evidence": "A 60-second party game where every climber is a stock and you can short yourself. Solana devnet + MagicBlock private rollup, VRF and Hydra crank.",
+    "published_at": "2026-12-21T21:28:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "40cd6b53bdd1f7812d7feafe",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dbarabashh",
+    "owner_url": "https://github.com/dbarabashh",
+    "url": "https://github.com/dbarabashh/bursar-vectors",
+    "title": "dbarabashh/bursar-vectors",
+    "evidence": "Language-agnostic JSON test vectors for AI agent payment security (x402, ERC-20, Solana, Cashu)",
+    "published_at": "2026-12-21T21:38:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ca7b7fe190bb8976f82c554a",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

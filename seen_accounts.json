@@ -5114,14 +5114,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:10.677480+00:00"
   },
   "30e02298e0dae1e91d0ba046": {
     "url": "https://github.com/lopeselio/sushi-sabotage-blitz",
     "source": "GitHub",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:10.843592+00:00"
   },
   "0f4591c795798ff0512bcc54": {
     "url": "https://github.com/thenamespace/namera",
@@ -5142,6 +5144,75 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "c42655f555f8e27dd7adc5d5": {
+    "url": "https://github.com/Onchain-Matrix/matrix-platform",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:10.508923+00:00"
+  },
+  "e2a6d11fbebec714624b40b4": {
+    "url": "https://github.com/Shah-Limon/devcrypto-hub",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.005576+00:00"
+  },
+  "c5509cf8573c80d6798107e3": {
+    "url": "https://github.com/RunTimeAdmin/fatemap",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.177828+00:00"
+  },
+  "6d705d9bedfe3c4df2785e24": {
+    "url": "https://github.com/Alike001/menko",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.360886+00:00"
+  },
+  "cc49651ca8346649fe629aae": {
+    "url": "https://github.com/pachecoluciano964-lab/u10-solana-shield",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.528926+00:00"
+  },
+  "88cf8f034c3b384148e0f2a9": {
+    "url": "https://github.com/gwaklabs/chart-rider",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-21T21:51:11.700172+00:00"
+  },
+  "7cc12f3882284c162f5083fa": {
+    "url": "https://github.com/Reeeseees/TWO-GAMES",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "40cd6b53bdd1f7812d7feafe": {
+    "url": "https://github.com/sakshamuniyal/dive",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ca7b7fe190bb8976f82c554a": {
+    "url": "https://github.com/dbarabashh/bursar-vectors",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
