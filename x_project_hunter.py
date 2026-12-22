@@ -417,11 +417,7 @@ def candidate(item):
 
 
     score = 35
-    reasons = [
-        "Project-owner language detected"
-        if owner_signal
-        else "Launch/token evidence detected without explicit owner wording"
-    ]
+    reasons = ["First-person project-owner evidence detected"]
     if isinstance(followers, int):
         if followers <= 200:
             score += 25
