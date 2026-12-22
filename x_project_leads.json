@@ -486,5 +486,243 @@
     "first_seen": "2026-12-19T16:19:30.522314+00:00",
     "status": "SENT",
     "note": "Public search/API candidate only. Account age, ownership and launch authenticity are not verified. Manually verify before outreach."
+  },
+  {
+    "id": "32334a192beebd84afe6f9e9",
+    "x_handle": "Jane_BingX",
+    "x_profile": "https://x.com/Jane_BingX",
+    "source_post": "https://x.com/Jane_BingX/status/2135359429814128945",
+    "evidence": "Raised $65M to bring Solana speed to Ethereum and didn't even survive one full cycle @EclipseFND just announced it is shutting down Eclipse Mainnet for good. Deposits close Jan 15, last day to initiate ETH withdrawals is Feb 15, and on March 31 the chain stops processing transactions completely. Anything left behind gets stuck. What kills me is the last line of the announcement: \"Eclipse Labs, the team behind the L2 and Human API, will continue operating and developing other projects.\" Shut down the chain, keep the studio open, spin up the next narrative. We watched them run Turbo Tap, push NFTs, TGE in July 2025, and then fade until nobody was left using it. How many more VC backed L2s quie",
+    "search_date": "Tue Dec 22 12:58:55 +0000 2026",
+    "ecosystems": [
+      "ethereum",
+      "solana"
+    ],
+    "followers": 935,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 66,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Smaller account: 935 followers",
+      "Possible utility project with token/TGE evidence",
+      "Token-related evidence detected",
+      "Ecosystem: ethereum, solana",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.514505+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "dd50c0d17e9c2693a70794d6",
+    "x_handle": "LSOS2026",
+    "x_profile": "https://x.com/LSOS2026",
+    "source_post": "https://x.com/LSOS2026/status/2135357066340421694",
+    "evidence": "Seven protections, on by default. No toggles, no trust required, and nobody can turn them off! Every launch on Launch Safe on Solana (LSOS) runs these 7 rules automatically in the contract ahead of our Q3 / Q4 2027 mainnet launch: 1. Liquidity goes in automatically: LP is created straight into our dedicated pool with 0 manual steps 2. Launch fires 24h after hardcap: Automatic launch 24 hours after hardcap is hit inside the presale window 3. Unsold presale tokens burned: Burned on the spot at pool creation so they can never be dumped 4. Team tokens locked 1 full year: Locked for 12 months on Streamflow so teams cannot sell into launch 5. Every other allocation vests: All remaining tokenomics ",
+    "search_date": "Tue Dec 22 12:49:32 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 141,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [
+      "tokenomics"
+    ],
+    "score": 100,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Very low visibility: 141 followers",
+      "Token launch evidence detected",
+      "Possible utility project with token/TGE evidence",
+      "Token-related evidence detected",
+      "Ecosystem: solana",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.514733+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "6eeb627481ee97ef397886a0",
+    "x_handle": "23xsharif",
+    "x_profile": "https://x.com/23xsharif",
+    "source_post": "https://x.com/23xsharif/status/2135354274133713277",
+    "evidence": "What makes @teneo_protocol interesting to me is the work happening beyond the upcoming TGE. The community rewards are certainly worth attention, with over 20% of the total $TENEO supply allocated to contributors. But rewards alone don't make a project valuable. What matters is whether the ecosystem is building something people will actually use. Teneo's recent progress gives us a few reasons to pay attention. Epoch 1 is complete, and the new Pre-TGE Epoch is live. Previous Points and Fragments have been preserved in the Expedition Hub, while Beacon contributions can now generate new Fragments toward TGE rewards. I'm also interested in the first 500 devices receiving verifiable machine identi",
+    "search_date": "Tue Dec 22 12:38:26 +0000 2026",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 4204,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 61,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Possible utility project with token/TGE evidence",
+      "Token-related evidence detected",
+      "Ecosystem: solana",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.515002+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "c7ef82dc45f65089c5ef4d48",
+    "x_handle": "Easy__Weezy",
+    "x_profile": "https://x.com/Easy__Weezy",
+    "source_post": "https://x.com/Easy__Weezy/status/2135352345022144879",
+    "evidence": "Afternoon 𝕏, The perptool campaign on Nucleus codes ends in less than 2 hours, The campaign has been quite amazing with various amazing stats reached ➞ @perptools reports more than $300 million in trading volume. ➞ with over 60,000 traders as historical platform totals before TGE. Note: That the $300 million is the cumulative trading volume. There are various sectors for traders to access; • Perps is the core self-custodial futures market: pick a pair (recently SMSN and OPENAI Pre-IPO went live with up to 10x, cross or isolated), set size and leverage, and orders match on the shared order book. • Spot sits next to it for zero(0)-platform-fee token swaps on supported chains. • Portfolio shows",
+    "search_date": "Tue Dec 22 12:30:46 +0000 2026",
+    "ecosystems": [
+      "bnb"
+    ],
+    "followers": 7886,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 61,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Possible utility project with token/TGE evidence",
+      "Token-related evidence detected",
+      "Ecosystem: bnb",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.515404+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "89deb3bc507a50695f8bfda8",
+    "x_handle": "polysuccubus",
+    "x_profile": "https://x.com/polysuccubus",
+    "source_post": "https://x.com/polysuccubus/status/2135351603917901851",
+    "evidence": "Your Morning Perp DEX digest & trading/prediction news | December 22 ///Bangers > Coinbase has moved 92% of its BTC holdings to wallets designed to protect against future quantum attacks, targeting 100% by January 19, 2027 > Bitcoin supply exposed to quantum risks fell by a record 1.56M $BTC over the past month, with 5.61M BTC still held at addresses with exposed public keys > A whale swapped 3,504 BTC worth $160.9M for 114,745 ETH worth $174.4M over the past 27 days > Michael Saylor’s Strategy bought another 1,500 BTC for $68.33M, bringing its total holdings to 855,000 BTC > Strive acquired another 40 BTC for $1.8M and now holds 44,350 BTC > 103.4M $USDC was burned at the USDC Treasury > Po",
+    "search_date": "Tue Dec 22 12:27:49 +0000 2026",
+    "ecosystems": [
+      "base"
+    ],
+    "followers": 4408,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "launch date"
+    ],
+    "utility_token_signals": [
+      "tge"
+    ],
+    "score": 74,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Token launch evidence detected",
+      "Possible utility project with token/TGE evidence",
+      "Token-related evidence detected",
+      "Ecosystem: base",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.516266+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "5f7d88f14a755a6cc04f6435",
+    "x_handle": "iecom_en",
+    "x_profile": "https://x.com/iecom_en",
+    "source_post": "https://x.com/iecom_en/status/2135349634490917282",
+    "evidence": "𝗚𝗘𝗡𝗘𝗥𝗔𝗟 𝗪𝗔𝗧𝗖𝗛 #𝟬𝟴 | 𝗠𝗼𝗻𝗮𝗱 🔍 A parallel EVM chain built for speed is about to face its first big investor unlock 3 things to watch how Monad runs → where its on-chain activity stands → the Dec 24 unlock ━ 01 | the chain ⚡ @monad mainnet launched on Nov 24, 2025, as a Layer 1 that runs Ethereum smart contracts as they are per the official docs, it targets 10,000+ TPS, with 300ms block times and 600ms finality → it is EVM bytecode-compatible, so apps written for Ethereum can deploy without a rewrite → the speed comes from running transactions in parallel and pipelining the steps of block production ━ 02 | the ecosystem 📊 @DefiLlama on Dec 22 puts Monad's DeFi TVL at about $635M stablecoins on t",
+    "search_date": "Tue Dec 22 12:20:00 +0000 2026",
+    "ecosystems": [
+      "ethereum",
+      "monad",
+      "near"
+    ],
+    "followers": 548,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tokenomics"
+    ],
+    "score": 69,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Smaller account: 548 followers",
+      "Possible utility project with token/TGE evidence",
+      "Token-related evidence detected",
+      "Ecosystem: ethereum, monad, near",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.516611+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "cff41788a071f3dc74268c23",
+    "x_handle": "whatevsuneed",
+    "x_profile": "https://x.com/whatevsuneed",
+    "source_post": "https://x.com/whatevsuneed/status/2135347769103774156",
+    "evidence": "WTS want to sale BIGBANG WORLD TOUR XX : COSMOS IN JAKARTA 17 JAN DAY 2 ✨ CAT 6A - 2 tix deret (bca presale secured menit awal) Punya sendiri ready all proof bisa cod atau apapun 🫰🏻 WTS want to sale BIGBANG WORLD TOUR XX : COSMOS IN JAKARTA 17 JAN DAY 2 ✨ CAT 6A - 2 tix deret (bca presale secured menit awal) Punya sendiri ready all proof bisa cod atau apapun 🫰🏻",
+    "search_date": "Tue Dec 22 12:12:35 +0000 2026",
+    "ecosystems": [
+      "cosmos"
+    ],
+    "followers": 538,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 64,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Smaller account: 538 followers",
+      "Token launch evidence detected",
+      "Token-related evidence detected",
+      "Ecosystem: cosmos",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.516691+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "745ef5f136fa93b9503d7968",
+    "x_handle": "PresaleTrace",
+    "x_profile": "https://x.com/PresaleTrace",
+    "source_post": "https://x.com/PresaleTrace/status/2135345475897201011",
+    "evidence": "84% of the $BMIC presale funds traced on Ethereum have already reached CEX or exchange-like wallets. Collected: ~233 ETH (~$571.8k at purchase / ~$343.29k today) → Probable exchange / service: 76% → CEX / mixers: 8% → Still held: 1% Presale still active. Token not minted or listed yet. (@BMIC_ai) 84% of the $BMIC presale funds traced on Ethereum have already reached CEX or exchange-like wallets. Collected: ~233 ETH (~$571.8k at purchase / ~$343.29k today) → Probable exchange / service: 76% → CEX / mixers: 8% → Still held: 1% Presale still active. Token not minted or listed yet. (@BMIC_ai)",
+    "search_date": "Tue Dec 22 12:03:28 +0000 2026",
+    "ecosystems": [
+      "ethereum"
+    ],
+    "followers": 202,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 77,
+    "reasons": [
+      "Launch/token evidence detected without explicit owner wording",
+      "Low visibility: 202 followers",
+      "Token launch evidence detected",
+      "Token-related evidence detected",
+      "Ecosystem: ethereum",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2026-12-22T13:09:54.516946+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
   }
 ]
