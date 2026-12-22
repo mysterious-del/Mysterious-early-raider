@@ -4615,37 +4615,37 @@
     "repository": "https://github.com/jaggerafm/askpump"
   },
   "ef6c899ebbbab762b6457721": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T04:19:25.892047+00:00",
     "repository": "https://github.com/chanjume/agent-join-line-1208-repo"
   },
   "06171abd6adb5f1ea15a1b08": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T04:19:25.892051+00:00",
     "repository": "https://github.com/adityawirawan002/deltaforecast"
   },
   "e58f2077282be236b6609e0a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T04:19:25.892055+00:00",
     "repository": "https://github.com/Jonyzsiu/makefun-solana-formula"
   },
   "64b99b78758afa09b4e561a4": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T04:19:25.892058+00:00",
     "repository": "https://github.com/vickyair1/u-cukimbekk-the-daily-solana-research-formula-6210d10f"
   },
   "af517975540c8c0dff2eb707": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T04:19:25.892060+00:00",
     "repository": "https://github.com/dagedao/daily-solana-research-formula"
   },
   "1429ff0a831df669b83a56e4": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T04:19:25.892064+00:00",
     "repository": "https://github.com/Ngntier/one-bold-line-crypto-and-ai"
   },
   "6399f818969090130af5489e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T04:19:25.892067+00:00",
     "repository": "https://github.com/fahrezigalib-hue/solana-research-formula"
   },
@@ -10608,5 +10608,190 @@
     "sent": false,
     "first_seen_at": "2026-12-21T22:34:36.100186+00:00",
     "repository": "https://github.com/LabelLevelTongs41/llhidr"
+  },
+  "d9b05da1b6e5a2fb0a075faf": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794927+00:00",
+    "repository": "https://github.com/jlam000/crypto-cross-market-alpha-risk"
+  },
+  "2f010798efc0174443eae448": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794958+00:00",
+    "repository": "https://github.com/jvitorbarros15/pq-bridge-committee"
+  },
+  "b39f2a9e6209e9875013f7cf": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794961+00:00",
+    "repository": "https://github.com/elisshishkin-dev/launchdrip-public"
+  },
+  "b0f53153e22f04304a18b71e": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794964+00:00",
+    "repository": "https://github.com/rautsuyash376-ops/fairlock-escrow"
+  },
+  "ce04ac649a24e5010bfd799a": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794967+00:00",
+    "repository": "https://github.com/lovekry19950411-wu/groundmemo"
+  },
+  "c5950bb7bd013ee276d5900d": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794968+00:00",
+    "repository": "https://github.com/rupika-agent/hourly-solana-trading-bot-20261222"
+  },
+  "e9aaf101d26d49296bd8e3a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794971+00:00",
+    "repository": "https://github.com/Decicliraise/ckiqoy"
+  },
+  "2ad298588597efebe6d1166c": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794973+00:00",
+    "repository": "https://github.com/w04227518-sudo/solana-1h-01"
+  },
+  "d51230532b799dfa59658636": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794976+00:00",
+    "repository": "https://github.com/madinzgod/clean-solana-regime-gate"
+  },
+  "a205b7584618a390ef5b010e": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794978+00:00",
+    "repository": "https://github.com/takhao666/solana-hourly-clean-lean-luna1400"
+  },
+  "6ca7125c4ab005143da11b2f": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794980+00:00",
+    "repository": "https://github.com/takhao666/solana-hourly-contrarian-anhtan1400"
+  },
+  "b90c8e1885993a1997e8d2d3": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794983+00:00",
+    "repository": "https://github.com/forcescreenconceal83/eseuci"
+  },
+  "b2c108c71d808d43ffe29caf": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794986+00:00",
+    "repository": "https://github.com/fatihsoysalcom/solana-read-only-rent-scanner"
+  },
+  "17b6704db722afaeef30d40d": {
+    "sent": true,
+    "first_seen_at": "2026-12-22T06:38:14.794988+00:00",
+    "repository": "https://github.com/DiamondzShadow/doggy-private-fair-minute"
+  },
+  "f31719e5eb3d0fb2dc7ff1bd": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794990+00:00",
+    "repository": "https://github.com/chnasa/solana-1h-dec22-residual-lag-20261222"
+  },
+  "fa0a27b09858e9e3dbf4b1e6": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794993+00:00",
+    "repository": "https://github.com/vergeseniorshack/byaxri"
+  },
+  "4844d5b61a533bce74f3f8e3": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794996+00:00",
+    "repository": "https://github.com/theo1603/makefun-sol-1h-bryan-1222"
+  },
+  "91b31ef32ccec5dac31c97a8": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.794999+00:00",
+    "repository": "https://github.com/theo1603/makefun-sol-hourly-luna-1222"
+  },
+  "27a6fb5928fb5e711d9385de": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795003+00:00",
+    "repository": "https://github.com/pzy-bit/solana-1h-dec21-frostline"
+  },
+  "530e41960e884f48a8accc4e": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795005+00:00",
+    "repository": "https://github.com/muhammadmohsiniqbalcybersage/Blockchain-Verified-Forensic-Disk-Image-Registry"
+  },
+  "864f2b441ef2530a7b9b9ede": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795008+00:00",
+    "repository": "https://github.com/in100tiva/decripto-aberta"
+  },
+  "eae04db271186a6c941dd252": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795011+00:00",
+    "repository": "https://github.com/CodeMogul001/Sable"
+  },
+  "24ee3d610cc2f4e3278d315a": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795013+00:00",
+    "repository": "https://github.com/kaizen-builds/lattice"
+  },
+  "8fab811fc444155922c27651": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795016+00:00",
+    "repository": "https://github.com/bifrost-platform/gleipnir"
+  },
+  "43af6fd98e541e9af0466586": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795018+00:00",
+    "repository": "https://github.com/abelokoj/EcclesiaVanity"
+  },
+  "f64b463eddd77f12a2b7be30": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795021+00:00",
+    "repository": "https://github.com/coinsclone-blockchain-development/metamask-clone-script"
+  },
+  "95fdcba966173383df0f47c1": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795024+00:00",
+    "repository": "https://github.com/Omkarbhuyan/Non-Custodial-Wallet"
+  },
+  "f3dbc5b2ba5c76b6100e33cd": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795028+00:00",
+    "repository": "https://github.com/LabelLevelTongs41/gtaqmt"
+  },
+  "9ae6b1f7e83cbf15c74fcc88": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795030+00:00",
+    "repository": "https://github.com/Decicliraise/cwmsnt"
+  },
+  "7015dd2ac7d0264ebd2d99c3": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795034+00:00",
+    "repository": "https://github.com/nirium-protocol/erc-profiles"
+  },
+  "559e4c4c6dd8f88ab8be9ad8": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795036+00:00",
+    "repository": "https://github.com/Icarus-89/Bid-By-Blocks"
+  },
+  "f1a3a780da31ba702a3c71f6": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795040+00:00",
+    "repository": "https://github.com/Buynnex-corp/byx"
+  },
+  "64e64360cdbe02c5fc51c71d": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795043+00:00",
+    "repository": "https://github.com/lisaaai200/anomapay-shieldpay"
+  },
+  "e802f91db0a32b673720b3d0": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795046+00:00",
+    "repository": "https://github.com/koshtilabs-dev/web3-engineering-notes"
+  },
+  "c5eb7398ad14af30203bbf87": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795048+00:00",
+    "repository": "https://github.com/stitchenvoysack/ylefhi"
+  },
+  "50f25fd3c00c79e6dbfa70c8": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795051+00:00",
+    "repository": "https://github.com/Fiendglerejuvenate/ytwlcz"
+  },
+  "c073d98214e70c5769b04d07": {
+    "sent": false,
+    "first_seen_at": "2026-12-22T06:38:14.795055+00:00",
+    "repository": "https://github.com/SeniorOvercome/ynzpsh"
   }
 }
