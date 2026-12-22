@@ -531,7 +531,7 @@ def main():
         "ddg_errors": 0, "ddg_challenges": 0,
         "sorsa_results": 0, "sorsa_tweets_received": 0, "sorsa_errors": 0,
         "sorsa_skipped_no_key": 0, "x_urls_extracted": 0, "non_x_results": 0,
-        "candidate_rejections": 0, "qualified_candidates": 0
+        "candidate_rejections": 0, "qualified_candidates": 0, "rejection_samples": []
     }
     search_list = queries()
     print("Search queries:", len(search_list))
