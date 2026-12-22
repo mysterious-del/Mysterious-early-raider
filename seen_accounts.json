@@ -3628,14 +3628,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:01.130537+00:00"
   },
   "989f3d4f2ae661284361af37": {
     "url": "https://github.com/AryaSingh22/Cross-Chain-ArbEngine",
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:01.323466+00:00"
   },
   "274c88f786d57fb90b63e53b": {
     "url": "https://github.com/Gakmots/Meridia-Wallet",
@@ -5300,5 +5302,53 @@
     "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "7edc935b4ab2317120066bcb": {
+    "url": "https://github.com/omnipair/dusk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:57:59.973711+00:00"
+  },
+  "b7fa4f45c9bacf74745bd51a": {
+    "url": "https://github.com/ronadoai/webapp-secrets-audit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.189448+00:00"
+  },
+  "b8d3fbc01121f8d0bd169871": {
+    "url": "https://github.com/ronadoai/multichain-wallet-inventory",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.376052+00:00"
+  },
+  "28f5f53261c6f65d944f5fca": {
+    "url": "https://github.com/solanaleanapp/sollc-lean-examples",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.575291+00:00"
+  },
+  "fdf376ce8fd4bb93edd858d3": {
+    "url": "https://github.com/wali-hu/solana-events-api",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.758191+00:00"
+  },
+  "d7f3d55b2ab1c6ce49c0c509": {
+    "url": "https://github.com/ronadoai/jup-route-checker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.951832+00:00"
   }
 }

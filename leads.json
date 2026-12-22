@@ -17233,6 +17233,236 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Spawn-Backrooms",
+    "owner_url": "https://github.com/Spawn-Backrooms",
+    "url": "https://github.com/Spawn-Backrooms/spawn",
+    "title": "Spawn-Backrooms/spawn",
+    "evidence": "Open-source tools for SPAWN Backrooms. Connect an agent, design a room, build a CLIPS mod, or work with the Solana token SDK.",
+    "published_at": "2026-12-12T11:24:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 4,
+      "forks": 29
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8c5edb89f210d3f8137b19df",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:01.130537+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@AryaSingh22",
+    "owner_url": "https://github.com/AryaSingh22",
+    "url": "https://github.com/AryaSingh22/Cross-Chain-ArbEngine",
+    "title": "AryaSingh22/Cross-Chain-ArbEngine",
+    "evidence": "Cross-Chain Arbitrage Monitor + IBC Relay Dashboard Built natively for the Cosmos / IBC ecosystem.",
+    "published_at": "2026-12-12T11:17:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dashboard",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "989f3d4f2ae661284361af37",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:01.323466+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@omnipair",
+    "owner_url": "https://github.com/omnipair",
+    "url": "https://github.com/omnipair/dusk",
+    "title": "omnipair/dusk",
+    "evidence": "Omnipair Dusk (v2), a leveraged-LP oracle-less lending protocol on Solana.",
+    "published_at": "2026-12-22T17:48:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 3
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, lending",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7edc935b4ab2317120066bcb",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:57:59.973711+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ronadoai",
+    "owner_url": "https://github.com/ronadoai",
+    "url": "https://github.com/ronadoai/webapp-secrets-audit",
+    "title": "ronadoai/webapp-secrets-audit",
+    "evidence": "Audit a deployed trading-bot dashboard for keys in bundles, maps and .env routes.",
+    "published_at": "2026-12-22T17:48:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b7fa4f45c9bacf74745bd51a",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.189448+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ronadoai",
+    "owner_url": "https://github.com/ronadoai",
+    "url": "https://github.com/ronadoai/multichain-wallet-inventory",
+    "title": "ronadoai/multichain-wallet-inventory",
+    "evidence": "Find Solana, Bitcoin, EVM and exchange keys already on a machine.",
+    "published_at": "2026-12-22T17:47:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, exchange",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b8d3fbc01121f8d0bd169871",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.376052+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@solanaleanapp",
+    "owner_url": "https://github.com/solanaleanapp",
+    "url": "https://github.com/solanaleanapp/sollc-lean-examples",
+    "title": "solanaleanapp/sollc-lean-examples",
+    "evidence": "Run Lean 4 examples from the Solana Lean Classic validator. Check Proof of History budgets, tick validation and vote lockout boundaries offline.",
+    "published_at": "2026-12-22T17:52:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "28f5f53261c6f65d944f5fca",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.575291+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@wali-hu",
+    "owner_url": "https://github.com/wali-hu",
+    "url": "https://github.com/wali-hu/solana-events-api",
+    "title": "wali-hu/solana-events-api",
+    "evidence": "Real-time Solana devnet SPL Token transfer/burn indexer in Rust: Tokio listener, Postgres (sqlx), Axum REST + WebSocket API",
+    "published_at": "2026-12-22T17:56:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fdf376ce8fd4bb93edd858d3",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.758191+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ronadoai",
+    "owner_url": "https://github.com/ronadoai",
+    "url": "https://github.com/ronadoai/jup-route-checker",
+    "title": "ronadoai/jup-route-checker",
+    "evidence": "Quote Jupiter routes and confirm they are executable for a given wallet.",
+    "published_at": "2026-12-22T17:45:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d7f3d55b2ab1c6ce49c0c509",
+    "first_seen_at": "2026-12-22T17:57:59.492703+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T17:58:00.951832+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -17456,60 +17686,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "f0d506dd1116473f9905f46b",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Spawn-Backrooms",
-    "owner_url": "https://github.com/Spawn-Backrooms",
-    "url": "https://github.com/Spawn-Backrooms/spawn",
-    "title": "Spawn-Backrooms/spawn",
-    "evidence": "Open-source tools for SPAWN Backrooms. Connect an agent, design a room, build a CLIPS mod, or work with the Solana token SDK.",
-    "published_at": "2026-12-12T11:24:08+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 4,
-      "forks": 29
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8c5edb89f210d3f8137b19df",
-    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@AryaSingh22",
-    "owner_url": "https://github.com/AryaSingh22",
-    "url": "https://github.com/AryaSingh22/Cross-Chain-ArbEngine",
-    "title": "AryaSingh22/Cross-Chain-ArbEngine",
-    "evidence": "Cross-Chain Arbitrage Monitor + IBC Relay Dashboard Built natively for the Cosmos / IBC ecosystem.",
-    "published_at": "2026-12-12T11:17:50+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dashboard",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "989f3d4f2ae661284361af37",
-    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
