@@ -298,7 +298,20 @@ def sorsa_search(stats):
 
 
 
-def candidate(item):
+def candidate(item, stats=None):
+    def reject(reason):
+        if stats is not None:
+            samples = stats.setdefault("rejection_samples", [])
+            if len(samples) < 5:
+                samples.append({
+                    "reason": reason,
+                    "handle": get_handle(item.get("url", "")),
+                    "evidence": clean(
+                        item.get("title", "") + " " + item.get("snippet", "")
+                    )[:260]
+                })
+        return None
+
     handle = get_handle(item.get("url", ""))
     if not handle:
         return None
