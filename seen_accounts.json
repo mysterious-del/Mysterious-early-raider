@@ -5350,5 +5350,90 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-22T17:58:00.951832+00:00"
+  },
+  "14702b32e03e3d9a69f793c6": {
+    "url": "https://github.com/grainbelter/grainbelter-x402-extract-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:41.304563+00:00"
+  },
+  "e87f8286b44d832460ab11a2": {
+    "url": "https://github.com/OlsOls4/thaw-ticket",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:41.436070+00:00"
+  },
+  "408496c26aa0f77dbbc9713c": {
+    "url": "https://github.com/CrossProductionSense/dnfhxs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:41.564391+00:00"
+  },
+  "ef7be401eb89ae390ddb8ea4": {
+    "url": "https://github.com/packsaviorcleanse/vmvxrt",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:41.696624+00:00"
+  },
+  "bd1493328a58ac7f62a9b11c": {
+    "url": "https://github.com/ButterflyDive/kmjkcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:41.819919+00:00"
+  },
+  "0fe6316f47d8dbe057111a2c": {
+    "url": "https://github.com/AtomicRune/atomicrune",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:41.958653+00:00"
+  },
+  "804c981eca4dccabec07b94c": {
+    "url": "https://github.com/safelife4200-ship-it/dvpn-windows-live-checks",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:42.102172+00:00"
+  },
+  "2698b3f88b1316e61ba44a33": {
+    "url": "https://github.com/qavvi/solana-readiness-action",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T23:01:42.233610+00:00"
+  },
+  "b7225c6558730997e76f222f": {
+    "url": "https://github.com/MaksimGalatin/longtail-trust-index",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6c33e99d7c81604b39527c4d": {
+    "url": "https://github.com/bigrceo/qseal",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "68ec335d024156cf36bedf84": {
+    "url": "https://github.com/qavvi/qavvi-agent-kit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
