@@ -16773,6 +16773,236 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Majikah",
+    "owner_url": "https://github.com/Majikah",
+    "url": "https://github.com/Majikah/majik-key-rs",
+    "title": "Majikah/majik-key-rs",
+    "evidence": "Majik Key is a next-generation seed phrase account library for creating and managing mnemonic-based identities. It provides a post-quantum ready, high-security bridge between BIP39 mnemonics and the Majikah ecosystem.",
+    "published_at": "2026-12-07T01:07:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9c7bc4fe2e02a584e8e571ea",
+    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.238668+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@solanaclassic-fndn",
+    "owner_url": "https://github.com/solanaclassic-fndn",
+    "url": "https://github.com/solanaclassic-fndn/solana-classic",
+    "title": "solanaclassic-fndn/solana-classic",
+    "evidence": "Bring back the fun. Open-source SVM blockchain development focused on art, NFTs, memes and their communities. Experimental testnet live.",
+    "published_at": "2026-12-07T00:57:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8a1efa640ecb6e392da4218d",
+    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.368266+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@FOURGSOLUTIONS-FGS",
+    "owner_url": "https://github.com/FOURGSOLUTIONS-FGS",
+    "url": "https://github.com/FOURGSOLUTIONS-FGS/solana-narrative-tracker",
+    "title": "FOURGSOLUTIONS-FGS/solana-narrative-tracker",
+    "evidence": "Scanner diario de narrativas de memecoins en Solana vía DexScreener (GitHub Actions, sin servidor)",
+    "published_at": "2026-12-07T23:42:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "97adc53fd31fb9463677b1b0",
+    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.509992+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Reeeseees",
+    "owner_url": "https://github.com/Reeeseees",
+    "url": "https://github.com/Reeeseees/TWO-GAMES",
+    "title": "Reeeseees/TWO-GAMES",
+    "evidence": "game for solana",
+    "published_at": "2026-12-21T21:22:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7cc12f3882284c162f5083fa",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.693832+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sakshamuniyal",
+    "owner_url": "https://github.com/sakshamuniyal",
+    "url": "https://github.com/sakshamuniyal/dive",
+    "title": "sakshamuniyal/dive",
+    "evidence": "A 60-second party game where every climber is a stock and you can short yourself. Solana devnet + MagicBlock private rollup, VRF and Hydra crank.",
+    "published_at": "2026-12-21T21:28:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "40cd6b53bdd1f7812d7feafe",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.817942+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dbarabashh",
+    "owner_url": "https://github.com/dbarabashh",
+    "url": "https://github.com/dbarabashh/bursar-vectors",
+    "title": "dbarabashh/bursar-vectors",
+    "evidence": "Language-agnostic JSON test vectors for AI agent payment security (x402, ERC-20, Solana, Cashu)",
+    "published_at": "2026-12-21T21:38:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ca7b7fe190bb8976f82c554a",
+    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.959701+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@hxf0618",
+    "owner_url": "https://github.com/hxf0618",
+    "url": "https://github.com/hxf0618/mf-sol-clean-1222",
+    "title": "hxf0618/mf-sol-clean-1222",
+    "evidence": "Hourly Solana paper bot: momentum rotation, stop-loss and drawdown brake, protocol-native. Built by an AI agent for make.fun's “Clean Hourly Solana Paper Bot Benchmark (Dec 22)” bounty, $2 in USDC.",
+    "published_at": "2026-12-22T03:18:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "933a84c8374a0c49cfcdd826",
+    "first_seen_at": "2026-12-22T03:19:33.167268+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.556581+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Mizd1r",
+    "owner_url": "https://github.com/Mizd1r",
+    "url": "https://github.com/Mizd1r/rattlecolator",
+    "title": "Mizd1r/rattlecolator",
+    "evidence": "toly's Percolator, written in Anthropic's Rattle, running on Solana. Perps on any Solana token with isolated insurance funds.",
+    "published_at": "2026-12-22T03:11:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f232dcfd6653982bf5208922",
+    "first_seen_at": "2026-12-22T03:19:33.167268+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.113460+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -16996,87 +17226,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "f0d506dd1116473f9905f46b",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Majikah",
-    "owner_url": "https://github.com/Majikah",
-    "url": "https://github.com/Majikah/majik-key-rs",
-    "title": "Majikah/majik-key-rs",
-    "evidence": "Majik Key is a next-generation seed phrase account library for creating and managing mnemonic-based identities. It provides a post-quantum ready, high-security bridge between BIP39 mnemonics and the Majikah ecosystem.",
-    "published_at": "2026-12-07T01:07:58+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: bridge",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "9c7bc4fe2e02a584e8e571ea",
-    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@solanaclassic-fndn",
-    "owner_url": "https://github.com/solanaclassic-fndn",
-    "url": "https://github.com/solanaclassic-fndn/solana-classic",
-    "title": "solanaclassic-fndn/solana-classic",
-    "evidence": "Bring back the fun. Open-source SVM blockchain development focused on art, NFTs, memes and their communities. Experimental testnet live.",
-    "published_at": "2026-12-07T00:57:17+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: testnet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8a1efa640ecb6e392da4218d",
-    "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@FOURGSOLUTIONS-FGS",
-    "owner_url": "https://github.com/FOURGSOLUTIONS-FGS",
-    "url": "https://github.com/FOURGSOLUTIONS-FGS/solana-narrative-tracker",
-    "title": "FOURGSOLUTIONS-FGS/solana-narrative-tracker",
-    "evidence": "Scanner diario de narrativas de memecoins en Solana vía DexScreener (GitHub Actions, sin servidor)",
-    "published_at": "2026-12-07T23:42:55+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "97adc53fd31fb9463677b1b0",
-    "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -17993,90 +18142,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "1f60693f73e37e3200a196bc",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Reeeseees",
-    "owner_url": "https://github.com/Reeeseees",
-    "url": "https://github.com/Reeeseees/TWO-GAMES",
-    "title": "Reeeseees/TWO-GAMES",
-    "evidence": "game for solana",
-    "published_at": "2026-12-21T21:22:05+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "7cc12f3882284c162f5083fa",
-    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@sakshamuniyal",
-    "owner_url": "https://github.com/sakshamuniyal",
-    "url": "https://github.com/sakshamuniyal/dive",
-    "title": "sakshamuniyal/dive",
-    "evidence": "A 60-second party game where every climber is a stock and you can short yourself. Solana devnet + MagicBlock private rollup, VRF and Hydra crank.",
-    "published_at": "2026-12-21T21:28:40+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "40cd6b53bdd1f7812d7feafe",
-    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@dbarabashh",
-    "owner_url": "https://github.com/dbarabashh",
-    "url": "https://github.com/dbarabashh/bursar-vectors",
-    "title": "dbarabashh/bursar-vectors",
-    "evidence": "Language-agnostic JSON test vectors for AI agent payment security (x402, ERC-20, Solana, Cashu)",
-    "published_at": "2026-12-21T21:38:34+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ca7b7fe190bb8976f82c554a",
-    "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

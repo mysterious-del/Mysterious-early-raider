@@ -2916,14 +2916,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.238668+00:00"
   },
   "8a1efa640ecb6e392da4218d": {
     "url": "https://github.com/solanaclassic-fndn/solana-classic",
     "source": "GitHub",
     "first_seen_at": "2026-12-07T01:11:47.112850+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.368266+00:00"
   },
   "8c07791318556e9208669814": {
     "url": "https://github.com/e2289450629/web3guard-mcp",
@@ -3106,7 +3108,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-07T23:49:05.872801+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.509992+00:00"
   },
   "497e92358d794284dc13f92d": {
     "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
@@ -5199,20 +5202,39 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.693832+00:00"
   },
   "40cd6b53bdd1f7812d7feafe": {
     "url": "https://github.com/sakshamuniyal/dive",
     "source": "GitHub",
     "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.817942+00:00"
   },
   "ca7b7fe190bb8976f82c554a": {
     "url": "https://github.com/dbarabashh/bursar-vectors",
     "source": "GitHub",
     "first_seen_at": "2026-12-21T21:51:10.037844+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.959701+00:00"
+  },
+  "933a84c8374a0c49cfcdd826": {
+    "url": "https://github.com/hxf0618/mf-sol-clean-1222",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T03:19:33.167268+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:33.556581+00:00"
+  },
+  "f232dcfd6653982bf5208922": {
+    "url": "https://github.com/Mizd1r/rattlecolator",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T03:19:33.167268+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T03:19:34.113460+00:00"
   }
 }
