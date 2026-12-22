@@ -3236,7 +3236,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-08T22:22:24.471371+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:34.181331+00:00"
   },
   "12ac90aaffb87d49e1edfc54": {
     "url": "https://github.com/an2604789-jpg/solshield",
@@ -3395,7 +3396,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-10T10:49:43.296272+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:34.390627+00:00"
   },
   "4af7e682e66b248de1e3a6ba": {
     "url": "https://github.com/BeautyBenedict/Sermz",
@@ -5236,5 +5238,67 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-22T03:19:34.113460+00:00"
+  },
+  "53d4c155b46624f5d4812844": {
+    "url": "https://github.com/solana-dad/router",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:32.841107+00:00"
+  },
+  "8bc5af576451eb05f1beda28": {
+    "url": "https://github.com/LSUDOKO/claw-street",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:33.058861+00:00"
+  },
+  "3e4a62b8cd06a3f81fb6ace5": {
+    "url": "https://github.com/trencher2k27/TrencherBot-Research",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:33.262093+00:00"
+  },
+  "e669d6f8c90c275798157689": {
+    "url": "https://github.com/realdoomsman/lug-solana-program",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:33.489405+00:00"
+  },
+  "c4dcf70d0b8b7252e48d781b": {
+    "url": "https://github.com/Pennysia/unified-token-list",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:33.753533+00:00"
+  },
+  "5a5b68260afbae3635ad29ec": {
+    "url": "https://github.com/SanderMuller/laravel-solana-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-22T10:48:33.960810+00:00"
+  },
+  "9d836b8a72aa8561f2e039ec": {
+    "url": "https://github.com/SanderMuller/solana-php-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "8ebfff6aee6bf5d7ac24d31b": {
+    "url": "https://github.com/elsoul/erpc-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
