@@ -357,51 +357,64 @@ def candidate(item):
     if not any(word in lower for word in PROJECT_WORDS):
         return None
 
-    # Look for signs the account is speaking for its own project.
+    # Require first-person evidence that this account represents the project.
     owner_signals = [
-        "our token", "our project", "our presale",
-        "our launch", "our tge", "our contract",
-        "we are launching", "we're launching",
-        "we will launch", "we'll launch",
-        "we are building", "we're building",
-        "we are preparing", "we're preparing",
-        "announcing our", "introducing our",
-        "we built", "our tokenomics",
-        "official launch", "official account"
+        "our token", "our project", "our presale", "our launch",
+        "our tge", "our contract", "our tokenomics", "our mainnet",
+        "our protocol", "our platform", "our app",
+        "we are launching", "we're launching", "we will launch",
+        "we'll launch", "we are building", "we're building",
+        "we are preparing", "we're preparing", "we built",
+        "we have built", "we've built", "announcing our",
+        "introducing our", "launching our"
     ]
 
-    owner_signal = any(word in lower for word in owner_signals)
+    owner_patterns = [
+        r"\b(?:we|we're|we are|we've|we have)\s+(?:now\s+)?"
+        r"(?:launching|building|preparing|developing|releasing|introducing|announcing)\b",
+        r"\b(?:our|my)\s+(?:new\s+)?"
+        r"(?:token|memecoin|meme coin|presale|project|protocol|app|platform|mainnet|launch|ticker|contract)\b"
+    ]
 
-        # Reject commentary accounts unless the post has project-owner evidence.
+    owner_signal = (
+        any(word in lower for word in owner_signals)
+        or any(re.search(pattern, lower) for pattern in owner_patterns)
+    )
+
     third_party_signals = [
         "they are launching", "they're launching",
-        "this project is launching",
-        "check their profile", "follow them",
-        "the team announced", "dev announced",
-        "another project", "someone launched",
-        "news from @", "big news from @",
-        "tge news from @", "update from @",
-        "announcement from @"
+        "this project is launching", "check their profile",
+        "follow them", "the team announced", "dev announced",
+        "another project", "someone launched", "news from @",
+        "big news from @", "tge news from @", "update from @",
+        "announcement from @", "what makes @", "interesting to me",
+        "i'm watching", "my take on", "here's why i'm bullish",
+        "project spotlight", "daily crypto news", "morning crypto",
+        "weekly roundup", "market update", "watchlist"
     ]
 
-    # Catch posts explicitly describing another account's launch.
+    if any(word in lower for word in third_party_signals):
+        return None
+
     names_another_account = bool(re.search(
         r"@\w+\s+(?:is|are)\s+(?:preparing|launching|moving closer)",
         lower
     ))
 
-    if not owner_signal and (
-        any(word in lower for word in third_party_signals)
-        or names_another_account
-    ):
+    if names_another_account:
         return None
 
-    # Require stronger evidence for a low-noise project lead.
-    if not owner_signal and not (
-        (launch and token_terms) or
-        (utility and token_terms)
-    ):
+    if not owner_signal:
         return None
+
+    crypto_context = bool(chains) or bool(re.search(
+        r"\$[A-Za-z][A-Za-z0-9]{1,11}\b|\b(?:crypto|blockchain|on-chain|web3)\b",
+        lower
+    ))
+
+    if not token_terms or not crypto_context:
+        return None
+
 
     score = 35
     reasons = [
