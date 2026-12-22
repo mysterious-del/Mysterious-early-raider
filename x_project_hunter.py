@@ -301,6 +301,9 @@ def sorsa_search(stats):
 def candidate(item, stats=None):
     def reject(reason):
         if stats is not None:
+            counts = stats.setdefault("rejection_reasons", {})
+            counts[reason] = counts.get(reason, 0) + 1
+
             samples = stats.setdefault("rejection_samples", [])
             if len(samples) < 5:
                 samples.append({
