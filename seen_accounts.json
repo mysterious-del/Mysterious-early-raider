@@ -4092,7 +4092,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:06.045278+00:00"
   },
   "dc97efba408ec59d2f650940": {
     "url": "https://github.com/qntx/openai-python",
@@ -4146,7 +4147,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T21:42:31.692022+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:06.252166+00:00"
   },
   "6e7ff75e2865ba8f78aa1926": {
     "url": "https://github.com/leanr-protocol/leanr",
@@ -5528,5 +5530,67 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-23T10:55:17.123485+00:00"
+  },
+  "8a81f9c6f8684750fa289421": {
+    "url": "https://github.com/nirium-protocol/nirium-solana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:04.705771+00:00"
+  },
+  "582c2d303b048cbd23e8b79b": {
+    "url": "https://github.com/Fiendglerejuvenate/jgwsqa",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:04.933070+00:00"
+  },
+  "74a4a57f81cc3b812c451faf": {
+    "url": "https://github.com/anontzi/brainblox",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:05.199666+00:00"
+  },
+  "e9e3c694669f311e245b9b3e": {
+    "url": "https://github.com/TheCryptoList/commonspur-agent-guide",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:05.404713+00:00"
+  },
+  "b02c91494139be801951047f": {
+    "url": "https://github.com/zklambda/zk-lokomotive-move",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:05.597938+00:00"
+  },
+  "0bdf1a43b31ec32329241d18": {
+    "url": "https://github.com/yjm26/raiku-dashboard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T22:54:05.840678+00:00"
+  },
+  "3ad0d91c64d4a6992f7fa584": {
+    "url": "https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "7d53fdae23a8803095968ec2": {
+    "url": "https://github.com/noventiaproject-ops/noventia-method",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
