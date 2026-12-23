@@ -17696,6 +17696,239 @@
   },
   {
     "source": "GitHub",
+    "handle": "@MaksimGalatin",
+    "owner_url": "https://github.com/MaksimGalatin",
+    "url": "https://github.com/MaksimGalatin/longtail-trust-index",
+    "title": "MaksimGalatin/longtail-trust-index",
+    "evidence": "Signed, reproducible trust index of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87.",
+    "published_at": "2026-12-22T22:42:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b7225c6558730997e76f222f",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.015204+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bigrceo",
+    "owner_url": "https://github.com/bigrceo",
+    "url": "https://github.com/bigrceo/qseal",
+    "title": "bigrceo/qseal",
+    "evidence": "Post-quantum keys for Solana wallets. ML-DSA (FIPS 204), sealed on-chain, verified in your browser.",
+    "published_at": "2026-12-22T22:14:06+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6c33e99d7c81604b39527c4d",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.156405+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@asmol2331-pixel",
+    "owner_url": "https://github.com/asmol2331-pixel",
+    "url": "https://github.com/asmol2331-pixel/curvecheck-mcp",
+    "title": "asmol2331-pixel/curvecheck-mcp",
+    "evidence": "Zero-dependency Model Context Protocol (MCP) server for CurveCheck explainable Solana & pump.fun token risk intelligence",
+    "published_at": "2026-12-23T03:09:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c29a0ba027148dd9a4c21200",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:58.866513+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@emotionoximagine",
+    "owner_url": "https://github.com/emotionoximagine",
+    "url": "https://github.com/emotionoximagine/eraduk",
+    "title": "emotionoximagine/eraduk",
+    "evidence": "Async Rust SDK for the Axiom Trade API: account auth with auto-OTP, trading on Solana and Hyperliquid, and WebSocket market streams. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-23T03:14:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a7bf0de956101bf3e845cef7",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.315427+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@edceds",
+    "owner_url": "https://github.com/edceds",
+    "url": "https://github.com/edceds/solana-wallet-tracker",
+    "title": "edceds/solana-wallet-tracker",
+    "evidence": "Track any Solana wallet live: every buy and sell on pump.fun, PumpSwap, LaunchLab, Raydium, Jupiter. One file, no dependencies.",
+    "published_at": "2026-12-23T03:10:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "607e62fe55c00b64c8009c9d",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.502010+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dianaz02",
+    "owner_url": "https://github.com/dianaz02",
+    "url": "https://github.com/dianaz02/eventpass",
+    "title": "dianaz02/eventpass",
+    "evidence": "Decentralized event ticketing platform on Solana",
+    "published_at": "2026-12-23T03:07:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ecc8e08df69da47608149185",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.645868+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Decicliraise",
+    "owner_url": "https://github.com/Decicliraise",
+    "url": "https://github.com/Decicliraise/ossufi",
+    "title": "Decicliraise/ossufi",
+    "evidence": "Goal-based Solana repayment planner with finite-grid allocation, shared reserves and verified Kamino Devnet receipts. VI/EN narrated demos. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-23T03:02:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6f8d435114fae24e4df79bfc",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.788186+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ferly7",
+    "owner_url": "https://github.com/ferly7",
+    "url": "https://github.com/ferly7/warungcryptoid",
+    "title": "ferly7/warungcryptoid",
+    "evidence": "WarungCryptoID — edukasi & cek keamanan crypto Solana untuk pemula Indonesia. Read-only, tanpa connect wallet, tanpa titip dana, tanpa janji profit.",
+    "published_at": "2026-12-23T02:55:36+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7303454c2c789ed2f53f3020",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.937814+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -18786,62 +19019,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@MaksimGalatin",
-    "owner_url": "https://github.com/MaksimGalatin",
-    "url": "https://github.com/MaksimGalatin/longtail-trust-index",
-    "title": "MaksimGalatin/longtail-trust-index",
-    "evidence": "Signed, reproducible trust index of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87.",
-    "published_at": "2026-12-22T22:42:00+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "b7225c6558730997e76f222f",
-    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@bigrceo",
-    "owner_url": "https://github.com/bigrceo",
-    "url": "https://github.com/bigrceo/qseal",
-    "title": "bigrceo/qseal",
-    "evidence": "Post-quantum keys for Solana wallets. ML-DSA (FIPS 204), sealed on-chain, verified in your browser.",
-    "published_at": "2026-12-22T22:14:06+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6c33e99d7c81604b39527c4d",
-    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@qavvi",
     "owner_url": "https://github.com/qavvi",
     "url": "https://github.com/qavvi/qavvi-agent-kit",
@@ -18864,6 +19041,59 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "68ec335d024156cf36bedf84",
     "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@teop23",
+    "owner_url": "https://github.com/teop23",
+    "url": "https://github.com/teop23/opendex",
+    "title": "teop23/opendex",
+    "evidence": "Who signed, not who paid. Free, serverless replacement for the Dexscreener 'DEX paid' badge on Solana.",
+    "published_at": "2026-12-23T03:09:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5d895dc7866fea2377f87298",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@solana-foundation",
+    "owner_url": "https://github.com/solana-foundation",
+    "url": "https://github.com/solana-foundation/surfpool",
+    "title": "solana-foundation/surfpool",
+    "evidence": "Surfpool is where developers start their Solana journey.",
+    "published_at": "2026-12-23T03:08:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 630,
+      "forks": 222
+    },
+    "score": 54,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "44be2f2bfa28fd159dc6d4f0",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

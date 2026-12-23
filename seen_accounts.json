@@ -5420,20 +5420,84 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.015204+00:00"
   },
   "6c33e99d7c81604b39527c4d": {
     "url": "https://github.com/bigrceo/qseal",
     "source": "GitHub",
     "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.156405+00:00"
   },
   "68ec335d024156cf36bedf84": {
     "url": "https://github.com/qavvi/qavvi-agent-kit",
     "source": "GitHub",
     "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "c29a0ba027148dd9a4c21200": {
+    "url": "https://github.com/asmol2331-pixel/curvecheck-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:58.866513+00:00"
+  },
+  "a7bf0de956101bf3e845cef7": {
+    "url": "https://github.com/emotionoximagine/eraduk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.315427+00:00"
+  },
+  "607e62fe55c00b64c8009c9d": {
+    "url": "https://github.com/edceds/solana-wallet-tracker",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.502010+00:00"
+  },
+  "ecc8e08df69da47608149185": {
+    "url": "https://github.com/dianaz02/eventpass",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.645868+00:00"
+  },
+  "6f8d435114fae24e4df79bfc": {
+    "url": "https://github.com/Decicliraise/ossufi",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.788186+00:00"
+  },
+  "7303454c2c789ed2f53f3020": {
+    "url": "https://github.com/ferly7/warungcryptoid",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T03:18:59.937814+00:00"
+  },
+  "5d895dc7866fea2377f87298": {
+    "url": "https://github.com/teop23/opendex",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "44be2f2bfa28fd159dc6d4f0": {
+    "url": "https://github.com/solana-foundation/surfpool",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }
