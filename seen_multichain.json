@@ -4805,22 +4805,22 @@
     "repository": "https://github.com/AngelGuga-web/Web3-Research"
   },
   "35a3d6edc181d37b43b01edc": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.859963+00:00",
     "repository": "https://github.com/gewenbo01-debug/agent-paywall-kit"
   },
   "b332c48565e18751741a6886": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.859967+00:00",
     "repository": "https://github.com/kirrumbaua/trenchr"
   },
   "64d8b5aa40cb259dabef748f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.859971+00:00",
     "repository": "https://github.com/shariqazeem/nacvik"
   },
   "8678d81bb2b4d804799854ea": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.859974+00:00",
     "repository": "https://github.com/bunnyyxtan/under-the-table"
   },
@@ -4830,7 +4830,7 @@
     "repository": "https://github.com/Solizardking/clawd-chain-sdk"
   },
   "269db9b0bea5529b85850661": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.859982+00:00",
     "repository": "https://github.com/siriusthemaster/stealth-receive"
   },
@@ -11178,5 +11178,115 @@
     "sent": false,
     "first_seen_at": "2026-12-22T22:59:32.992288+00:00",
     "repository": "https://github.com/chenyiheng162-byte/blendin"
+  },
+  "898570ecf81fa1755cafd2a8": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250456+00:00",
+    "repository": "https://github.com/ChartRunner/chartrunner-arcade"
+  },
+  "40c20b8c5b148f4e04e33aee": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250481+00:00",
+    "repository": "https://github.com/xiaomomini/solana-1h-bar-sprint-dec22"
+  },
+  "2a86de8c9c056c9bd50ce5a4": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250486+00:00",
+    "repository": "https://github.com/RubayetHasan1910003/crypto-paper-sim"
+  },
+  "a6208113f76c4ee173267584": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250488+00:00",
+    "repository": "https://github.com/wnfxZ31/makefun-solana-paper-sprint-dec22"
+  },
+  "4593a3ddcb98793d844af202": {
+    "sent": true,
+    "first_seen_at": "2026-12-23T05:52:55.250491+00:00",
+    "repository": "https://github.com/allocrfi/mcp"
+  },
+  "20e46e220806c9d1aeacad34": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250493+00:00",
+    "repository": "https://github.com/packsaviorcleanse/yuxvcp"
+  },
+  "1001ddd9316fe657f2069421": {
+    "sent": true,
+    "first_seen_at": "2026-12-23T05:52:55.250495+00:00",
+    "repository": "https://github.com/aivaynhi1999-png/solshield"
+  },
+  "a87b4f93271885d4c579ceb7": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250496+00:00",
+    "repository": "https://github.com/Tuapaaas/u-luna-dev-clean-hourly-solana-7ff27998"
+  },
+  "f7284cc9ab8e34759aeb7d28": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250498+00:00",
+    "repository": "https://github.com/Erin-Blockchain/2.6-Million-Pump.fun-token-launches-with-28-features"
+  },
+  "47db6e3e02af225fa05d628e": {
+    "sent": true,
+    "first_seen_at": "2026-12-23T05:52:55.250500+00:00",
+    "repository": "https://github.com/dipcoinlab/diptrade-cli"
+  },
+  "d13c3bc8ec481c914da301c6": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250503+00:00",
+    "repository": "https://github.com/forkproven/accountable-scout"
+  },
+  "0c191e86591e3f1e791e1306": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250505+00:00",
+    "repository": "https://github.com/Arifeantz/u-bryanphan-solana-1h-bar-paper-8d67937f"
+  },
+  "666cb3e449c4b07233887fd6": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250508+00:00",
+    "repository": "https://github.com/ferly7/warungcryptoid"
+  },
+  "515bdeed6477f4ec66e4088b": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250511+00:00",
+    "repository": "https://github.com/3dfinlay/edgelab"
+  },
+  "8332c32c83678f62c415b5d4": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250512+00:00",
+    "repository": "https://github.com/mergekhanconcentrate/rzkkem"
+  },
+  "01c53bb20f22550b0fe9b228": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250514+00:00",
+    "repository": "https://github.com/zwahoc/CargoChain"
+  },
+  "ffe8488a5a31f404b636ea59": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250519+00:00",
+    "repository": "https://github.com/manifest-finance/dalmatian-skills"
+  },
+  "51200b85ca7883c62a866d37": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250522+00:00",
+    "repository": "https://github.com/tidelit4/solana-agent-kit-plugin-blockchainiq"
+  },
+  "5af47fd5e23f90c405ed324a": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250525+00:00",
+    "repository": "https://github.com/Decicliraise/mpzmdv"
+  },
+  "55e0de7d00c86d60465d226c": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250528+00:00",
+    "repository": "https://github.com/faisalridhomp/web3-dashboard-nextjs"
+  },
+  "8b0bbcde00a5c69f8f09d0a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250531+00:00",
+    "repository": "https://github.com/manifest-finance/dalmatian"
+  },
+  "372d5ac21810b32bf25605f1": {
+    "sent": false,
+    "first_seen_at": "2026-12-23T05:52:55.250533+00:00",
+    "repository": "https://github.com/SeniorOvercome/zbieak"
   }
 }
