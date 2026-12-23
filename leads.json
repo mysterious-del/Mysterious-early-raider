@@ -17929,6 +17929,234 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Gakmots",
+    "owner_url": "https://github.com/Gakmots",
+    "url": "https://github.com/Gakmots/Meridia-Wallet",
+    "title": "Gakmots/Meridia-Wallet",
+    "evidence": "An Enhanced Solana Wallet, Inspired by Jupiter Wallet",
+    "published_at": "2026-12-12T11:14:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "274c88f786d57fb90b63e53b",
+    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.341635+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Alitiora-Initiative",
+    "owner_url": "https://github.com/Alitiora-Initiative",
+    "url": "https://github.com/Alitiora-Initiative/WELP-UP",
+    "title": "Alitiora-Initiative/WELP-UP",
+    "evidence": "WELP UP is a browser-based Solana market research and wallet-signed trading console. It brings live market discovery, deterministic signal screening, token research, Jupiter swap review, public wallet/portfolio reads and a staged Meteora Launch Studio into one interface.",
+    "published_at": "2026-12-14T08:09:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "79254bb23739a31fcd87bc3a",
+    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.538945+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ijgc1020",
+    "owner_url": "https://github.com/ijgc1020",
+    "url": "https://github.com/ijgc1020/ultrathink-api-gateway",
+    "title": "ijgc1020/ultrathink-api-gateway",
+    "evidence": "Cloudflare Edge Agent Decision Desk (41 MCP tools, 6 x402 Base/Solana USDC APIs, 5 Free Sandbox demos): SEC XBRL + Form 4 insiders, Polymarket CLOB + Kalshi arb, Solana/Base rug shield, EU KYB & web-to-markdown.",
+    "published_at": "2026-12-15T05:37:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c7a9e84905f1b7dc816de983",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.742358+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@0xMudit",
+    "owner_url": "https://github.com/0xMudit",
+    "url": "https://github.com/0xMudit/hunch-prediction-market",
+    "title": "0xMudit/hunch-prediction-market",
+    "evidence": "Follow a prediction market from a wallet-signed entry to a proportional payout in a Rust and Anchor devnet demo.",
+    "published_at": "2026-12-15T05:30:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4bed6456d031a12c866809be",
+    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:18.538899+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Smurfetc",
+    "owner_url": "https://github.com/Smurfetc",
+    "url": "https://github.com/Smurfetc/solana-memecoin-calls-dataset",
+    "title": "Smurfetc/solana-memecoin-calls-dataset",
+    "evidence": "3,500+ Solana memecoin calls with entry cap, post-call peak and exact timestamps — losers included. Hash anchored in Bitcoin via OpenTimestamps. Live: smugcalls.com",
+    "published_at": "2026-12-16T01:29:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 5,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3844dfd24b15244d77a732aa",
+    "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:19.281360+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ArcherStride",
+    "owner_url": "https://github.com/ArcherStride",
+    "url": "https://github.com/ArcherStride/mgplqp",
+    "title": "ArcherStride/mgplqp",
+    "evidence": "The market layer for open source. GitHub repository markets on Solana, builder earnings, and transparent protocol accounting. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-23T10:54:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d1105f10400d8984f4fffe53",
+    "first_seen_at": "2026-12-23T10:55:16.143593+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:16.693361+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Fiendglerejuvenate",
+    "owner_url": "https://github.com/Fiendglerejuvenate",
+    "url": "https://github.com/Fiendglerejuvenate/usngif",
+    "title": "Fiendglerejuvenate/usngif",
+    "evidence": "Independent read-only Solana DeFi analytics: live balances, Orca CL positions, realized-slippage receipts, durable alerts. Unavailable beats fabricated. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-23T10:52:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c2100d37cdafb6e675e2e3c6",
+    "first_seen_at": "2026-12-23T10:55:16.143593+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:16.900751+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Mursha3",
+    "owner_url": "https://github.com/Mursha3",
+    "url": "https://github.com/Mursha3/Mursha3",
+    "title": "Mursha3/Mursha3",
+    "evidence": "Docs that run: documentation fixes for developer tools (SDKs, APIs, AI and Solana)",
+    "published_at": "2026-12-23T10:48:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3a8d4ea56aa1d8f568290cf6",
+    "first_seen_at": "2026-12-23T10:55:16.143593+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.123485+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -18152,141 +18380,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "f0d506dd1116473f9905f46b",
     "first_seen_at": "2026-12-04T21:39:08.053324+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Gakmots",
-    "owner_url": "https://github.com/Gakmots",
-    "url": "https://github.com/Gakmots/Meridia-Wallet",
-    "title": "Gakmots/Meridia-Wallet",
-    "evidence": "An Enhanced Solana Wallet, Inspired by Jupiter Wallet",
-    "published_at": "2026-12-12T11:14:38+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "274c88f786d57fb90b63e53b",
-    "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Alitiora-Initiative",
-    "owner_url": "https://github.com/Alitiora-Initiative",
-    "url": "https://github.com/Alitiora-Initiative/WELP-UP",
-    "title": "Alitiora-Initiative/WELP-UP",
-    "evidence": "WELP UP is a browser-based Solana market research and wallet-signed trading console. It brings live market discovery, deterministic signal screening, token research, Jupiter swap review, public wallet/portfolio reads and a staged Meteora Launch Studio into one interface.",
-    "published_at": "2026-12-14T08:09:58+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "79254bb23739a31fcd87bc3a",
-    "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@ijgc1020",
-    "owner_url": "https://github.com/ijgc1020",
-    "url": "https://github.com/ijgc1020/ultrathink-api-gateway",
-    "title": "ijgc1020/ultrathink-api-gateway",
-    "evidence": "Cloudflare Edge Agent Decision Desk (41 MCP tools, 6 x402 Base/Solana USDC APIs, 5 Free Sandbox demos): SEC XBRL + Form 4 insiders, Polymarket CLOB + Kalshi arb, Solana/Base rug shield, EU KYB & web-to-markdown.",
-    "published_at": "2026-12-15T05:37:13+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "c7a9e84905f1b7dc816de983",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@0xMudit",
-    "owner_url": "https://github.com/0xMudit",
-    "url": "https://github.com/0xMudit/hunch-prediction-market",
-    "title": "0xMudit/hunch-prediction-market",
-    "evidence": "Follow a prediction market from a wallet-signed entry to a proportional payout in a Rust and Anchor devnet demo.",
-    "published_at": "2026-12-15T05:30:23+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4bed6456d031a12c866809be",
-    "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Smurfetc",
-    "owner_url": "https://github.com/Smurfetc",
-    "url": "https://github.com/Smurfetc/solana-memecoin-calls-dataset",
-    "title": "Smurfetc/solana-memecoin-calls-dataset",
-    "evidence": "3,500+ Solana memecoin calls with entry cap, post-call peak and exact timestamps — losers included. Hash anchored in Bitcoin via OpenTimestamps. Live: smugcalls.com",
-    "published_at": "2026-12-16T01:29:32+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 5,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "3844dfd24b15244d77a732aa",
-    "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },

@@ -3644,7 +3644,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-12T11:30:43.838319+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.341635+00:00"
   },
   "95e1724e2d6f4f0a81a7aef4": {
     "url": "https://github.com/slotlens/slotlens-coingecko-client",
@@ -3899,7 +3900,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-14T08:17:29.758154+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.538945+00:00"
   },
   "912cd7a6d161f48096d3e7cd": {
     "url": "https://github.com/MaksimGalatin/shieldpay",
@@ -3994,14 +3996,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.742358+00:00"
   },
   "4bed6456d031a12c866809be": {
     "url": "https://github.com/0xMudit/hunch-prediction-market",
     "source": "GitHub",
     "first_seen_at": "2026-12-15T05:41:16.904397+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:18.538899+00:00"
   },
   "9366101f9e17cc8b34931727": {
     "url": "https://github.com/jackmania-bahlil/watchdog-arena",
@@ -4016,7 +4020,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-16T01:33:36.294526+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:19.281360+00:00"
   },
   "0dd252bf2c1c7e69df40354a": {
     "url": "https://github.com/Radarbg/radar-x402-mcp-starter",
@@ -5499,5 +5504,29 @@
     "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
     "score": 54,
     "delivery_state": "PENDING"
+  },
+  "d1105f10400d8984f4fffe53": {
+    "url": "https://github.com/ArcherStride/mgplqp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T10:55:16.143593+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:16.693361+00:00"
+  },
+  "c2100d37cdafb6e675e2e3c6": {
+    "url": "https://github.com/Fiendglerejuvenate/usngif",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T10:55:16.143593+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:16.900751+00:00"
+  },
+  "3a8d4ea56aa1d8f568290cf6": {
+    "url": "https://github.com/Mursha3/Mursha3",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-23T10:55:16.143593+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-23T10:55:17.123485+00:00"
   }
 }
