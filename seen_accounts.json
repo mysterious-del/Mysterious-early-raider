@@ -4323,21 +4323,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.462158+00:00"
   },
   "dc3a9db386f5c527ab236937": {
     "url": "https://github.com/anapests-2panted/Solscan-PC-Explorer-Tools",
     "source": "GitHub",
     "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.622782+00:00"
   },
   "86e4507a19e5398b17055c25": {
     "url": "https://github.com/apexhive-hq/apexhive-hq",
     "source": "GitHub",
     "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.781092+00:00"
   },
   "e8c8d51f856635062fce7092": {
     "url": "https://github.com/blixtrade/memecoin-mcp-server",
@@ -4408,14 +4411,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.935055+00:00"
   },
   "e21fda1452d591a1b459b18b": {
     "url": "https://github.com/Achyuth777/argus-ai",
     "source": "GitHub",
     "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:58.095976+00:00"
   },
   "fac6952d2505051443976df1": {
     "url": "https://github.com/nirholas/x402-bridge",
@@ -5592,5 +5597,29 @@
     "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "a37d928f9fef11707b2f9b01": {
+    "url": "https://github.com/keeganthomp/wyklo",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T03:13:56.586674+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.002891+00:00"
+  },
+  "ae890f6f93e851c86c4c0624": {
+    "url": "https://github.com/packsaviorcleanse/sdzmmj",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T03:13:56.586674+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.154713+00:00"
+  },
+  "67d6cfcf0a37b085282b1dfb": {
+    "url": "https://github.com/pq402/pq402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T03:13:56.586674+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.308659+00:00"
   }
 }

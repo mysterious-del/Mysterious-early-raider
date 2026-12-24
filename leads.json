@@ -18385,6 +18385,233 @@
   },
   {
     "source": "GitHub",
+    "handle": "@botwallet-co",
+    "owner_url": "https://github.com/botwallet-co",
+    "url": "https://github.com/botwallet-co/botwallet-sign",
+    "title": "botwallet-co/botwallet-sign",
+    "evidence": "Browser-based FROST threshold signing portal for Botwallet. Authorize withdrawals and transfers using your recovery phrase — your keys never leave the browser.",
+    "published_at": "2026-12-17T19:52:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4f463c229087506d124639cf",
+    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.462158+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@anapests-2panted",
+    "owner_url": "https://github.com/anapests-2panted",
+    "url": "https://github.com/anapests-2panted/Solscan-PC-Explorer-Tools",
+    "title": "anapests-2panted/Solscan-PC-Explorer-Tools",
+    "evidence": "Solscan PC – Advanced desktop tool for real-time Solana blockchain analysis and transaction tracking.",
+    "published_at": "2026-12-17T23:31:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dashboard",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dc3a9db386f5c527ab236937",
+    "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.622782+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@apexhive-hq",
+    "owner_url": "https://github.com/apexhive-hq",
+    "url": "https://github.com/apexhive-hq/apexhive-hq",
+    "title": "apexhive-hq/apexhive-hq",
+    "evidence": "Organization profile for ApexHive Labs covering developer MCP tooling, Base/Solana payment verification, self-hosted operations ERP, DMARC defense, and read-only trading risk software.",
+    "published_at": "2026-12-17T23:23:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "86e4507a19e5398b17055c25",
+    "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.781092+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@beacon-web3",
+    "owner_url": "https://github.com/beacon-web3",
+    "url": "https://github.com/beacon-web3/beacon",
+    "title": "beacon-web3/beacon",
+    "evidence": "Books-first discovery and reputation marketplace on Solana, where curators stake conviction behind recommendations and supporters build public discovery history.",
+    "published_at": "2026-12-18T08:48:03+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: marketplace",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c3351a8b087a1f8e8eef3eac",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.935055+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Achyuth777",
+    "owner_url": "https://github.com/Achyuth777",
+    "url": "https://github.com/Achyuth777/argus-ai",
+    "title": "Achyuth777/argus-ai",
+    "evidence": "Argus AI guardian for Solana DeFi positions",
+    "published_at": "2026-12-18T08:46:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e21fda1452d591a1b459b18b",
+    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:58.095976+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@keeganthomp",
+    "owner_url": "https://github.com/keeganthomp",
+    "url": "https://github.com/keeganthomp/wyklo",
+    "title": "keeganthomp/wyklo",
+    "evidence": "a charting platform.",
+    "published_at": "2026-12-24T03:13:18+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a37d928f9fef11707b2f9b01",
+    "first_seen_at": "2026-12-24T03:13:56.586674+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.002891+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@packsaviorcleanse",
+    "owner_url": "https://github.com/packsaviorcleanse",
+    "url": "https://github.com/packsaviorcleanse/sdzmmj",
+    "title": "packsaviorcleanse/sdzmmj",
+    "evidence": "Low-latency Solana Shred (Jito/raw UDP) and Yellowstone gRPC forwarding, with private-network tunnels, IP allowlists, and Rust, Go & TypeScript bot SDKs. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-24T03:10:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ae890f6f93e851c86c4c0624",
+    "first_seen_at": "2026-12-24T03:13:56.586674+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.154713+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pq402",
+    "owner_url": "https://github.com/pq402",
+    "url": "https://github.com/pq402/pq402",
+    "title": "pq402/pq402",
+    "evidence": "Post-quantum x402 SDK and Solana Edgenet facilitator (@pq402/sdk)",
+    "published_at": "2026-12-24T03:08:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "67d6cfcf0a37b085282b1dfb",
+    "first_seen_at": "2026-12-24T03:13:56.586674+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T03:13:57.308659+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -18634,141 +18861,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "dc97efba408ec59d2f650940",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@botwallet-co",
-    "owner_url": "https://github.com/botwallet-co",
-    "url": "https://github.com/botwallet-co/botwallet-sign",
-    "title": "botwallet-co/botwallet-sign",
-    "evidence": "Browser-based FROST threshold signing portal for Botwallet. Authorize withdrawals and transfers using your recovery phrase — your keys never leave the browser.",
-    "published_at": "2026-12-17T19:52:05+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4f463c229087506d124639cf",
-    "first_seen_at": "2026-12-17T19:58:40.795189+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@anapests-2panted",
-    "owner_url": "https://github.com/anapests-2panted",
-    "url": "https://github.com/anapests-2panted/Solscan-PC-Explorer-Tools",
-    "title": "anapests-2panted/Solscan-PC-Explorer-Tools",
-    "evidence": "Solscan PC – Advanced desktop tool for real-time Solana blockchain analysis and transaction tracking.",
-    "published_at": "2026-12-17T23:31:15+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dashboard",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "dc3a9db386f5c527ab236937",
-    "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@apexhive-hq",
-    "owner_url": "https://github.com/apexhive-hq",
-    "url": "https://github.com/apexhive-hq/apexhive-hq",
-    "title": "apexhive-hq/apexhive-hq",
-    "evidence": "Organization profile for ApexHive Labs covering developer MCP tooling, Base/Solana payment verification, self-hosted operations ERP, DMARC defense, and read-only trading risk software.",
-    "published_at": "2026-12-17T23:23:48+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "86e4507a19e5398b17055c25",
-    "first_seen_at": "2026-12-17T23:36:55.326530+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@beacon-web3",
-    "owner_url": "https://github.com/beacon-web3",
-    "url": "https://github.com/beacon-web3/beacon",
-    "title": "beacon-web3/beacon",
-    "evidence": "Books-first discovery and reputation marketplace on Solana, where curators stake conviction behind recommendations and supporters build public discovery history.",
-    "published_at": "2026-12-18T08:48:03+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: marketplace",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "c3351a8b087a1f8e8eef3eac",
-    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Achyuth777",
-    "owner_url": "https://github.com/Achyuth777",
-    "url": "https://github.com/Achyuth777/argus-ai",
-    "title": "Achyuth777/argus-ai",
-    "evidence": "Argus AI guardian for Solana DeFi positions",
-    "published_at": "2026-12-18T08:46:27+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e21fda1452d591a1b459b18b",
-    "first_seen_at": "2026-12-18T08:50:17.888009+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
