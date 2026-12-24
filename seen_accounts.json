@@ -5762,42 +5762,48 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:06.523661+00:00"
   },
   "192a787f9c948196c8878a76": {
     "url": "https://github.com/derouterapp/pi-derouter",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:06.687631+00:00"
   },
   "f3f68295f458ab3415428937": {
     "url": "https://github.com/derouterapp/openclaw-derouter",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:06.828966+00:00"
   },
   "eb4481a2c035a5f1c069cec5": {
     "url": "https://github.com/Anish2804/hypermesh",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:06.943244+00:00"
   },
   "84779bc72b8d29fe9325289b": {
     "url": "https://github.com/safelife4200-ship-it/sentinel-solana-js-sdk-tests",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:07.110117+00:00"
   },
   "0ec903b7d535516369f1df40": {
     "url": "https://github.com/SolyaUk/sonda",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:07.233219+00:00"
   },
   "7d21a0fcc309f1a482ecefe9": {
     "url": "https://github.com/Solizardking/pqai",
@@ -5810,6 +5816,64 @@
     "url": "https://github.com/cryptuon/switchboard",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "a8dd36efdc0da6766e641410": {
+    "url": "https://github.com/mnemonicnetwork/mnemonic-registry",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:06.232139+00:00"
+  },
+  "afc3964116b53ce8f24fe317": {
+    "url": "https://github.com/JaeSwiftxyz/swift-explorer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T22:12:06.370807+00:00"
+  },
+  "82156f7e5b6064a15ee2c3c5": {
+    "url": "https://github.com/ikhsan0x/kuncira",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "05952f4df98f9f8f72b069fb": {
+    "url": "https://github.com/mnemework/Mneme.work",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b9e34bbfc654ab3bdf2df5df": {
+    "url": "https://github.com/legend-2134/neat-v2",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4d463d5bf33cceeec1803665": {
+    "url": "https://github.com/RichGen69/rich-gang-os",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4ce4bdd5273882af296081b4": {
+    "url": "https://github.com/Wolemp/0zsolana",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e1bd82ddfd8f97f40cd90df8": {
+    "url": "https://github.com/ShinjukuStaition/shinjuku-sak-plugin",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
