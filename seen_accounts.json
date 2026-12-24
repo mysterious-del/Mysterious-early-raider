@@ -4555,7 +4555,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.880232+00:00"
   },
   "ecfaa70bca40af4fe41fe5d2": {
     "url": "https://github.com/blixtrade/pump-fun-tracker",
@@ -5621,5 +5622,75 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-24T03:13:57.308659+00:00"
+  },
+  "0656d0e4b1effbe02db555bd": {
+    "url": "https://github.com/AdelosLabs/frccrprotocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:00.583849+00:00"
+  },
+  "eeb332d0d9d37617cb85a99b": {
+    "url": "https://github.com/critorino/critorino",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:00.814638+00:00"
+  },
+  "8992f3121fe17ea47659d0bd": {
+    "url": "https://github.com/KaelOnRa/kaelon-preswap-guard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:00.993984+00:00"
+  },
+  "315f3f41f8a2c001aaef5311": {
+    "url": "https://github.com/a37ra/solana-lending-risk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.170541+00:00"
+  },
+  "dbbdab8eb94ccd23f1351a27": {
+    "url": "https://github.com/fwmu/rat-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.362719+00:00"
+  },
+  "6b117c15ec91100eaa4e9197": {
+    "url": "https://github.com/Nattyboy-fx/radar-open",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.547345+00:00"
+  },
+  "e2eb00a67b7781dce6c00f9d": {
+    "url": "https://github.com/ArcherStride/jporit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.711132+00:00"
+  },
+  "4c77afeae70af90f589a10cc": {
+    "url": "https://github.com/defi0x1/riffle",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "9e1b34bf7de2e3e0c5035bde": {
+    "url": "https://github.com/carbium-sh/carbium-rs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }

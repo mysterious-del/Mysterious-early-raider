@@ -18612,6 +18612,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@blixtrade",
+    "owner_url": "https://github.com/blixtrade",
+    "url": "https://github.com/blixtrade/memecoin-paper-trading",
+    "title": "blixtrade/memecoin-paper-trading",
+    "evidence": "Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.",
+    "published_at": "2026-12-19T02:34:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 3,
+      "forks": 5
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "96689a49c76cf921f1a0d74b",
+    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.880232+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@AdelosLabs",
+    "owner_url": "https://github.com/AdelosLabs",
+    "url": "https://github.com/AdelosLabs/frccrprotocol",
+    "title": "AdelosLabs/frccrprotocol",
+    "evidence": "Hash-only account authorization with stateless wallets, on Solana.",
+    "published_at": "2026-12-24T10:18:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0656d0e4b1effbe02db555bd",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:00.583849+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@critorino",
+    "owner_url": "https://github.com/critorino",
+    "url": "https://github.com/critorino/critorino",
+    "title": "critorino/critorino",
+    "evidence": "Get paid in crypto with a link, straight to your own wallet. Open-source checkout, wallet console, payments API and Android app. No account and no KYC for sellers, and nobody holds the money.",
+    "published_at": "2026-12-24T10:09:44+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "eeb332d0d9d37617cb85a99b",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:00.814638+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@KaelOnRa",
+    "owner_url": "https://github.com/KaelOnRa",
+    "url": "https://github.com/KaelOnRa/kaelon-preswap-guard",
+    "title": "KaelOnRa/kaelon-preswap-guard",
+    "evidence": "Pre-swap ERC-20 C11 bytecode audit, DEX/bridge slippage firewall & XRPL issuer check via Remote MCP and gasless x402 USDC.",
+    "published_at": "2026-12-24T09:48:52+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex, bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8992f3121fe17ea47659d0bd",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:00.993984+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@a37ra",
+    "owner_url": "https://github.com/a37ra",
+    "url": "https://github.com/a37ra/solana-lending-risk",
+    "title": "a37ra/solana-lending-risk",
+    "evidence": "Open-source Rust tool to check live mark-to-market lending risk and drawdown cliffs on Solana (Kamino). Works out of the box on free public RPC.",
+    "published_at": "2026-12-24T10:05:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, lending",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "315f3f41f8a2c001aaef5311",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.170541+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fwmu",
+    "owner_url": "https://github.com/fwmu",
+    "url": "https://github.com/fwmu/rat-sdk",
+    "title": "fwmu/rat-sdk",
+    "evidence": "A small library for writing Solana programs in Rattle. As fast as Pinocchio, with the code that finds your accounts proven. Experimental and unaudited.",
+    "published_at": "2026-12-24T10:05:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dbbdab8eb94ccd23f1351a27",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.362719+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Nattyboy-fx",
+    "owner_url": "https://github.com/Nattyboy-fx",
+    "url": "https://github.com/Nattyboy-fx/radar-open",
+    "title": "Nattyboy-fx/radar-open",
+    "evidence": "Open-source Solana wallet performance analytics and trading research toolkit.",
+    "published_at": "2026-12-24T10:03:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6b117c15ec91100eaa4e9197",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.547345+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ArcherStride",
+    "owner_url": "https://github.com/ArcherStride",
+    "url": "https://github.com/ArcherStride/jporit",
+    "title": "ArcherStride/jporit",
+    "evidence": "Open-source post-quantum trading privacy and anti-MEV infrastructure for Solana, designed to protect pending trades against front-running and sandwich attacks. solana anti-mev post-quantum cryptograph · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-24T09:42:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e2eb00a67b7781dce6c00f9d",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T10:22:01.711132+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -18861,33 +19093,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "dc97efba408ec59d2f650940",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@blixtrade",
-    "owner_url": "https://github.com/blixtrade",
-    "url": "https://github.com/blixtrade/memecoin-paper-trading",
-    "title": "blixtrade/memecoin-paper-trading",
-    "evidence": "Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.",
-    "published_at": "2026-12-19T02:34:50+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 3,
-      "forks": 5
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "96689a49c76cf921f1a0d74b",
-    "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -19507,6 +19712,60 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "7d53fdae23a8803095968ec2",
     "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@defi0x1",
+    "owner_url": "https://github.com/defi0x1",
+    "url": "https://github.com/defi0x1/riffle",
+    "title": "defi0x1/riffle",
+    "evidence": "The pool with the biggest fees can still lose you money. riffle ranks Solana LP pools by fees against risk, right in Telegram.",
+    "published_at": "2026-12-24T10:19:16+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4c77afeae70af90f589a10cc",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@carbium-sh",
+    "owner_url": "https://github.com/carbium-sh",
+    "url": "https://github.com/carbium-sh/carbium-rs",
+    "title": "carbium-sh/carbium-rs",
+    "evidence": "Rust SDK for Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and the Carbium Quote API, async on tokio",
+    "published_at": "2026-12-24T10:16:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9e1b34bf7de2e3e0c5035bde",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
