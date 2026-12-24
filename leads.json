@@ -18844,6 +18844,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Stayfinmatch",
+    "owner_url": "https://github.com/Stayfinmatch",
+    "url": "https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template",
+    "title": "Stayfinmatch/polymarket-kalshi-arbitrage-bot-template",
+    "evidence": "SKArbitra MCP — Zero-custody Polymarket CLOB V2 (pUSD) unsigned order templates, NegRisk cross-venue spread scanner & router-allowlist EVM DEX quotes",
+    "published_at": "2026-12-24T17:19:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, marketplace, defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "be93848b872bb322fc8e9b3e",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.088202+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Stayfinmatch",
+    "owner_url": "https://github.com/Stayfinmatch",
+    "url": "https://github.com/Stayfinmatch/skarbitra-trader-cli",
+    "title": "Stayfinmatch/skarbitra-trader-cli",
+    "evidence": "Non-custodial official-SDK execution CLI, TypeScript SDK & 24/7 NegRisk auto-arb engine for Polymarket CLOB V2 (pUSD), Solana Jupiter V2, Pump.fun & Relay",
+    "published_at": "2026-12-24T17:21:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b45b206ad35ab0c9e6221f08",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.248021+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@derouterapp",
+    "owner_url": "https://github.com/derouterapp",
+    "url": "https://github.com/derouterapp/derouterapp",
+    "title": "derouterapp/derouterapp",
+    "evidence": "One command that starts Claude Code, Codex CLI or OpenCode with an uncensored open model and a free key, without a wallet.",
+    "published_at": "2026-12-24T16:59:31+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b2a67d109d46e5b20c483d2c",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.410332+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@tetsuo-ai",
+    "owner_url": "https://github.com/tetsuo-ai",
+    "url": "https://github.com/tetsuo-ai/agenc-moderation-api",
+    "title": "tetsuo-ai/agenc-moderation-api",
+    "evidence": "Public, self-hostable moderation attestation service for the AgenC marketplace protocol",
+    "published_at": "2026-12-24T17:08:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, marketplace",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "98162a58102e09b0797361be",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.584689+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@zclassic-cash",
+    "owner_url": "https://github.com/zclassic-cash",
+    "url": "https://github.com/zclassic-cash/zcash-classic",
+    "title": "zclassic-cash/zcash-classic",
+    "evidence": "Zcash Classic: a layer 2 on Solana for private payments.",
+    "published_at": "2026-12-24T17:07:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7ea7dfb00929c490f67b2d41",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.745829+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pandaa880",
+    "owner_url": "https://github.com/pandaa880",
+    "url": "https://github.com/pandaa880/allowance-vault",
+    "title": "pandaa880/allowance-vault",
+    "evidence": "Family allowance vault on Solana: a sender funds capped, rule-bound allowances that family members claim in USDC to a wallet or as INR through a licensed payout partner (mocked). Off-chain payouts run on a Postgres double-entry ledger and Temporal workflows built to pay exactly once.",
+    "published_at": "2026-12-24T17:20:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "033cf5e498fcb26a41777bda",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.905168+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sofianzwam-blip",
+    "owner_url": "https://github.com/sofianzwam-blip",
+    "url": "https://github.com/sofianzwam-blip/solpay-link-studio",
+    "title": "sofianzwam-blip/solpay-link-studio",
+    "evidence": "Solana Pay invoice generator - payment QR, link, and PNG invoice for SOL and USDC.",
+    "published_at": "2026-12-24T17:15:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "408a95f7d5df78c80e41595c",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:30.091256+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@derouterapp",
+    "owner_url": "https://github.com/derouterapp",
+    "url": "https://github.com/derouterapp/hermes-derouter",
+    "title": "derouterapp/hermes-derouter",
+    "evidence": "deRouter for Hermes Agent. A router for 550+ AI models with uncensored open models by default, paid with SOL or USDC.",
+    "published_at": "2026-12-24T17:11:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2c5a601ceeacc596f6d8a3fb",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:30.273716+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -19766,6 +19998,227 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "9e1b34bf7de2e3e0c5035bde",
     "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@derouterapp",
+    "owner_url": "https://github.com/derouterapp",
+    "url": "https://github.com/derouterapp/SillyTavern-deRouter",
+    "title": "derouterapp/SillyTavern-deRouter",
+    "evidence": "Adds deRouter to SillyTavern's Chat Completion sources. A router for 550+ AI models with uncensored open models by default, paid with SOL or USDC.",
+    "published_at": "2026-12-24T17:11:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1a9b7d7aa794c4b2688572ba",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@derouterapp",
+    "owner_url": "https://github.com/derouterapp",
+    "url": "https://github.com/derouterapp/pi-derouter",
+    "title": "derouterapp/pi-derouter",
+    "evidence": "deRouter for the pi coding agent. A router for 550+ AI models with uncensored open models by default, paid with SOL or USDC.",
+    "published_at": "2026-12-24T17:11:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "192a787f9c948196c8878a76",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@derouterapp",
+    "owner_url": "https://github.com/derouterapp",
+    "url": "https://github.com/derouterapp/openclaw-derouter",
+    "title": "derouterapp/openclaw-derouter",
+    "evidence": "Adds deRouter to OpenClaw. A router for 550+ AI models with uncensored open models by default, paid with SOL or USDC.",
+    "published_at": "2026-12-24T17:05:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f3f68295f458ab3415428937",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Anish2804",
+    "owner_url": "https://github.com/Anish2804",
+    "url": "https://github.com/Anish2804/hypermesh",
+    "title": "Anish2804/hypermesh",
+    "evidence": "Intent-based multi-chain settlement (EVM/Solana/Sui) + low-latency MEV/quant engine + real-time data & ML pipeline. Testnets and forks only.",
+    "published_at": "2026-12-24T17:02:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "eb4481a2c035a5f1c069cec5",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@safelife4200-ship-it",
+    "owner_url": "https://github.com/safelife4200-ship-it",
+    "url": "https://github.com/safelife4200-ship-it/sentinel-solana-js-sdk-tests",
+    "title": "safelife4200-ship-it/sentinel-solana-js-sdk-tests",
+    "evidence": "Test runs of the Sentinel Solana JS SDK. Not released yet.",
+    "published_at": "2026-12-24T16:54:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "84779bc72b8d29fe9325289b",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@SolyaUk",
+    "owner_url": "https://github.com/SolyaUk",
+    "url": "https://github.com/SolyaUk/sonda",
+    "title": "SolyaUk/sonda",
+    "evidence": "Solana Observatory for Network Decentralization Analysis — multi-source geo-verified infrastructure mapping and decentralization metrics",
+    "published_at": "2026-12-24T17:15:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, infrastructure",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0ec903b7d535516369f1df40",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Solizardking",
+    "owner_url": "https://github.com/Solizardking",
+    "url": "https://github.com/Solizardking/pqai",
+    "title": "Solizardking/pqai",
+    "evidence": "Help build and test a path toward post-quantum authorization for Solana applications.",
+    "published_at": "2026-12-24T17:08:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 2
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7d21a0fcc309f1a482ecefe9",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cryptuon",
+    "owner_url": "https://github.com/cryptuon",
+    "url": "https://github.com/cryptuon/switchboard",
+    "title": "cryptuon/switchboard",
+    "evidence": "Cross-chain state sync using Solana as a coordination layer: Anchor programs, TypeScript services and SDK (alpha).",
+    "published_at": "2026-12-24T17:06:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 2
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e8fd103fb363a26b65b55e61",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

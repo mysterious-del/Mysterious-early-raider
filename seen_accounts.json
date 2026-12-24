@@ -5692,5 +5692,125 @@
     "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "be93848b872bb322fc8e9b3e": {
+    "url": "https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.088202+00:00"
+  },
+  "b45b206ad35ab0c9e6221f08": {
+    "url": "https://github.com/Stayfinmatch/skarbitra-trader-cli",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.248021+00:00"
+  },
+  "b2a67d109d46e5b20c483d2c": {
+    "url": "https://github.com/derouterapp/derouterapp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.410332+00:00"
+  },
+  "98162a58102e09b0797361be": {
+    "url": "https://github.com/tetsuo-ai/agenc-moderation-api",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.584689+00:00"
+  },
+  "7ea7dfb00929c490f67b2d41": {
+    "url": "https://github.com/zclassic-cash/zcash-classic",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.745829+00:00"
+  },
+  "033cf5e498fcb26a41777bda": {
+    "url": "https://github.com/pandaa880/allowance-vault",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:29.905168+00:00"
+  },
+  "408a95f7d5df78c80e41595c": {
+    "url": "https://github.com/sofianzwam-blip/solpay-link-studio",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:30.091256+00:00"
+  },
+  "2c5a601ceeacc596f6d8a3fb": {
+    "url": "https://github.com/derouterapp/hermes-derouter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-24T17:27:30.273716+00:00"
+  },
+  "1a9b7d7aa794c4b2688572ba": {
+    "url": "https://github.com/derouterapp/SillyTavern-deRouter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "192a787f9c948196c8878a76": {
+    "url": "https://github.com/derouterapp/pi-derouter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f3f68295f458ab3415428937": {
+    "url": "https://github.com/derouterapp/openclaw-derouter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "eb4481a2c035a5f1c069cec5": {
+    "url": "https://github.com/Anish2804/hypermesh",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "84779bc72b8d29fe9325289b": {
+    "url": "https://github.com/safelife4200-ship-it/sentinel-solana-js-sdk-tests",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0ec903b7d535516369f1df40": {
+    "url": "https://github.com/SolyaUk/sonda",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7d21a0fcc309f1a482ecefe9": {
+    "url": "https://github.com/Solizardking/pqai",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "e8fd103fb363a26b65b55e61": {
+    "url": "https://github.com/cryptuon/switchboard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
