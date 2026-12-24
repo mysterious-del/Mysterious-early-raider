@@ -4845,12 +4845,12 @@
     "repository": "https://github.com/shelbygrayman/event-layout-check"
   },
   "850ff07a90ab835930bf9423": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.859994+00:00",
     "repository": "https://github.com/KBryan/post-quantum-agent-authority"
   },
   "1cd59f3a2911def958ebd7d9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.859998+00:00",
     "repository": "https://github.com/ayushsingh82/Sourcefolio"
   },
@@ -4860,7 +4860,7 @@
     "repository": "https://github.com/Thanushree-Sibbal/PQ-BADS"
   },
   "3fb9effc2e2801c5e7a35a25": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.860005+00:00",
     "repository": "https://github.com/alicaneroglu0-bot/dexpion-open-data"
   },
@@ -4870,7 +4870,7 @@
     "repository": "https://github.com/flyingtulipdotcom/ft-lend-rescue"
   },
   "3b75c0220a9cf89956dc9024": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.860012+00:00",
     "repository": "https://github.com/openpaygate/openpaygate.github.io"
   },
@@ -11663,5 +11663,140 @@
     "sent": false,
     "first_seen_at": "2026-12-23T20:38:17.978000+00:00",
     "repository": "https://github.com/rakshita-arora22/ChitChain"
+  },
+  "9d8d3678bdaed1ce14c84e33": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502414+00:00",
+    "repository": "https://github.com/mellow-otter-7319/solana-1h-paper-sprint-dec23"
+  },
+  "5f91f3eb5087caca0bfb4b29": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502432+00:00",
+    "repository": "https://github.com/gokhanatar/oddeye"
+  },
+  "b5da2c3838275ef69f4428bc": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502435+00:00",
+    "repository": "https://github.com/SyncCode2017/syncedge-aave-mcp"
+  },
+  "73f4faca96f33782bc052f63": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502437+00:00",
+    "repository": "https://github.com/JaeSwiftxyz/swift-explorer"
+  },
+  "11a38dc458ae45c0fc006abc": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502439+00:00",
+    "repository": "https://github.com/CrossProductionSense/jckavm"
+  },
+  "9466537a26e195a7e3f486ae": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502442+00:00",
+    "repository": "https://github.com/rixie712/clean-hourly-trend-dec23"
+  },
+  "aa547080ed6d6731172870aa": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502444+00:00",
+    "repository": "https://github.com/rixie712/solana-trend-gate-dec23"
+  },
+  "26c559bfaf4d10ce1f5f636c": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502447+00:00",
+    "repository": "https://github.com/abbahaidhar677/solana-ai-paper-trading-bot"
+  },
+  "19d0c8d22a8a6c7c69aedfa9": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502449+00:00",
+    "repository": "https://github.com/rma-wav/hourly-solana-20261224"
+  },
+  "8ead25d036619d30acbdd406": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502451+00:00",
+    "repository": "https://github.com/usezune/zune"
+  },
+  "4ae99dbe31d45da6d7dc9484": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502453+00:00",
+    "repository": "https://github.com/mohamad824/u-anhtan7d123-hourly-solana-trading-3554cf3e-v1"
+  },
+  "1fdffc593e966dc34b42642a": {
+    "sent": true,
+    "first_seen_at": "2026-12-24T01:24:00.502455+00:00",
+    "repository": "https://github.com/pq402/pq402"
+  },
+  "f1f1b953ccb8aedab1f1189a": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502458+00:00",
+    "repository": "https://github.com/andriseptiansss/solana-bar-20261224"
+  },
+  "52cb908b55ef19416744de4b": {
+    "sent": true,
+    "first_seen_at": "2026-12-24T01:24:00.502460+00:00",
+    "repository": "https://github.com/zpaynow/DarkMeter"
+  },
+  "8bfe2fac756a94c58315310e": {
+    "sent": true,
+    "first_seen_at": "2026-12-24T01:24:00.502462+00:00",
+    "repository": "https://github.com/marginsystems/merkle-proof-of-reserves-mcp"
+  },
+  "1bf92fdcf8f187d5009af3e3": {
+    "sent": true,
+    "first_seen_at": "2026-12-24T01:24:00.502465+00:00",
+    "repository": "https://github.com/samraddhsingh20/zelay-bnb"
+  },
+  "86408715d544a9e16dd1aec7": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502467+00:00",
+    "repository": "https://github.com/sunson0920/kekius-eth"
+  },
+  "281f4011b8afbd758fb47256": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502470+00:00",
+    "repository": "https://github.com/QuiXilver777/7702shield-lite"
+  },
+  "1b6ddc9da99d6bc7b54503cf": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502473+00:00",
+    "repository": "https://github.com/QuiXilver777/splitkit-verify"
+  },
+  "a93bc5f8b2f6934a37de2f03": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502476+00:00",
+    "repository": "https://github.com/QuiXilver777/chain-route-compare"
+  },
+  "4f2e6a62734b3a14eb825e36": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502478+00:00",
+    "repository": "https://github.com/QuiXilver777/n8n-web3-compliance-workflows"
+  },
+  "24599de047efefea6581cc7a": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502481+00:00",
+    "repository": "https://github.com/bxrgui/social-recovery-wallet"
+  },
+  "9c64cac5364951859df7ef7a": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502483+00:00",
+    "repository": "https://github.com/BitStronghold/ai-crypto-wallet-finder"
+  },
+  "5d9e895b2469e4dfff6053d3": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502486+00:00",
+    "repository": "https://github.com/zheniaterehanew-ui/hinkal-veil"
+  },
+  "e0f7c17034faeb6dc65162b3": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502488+00:00",
+    "repository": "https://github.com/CIDEnetwork/wcide-official"
+  },
+  "e0e01003e56f3b13ddd75e07": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502491+00:00",
+    "repository": "https://github.com/CleanAmirHosseinDev/warehouse-blockchain"
+  },
+  "6a219834123c45374d1a31a1": {
+    "sent": false,
+    "first_seen_at": "2026-12-24T01:24:00.502494+00:00",
+    "repository": "https://github.com/newgodev/staking-vault-demo"
   }
 }
