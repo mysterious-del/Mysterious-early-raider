@@ -4563,21 +4563,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:35.324340+00:00"
   },
   "ce1287ac9e01ebc4abb6a9ed": {
     "url": "https://github.com/blixtrade/solana-pnl-tracker",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:35.484111+00:00"
   },
   "51c33fa7d35265680a493c91": {
     "url": "https://github.com/blixtrade/solana-wallet-tracker",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T02:40:19.625696+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:35.644277+00:00"
   },
   "c4a9f97d6434fcb2a6866503": {
     "url": "https://github.com/qntx/r402",
@@ -4624,7 +4627,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:35.789807+00:00"
   },
   "2246b7fc8f9df0c98fa2f653": {
     "url": "https://github.com/SolixDB/app",
@@ -5911,6 +5915,31 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:34.995274+00:00"
+  },
+  "224197197f92c3dc2e7e646b": {
+    "url": "https://github.com/idioma/txguard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T09:30:34.192870+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:34.668173+00:00"
+  },
+  "481126a00a764c9821e20b9e": {
+    "url": "https://github.com/usdhook/usdhook-workspace",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T09:30:34.192870+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:34.850575+00:00"
+  },
+  "f3976df8f3b68d7c74a57b63": {
+    "url": "https://github.com/mgalihpp/binar",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T09:30:34.192870+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T09:30:35.166372+00:00"
   }
 }
