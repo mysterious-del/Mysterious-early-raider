@@ -6011,13 +6011,91 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:46.006508+00:00"
   },
   "a483921c16627fd81e8f6e9f": {
     "url": "https://github.com/onlybugs05/kits",
     "source": "GitHub",
     "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
     "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:46.137978+00:00"
+  },
+  "081c51cb37adf88b05fa2a1d": {
+    "url": "https://github.com/jweezy119/Pabandi",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.101452+00:00"
+  },
+  "91d61e6988b5e5a84905b680": {
+    "url": "https://github.com/nirholas/ai-crypto-dashboard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.252761+00:00"
+  },
+  "5979643f4cb0743372b30d28": {
+    "url": "https://github.com/adityawirawan002/defi-agent-skills",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.380000+00:00"
+  },
+  "de7a742df1ba223ac5889d11": {
+    "url": "https://github.com/jellypay/jellypay",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.512760+00:00"
+  },
+  "5c849ffd2bcda22103f7f8a1": {
+    "url": "https://github.com/kaneliu120/opendata-x402-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.679900+00:00"
+  },
+  "0b333f25c8e41af6f8d9f62c": {
+    "url": "https://github.com/sukrutkrdg/402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.868722+00:00"
+  },
+  "f3aa940d32c57bd8dda1d440": {
+    "url": "https://github.com/zaryptocode/zar-devnet-metadata",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d6687e87d515c53d44405f2f": {
+    "url": "https://github.com/Pro-Testing-420/sentinel-solana-js-sdk-tests",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7e69389ff9eeb6f62c77ad94": {
+    "url": "https://github.com/razedotbot/trade-ui",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9abfe5283899a6dcbac3a8a8": {
+    "url": "https://github.com/builderz-labs/builderz-xNFT-scaffold-next",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }

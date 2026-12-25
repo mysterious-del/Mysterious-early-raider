@@ -20002,6 +20002,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@RubayetHasan1910003",
+    "owner_url": "https://github.com/RubayetHasan1910003",
+    "url": "https://github.com/RubayetHasan1910003/crypto-paper-sim",
+    "title": "RubayetHasan1910003/crypto-paper-sim",
+    "evidence": "Zero-dependency modular crypto paper-trading simulator (Binance Spot Momentum & Solana DEX Whale Copy)",
+    "published_at": "2026-12-25T16:34:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "843691b80aa4b2c5110b55a3",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:46.006508+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@onlybugs05",
+    "owner_url": "https://github.com/onlybugs05",
+    "url": "https://github.com/onlybugs05/kits",
+    "title": "onlybugs05/kits",
+    "evidence": "Source-available Rust, Python & Solana Mobile starter kits (Hypernova, Lighter, SolSight, SolTerm TUI, Catalyst-X)",
+    "published_at": "2026-12-25T16:47:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a483921c16627fd81e8f6e9f",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:46.137978+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jweezy119",
+    "owner_url": "https://github.com/jweezy119",
+    "url": "https://github.com/jweezy119/Pabandi",
+    "title": "jweezy119/Pabandi",
+    "evidence": "Trust and settlement layer for the service economy and AI agents: Contact OS CRM, Trust OS Passports (PTP), non-custodial Solana escrow, Sulha disputes, and a 70-tool MCP / OAuth 2.1 / A2A / x402 harness.",
+    "published_at": "2026-12-25T21:09:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "081c51cb37adf88b05fa2a1d",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.101452+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nirholas",
+    "owner_url": "https://github.com/nirholas",
+    "url": "https://github.com/nirholas/ai-crypto-dashboard",
+    "title": "nirholas/ai-crypto-dashboard",
+    "evidence": "Open-source AI crypto dashboard: AI agents, trading, DeFi, markets and text-to-3D tools in one tabbed workspace. Vanilla JavaScript, no framework.",
+    "published_at": "2026-12-25T21:46:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "91d61e6988b5e5a84905b680",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.252761+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@adityawirawan002",
+    "owner_url": "https://github.com/adityawirawan002",
+    "url": "https://github.com/adityawirawan002/defi-agent-skills",
+    "title": "adityawirawan002/defi-agent-skills",
+    "evidence": "Zero-dependency SKILL.md agent skills for Polymarket CLOB V2 trading, 59-chain AgentRoute swaps/bridges, and Solana Rug-Shield + Jupiter Ultra V2 routing.",
+    "published_at": "2026-12-25T21:36:06+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5979643f4cb0743372b30d28",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.380000+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jellypay",
+    "owner_url": "https://github.com/jellypay",
+    "url": "https://github.com/jellypay/jellypay",
+    "title": "jellypay/jellypay",
+    "evidence": "Pay with jelly at checkout. All the code behind jellypay.fun.",
+    "published_at": "2026-12-25T21:09:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "de7a742df1ba223ac5889d11",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.512760+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@kaneliu120",
+    "owner_url": "https://github.com/kaneliu120",
+    "url": "https://github.com/kaneliu120/opendata-x402-mcp",
+    "title": "kaneliu120/opendata-x402-mcp",
+    "evidence": "Pay-per-row structured web intelligence for AI agents over x402 v2 (USDC on Base, Solana, Polygon, Arbitrum, Monad, World Chain) and Remote MCP (200+ public sources, OpenData Shop).",
+    "published_at": "2026-12-25T21:44:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5c849ffd2bcda22103f7f8a1",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.679900+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sukrutkrdg",
+    "owner_url": "https://github.com/sukrutkrdg",
+    "url": "https://github.com/sukrutkrdg/402",
+    "title": "sukrutkrdg/402",
+    "evidence": "x402 Bazaar — pay-per-call APIs for AI agents on 16 chains (Base, Solana, Arbitrum, Ethereum, Optimism, BNB Chain, Polygon, Avalanche, Linea, Unichain, Sonic, Scroll, Berachain, World Chain, Robinhood, NEAR). 275+ services led by token-verdict and guarded safe-swap, USDC over x402.",
+    "published_at": "2026-12-25T21:55:40+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 2
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: marketplace, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0b333f25c8e41af6f8d9f62c",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T21:56:45.868722+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -20902,12 +21134,12 @@
   },
   {
     "source": "GitHub",
-    "handle": "@RubayetHasan1910003",
-    "owner_url": "https://github.com/RubayetHasan1910003",
-    "url": "https://github.com/RubayetHasan1910003/crypto-paper-sim",
-    "title": "RubayetHasan1910003/crypto-paper-sim",
-    "evidence": "Zero-dependency modular crypto paper-trading simulator (Binance Spot Momentum & Solana DEX Whale Copy)",
-    "published_at": "2026-12-25T16:34:55+00:00",
+    "handle": "@zaryptocode",
+    "owner_url": "https://github.com/zaryptocode",
+    "url": "https://github.com/zaryptocode/zar-devnet-metadata",
+    "title": "zaryptocode/zar-devnet-metadata",
+    "evidence": "Public static image and JSON for a valueless ZAR Solana Devnet branding demonstration only. No Mainnet, sale, or financial service.",
+    "published_at": "2026-12-25T21:31:37+00:00",
     "followers": null,
     "engagement": {
       "stars": 0,
@@ -20917,25 +21149,25 @@
     "reasons": [
       "Solana relevance",
       "Published within 24 hours",
-      "Product/build signals: dex",
+      "Product/build signals: mainnet",
       "Repository updated within 3 days",
       "Recently created repository",
       "Low-star early-stage repository"
     ],
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "843691b80aa4b2c5110b55a3",
-    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "id": "f3aa940d32c57bd8dda1d440",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
   {
     "source": "GitHub",
-    "handle": "@onlybugs05",
-    "owner_url": "https://github.com/onlybugs05",
-    "url": "https://github.com/onlybugs05/kits",
-    "title": "onlybugs05/kits",
-    "evidence": "Source-available Rust, Python & Solana Mobile starter kits (Hypernova, Lighter, SolSight, SolTerm TUI, Catalyst-X)",
-    "published_at": "2026-12-25T16:47:02+00:00",
+    "handle": "@Pro-Testing-420",
+    "owner_url": "https://github.com/Pro-Testing-420",
+    "url": "https://github.com/Pro-Testing-420/sentinel-solana-js-sdk-tests",
+    "title": "Pro-Testing-420/sentinel-solana-js-sdk-tests",
+    "evidence": "Test runs of the Sentinel Solana JS SDK. Not the package.",
+    "published_at": "2026-12-25T21:16:15+00:00",
     "followers": null,
     "engagement": {
       "stars": 0,
@@ -20945,14 +21177,68 @@
     "reasons": [
       "Solana relevance",
       "Published within 24 hours",
-      "Product/build signals: dex",
+      "Product/build signals: sdk",
       "Repository updated within 3 days",
       "Recently created repository",
       "Low-star early-stage repository"
     ],
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "a483921c16627fd81e8f6e9f",
-    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "id": "d6687e87d515c53d44405f2f",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@razedotbot",
+    "owner_url": "https://github.com/razedotbot",
+    "url": "https://github.com/razedotbot/trade-ui",
+    "title": "razedotbot/trade-ui",
+    "evidence": "Self-hosted trading terminal for the Raze API: launchpads, charts, swaps and a launch bundler on 9 chains. Wallets stay encrypted on your own machine.",
+    "published_at": "2026-12-25T21:45:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7e69389ff9eeb6f62c77ad94",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@builderz-labs",
+    "owner_url": "https://github.com/builderz-labs",
+    "url": "https://github.com/builderz-labs/builderz-xNFT-scaffold-next",
+    "title": "builderz-labs/builderz-xNFT-scaffold-next",
+    "evidence": "Builderz Solana xNFT Scaffold (Nextjs14, AppDir, Typescript, TailwindCSS, MaterialUI, web3.js)",
+    "published_at": "2026-12-25T21:41:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 24,
+      "forks": 6
+    },
+    "score": 54,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9abfe5283899a6dcbac3a8a8",
+    "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
