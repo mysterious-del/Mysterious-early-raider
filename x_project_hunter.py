@@ -317,7 +317,7 @@ def candidate(item, stats=None):
 
     handle = get_handle(item.get("url", ""))
     if not handle:
-        return None
+        return reject("missing_handle")
 
     evidence = clean(
         item.get("title", "") + " " + item.get("snippet", "")
