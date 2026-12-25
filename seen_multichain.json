@@ -4945,7 +4945,7 @@
     "repository": "https://github.com/Falken21/agentdrop"
   },
   "3f8f23a81febbfa778e2ae6d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.860092+00:00",
     "repository": "https://github.com/ayeshasheikh25/Web3_Drive"
   },
@@ -4955,7 +4955,7 @@
     "repository": "https://github.com/asueramor-jpg/agentboard"
   },
   "51ea56392de502d7f30d6b17": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-08T18:10:50.860106+00:00",
     "repository": "https://github.com/Trinity-Cosmic-Oracle/trinity-cosmic-oracle-js"
   },
@@ -4995,7 +4995,7 @@
     "repository": "https://github.com/michelerizzato81/midas-solana-observatory"
   },
   "06eaab95c1786149864698ff": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T03:44:30.352249+00:00",
     "repository": "https://github.com/ingot-fi/ingot"
   },
@@ -5010,7 +5010,7 @@
     "repository": "https://github.com/doydrop/gerak"
   },
   "1c63fd528db92edd44f6e368": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T03:44:30.352272+00:00",
     "repository": "https://github.com/gilbwert/solana-lowest-price-prediction"
   },
@@ -5020,12 +5020,12 @@
     "repository": "https://github.com/Hna-0644/oobe-autonomous-capital-agent"
   },
   "2902c2a5dd66606cd408426e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T03:44:30.352277+00:00",
     "repository": "https://github.com/h05meigames/sol-lowest-02"
   },
   "bf49d4b8a62bccee9e6ce191": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T03:44:30.352278+00:00",
     "repository": "https://github.com/mrmasudhafej-tech/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b"
   },
@@ -12080,7 +12080,7 @@
     "repository": "https://github.com/thegoodolbois/rug-proof-wallet"
   },
   "60ee55c782a26be647262b0b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-24T18:41:26.182995+00:00",
     "repository": "https://github.com/tukangfitnah/tinsel-rotation-hourly"
   },
@@ -12183,5 +12183,160 @@
     "sent": false,
     "first_seen_at": "2026-12-24T18:41:26.183060+00:00",
     "repository": "https://github.com/araxmarkets/docs"
+  },
+  "9789c7e1831f9f6fa45aba8e": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043414+00:00",
+    "repository": "https://github.com/testheroku000012-hub/sol-alpha-pullback-frey"
+  },
+  "dedb213f4f9f352ab4f28f5f": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043442+00:00",
+    "repository": "https://github.com/febry10/solana-1h-wave2-20261225"
+  },
+  "03f6ef98521ba263a047305a": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043446+00:00",
+    "repository": "https://github.com/sandytaztaz-hue/capitulation-ledger-72"
+  },
+  "a52ada5c4f3f24761ee1fd2c": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043449+00:00",
+    "repository": "https://github.com/qaz19qpl/solana-1h-bar-paper-20261224"
+  },
+  "3c5cf4df11fb54075253fe5a": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043452+00:00",
+    "repository": "https://github.com/FandeadAlter/u-bryanphan-solana-1h-bar-paper-e74995a9-entry"
+  },
+  "2abfe074252a901204d2d543": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043455+00:00",
+    "repository": "https://github.com/Ahs10086/solana-1h-bar-bot"
+  },
+  "292f3272c0bafdf51f1df047": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043458+00:00",
+    "repository": "https://github.com/Hellboys87/solana-1h-compression-breakout-20261225"
+  },
+  "0f82f027760ec939eafd066d": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043460+00:00",
+    "repository": "https://github.com/xsrazy/makefun-solana-1h-paper-3"
+  },
+  "d18f2235365fd2c3b201937b": {
+    "sent": true,
+    "first_seen_at": "2026-12-25T01:17:00.043463+00:00",
+    "repository": "https://github.com/Okeson453/MTIP-EFOS"
+  },
+  "e184605bb3558eaca992da25": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043466+00:00",
+    "repository": "https://github.com/fir09/makefun-hourly-sol-1225"
+  },
+  "a749839dd58d8cd38e14fc74": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043469+00:00",
+    "repository": "https://github.com/rixie712/clean-hourly-sol-dec25"
+  },
+  "453284e2070e954f3696c879": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043471+00:00",
+    "repository": "https://github.com/rixie712/solana-trend-gate-dec25"
+  },
+  "45e2271edea588d495185e77": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043473+00:00",
+    "repository": "https://github.com/sandytaztaz-hue/harbor-ledger-rotation"
+  },
+  "0c77ea45f7e9f311be2c1dd9": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043475+00:00",
+    "repository": "https://github.com/yuyan5319-crypto/makefun-u-bryanphan-solana-1h-bar-paper-e74995a9"
+  },
+  "e8a17861632f368ee1f8059a": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043478+00:00",
+    "repository": "https://github.com/Muelsyse-0721/solana-1h-wave2-1225"
+  },
+  "65ecd725e77ab09736c4229a": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043481+00:00",
+    "repository": "https://github.com/onKazuki/solana-washout-dip-e749"
+  },
+  "0c9cd8154c5a61181173ebb0": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043485+00:00",
+    "repository": "https://github.com/Rapisterr/u-bryanphan-solana-1h-bar-paper-e74995a9-entry1"
+  },
+  "677509510c434c88d6a95f7f": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043488+00:00",
+    "repository": "https://github.com/nobosslab/missing-source"
+  },
+  "dee810ed3ca7f191bd721350": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043492+00:00",
+    "repository": "https://github.com/Merovant/Merovant"
+  },
+  "85d755e5938dbe7bc48f73e1": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043495+00:00",
+    "repository": "https://github.com/Ekin-Kahraman/capstone-oracle"
+  },
+  "cd8c5b6065001b24b651dee2": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043499+00:00",
+    "repository": "https://github.com/Hamza-CS50/Cubi"
+  },
+  "5a77b0c3743fd428dbb78f0d": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043502+00:00",
+    "repository": "https://github.com/akshat1509-web/VeriFresh"
+  },
+  "2bdf88c247ed29ac5f9502ce": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043505+00:00",
+    "repository": "https://github.com/safetocall/wallet-connectors"
+  },
+  "5dc495c88e05305e8e3777a4": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043509+00:00",
+    "repository": "https://github.com/ppyne/ledger-vanity"
+  },
+  "b0282011f9dc3bfb00d82b53": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043511+00:00",
+    "repository": "https://github.com/kaizen-builds/afterdark"
+  },
+  "7407f1581b0448625c3e543f": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043514+00:00",
+    "repository": "https://github.com/sidecoo/firstcall"
+  },
+  "ab1785f3c675b4ac1ab188a5": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043518+00:00",
+    "repository": "https://github.com/sidecoo/zeckout"
+  },
+  "9daf9f4321931dcea748c2a4": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043521+00:00",
+    "repository": "https://github.com/sidecoo/callbook-exchange"
+  },
+  "c6170d27702faa208be235df": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043525+00:00",
+    "repository": "https://github.com/alt-research/eth-rattle"
+  },
+  "f9714ca808e48e863c9e52c3": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043528+00:00",
+    "repository": "https://github.com/Adityaraj-Gupta-JI/StaffLedger-DApp"
+  },
+  "9e2ca57f2c3ae3c9cb55cdcf": {
+    "sent": false,
+    "first_seen_at": "2026-12-25T01:17:00.043530+00:00",
+    "repository": "https://github.com/Ryanmitchell-web3/ethereum-wallet-demo"
   }
 }
