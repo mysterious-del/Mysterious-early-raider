@@ -19766,6 +19766,242 @@
   },
   {
     "source": "GitHub",
+    "handle": "@n9896027",
+    "owner_url": "https://github.com/n9896027",
+    "url": "https://github.com/n9896027/token-shield-mcp",
+    "title": "n9896027/token-shield-mcp",
+    "evidence": "Non-custodial Solana & Base token contract risk scanner and swap quote preview over Streamable HTTP MCP (free tools).",
+    "published_at": "2026-12-25T16:38:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "bdc8426714d8c710480b21cc",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:35.861461+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@claspero",
+    "owner_url": "https://github.com/claspero",
+    "url": "https://github.com/claspero/spero-verify",
+    "title": "claspero/spero-verify",
+    "evidence": "Check a Claspero batch or receipt without the web app. Claspero is an encrypted procurement protocol for robot training data on Solana. The tool reads Solana and does not send your files to a server.",
+    "published_at": "2026-12-25T16:29:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "02e1cc09ee6e27fa8fde64da",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.040230+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@claspero",
+    "owner_url": "https://github.com/claspero",
+    "url": "https://github.com/claspero/spero-core",
+    "title": "claspero/spero-core",
+    "evidence": "The code behind the Claspero app. Claspero is an encrypted procurement protocol for robot training data on Solana",
+    "published_at": "2026-12-25T16:24:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0c7c79956eddfa3fb6f4be55",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.212691+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@apexfaucet-hub",
+    "owner_url": "https://github.com/apexfaucet-hub",
+    "url": "https://github.com/apexfaucet-hub/apex-x402",
+    "title": "apexfaucet-hub/apex-x402",
+    "evidence": "Open-source x402 SDK, Browser EIP-3009 Wallet Engine, CLI & $0.001 OpenAI-compatible drop-in proxy for 495+ APEX APIs & 50,707 Bazaar APIs via Omega Gateway",
+    "published_at": "2026-12-25T16:42:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ce83158bcbfaa30cbd8679f8",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.400500+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@claspero",
+    "owner_url": "https://github.com/claspero",
+    "url": "https://github.com/claspero/spero-spec",
+    "title": "claspero/spero-spec",
+    "evidence": "The file formats of Claspero, an encrypted procurement protocol for robot training data on Solana.",
+    "published_at": "2026-12-25T16:30:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f352dbd8288e4a2a6024771d",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.616233+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@BenCraft-IO",
+    "owner_url": "https://github.com/BenCraft-IO",
+    "url": "https://github.com/BenCraft-IO/RugShield",
+    "title": "BenCraft-IO/RugShield",
+    "evidence": "RugShield DEX trade terminal and Telegram bot for Solana, BSC, Base and TON",
+    "published_at": "2026-12-25T16:51:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8605859f7b2a3472c0e506db",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.801756+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jimmyhype",
+    "owner_url": "https://github.com/jimmyhype",
+    "url": "https://github.com/jimmyhype/exitshield-agent-guardrails",
+    "title": "jimmyhype/exitshield-agent-guardrails",
+    "evidence": "On-chain Solana & Base token exit-risk auditor MCP & agent guardrails via x402 USDC.",
+    "published_at": "2026-12-25T16:36:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a88d6363c6e8cb18925cb76c",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.980943+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dahraf",
+    "owner_url": "https://github.com/dahraf",
+    "url": "https://github.com/dahraf/V4Seed",
+    "title": "dahraf/V4Seed",
+    "evidence": "Offline, open-source crypto wallet toolkit: find missing addresses, repair a recovery phrase, derive addresses and keys for 248 networks.",
+    "published_at": "2026-12-25T16:35:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f94cd1e7e39455d45fdc731e",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:37.175362+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -20661,6 +20897,62 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "e1bd82ddfd8f97f40cd90df8",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@RubayetHasan1910003",
+    "owner_url": "https://github.com/RubayetHasan1910003",
+    "url": "https://github.com/RubayetHasan1910003/crypto-paper-sim",
+    "title": "RubayetHasan1910003/crypto-paper-sim",
+    "evidence": "Zero-dependency modular crypto paper-trading simulator (Binance Spot Momentum & Solana DEX Whale Copy)",
+    "published_at": "2026-12-25T16:34:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "843691b80aa4b2c5110b55a3",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@onlybugs05",
+    "owner_url": "https://github.com/onlybugs05",
+    "url": "https://github.com/onlybugs05/kits",
+    "title": "onlybugs05/kits",
+    "evidence": "Source-available Rust, Python & Solana Mobile starter kits (Hypernova, Lighter, SolSight, SolTerm TUI, Catalyst-X)",
+    "published_at": "2026-12-25T16:47:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a483921c16627fd81e8f6e9f",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

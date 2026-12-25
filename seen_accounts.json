@@ -5941,5 +5941,83 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-25T09:30:35.166372+00:00"
+  },
+  "bdc8426714d8c710480b21cc": {
+    "url": "https://github.com/n9896027/token-shield-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:35.861461+00:00"
+  },
+  "02e1cc09ee6e27fa8fde64da": {
+    "url": "https://github.com/claspero/spero-verify",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.040230+00:00"
+  },
+  "0c7c79956eddfa3fb6f4be55": {
+    "url": "https://github.com/claspero/spero-core",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.212691+00:00"
+  },
+  "ce83158bcbfaa30cbd8679f8": {
+    "url": "https://github.com/apexfaucet-hub/apex-x402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.400500+00:00"
+  },
+  "f352dbd8288e4a2a6024771d": {
+    "url": "https://github.com/claspero/spero-spec",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.616233+00:00"
+  },
+  "8605859f7b2a3472c0e506db": {
+    "url": "https://github.com/BenCraft-IO/RugShield",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.801756+00:00"
+  },
+  "a88d6363c6e8cb18925cb76c": {
+    "url": "https://github.com/jimmyhype/exitshield-agent-guardrails",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:36.980943+00:00"
+  },
+  "f94cd1e7e39455d45fdc731e": {
+    "url": "https://github.com/dahraf/V4Seed",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T16:51:37.175362+00:00"
+  },
+  "843691b80aa4b2c5110b55a3": {
+    "url": "https://github.com/RubayetHasan1910003/crypto-paper-sim",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a483921c16627fd81e8f6e9f": {
+    "url": "https://github.com/onlybugs05/kits",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T16:51:35.347094+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
   }
 }
