@@ -560,7 +560,7 @@ def main():
             stats["non_x_results"] += 1
             continue
         stats["x_urls_extracted"] += 1
-        lead = candidate(item)
+        lead = candidate(item, stats)
         if lead:
             stats["qualified_candidates"] += 1
             key = lead["x_handle"].lower()
@@ -576,7 +576,7 @@ def main():
                 stats["non_x_results"] += 1
                 continue
             stats["x_urls_extracted"] += 1
-            lead = candidate(item)
+            lead = candidate(item, stats)
             if lead:
                 stats["qualified_candidates"] += 1
                 key = lead["x_handle"].lower()
