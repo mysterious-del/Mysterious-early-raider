@@ -5840,41 +5840,77 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:18.765080+00:00"
   },
   "05952f4df98f9f8f72b069fb": {
     "url": "https://github.com/mnemework/Mneme.work",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:18.934059+00:00"
   },
   "b9e34bbfc654ab3bdf2df5df": {
     "url": "https://github.com/legend-2134/neat-v2",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.099546+00:00"
   },
   "4d463d5bf33cceeec1803665": {
     "url": "https://github.com/RichGen69/rich-gang-os",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.250153+00:00"
   },
   "4ce4bdd5273882af296081b4": {
     "url": "https://github.com/Wolemp/0zsolana",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.397191+00:00"
   },
   "e1bd82ddfd8f97f40cd90df8": {
     "url": "https://github.com/ShinjukuStaition/shinjuku-sak-plugin",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "d5d8c5b6092a6839559db04e": {
+    "url": "https://github.com/ijgc1020/ultrathink-decision-desk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:18.551159+00:00"
+  },
+  "fdc34f74c81ac88e440b973d": {
+    "url": "https://github.com/JaeSwiftxyz/just-another-explorer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.564762+00:00"
+  },
+  "aa1378cc2d9e20704f999a7b": {
+    "url": "https://github.com/fir09/makefun-investor-pitch-1225",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.711351+00:00"
+  },
+  "f48abb88ae943e819cc12f6a": {
+    "url": "https://github.com/zynthlabsio/u-bryanphan-solana-1h-bar-paper-e74995a9-entry-codex",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }

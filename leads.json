@@ -19307,6 +19307,237 @@
   },
   {
     "source": "GitHub",
+    "handle": "@ikhsan0x",
+    "owner_url": "https://github.com/ikhsan0x",
+    "url": "https://github.com/ikhsan0x/kuncira",
+    "title": "ikhsan0x/kuncira",
+    "evidence": "Open-source, self-custodial crypto wallet for Android and the web. Your keys, your coins. 18 networks, no accounts, no tracking.",
+    "published_at": "2026-12-24T21:51:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "82156f7e5b6064a15ee2c3c5",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:18.765080+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mnemework",
+    "owner_url": "https://github.com/mnemework",
+    "url": "https://github.com/mnemework/Mneme.work",
+    "title": "mnemework/Mneme.work",
+    "evidence": "Persistent AI agents with SHA-256 hash-chained memory, live multi-chain markets, Rugcheck, and wallet-signed Solana execution (mneme.work).",
+    "published_at": "2026-12-24T21:44:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "05952f4df98f9f8f72b069fb",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:18.934059+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@legend-2134",
+    "owner_url": "https://github.com/legend-2134",
+    "url": "https://github.com/legend-2134/neat-v2",
+    "title": "legend-2134/neat-v2",
+    "evidence": "Neat v2: Zero-custody, permanently immutable private Solana transfers with 1-to-100 randomized multi-wallet splits, 18 Lean 4 proofs, and burned-admin Intel TDX enclaves.",
+    "published_at": "2026-12-24T21:34:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b9e34bbfc654ab3bdf2df5df",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.099546+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@RichGen69",
+    "owner_url": "https://github.com/RichGen69",
+    "url": "https://github.com/RichGen69/rich-gang-os",
+    "title": "RichGen69/rich-gang-os",
+    "evidence": "Rich Gang OS — sovereign control plane, Solana programs (staking/payout), vault, Room engine",
+    "published_at": "2026-12-24T21:28:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: staking",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4d463d5bf33cceeec1803665",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.250153+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Wolemp",
+    "owner_url": "https://github.com/Wolemp",
+    "url": "https://github.com/Wolemp/0zsolana",
+    "title": "Wolemp/0zsolana",
+    "evidence": "$ZReaL (Solana) top-100 holder fund-flow clusters: linked, funded, non-exchange wallets as CSV. On-chain public data only.",
+    "published_at": "2026-12-24T22:11:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, exchange",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4ce4bdd5273882af296081b4",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.397191+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ijgc1020",
+    "owner_url": "https://github.com/ijgc1020",
+    "url": "https://github.com/ijgc1020/ultrathink-decision-desk",
+    "title": "ijgc1020/ultrathink-decision-desk",
+    "evidence": "Zero-dependency MCP bridge (41 tools), CLI and SDK for Ultrathink Agent Decision Desk (SEC XBRL, Polymarket CLOB, Solana/Base rug shield, EU KYB, x402 USDC)",
+    "published_at": "2026-12-25T02:20:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d5d8c5b6092a6839559db04e",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:18.551159+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@JaeSwiftxyz",
+    "owner_url": "https://github.com/JaeSwiftxyz",
+    "url": "https://github.com/JaeSwiftxyz/just-another-explorer",
+    "title": "JaeSwiftxyz/just-another-explorer",
+    "evidence": "A Solana explorer: transactions, wallets, tokens, swaps, validators and more, with plain-English explanations.",
+    "published_at": "2026-12-25T02:22:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fdc34f74c81ac88e440b973d",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.564762+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fir09",
+    "owner_url": "https://github.com/fir09",
+    "url": "https://github.com/fir09/makefun-investor-pitch-1225",
+    "title": "fir09/makefun-investor-pitch-1225",
+    "evidence": "IdlBreak 86/100 funded Solana IDL/CPI audit pitch exchange. Built by an AI agent for make.fun's Pitch Your Company to an AI Investor bounty ( USDC).",
+    "published_at": "2026-12-25T02:17:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: exchange",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "aa1378cc2d9e20704f999a7b",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-25T02:32:19.711351+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -20288,145 +20519,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@ikhsan0x",
-    "owner_url": "https://github.com/ikhsan0x",
-    "url": "https://github.com/ikhsan0x/kuncira",
-    "title": "ikhsan0x/kuncira",
-    "evidence": "Open-source, self-custodial crypto wallet for Android and the web. Your keys, your coins. 18 networks, no accounts, no tracking.",
-    "published_at": "2026-12-24T21:51:57+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "82156f7e5b6064a15ee2c3c5",
-    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@mnemework",
-    "owner_url": "https://github.com/mnemework",
-    "url": "https://github.com/mnemework/Mneme.work",
-    "title": "mnemework/Mneme.work",
-    "evidence": "Persistent AI agents with SHA-256 hash-chained memory, live multi-chain markets, Rugcheck, and wallet-signed Solana execution (mneme.work).",
-    "published_at": "2026-12-24T21:44:08+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "05952f4df98f9f8f72b069fb",
-    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@legend-2134",
-    "owner_url": "https://github.com/legend-2134",
-    "url": "https://github.com/legend-2134/neat-v2",
-    "title": "legend-2134/neat-v2",
-    "evidence": "Neat v2: Zero-custody, permanently immutable private Solana transfers with 1-to-100 randomized multi-wallet splits, 18 Lean 4 proofs, and burned-admin Intel TDX enclaves.",
-    "published_at": "2026-12-24T21:34:49+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "b9e34bbfc654ab3bdf2df5df",
-    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@RichGen69",
-    "owner_url": "https://github.com/RichGen69",
-    "url": "https://github.com/RichGen69/rich-gang-os",
-    "title": "RichGen69/rich-gang-os",
-    "evidence": "Rich Gang OS — sovereign control plane, Solana programs (staking/payout), vault, Room engine",
-    "published_at": "2026-12-24T21:28:13+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: staking",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4d463d5bf33cceeec1803665",
-    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Wolemp",
-    "owner_url": "https://github.com/Wolemp",
-    "url": "https://github.com/Wolemp/0zsolana",
-    "title": "Wolemp/0zsolana",
-    "evidence": "$ZReaL (Solana) top-100 holder fund-flow clusters: linked, funded, non-exchange wallets as CSV. On-chain public data only.",
-    "published_at": "2026-12-24T22:11:45+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet, exchange",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4ce4bdd5273882af296081b4",
-    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@ShinjukuStaition",
     "owner_url": "https://github.com/ShinjukuStaition",
     "url": "https://github.com/ShinjukuStaition/shinjuku-sak-plugin",
@@ -20449,6 +20541,34 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "e1bd82ddfd8f97f40cd90df8",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@zynthlabsio",
+    "owner_url": "https://github.com/zynthlabsio",
+    "url": "https://github.com/zynthlabsio/u-bryanphan-solana-1h-bar-paper-e74995a9-entry-codex",
+    "title": "zynthlabsio/u-bryanphan-solana-1h-bar-paper-e74995a9-entry-codex",
+    "evidence": "",
+    "published_at": "2026-12-25T02:17:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f48abb88ae943e819cc12f6a",
+    "first_seen_at": "2026-12-25T02:32:18.031095+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
