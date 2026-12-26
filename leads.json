@@ -20695,6 +20695,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@ech2corrosionrrd",
+    "owner_url": "https://github.com/ech2corrosionrrd",
+    "url": "https://github.com/ech2corrosionrrd/w3ir-browser",
+    "title": "ech2corrosionrrd/w3ir-browser",
+    "evidence": "W3IR Browser — приватний браузер для Windows на Chromium (Electron): вбудований гаманець EVM і Solana з розбором підписів і симуляцією, захист від шахрайства, локальний ШІ-помічник, 6 мов (MIT)",
+    "published_at": "2026-12-19T18:45:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "653bc22a5b1f899ab3099e9b",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:53.056729+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jumpstreet25",
+    "owner_url": "https://github.com/jumpstreet25",
+    "url": "https://github.com/jumpstreet25/OnlyMonkes",
+    "title": "jumpstreet25/OnlyMonkes",
+    "evidence": "A messaging and All-In One App for Saga Monkes",
+    "published_at": "2026-12-19T18:44:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "423345f591e15dfd9ed3879a",
+    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:53.190551+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@carbium-sh",
+    "owner_url": "https://github.com/carbium-sh",
+    "url": "https://github.com/carbium-sh/carbium-go",
+    "title": "carbium-sh/carbium-go",
+    "evidence": "Carbium's Go module for Solana",
+    "published_at": "2026-12-20T00:53:42+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "76f31904cf6524e3ca673647",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:53.337903+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@DHOTNetworks",
+    "owner_url": "https://github.com/DHOTNetworks",
+    "url": "https://github.com/DHOTNetworks/zork-starter-lending",
+    "title": "DHOTNetworks/zork-starter-lending",
+    "evidence": "1-click starter template for Cross-Chain Lending protocols in Zork (EVM + Solana SBPF v3 + Z3 proofs)",
+    "published_at": "2026-12-26T15:13:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, lending",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "48dabf1e58552028cbf6009d",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.336684+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@XFuel-Lab",
+    "owner_url": "https://github.com/XFuel-Lab",
+    "url": "https://github.com/XFuel-Lab/chit402",
+    "title": "XFuel-Lab/chit402",
+    "evidence": "Chit402 by XFuel Lab LLC: who paid which call. A signed receipt on every paid x402 call, kept in a book you hold. Anyone can check a receipt without asking us.",
+    "published_at": "2026-12-26T15:30:54+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 2
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3734c01f8f67c71869540b54",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.476341+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thisisthewaye",
+    "owner_url": "https://github.com/thisisthewaye",
+    "url": "https://github.com/thisisthewaye/litmus",
+    "title": "thisisthewaye/litmus",
+    "evidence": "Litmus is a multi-chain wallet integrity checker (EVM, BTC, XRP, Tron, Solana) with live history checks, batch file upload, auto-synced SQLite threat intel, PDF reports, and optional LLM summaries.",
+    "published_at": "2026-12-26T15:19:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "375f1cc1cab728bc3b792e85",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.628352+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bridgehsu",
+    "owner_url": "https://github.com/bridgehsu",
+    "url": "https://github.com/bridgehsu/sol-tools",
+    "title": "bridgehsu/sol-tools",
+    "evidence": "Solana tool skills for solskills.com — one folder per tool, path-based lookup",
+    "published_at": "2026-12-26T15:08:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "14b7243bad66bd1d1cf8591c",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.766046+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@andrej-kolic",
+    "owner_url": "https://github.com/andrej-kolic",
+    "url": "https://github.com/andrej-kolic/seance",
+    "title": "andrej-kolic/seance",
+    "evidence": "A Solana wallet dashboard: see your tokens, NFTs and what each transaction sent or received, send SOL and tokens, or try the demo with no wallet installed",
+    "published_at": "2026-12-26T15:33:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, dashboard",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "747be4abf20996c8c15adf21",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.913443+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -20944,87 +21173,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "dc97efba408ec59d2f650940",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@ech2corrosionrrd",
-    "owner_url": "https://github.com/ech2corrosionrrd",
-    "url": "https://github.com/ech2corrosionrrd/w3ir-browser",
-    "title": "ech2corrosionrrd/w3ir-browser",
-    "evidence": "W3IR Browser — приватний браузер для Windows на Chromium (Electron): вбудований гаманець EVM і Solana з розбором підписів і симуляцією, захист від шахрайства, локальний ШІ-помічник, 6 мов (MIT)",
-    "published_at": "2026-12-19T18:45:02+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "653bc22a5b1f899ab3099e9b",
-    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@jumpstreet25",
-    "owner_url": "https://github.com/jumpstreet25",
-    "url": "https://github.com/jumpstreet25/OnlyMonkes",
-    "title": "jumpstreet25/OnlyMonkes",
-    "evidence": "A messaging and All-In One App for Saga Monkes",
-    "published_at": "2026-12-19T18:44:42+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "423345f591e15dfd9ed3879a",
-    "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@carbium-sh",
-    "owner_url": "https://github.com/carbium-sh",
-    "url": "https://github.com/carbium-sh/carbium-go",
-    "title": "carbium-sh/carbium-go",
-    "evidence": "Carbium's Go module for Solana",
-    "published_at": "2026-12-20T00:53:42+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "76f31904cf6524e3ca673647",
-    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -21663,6 +21811,33 @@
     "verification": "Indexed public X result. Confirm profile/post manually.",
     "id": "5b82538aeca095ad300ecc4b",
     "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@arbuthnot-eth",
+    "owner_url": "https://github.com/arbuthnot-eth",
+    "url": "https://github.com/arbuthnot-eth/passki",
+    "title": "arbuthnot-eth/passki",
+    "evidence": "Passkey wallet with one free name (you.passki.eth) across Sui, Ethereum, Base, Solana, Bitcoin and TRON — no seed phrase, optional ML-DSA-65 post-quantum signing, Sign in with Passki, ERC-5564 stealth.",
+    "published_at": "2026-12-26T15:40:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 3
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7341e2423349d9b5f8237632",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

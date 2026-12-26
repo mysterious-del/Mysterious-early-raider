@@ -4731,14 +4731,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:53.056729+00:00"
   },
   "423345f591e15dfd9ed3879a": {
     "url": "https://github.com/jumpstreet25/OnlyMonkes",
     "source": "GitHub",
     "first_seen_at": "2026-12-19T18:50:28.519572+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:53.190551+00:00"
   },
   "f029e7a63f370219185023a6": {
     "url": "https://github.com/0xNyk/solana-pq-readiness",
@@ -4809,7 +4811,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:53.337903+00:00"
   },
   "04e38acb3974a8ed17339a66": {
     "url": "https://github.com/carbium-sh/carbium-py",
@@ -6217,6 +6220,53 @@
     "source": "X search index",
     "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
     "score": 36,
+    "delivery_state": "PENDING"
+  },
+  "48dabf1e58552028cbf6009d": {
+    "url": "https://github.com/DHOTNetworks/zork-starter-lending",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.336684+00:00"
+  },
+  "3734c01f8f67c71869540b54": {
+    "url": "https://github.com/XFuel-Lab/chit402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.476341+00:00"
+  },
+  "375f1cc1cab728bc3b792e85": {
+    "url": "https://github.com/thisisthewaye/litmus",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.628352+00:00"
+  },
+  "14b7243bad66bd1d1cf8591c": {
+    "url": "https://github.com/bridgehsu/sol-tools",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.766046+00:00"
+  },
+  "747be4abf20996c8c15adf21": {
+    "url": "https://github.com/andrej-kolic/seance",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T15:40:52.913443+00:00"
+  },
+  "7341e2423349d9b5f8237632": {
+    "url": "https://github.com/arbuthnot-eth/passki",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
