@@ -20924,6 +20924,232 @@
   },
   {
     "source": "GitHub",
+    "handle": "@carbium-sh",
+    "owner_url": "https://github.com/carbium-sh",
+    "url": "https://github.com/carbium-sh/carbium-py",
+    "title": "carbium-sh/carbium-py",
+    "evidence": "Carbium's Python package for Solana",
+    "published_at": "2026-12-20T00:53:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "04e38acb3974a8ed17339a66",
+    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.187828+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@federal216",
+    "owner_url": "https://github.com/federal216",
+    "url": "https://github.com/federal216/decentralized-ai",
+    "title": "federal216/decentralized-ai",
+    "evidence": "Decentralized AI Mesh ($DEAIM) - Open-Source DePIN AI, CPU Rental & 3D Render Testnet on Solana Devnet",
+    "published_at": "2026-12-20T12:19:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1d50bb01148958ec3664573b",
+    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.345926+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@m-yusufuysal",
+    "owner_url": "https://github.com/m-yusufuysal",
+    "url": "https://github.com/m-yusufuysal/x402",
+    "title": "m-yusufuysal/x402",
+    "evidence": "59 x402 APIs & 42 Remote MCP tools across 7 EVM chains (Base, ETH, BSC, ARB, POL, OP, AVAX) + Solana. Token risk, honeypot audits, market-risk radar & 22 deposit rails.",
+    "published_at": "2026-12-20T17:12:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "23d443ec38c63ac28c9164da",
+    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.509005+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ItsNotAILABS",
+    "owner_url": "https://github.com/ItsNotAILABS",
+    "url": "https://github.com/ItsNotAILABS/Senda",
+    "title": "ItsNotAILABS/Senda",
+    "evidence": "The desk all wallets and  names on Solana and all chains. The wallet signs. Jupiter quotes. USDC pays.",
+    "published_at": "2026-12-20T23:26:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "980970e60774dfe6303167bc",
+    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.666791+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thenamespace",
+    "owner_url": "https://github.com/thenamespace",
+    "url": "https://github.com/thenamespace/namera",
+    "title": "thenamespace/namera",
+    "evidence": "Wallets for AI agents with permissions built in.",
+    "published_at": "2026-12-21T13:29:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0f4591c795798ff0512bcc54",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.824391+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@predgeAI",
+    "owner_url": "https://github.com/predgeAI",
+    "url": "https://github.com/predgeAI/predge-settle-watch",
+    "title": "predgeAI/predge-settle-watch",
+    "evidence": "Settle Watch: Android alerts and on-device verification for Polymarket settlement, with Solana Mobile Wallet Adapter receipts. Clock In hackathon.",
+    "published_at": "2026-12-21T13:20:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8014b9c7cb5bd6a8b234de32",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.987957+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@FerusApp",
+    "owner_url": "https://github.com/FerusApp",
+    "url": "https://github.com/FerusApp/ferus",
+    "title": "FerusApp/ferus",
+    "evidence": "Open source uncensored AI on Solana. One API for many open models, an SDK, an MCP server, a chat box for any site and the Solana program that pays per use.",
+    "published_at": "2026-12-26T19:38:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0eec2f768e8041a3575d85e1",
+    "first_seen_at": "2026-12-26T19:43:19.455538+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:19.866007+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@santy311",
+    "owner_url": "https://github.com/santy311",
+    "url": "https://github.com/santy311/swig-simulator",
+    "title": "santy311/swig-simulator",
+    "evidence": "See how Swig roles, permissions and limits work, on a local copy of Solana mainnet",
+    "published_at": "2026-12-26T19:23:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a49ecab3873c9477ce7d5263",
+    "first_seen_at": "2026-12-26T19:43:19.455538+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.036505+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -21178,114 +21404,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@carbium-sh",
-    "owner_url": "https://github.com/carbium-sh",
-    "url": "https://github.com/carbium-sh/carbium-py",
-    "title": "carbium-sh/carbium-py",
-    "evidence": "Carbium's Python package for Solana",
-    "published_at": "2026-12-20T00:53:39+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "04e38acb3974a8ed17339a66",
-    "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@federal216",
-    "owner_url": "https://github.com/federal216",
-    "url": "https://github.com/federal216/decentralized-ai",
-    "title": "federal216/decentralized-ai",
-    "evidence": "Decentralized AI Mesh ($DEAIM) - Open-Source DePIN AI, CPU Rental & 3D Render Testnet on Solana Devnet",
-    "published_at": "2026-12-20T12:19:22+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: testnet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "1d50bb01148958ec3664573b",
-    "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@m-yusufuysal",
-    "owner_url": "https://github.com/m-yusufuysal",
-    "url": "https://github.com/m-yusufuysal/x402",
-    "title": "m-yusufuysal/x402",
-    "evidence": "59 x402 APIs & 42 Remote MCP tools across 7 EVM chains (Base, ETH, BSC, ARB, POL, OP, AVAX) + Solana. Token risk, honeypot audits, market-risk radar & 22 deposit rails.",
-    "published_at": "2026-12-20T17:12:05+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 1
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "23d443ec38c63ac28c9164da",
-    "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@ItsNotAILABS",
-    "owner_url": "https://github.com/ItsNotAILABS",
-    "url": "https://github.com/ItsNotAILABS/Senda",
-    "title": "ItsNotAILABS/Senda",
-    "evidence": "The desk all wallets and  names on Solana and all chains. The wallet signs. Jupiter quotes. USDC pays.",
-    "published_at": "2026-12-20T23:26:14+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 1
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "980970e60774dfe6303167bc",
-    "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@orrery-node",
     "owner_url": "https://github.com/orrery-node",
     "url": "https://github.com/orrery-node/orrery",
@@ -21307,60 +21425,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "2ac6cf89f44800eb5b1306f8",
     "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@thenamespace",
-    "owner_url": "https://github.com/thenamespace",
-    "url": "https://github.com/thenamespace/namera",
-    "title": "thenamespace/namera",
-    "evidence": "Wallets for AI agents with permissions built in.",
-    "published_at": "2026-12-21T13:29:00+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 1
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "0f4591c795798ff0512bcc54",
-    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@predgeAI",
-    "owner_url": "https://github.com/predgeAI",
-    "url": "https://github.com/predgeAI/predge-settle-watch",
-    "title": "predgeAI/predge-settle-watch",
-    "evidence": "Settle Watch: Android alerts and on-device verification for Polymarket settlement, with Solana Mobile Wallet Adapter receipts. Clock In hackathon.",
-    "published_at": "2026-12-21T13:20:51+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8014b9c7cb5bd6a8b234de32",
-    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },

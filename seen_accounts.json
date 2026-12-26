@@ -4819,7 +4819,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-20T00:55:36.498283+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.187828+00:00"
   },
   "12f75f94252c96cd1b454017": {
     "url": "https://github.com/dabasedone1/herd-protocol",
@@ -4914,7 +4915,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-20T12:22:16.534752+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.345926+00:00"
   },
   "28cc7c18b53ad4bfcf1471f2": {
     "url": "https://github.com/pryzm-labs/validator-ledger",
@@ -4945,7 +4947,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-20T17:29:57.093367+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.509005+00:00"
   },
   "897a319b23fd20a38fad750c": {
     "url": "https://github.com/Bowlana/protocol",
@@ -5016,7 +5019,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-20T23:52:23.041526+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.666791+00:00"
   },
   "dd79eb7e476d951fb7dfe735": {
     "url": "https://github.com/rebasedag/rebase-protocol",
@@ -5158,14 +5162,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.824391+00:00"
   },
   "8014b9c7cb5bd6a8b234de32": {
     "url": "https://github.com/predgeAI/predge-settle-watch",
     "source": "GitHub",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.987957+00:00"
   },
   "1f60693f73e37e3200a196bc": {
     "url": "https://github.com/masterputra169/MasterMint",
@@ -6268,5 +6274,21 @@
     "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "0eec2f768e8041a3575d85e1": {
+    "url": "https://github.com/FerusApp/ferus",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T19:43:19.455538+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:19.866007+00:00"
+  },
+  "a49ecab3873c9477ce7d5263": {
+    "url": "https://github.com/santy311/swig-simulator",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T19:43:19.455538+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T19:43:20.036505+00:00"
   }
 }
