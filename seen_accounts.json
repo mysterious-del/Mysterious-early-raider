@@ -6075,27 +6075,112 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:10.112504+00:00"
   },
   "d6687e87d515c53d44405f2f": {
     "url": "https://github.com/Pro-Testing-420/sentinel-solana-js-sdk-tests",
     "source": "GitHub",
     "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:10.248498+00:00"
   },
   "7e69389ff9eeb6f62c77ad94": {
     "url": "https://github.com/razedotbot/trade-ui",
     "source": "GitHub",
     "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:10.393454+00:00"
   },
   "9abfe5283899a6dcbac3a8a8": {
     "url": "https://github.com/builderz-labs/builderz-xNFT-scaffold-next",
     "source": "GitHub",
     "first_seen_at": "2026-12-25T21:56:44.622343+00:00",
     "score": 54,
+    "delivery_state": "PENDING"
+  },
+  "80597d8b3060b224be9e4285": {
+    "url": "https://github.com/adityawirawan002/defi-agent-tools-py",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:09.351566+00:00"
+  },
+  "6a2547e0d8093f037a179998": {
+    "url": "https://github.com/adityawirawan002/defi-agent-tools",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:09.491227+00:00"
+  },
+  "a3a44a4dd73c0b8bdb42dbdb": {
+    "url": "https://github.com/staccDOTsol/toro-protocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:09.653784+00:00"
+  },
+  "e8200f072696072d2c14379d": {
+    "url": "https://github.com/emotionoximagine/uubglv",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:09.805094+00:00"
+  },
+  "e6e2a0ee64989078dd0dcdcf": {
+    "url": "https://github.com/dadiengalfred/rift-relics",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T02:19:09.946148+00:00"
+  },
+  "f04f11d0af4164e0390660e1": {
+    "url": "https://github.com/ahmdrbyt425-code/bot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8978edbea316c99853f23757": {
+    "url": "https://github.com/CrossProductionSense/dgmtbp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "42085dfa1d334d7b33a11523": {
+    "url": "https://github.com/Arif201501/washout-tide-ledger",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a0ef25a572fa239e56fdfc4b": {
+    "url": "https://github.com/Forcechelocate/ciktcy",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "315ae40ab3c6bbb853e0b3ed": {
+    "url": "https://github.com/Deep-Liquidity/jupiter-adapter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e70c329ccb6c4e4598ca7724": {
+    "url": "https://github.com/dadiengalfred/solana-intel-agent",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
