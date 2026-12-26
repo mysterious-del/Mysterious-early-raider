@@ -5205,7 +5205,7 @@
     "repository": "https://github.com/kamwithak/keystone-keeper"
   },
   "d352c229f42a6c168a71240c": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475838+00:00",
     "repository": "https://github.com/francoperezio/veredicto"
   },
@@ -5215,7 +5215,7 @@
     "repository": "https://github.com/kailas00/EnerChain-Decentralized-Solar-Investment---IoT-Based-Energy-Tokenization-Platform"
   },
   "f23423c938c3ec5950c55a52": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475849+00:00",
     "repository": "https://github.com/markeljan/longtail"
   },
@@ -5225,7 +5225,7 @@
     "repository": "https://github.com/lovgolf/solana-copytrade-wallet-grader"
   },
   "f6bfe45e851bdc49929eb35d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475856+00:00",
     "repository": "https://github.com/fayzliaqat/ChargePool"
   },
@@ -5265,7 +5265,7 @@
     "repository": "https://github.com/petermunachi/grotinz-hackathon"
   },
   "49a9f51ec18c01f42e45ad81": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475886+00:00",
     "repository": "https://github.com/milobooke/arbitrum-bridge-transactions-prototype"
   },
@@ -5285,12 +5285,12 @@
     "repository": "https://github.com/P-Hasan/Academic-Trust-Chain"
   },
   "f4f6386c154d221eec8d4276": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475901+00:00",
     "repository": "https://github.com/tab-credit/agent-id"
   },
   "4a02fe92b4cecab9dd9b4394": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475904+00:00",
     "repository": "https://github.com/kaverimeshram/flip"
   },
@@ -12873,5 +12873,225 @@
     "sent": false,
     "first_seen_at": "2026-12-26T01:06:45.732054+00:00",
     "repository": "https://github.com/sepioraxyz/sepiora"
+  },
+  "7e50c795da8ddb9ec6c7e8fa": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230171+00:00",
+    "repository": "https://github.com/bitcoin-hyper-net/bitcoin-hyper-net.github.io"
+  },
+  "9c9a23f04e7a413d66c0037e": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230199+00:00",
+    "repository": "https://github.com/testheroku000012-hub/sol1h-frey-20261226"
+  },
+  "afe821e9a4de2dac187b5722": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230205+00:00",
+    "repository": "https://github.com/muskabc/solana-1h-bar-paper-sprint"
+  },
+  "fb833d302e32cfd3202cd7e5": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230207+00:00",
+    "repository": "https://github.com/plm34554a/solana-bar-paper-dec26"
+  },
+  "e510ec21a0eff2e46c0a58a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230211+00:00",
+    "repository": "https://github.com/qaz19qpl/solana-1h-bar-paper-20261226"
+  },
+  "65f1c266d2451dbbb73aec9b": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230214+00:00",
+    "repository": "https://github.com/choterry77777-ux/slipbell"
+  },
+  "7717cdc68dc06806fbdfa8d0": {
+    "sent": true,
+    "first_seen_at": "2026-12-26T09:48:11.230216+00:00",
+    "repository": "https://github.com/akibaratakusei520-source/solana-1h-paper-1226"
+  },
+  "29704136ac87a3071aae837a": {
+    "sent": true,
+    "first_seen_at": "2026-12-26T09:48:11.230218+00:00",
+    "repository": "https://github.com/akibaratakusei520-source/hourly-solana-bot-1226"
+  },
+  "65e58fbcd505e9501434e149": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230221+00:00",
+    "repository": "https://github.com/rismzz/u-bryanphan-solana-1h-bar-paper-00ada55c"
+  },
+  "6e0c3fb158630e4c2aec09bf": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230223+00:00",
+    "repository": "https://github.com/bede328/solana-1h-dipharvest-00ada55c"
+  },
+  "05088da95c66fb964799a495": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230226+00:00",
+    "repository": "https://github.com/yappp4/solana-1h-paper-20261226-1630-yapp"
+  },
+  "94822fc15d32d4477f151c22": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230227+00:00",
+    "repository": "https://github.com/tronolllanj-creator/u-bryanphan-solana-1h-bar-paper-00ada55c"
+  },
+  "97db36677712188bc8568a4a": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230230+00:00",
+    "repository": "https://github.com/zqzqzq68/solana-1h-momentum-paper"
+  },
+  "28314847f3cb358da04efd2f": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230249+00:00",
+    "repository": "https://github.com/rokhill/lightrank"
+  },
+  "1708a569fe4611a06b1ab9b6": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230252+00:00",
+    "repository": "https://github.com/alexnababan4/solana-1h-sprint-dec26"
+  },
+  "46e5f13bb4c95e6b79a0c86c": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230256+00:00",
+    "repository": "https://github.com/riniprinces/u-bryanphan-solana-1h-bar-paper-00ada55c-entry"
+  },
+  "0d63d33ca7664ce1b0c0a0b4": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230260+00:00",
+    "repository": "https://github.com/clealove4396/makefun-hourly-solana-dec26"
+  },
+  "7a02d7807655281b82edb979": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230264+00:00",
+    "repository": "https://github.com/Gading123-alt/solana-washout-dec26-paper"
+  },
+  "abdf504558a851f094d291fe": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230266+00:00",
+    "repository": "https://github.com/anshuldikshit9/VerdiLedger"
+  },
+  "a14b8902594ee01a2c4e1dfb": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230269+00:00",
+    "repository": "https://github.com/letschatua-source/veildesk"
+  },
+  "9223513236a715c7743ffd27": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230273+00:00",
+    "repository": "https://github.com/jp979690/two-drops-dec26pm"
+  },
+  "9e5f18dc32733936ef4409a2": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230275+00:00",
+    "repository": "https://github.com/JimmyNguyen03/morpho-utilization"
+  },
+  "5bac1e522a597ae15c96ffe5": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230277+00:00",
+    "repository": "https://github.com/baijl9924/rp-health-watch"
+  },
+  "8d6930bc9dadf29d060fab13": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230280+00:00",
+    "repository": "https://github.com/NEPORA/nepora"
+  },
+  "4f4a2200048648f872072ea7": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230282+00:00",
+    "repository": "https://github.com/baijl9924/lido-withdrawal-csm-watch"
+  },
+  "1a98dbcc494421f113cf860d": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230284+00:00",
+    "repository": "https://github.com/kaiserZcucu/ArbitrumElite"
+  },
+  "540f7f135cf54c05fcf3174b": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230286+00:00",
+    "repository": "https://github.com/chenyiheng162-byte/passhat"
+  },
+  "b56e1ea6812378264bc172ee": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230289+00:00",
+    "repository": "https://github.com/xianwen/flickwallet"
+  },
+  "8754e8f1129a4e453ded8ef1": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230291+00:00",
+    "repository": "https://github.com/migelmark1-bit/AeroChain-KMS"
+  },
+  "a8c35abe948ceddecf7cc8f8": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230293+00:00",
+    "repository": "https://github.com/Forcechelocate/npvvnp"
+  },
+  "413a4ac107f8b906b4fe67f1": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230296+00:00",
+    "repository": "https://github.com/huntersenseirope/wlijjw"
+  },
+  "558a659e4c8d6e0829a1d1e4": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230298+00:00",
+    "repository": "https://github.com/ya5ir-dev/signershield"
+  },
+  "2ab3f264dbb6f2d2bca4b523": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230301+00:00",
+    "repository": "https://github.com/BuildAIWorld/paper-agent-token"
+  },
+  "7254eec2cb61d87085bfde3e": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230304+00:00",
+    "repository": "https://github.com/WPPlugins/sudopay-crypto-payments-for-woocommerce"
+  },
+  "649239860830dd08b7f9dafb": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230307+00:00",
+    "repository": "https://github.com/block-cube-lib/muse-hookbridge"
+  },
+  "6673cc72331969fa89159f8f": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230309+00:00",
+    "repository": "https://github.com/waihungho/private-loan-covenant"
+  },
+  "ec1dfe19002024508b47859b": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230312+00:00",
+    "repository": "https://github.com/packsaviorcleanse/rohgui"
+  },
+  "aaede0074b94a106e9d3536a": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230314+00:00",
+    "repository": "https://github.com/tlf2232003-lgtm/l2-exit"
+  },
+  "6408f3f2f77d041dd2d62e12": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230315+00:00",
+    "repository": "https://github.com/edenyonatan/offtarget-conformal-qsar-audit"
+  },
+  "51c423a6ed3f2a4d1bf7494b": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230318+00:00",
+    "repository": "https://github.com/BrandonDucar/snapreceipt"
+  },
+  "cf197a39f3ae8c1d46ad27fe": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230320+00:00",
+    "repository": "https://github.com/IDN-Network/idn-sdk"
+  },
+  "d229d98d535210e9bc592acc": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230322+00:00",
+    "repository": "https://github.com/thenamespace/awakened-kit"
+  },
+  "68509a451d8f57714a0280b7": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230325+00:00",
+    "repository": "https://github.com/ButterflyDive/eotkoi"
+  },
+  "df1243af1baf574ad499804b": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T09:48:11.230327+00:00",
+    "repository": "https://github.com/ConvergeStorekeeper/gowqrp"
   }
 }
