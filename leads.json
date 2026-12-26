@@ -21150,6 +21150,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@masterputra169",
+    "owner_url": "https://github.com/masterputra169",
+    "url": "https://github.com/masterputra169/MasterMint",
+    "title": "masterputra169/MasterMint",
+    "evidence": "100% pure-Rust multi-chain NFT minting suite (EVM, Solana, Bitcoin Ordinals) with desktop GUI, CLI, MCP AI-agent server, dry-run simulation, and MEV/gas-war tooling.",
+    "published_at": "2026-12-21T13:12:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1f60693f73e37e3200a196bc",
+    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.851605+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@SanderMuller",
+    "owner_url": "https://github.com/SanderMuller",
+    "url": "https://github.com/SanderMuller/solana-php-sdk",
+    "title": "SanderMuller/solana-php-sdk",
+    "evidence": "PHP SDK for Solana: keypairs, transactions, RPC and WebSocket client, and program bindings",
+    "published_at": "2026-12-22T10:42:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9d836b8a72aa8561f2e039ec",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:19.107627+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@elsoul",
+    "owner_url": "https://github.com/elsoul",
+    "url": "https://github.com/elsoul/erpc-sdk",
+    "title": "elsoul/erpc-sdk",
+    "evidence": "The Multichain SDK for Developers and AI Agents.",
+    "published_at": "2026-12-22T10:37:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8ebfff6aee6bf5d7ac24d31b",
+    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:19.322964+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nojeans",
+    "owner_url": "https://github.com/nojeans",
+    "url": "https://github.com/nojeans/poolproof-mcp",
+    "title": "nojeans/poolproof-mcp",
+    "evidence": "MCP server for Poolproof - 16 DeFi/Solana verification checks & open-web/domain utilities with optional x402 Base USDC auto-pay",
+    "published_at": "2026-12-26T22:17:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c26451120cef7aaaaee1cd59",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:17.713767+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@beautyofhelin",
+    "owner_url": "https://github.com/beautyofhelin",
+    "url": "https://github.com/beautyofhelin/percolator-watch",
+    "title": "beautyofhelin/percolator-watch",
+    "evidence": "Read-only live tracker for Percolator bug bounty round 17 on Solana mainnet: the DEX USDC vault, the burned upgrade keys of all five programs, the prize accounts, and what the Lean proofs cover and assume.",
+    "published_at": "2026-12-26T22:48:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dcee93f8e7ba42c6d7abc9ba",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:17.953097+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nbslildee-netizen",
+    "owner_url": "https://github.com/nbslildee-netizen",
+    "url": "https://github.com/nbslildee-netizen/CryptoFans1",
+    "title": "nbslildee-netizen/CryptoFans1",
+    "evidence": "CryptoFans creator subscriptions, livestreaming, Solana payments, virtual gifts, and creator tools.",
+    "published_at": "2026-12-26T22:51:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1b593b9aba0575b4d57b361c",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.174948+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@BitStronghold",
+    "owner_url": "https://github.com/BitStronghold",
+    "url": "https://github.com/BitStronghold/ai-crypto-wallet-finder",
+    "title": "BitStronghold/ai-crypto-wallet-finder",
+    "evidence": "AI Crypto Wallet Finder — An AI-powered platform for discovering, scanning, and analyzing cryptocurrency wallets across Bitcoin, Ethereum, and Solana networks. Identifies wallet activity, tracks balances, and transforms blockchain data into actionable financial insights.",
+    "published_at": "2026-12-26T22:46:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "012de17781db5d8e5e767ec8",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.381203+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@satohubai",
+    "owner_url": "https://github.com/satohubai",
+    "url": "https://github.com/satohubai/sato-agent",
+    "title": "satohubai/sato-agent",
+    "evidence": "⬡ Sato Agent: the onchain agent kit from Sato Hub. One install gives any AI agent its own wallet, swaps, Hyperliquid perps, x402 payments and purchases, inside spending limits its owner sets. CLI, MCP server and Python. No token. MIT.",
+    "published_at": "2026-12-26T22:53:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 3,
+      "forks": 2
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8f23089f96a5a8d4ee770feb",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.631789+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -21425,87 +21654,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "2ac6cf89f44800eb5b1306f8",
     "first_seen_at": "2026-12-21T05:33:06.046222+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@masterputra169",
-    "owner_url": "https://github.com/masterputra169",
-    "url": "https://github.com/masterputra169/MasterMint",
-    "title": "masterputra169/MasterMint",
-    "evidence": "100% pure-Rust multi-chain NFT minting suite (EVM, Solana, Bitcoin Ordinals) with desktop GUI, CLI, MCP AI-agent server, dry-run simulation, and MEV/gas-war tooling.",
-    "published_at": "2026-12-21T13:12:51+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "1f60693f73e37e3200a196bc",
-    "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@SanderMuller",
-    "owner_url": "https://github.com/SanderMuller",
-    "url": "https://github.com/SanderMuller/solana-php-sdk",
-    "title": "SanderMuller/solana-php-sdk",
-    "evidence": "PHP SDK for Solana: keypairs, transactions, RPC and WebSocket client, and program bindings",
-    "published_at": "2026-12-22T10:42:02+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "9d836b8a72aa8561f2e039ec",
-    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@elsoul",
-    "owner_url": "https://github.com/elsoul",
-    "url": "https://github.com/elsoul/erpc-sdk",
-    "title": "elsoul/erpc-sdk",
-    "evidence": "The Multichain SDK for Developers and AI Agents.",
-    "published_at": "2026-12-22T10:37:04+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 2,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8ebfff6aee6bf5d7ac24d31b",
-    "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -21902,6 +22050,33 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "7341e2423349d9b5f8237632",
     "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@MFTTT11",
+    "owner_url": "https://github.com/MFTTT11",
+    "url": "https://github.com/MFTTT11/wallet-guard",
+    "title": "MFTTT11/wallet-guard",
+    "evidence": "Read-only EVM & Solana wallet safety scanner (CLI, GitHub Action, SARIF 2.1.0, and zero-dependency browser tool)",
+    "published_at": "2026-12-26T22:48:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "454b3689cdc7319370607b97",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

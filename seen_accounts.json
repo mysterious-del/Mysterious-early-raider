@@ -5178,7 +5178,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-21T13:32:54.895014+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.851605+00:00"
   },
   "c42655f555f8e27dd7adc5d5": {
     "url": "https://github.com/Onchain-Matrix/matrix-platform",
@@ -5321,14 +5322,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:19.107627+00:00"
   },
   "8ebfff6aee6bf5d7ac24d31b": {
     "url": "https://github.com/elsoul/erpc-sdk",
     "source": "GitHub",
     "first_seen_at": "2026-12-22T10:48:32.126089+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:19.322964+00:00"
   },
   "7edc935b4ab2317120066bcb": {
     "url": "https://github.com/omnipair/dusk",
@@ -6290,5 +6293,52 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-26T19:43:20.036505+00:00"
+  },
+  "c26451120cef7aaaaee1cd59": {
+    "url": "https://github.com/nojeans/poolproof-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:17.713767+00:00"
+  },
+  "dcee93f8e7ba42c6d7abc9ba": {
+    "url": "https://github.com/beautyofhelin/percolator-watch",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:17.953097+00:00"
+  },
+  "1b593b9aba0575b4d57b361c": {
+    "url": "https://github.com/nbslildee-netizen/CryptoFans1",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.174948+00:00"
+  },
+  "012de17781db5d8e5e767ec8": {
+    "url": "https://github.com/BitStronghold/ai-crypto-wallet-finder",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.381203+00:00"
+  },
+  "8f23089f96a5a8d4ee770feb": {
+    "url": "https://github.com/satohubai/sato-agent",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T23:01:18.631789+00:00"
+  },
+  "454b3689cdc7319370607b97": {
+    "url": "https://github.com/MFTTT11/wallet-guard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }
