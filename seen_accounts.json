@@ -4635,7 +4635,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:55.037272+00:00"
   },
   "f64ff0b9b79a121385124e43": {
     "url": "https://github.com/AhaWissenschaft/longtail-solana-sentinel",
@@ -6146,41 +6147,76 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:53.970068+00:00"
   },
   "8978edbea316c99853f23757": {
     "url": "https://github.com/CrossProductionSense/dgmtbp",
     "source": "GitHub",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.137299+00:00"
   },
   "42085dfa1d334d7b33a11523": {
     "url": "https://github.com/Arif201501/washout-tide-ledger",
     "source": "GitHub",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.290948+00:00"
   },
   "a0ef25a572fa239e56fdfc4b": {
     "url": "https://github.com/Forcechelocate/ciktcy",
     "source": "GitHub",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.439951+00:00"
   },
   "315ae40ab3c6bbb853e0b3ed": {
     "url": "https://github.com/Deep-Liquidity/jupiter-adapter",
     "source": "GitHub",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.586993+00:00"
   },
   "e70c329ccb6c4e4598ca7724": {
     "url": "https://github.com/dadiengalfred/solana-intel-agent",
     "source": "GitHub",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "e8330b2ad526e0c6d2991a47": {
+    "url": "https://github.com/Trustnoone-cell/KOL-accountability-tracker-",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.750547+00:00"
+  },
+  "12444ca9bd76f38c8c883d4c": {
+    "url": "https://github.com/grahamaine/Solana-Devnet-December",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.891071+00:00"
+  },
+  "d87f89ba7951ac543dc88736": {
+    "url": "https://github.com/simon4040/tailfolio",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "5b82538aeca095ad300ecc4b": {
+    "url": "https://x.com/solana_devs",
+    "source": "X search index",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "score": 36,
     "delivery_state": "PENDING"
   }
 }

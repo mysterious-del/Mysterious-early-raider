@@ -20466,6 +20466,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@SolixDB",
+    "owner_url": "https://github.com/SolixDB",
+    "url": "https://github.com/SolixDB/app",
+    "title": "SolixDB/app",
+    "evidence": "Website for SolixDB, the open-source Rust data layer for blockchains, now on Stellar: landing page and pitch.",
+    "published_at": "2026-12-19T08:12:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2246b7fc8f9df0c98fa2f653",
+    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:55.037272+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ahmdrbyt425-code",
+    "owner_url": "https://github.com/ahmdrbyt425-code",
+    "url": "https://github.com/ahmdrbyt425-code/bot",
+    "title": "ahmdrbyt425-code/bot",
+    "evidence": "Solana trading dashboard with paper mode and Render deployment configuration",
+    "published_at": "2026-12-26T02:18:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f04f11d0af4164e0390660e1",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:53.970068+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@CrossProductionSense",
+    "owner_url": "https://github.com/CrossProductionSense",
+    "url": "https://github.com/CrossProductionSense/dgmtbp",
+    "title": "CrossProductionSense/dgmtbp",
+    "evidence": "Solana Devnet meme-token trading playground with a local AMM simulator · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-26T02:10:16+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: product",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8978edbea316c99853f23757",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.137299+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Arif201501",
+    "owner_url": "https://github.com/Arif201501",
+    "url": "https://github.com/Arif201501/washout-tide-ledger",
+    "title": "Arif201501/washout-tide-ledger",
+    "evidence": "Deterministic paper bot for make.fun solana-bars-1h: capitulation rotation + beta sleeve + idle-cash rider",
+    "published_at": "2026-12-26T01:51:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: beta",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "42085dfa1d334d7b33a11523",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.290948+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Forcechelocate",
+    "owner_url": "https://github.com/Forcechelocate",
+    "url": "https://github.com/Forcechelocate/ciktcy",
+    "title": "Forcechelocate/ciktcy",
+    "evidence": "For Solana trading and all activities in testnet/devnet · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-26T01:39:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a0ef25a572fa239e56fdfc4b",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.439951+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Deep-Liquidity",
+    "owner_url": "https://github.com/Deep-Liquidity",
+    "url": "https://github.com/Deep-Liquidity/jupiter-adapter",
+    "title": "Deep-Liquidity/jupiter-adapter",
+    "evidence": "Jupiter AMM interface adapter for DeepSwap, the constant-product AMM of the DEEP launchpad on Solana",
+    "published_at": "2026-12-26T02:08:59+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex, product",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "315ae40ab3c6bbb853e0b3ed",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.586993+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Trustnoone-cell",
+    "owner_url": "https://github.com/Trustnoone-cell",
+    "url": "https://github.com/Trustnoone-cell/KOL-accountability-tracker-",
+    "title": "Trustnoone-cell/KOL-accountability-tracker-",
+    "evidence": "Open-source Solana & pump.fun KOL tracker with live wallet lookups, interactive coin graphs, and on-chain receipts.",
+    "published_at": "2026-12-26T08:57:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e8330b2ad526e0c6d2991a47",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.750547+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@grahamaine",
+    "owner_url": "https://github.com/grahamaine",
+    "url": "https://github.com/grahamaine/Solana-Devnet-December",
+    "title": "grahamaine/Solana-Devnet-December",
+    "evidence": "Anchor Dapp on credits",
+    "published_at": "2026-12-26T09:00:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dapp, app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "12444ca9bd76f38c8c883d4c",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-26T09:04:54.891071+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -20715,33 +20944,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "dc97efba408ec59d2f650940",
     "first_seen_at": "2026-12-16T12:53:46.290490+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@SolixDB",
-    "owner_url": "https://github.com/SolixDB",
-    "url": "https://github.com/SolixDB/app",
-    "title": "SolixDB/app",
-    "evidence": "Website for SolixDB, the open-source Rust data layer for blockchains, now on Stellar: landing page and pitch.",
-    "published_at": "2026-12-19T08:12:08+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 1
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "2246b7fc8f9df0c98fa2f653",
-    "first_seen_at": "2026-12-19T08:36:29.812597+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -21392,145 +21594,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@ahmdrbyt425-code",
-    "owner_url": "https://github.com/ahmdrbyt425-code",
-    "url": "https://github.com/ahmdrbyt425-code/bot",
-    "title": "ahmdrbyt425-code/bot",
-    "evidence": "Solana trading dashboard with paper mode and Render deployment configuration",
-    "published_at": "2026-12-26T02:18:05+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dashboard",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "f04f11d0af4164e0390660e1",
-    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@CrossProductionSense",
-    "owner_url": "https://github.com/CrossProductionSense",
-    "url": "https://github.com/CrossProductionSense/dgmtbp",
-    "title": "CrossProductionSense/dgmtbp",
-    "evidence": "Solana Devnet meme-token trading playground with a local AMM simulator · 📡 https://194-242-56-10.sslip.io/m/gh",
-    "published_at": "2026-12-26T02:10:16+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: product",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8978edbea316c99853f23757",
-    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Arif201501",
-    "owner_url": "https://github.com/Arif201501",
-    "url": "https://github.com/Arif201501/washout-tide-ledger",
-    "title": "Arif201501/washout-tide-ledger",
-    "evidence": "Deterministic paper bot for make.fun solana-bars-1h: capitulation rotation + beta sleeve + idle-cash rider",
-    "published_at": "2026-12-26T01:51:25+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: beta",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "42085dfa1d334d7b33a11523",
-    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Forcechelocate",
-    "owner_url": "https://github.com/Forcechelocate",
-    "url": "https://github.com/Forcechelocate/ciktcy",
-    "title": "Forcechelocate/ciktcy",
-    "evidence": "For Solana trading and all activities in testnet/devnet · 📡 https://194-242-56-10.sslip.io/m/gh",
-    "published_at": "2026-12-26T01:39:30+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: testnet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "a0ef25a572fa239e56fdfc4b",
-    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Deep-Liquidity",
-    "owner_url": "https://github.com/Deep-Liquidity",
-    "url": "https://github.com/Deep-Liquidity/jupiter-adapter",
-    "title": "Deep-Liquidity/jupiter-adapter",
-    "evidence": "Jupiter AMM interface adapter for DeepSwap, the constant-product AMM of the DEEP launchpad on Solana",
-    "published_at": "2026-12-26T02:08:59+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex, product",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "315ae40ab3c6bbb853e0b3ed",
-    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@dadiengalfred",
     "owner_url": "https://github.com/dadiengalfred",
     "url": "https://github.com/dadiengalfred/solana-intel-agent",
@@ -21553,6 +21616,53 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "e70c329ccb6c4e4598ca7724",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@simon4040",
+    "owner_url": "https://github.com/simon4040",
+    "url": "https://github.com/simon4040/tailfolio",
+    "title": "simon4040/tailfolio",
+    "evidence": "Track every token you hold on Solana (including tokenized stocks), discover what’s moving beyond the top 100, and get live CoinGecko-priced insights in every token you hold (including tokenized stocks), discover what’s moving beyond the top 100, and get live CoinGecko-priced insights in one clean app.",
+    "published_at": "2026-12-26T08:55:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d87f89ba7951ac543dc88736",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "X search index",
+    "handle": "@solana_devs",
+    "url": "https://x.com/solana_devs",
+    "title": "Solana Developers (@solana_devs) / X",
+    "evidence": "gm Solana Developooooors! Technical news, updates, content, code and job opportunities for Solana developers 🧑🏽‍💻",
+    "published_at": "2026-12-25T05:15:00+00:00",
+    "followers": null,
+    "engagement": null,
+    "score": 36,
+    "reasons": [
+      "Solana relevance",
+      "Published within 3 days"
+    ],
+    "verification": "Indexed public X result. Confirm profile/post manually.",
+    "id": "5b82538aeca095ad300ecc4b",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
