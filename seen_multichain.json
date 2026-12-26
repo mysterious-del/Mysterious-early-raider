@@ -5095,7 +5095,7 @@
     "repository": "https://github.com/pusaka99/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4"
   },
   "cbebd514c2762d265896748d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T03:44:30.352314+00:00",
     "repository": "https://github.com/Pratham-2006/Crowdly-A-Blockchain-Based-Crowdfunding-Platform"
   },
@@ -5130,7 +5130,7 @@
     "repository": "https://github.com/oladipsinigami/oriven"
   },
   "d586f863675eb156347cee15": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475782+00:00",
     "repository": "https://github.com/dafox22/purrfolio-recap"
   },
@@ -5170,7 +5170,7 @@
     "repository": "https://github.com/captainbishop/check"
   },
   "b4a4b4a6eda24ca990ee6407": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475809+00:00",
     "repository": "https://github.com/VladimirRadev/lowtide"
   },
@@ -5185,17 +5185,17 @@
     "repository": "https://github.com/sasaastojkovic/real-estate-registry-blockchain"
   },
   "8c2814ae89f1daa6b8116555": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475819+00:00",
     "repository": "https://github.com/SQKhanh/st-tailquant"
   },
   "28cded6c3e8e7855615f0d37": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475825+00:00",
     "repository": "https://github.com/stanisic-dev/chain-indexer"
   },
   "15298c7519f3f5f1bf0039b6": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-09T20:44:45.475828+00:00",
     "repository": "https://github.com/oryxonchain/lean-svm-verify"
   },
@@ -12738,5 +12738,140 @@
     "sent": false,
     "first_seen_at": "2026-12-25T18:41:06.659049+00:00",
     "repository": "https://github.com/SannyDermawan/Hesokuri"
+  },
+  "54c00733ae0342e348cba5cd": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731945+00:00",
+    "repository": "https://github.com/Pro-Testing-420/sentinel-solana-js-sdk-tests"
+  },
+  "6e3b9aa11f4690f40466b871": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731963+00:00",
+    "repository": "https://github.com/pabloamazonantigravity/survival-agent-mcp"
+  },
+  "66c4f75703cf56f723f7ede4": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731967+00:00",
+    "repository": "https://github.com/akshat1509-web/FundTrace"
+  },
+  "c734ca07bdcb78f855911c62": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731970+00:00",
+    "repository": "https://github.com/ahmdrbyt425-code/bot"
+  },
+  "d6eb85c8d284a7cc620ce0ed": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731973+00:00",
+    "repository": "https://github.com/chenyiheng162-byte/burrow-bnb"
+  },
+  "8dbc01a3be3507741fe7bc2e": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731976+00:00",
+    "repository": "https://github.com/adityawirawan002/defi-agent-tools"
+  },
+  "bf444653653ac3c408ddc225": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731980+00:00",
+    "repository": "https://github.com/adityawirawan002/moni-tools"
+  },
+  "4050125d37fc36f5c817cc2d": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731982+00:00",
+    "repository": "https://github.com/ChieftainDisconnect/wbbmga"
+  },
+  "ae45ae0fc6f22ca4200f1d95": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731985+00:00",
+    "repository": "https://github.com/emotionoximagine/tmnepu"
+  },
+  "70147027dacc84a96d7096ec": {
+    "sent": true,
+    "first_seen_at": "2026-12-26T01:06:45.731989+00:00",
+    "repository": "https://github.com/markdavid000/tintswap"
+  },
+  "b40327eb36dd908266d45beb": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731991+00:00",
+    "repository": "https://github.com/paranoiadelirante/poolguard"
+  },
+  "74d06dcc90d8eb30a5d87a5f": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731994+00:00",
+    "repository": "https://github.com/UltraNecromancer/nkhiro"
+  },
+  "84af34f93d6dcacba377815b": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731997+00:00",
+    "repository": "https://github.com/LORDS-001/Corridor"
+  },
+  "7f32dc7dc06cee98e6a610fb": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.731999+00:00",
+    "repository": "https://github.com/adityawirawan002/solana-spl-devkit-vscode"
+  },
+  "c320791a7ff697a4beb3a6fb": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732002+00:00",
+    "repository": "https://github.com/adityawirawan002/moni-workbench-vscode"
+  },
+  "99fa90265b9ce5b89231344a": {
+    "sent": true,
+    "first_seen_at": "2026-12-26T01:06:45.732005+00:00",
+    "repository": "https://github.com/RadarDexHQ/radar-mcp"
+  },
+  "15272ec7dc2f446f9a4ef69c": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732009+00:00",
+    "repository": "https://github.com/PepeGunLab/1Shot"
+  },
+  "6e7ac4cba8e2c8f2cf40744c": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732014+00:00",
+    "repository": "https://github.com/markdavid000/quietly"
+  },
+  "0cdb9e2d0f4c0fd46cb96b80": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732017+00:00",
+    "repository": "https://github.com/dev-markdavid/midway"
+  },
+  "31027b986b4669df162f9cc2": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732021+00:00",
+    "repository": "https://github.com/chenyiheng162-byte/tallygate"
+  },
+  "9b659eb0a5242fba00645036": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732024+00:00",
+    "repository": "https://github.com/Asif2902/wallet-gen"
+  },
+  "9f57e0173d31b6f586b6d9ef": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732027+00:00",
+    "repository": "https://github.com/vigneshwar999/bank-stablecoin-rails-field-test"
+  },
+  "f731d546a6f8f8e82bce842f": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732033+00:00",
+    "repository": "https://github.com/Pokter-xyz/agent-templates"
+  },
+  "a981550915154eb2187fc1fd": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732039+00:00",
+    "repository": "https://github.com/juanmenesesxcom-sudo/xrpc-bot-starter"
+  },
+  "288ce8d1c272cd22848e5125": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732044+00:00",
+    "repository": "https://github.com/ajahelube/private-payouts"
+  },
+  "f0765b62ad40c406b6583c95": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732048+00:00",
+    "repository": "https://github.com/VishingCC/multivanity-sdk"
+  },
+  "f73155ce9f67745b78d273ef": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T01:06:45.732054+00:00",
+    "repository": "https://github.com/sepioraxyz/sepiora"
   }
 }
