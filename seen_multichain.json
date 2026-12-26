@@ -5385,7 +5385,7 @@
     "repository": "https://github.com/yeqing-1971/solsurvive-coingecko"
   },
   "dd575a78ac619b94f060b18e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606093+00:00",
     "repository": "https://github.com/edceds/solana-wallet-tracker"
   },
@@ -5415,7 +5415,7 @@
     "repository": "https://github.com/bambini-tech/dido-mobile"
   },
   "626484f493bad6cfc088025e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606108+00:00",
     "repository": "https://github.com/DmitriyTopka/payslip-solana"
   },
@@ -5430,7 +5430,7 @@
     "repository": "https://github.com/1dulei/longtail-arb-radar"
   },
   "299317d97fd6b90abcc78b81": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606116+00:00",
     "repository": "https://github.com/marcellobardus/pq-evm-wallet"
   },
@@ -5465,7 +5465,7 @@
     "repository": "https://github.com/identity-md-launches/goal-3715-upgrade-imd-christmas-tree"
   },
   "8be0a46a3c41ffc9edb17e05": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606137+00:00",
     "repository": "https://github.com/qvaultbsc/QVAULT"
   },
@@ -5485,7 +5485,7 @@
     "repository": "https://github.com/DiamondzShadow/doggy-diamondz-contracts"
   },
   "1faae111954542e32aa40333": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606150+00:00",
     "repository": "https://github.com/insub/awesome-faucets"
   },
@@ -13268,5 +13268,60 @@
     "sent": false,
     "first_seen_at": "2026-12-26T17:38:47.528123+00:00",
     "repository": "https://github.com/credoiteka/UniVoteDApp"
+  },
+  "fb005640c565b98fbbce40ad": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226295+00:00",
+    "repository": "https://github.com/nojeans/poolproof-mcp"
+  },
+  "5d1ca52b4db52d640f1d90ab": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226322+00:00",
+    "repository": "https://github.com/TheGoatedDev-Sol/stayput"
+  },
+  "69a602597ac9ef9a7a3e74ab": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226328+00:00",
+    "repository": "https://github.com/Faiz-abdurrachman/underbook"
+  },
+  "eda633ff928a5c65133acd10": {
+    "sent": true,
+    "first_seen_at": "2026-12-26T21:43:43.226331+00:00",
+    "repository": "https://github.com/FerusApp/ferus"
+  },
+  "8827bddeeb459004f9d04ea1": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226336+00:00",
+    "repository": "https://github.com/edceds/kabal-alert-record"
+  },
+  "828e2bec7ffbd91ef4ff697b": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226340+00:00",
+    "repository": "https://github.com/Pedritos11/pulse402-arb-agent"
+  },
+  "25df7079c19289bf148a50a7": {
+    "sent": true,
+    "first_seen_at": "2026-12-26T21:43:43.226344+00:00",
+    "repository": "https://github.com/dhotcore/zork-starter-lending"
+  },
+  "c48760f1b872edb94c6577b7": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226347+00:00",
+    "repository": "https://github.com/Uniterra-Solutions/kamino-agent-plugin"
+  },
+  "7a5001512301daa76e621575": {
+    "sent": true,
+    "first_seen_at": "2026-12-26T21:43:43.226350+00:00",
+    "repository": "https://github.com/LarynaB/arcanumfleet-shadowagent"
+  },
+  "56b5a5abb8bc9a029681afe5": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226354+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3918-deploy-our-audited-planesoundnft"
+  },
+  "843baa6f35739f0725f05e7c": {
+    "sent": false,
+    "first_seen_at": "2026-12-26T21:43:43.226357+00:00",
+    "repository": "https://github.com/shawnwang-cfa/onchain-stablecoin-indexer"
   }
 }
