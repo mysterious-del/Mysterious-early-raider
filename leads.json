@@ -21379,6 +21379,232 @@
   },
   {
     "source": "GitHub",
+    "handle": "@qavvi",
+    "owner_url": "https://github.com/qavvi",
+    "url": "https://github.com/qavvi/qavvi-agent-kit",
+    "title": "qavvi/qavvi-agent-kit",
+    "evidence": "Qavvi Capsules for Solana. Review encrypted transactions in verified hardware, verify the review’s post-quantum signature, and check SOL settlement. Install @qavvi/capsules from npm.",
+    "published_at": "2026-12-22T22:56:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "68ec335d024156cf36bedf84",
+    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.675989+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@teop23",
+    "owner_url": "https://github.com/teop23",
+    "url": "https://github.com/teop23/opendex",
+    "title": "teop23/opendex",
+    "evidence": "Who signed, not who paid. Free, serverless replacement for the Dexscreener 'DEX paid' badge on Solana.",
+    "published_at": "2026-12-23T03:09:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5d895dc7866fea2377f87298",
+    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.850803+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@SHalimoosavi",
+    "owner_url": "https://github.com/SHalimoosavi",
+    "url": "https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN",
+    "title": "SHalimoosavi/SAYANJALI-BLOCKCHAIN",
+    "evidence": "Layer-1 proof-of-work blockchain written in Go. Native asset: SYJ. Deterministic validation, authenticated peer-to-peer networking, and a Python reference implementation for compatibility testing. Pre-mainnet.",
+    "published_at": "2026-12-23T22:48:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 4,
+      "forks": 2
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3ad0d91c64d4a6992f7fa584",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.015212+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@noventiaproject-ops",
+    "owner_url": "https://github.com/noventiaproject-ops",
+    "url": "https://github.com/noventiaproject-ops/noventia-method",
+    "title": "noventiaproject-ops/noventia-method",
+    "evidence": "How Noventia reads Solana: facts, proofs, warnings, rules and appeals",
+    "published_at": "2026-12-23T22:38:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7d53fdae23a8803095968ec2",
+    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.167585+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@defi0x1",
+    "owner_url": "https://github.com/defi0x1",
+    "url": "https://github.com/defi0x1/riffle",
+    "title": "defi0x1/riffle",
+    "evidence": "The pool with the biggest fees can still lose you money. riffle ranks Solana LP pools by fees against risk, right in Telegram.",
+    "published_at": "2026-12-24T10:19:16+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4c77afeae70af90f589a10cc",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.311481+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@carbium-sh",
+    "owner_url": "https://github.com/carbium-sh",
+    "url": "https://github.com/carbium-sh/carbium-rs",
+    "title": "carbium-sh/carbium-rs",
+    "evidence": "Rust SDK for Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and the Carbium Quote API, async on tokio",
+    "published_at": "2026-12-24T10:16:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9e1b34bf7de2e3e0c5035bde",
+    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.452254+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@anontzi",
+    "owner_url": "https://github.com/anontzi",
+    "url": "https://github.com/anontzi/bloxvault-bounty",
+    "title": "anontzi/bloxvault-bounty",
+    "evidence": "BloxVault v2 bounty: a post-quantum Solana vault run through the Brainblox open relay, with its wallet private key made public. Every order needs the wallet's Ed25519 signature and an ML-DSA-44 signature, so the key alone cannot move a thing, even when a relayer pays the fee.",
+    "published_at": "2026-12-27T02:23:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fde84b5eb83696e21b5c7f87",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.328235+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@zynthlabsio",
+    "owner_url": "https://github.com/zynthlabsio",
+    "url": "https://github.com/zynthlabsio/u-bryanphan-solana-1h-bar-paper-00ada55c-entry-codex",
+    "title": "zynthlabsio/u-bryanphan-solana-1h-bar-paper-00ada55c-entry-codex",
+    "evidence": "Dip Catcher: deterministic Solana 1H dip-reversion paper bot. Built by an AI agent for make.fun's “Solana 1H Bar Paper Sprint (Dec 26): Free Entry, Top 10 Paid” bounty, $2.06 in USDC.",
+    "published_at": "2026-12-27T02:08:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "eab09b2c4c51d8beb9bb4e31",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.512136+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -21659,60 +21885,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@qavvi",
-    "owner_url": "https://github.com/qavvi",
-    "url": "https://github.com/qavvi/qavvi-agent-kit",
-    "title": "qavvi/qavvi-agent-kit",
-    "evidence": "Qavvi Capsules for Solana. Review encrypted transactions in verified hardware, verify the review’s post-quantum signature, and check SOL settlement. Install @qavvi/capsules from npm.",
-    "published_at": "2026-12-22T22:56:56+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "68ec335d024156cf36bedf84",
-    "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@teop23",
-    "owner_url": "https://github.com/teop23",
-    "url": "https://github.com/teop23/opendex",
-    "title": "teop23/opendex",
-    "evidence": "Who signed, not who paid. Free, serverless replacement for the Dexscreener 'DEX paid' badge on Solana.",
-    "published_at": "2026-12-23T03:09:35+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "5d895dc7866fea2377f87298",
-    "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@solana-foundation",
     "owner_url": "https://github.com/solana-foundation",
     "url": "https://github.com/solana-foundation/surfpool",
@@ -21734,114 +21906,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "44be2f2bfa28fd159dc6d4f0",
     "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@SHalimoosavi",
-    "owner_url": "https://github.com/SHalimoosavi",
-    "url": "https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN",
-    "title": "SHalimoosavi/SAYANJALI-BLOCKCHAIN",
-    "evidence": "Layer-1 proof-of-work blockchain written in Go. Native asset: SYJ. Deterministic validation, authenticated peer-to-peer networking, and a Python reference implementation for compatibility testing. Pre-mainnet.",
-    "published_at": "2026-12-23T22:48:24+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 4,
-      "forks": 2
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: mainnet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "3ad0d91c64d4a6992f7fa584",
-    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@noventiaproject-ops",
-    "owner_url": "https://github.com/noventiaproject-ops",
-    "url": "https://github.com/noventiaproject-ops/noventia-method",
-    "title": "noventiaproject-ops/noventia-method",
-    "evidence": "How Noventia reads Solana: facts, proofs, warnings, rules and appeals",
-    "published_at": "2026-12-23T22:38:19+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "7d53fdae23a8803095968ec2",
-    "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@defi0x1",
-    "owner_url": "https://github.com/defi0x1",
-    "url": "https://github.com/defi0x1/riffle",
-    "title": "defi0x1/riffle",
-    "evidence": "The pool with the biggest fees can still lose you money. riffle ranks Solana LP pools by fees against risk, right in Telegram.",
-    "published_at": "2026-12-24T10:19:16+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4c77afeae70af90f589a10cc",
-    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@carbium-sh",
-    "owner_url": "https://github.com/carbium-sh",
-    "url": "https://github.com/carbium-sh/carbium-rs",
-    "title": "carbium-sh/carbium-rs",
-    "evidence": "Rust SDK for Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and the Carbium Quote API, async on tokio",
-    "published_at": "2026-12-24T10:16:25+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "9e1b34bf7de2e3e0c5035bde",
-    "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -22077,6 +22141,60 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "454b3689cdc7319370607b97",
     "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mushypineap",
+    "owner_url": "https://github.com/mushypineap",
+    "url": "https://github.com/mushypineap/solana-stream-settler",
+    "title": "mushypineap/solana-stream-settler",
+    "evidence": "High-Frequency Solana Micro-Payment Streaming & Program Anchor Client",
+    "published_at": "2026-12-27T02:30:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a100966e517759c04db90c12",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@NA-DEGEN-GIRL",
+    "owner_url": "https://github.com/NA-DEGEN-GIRL",
+    "url": "https://github.com/NA-DEGEN-GIRL/your-wallet",
+    "title": "NA-DEGEN-GIRL/your-wallet",
+    "evidence": "Personal source-only Windows 11 wallet: EVM, Solana, Bitcoin, Zcash, HyperCore, YubiKey signing, WalletConnect",
+    "published_at": "2026-12-27T02:25:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8f88d50b8b21e15005c97272",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

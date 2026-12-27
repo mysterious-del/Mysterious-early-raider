@@ -5466,7 +5466,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-22T23:01:40.959991+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.675989+00:00"
   },
   "c29a0ba027148dd9a4c21200": {
     "url": "https://github.com/asmol2331-pixel/curvecheck-mcp",
@@ -5521,7 +5522,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-23T03:18:58.473100+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.850803+00:00"
   },
   "44be2f2bfa28fd159dc6d4f0": {
     "url": "https://github.com/solana-foundation/surfpool",
@@ -5607,14 +5609,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.015212+00:00"
   },
   "7d53fdae23a8803095968ec2": {
     "url": "https://github.com/noventiaproject-ops/noventia-method",
     "source": "GitHub",
     "first_seen_at": "2026-12-23T22:54:04.158689+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.167585+00:00"
   },
   "a37d928f9fef11707b2f9b01": {
     "url": "https://github.com/keeganthomp/wyklo",
@@ -5701,14 +5705,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.311481+00:00"
   },
   "9e1b34bf7de2e3e0c5035bde": {
     "url": "https://github.com/carbium-sh/carbium-rs",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T10:22:00.090324+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:08.452254+00:00"
   },
   "be93848b872bb322fc8e9b3e": {
     "url": "https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template",
@@ -6338,6 +6344,36 @@
     "url": "https://github.com/MFTTT11/wallet-guard",
     "source": "GitHub",
     "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "fde84b5eb83696e21b5c7f87": {
+    "url": "https://github.com/anontzi/bloxvault-bounty",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.328235+00:00"
+  },
+  "eab09b2c4c51d8beb9bb4e31": {
+    "url": "https://github.com/zynthlabsio/u-bryanphan-solana-1h-bar-paper-00ada55c-entry-codex",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T02:33:07.512136+00:00"
+  },
+  "a100966e517759c04db90c12": {
+    "url": "https://github.com/mushypineap/solana-stream-settler",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "8f88d50b8b21e15005c97272": {
+    "url": "https://github.com/NA-DEGEN-GIRL/your-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
