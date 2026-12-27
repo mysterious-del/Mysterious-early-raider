@@ -5833,14 +5833,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.153223+00:00"
   },
   "e8fd103fb363a26b65b55e61": {
     "url": "https://github.com/cryptuon/switchboard",
     "source": "GitHub",
     "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.284086+00:00"
   },
   "a8dd36efdc0da6766e641410": {
     "url": "https://github.com/mnemonicnetwork/mnemonic-registry",
@@ -5903,7 +5905,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.422971+00:00"
   },
   "d5d8c5b6092a6839559db04e": {
     "url": "https://github.com/ijgc1020/ultrathink-decision-desk",
@@ -6205,7 +6208,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.576771+00:00"
   },
   "e8330b2ad526e0c6d2991a47": {
     "url": "https://github.com/Trustnoone-cell/KOL-accountability-tracker-",
@@ -6228,7 +6232,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.704628+00:00"
   },
   "5b82538aeca095ad300ecc4b": {
     "url": "https://x.com/solana_devs",
@@ -6282,7 +6287,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.834803+00:00"
   },
   "0eec2f768e8041a3575d85e1": {
     "url": "https://github.com/FerusApp/ferus",
@@ -6376,5 +6382,21 @@
     "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "e5d661f8ca2059d9f2523cca": {
+    "url": "https://github.com/nottoseethesun/gofurs-del-sol-staking-fun",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T09:27:05.512094+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:05.891738+00:00"
+  },
+  "87c17c0548b7928a9d6cf7eb": {
+    "url": "https://github.com/UltravioletaDAO/uvd-x402-sdk-python",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T09:27:05.512094+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.021649+00:00"
   }
 }

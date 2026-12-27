@@ -21605,6 +21605,231 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Solizardking",
+    "owner_url": "https://github.com/Solizardking",
+    "url": "https://github.com/Solizardking/pqai",
+    "title": "Solizardking/pqai",
+    "evidence": "Help build and test a path toward post-quantum authorization for Solana applications.",
+    "published_at": "2026-12-24T17:08:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 2
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7d21a0fcc309f1a482ecefe9",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.153223+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cryptuon",
+    "owner_url": "https://github.com/cryptuon",
+    "url": "https://github.com/cryptuon/switchboard",
+    "title": "cryptuon/switchboard",
+    "evidence": "Cross-chain state sync using Solana as a coordination layer: Anchor programs, TypeScript services and SDK (alpha).",
+    "published_at": "2026-12-24T17:06:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 2
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e8fd103fb363a26b65b55e61",
+    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.284086+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ShinjukuStaition",
+    "owner_url": "https://github.com/ShinjukuStaition",
+    "url": "https://github.com/ShinjukuStaition/shinjuku-sak-plugin",
+    "title": "ShinjukuStaition/shinjuku-sak-plugin",
+    "evidence": "Solana Agent Kit plugin for the Shinjuku Shield private x402 wallet: pay x402 APIs on Solana from a shielded USDC balance; on chain Shinjuku pays the seller, not your wallet.",
+    "published_at": "2026-12-24T21:55:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e1bd82ddfd8f97f40cd90df8",
+    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.422971+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dadiengalfred",
+    "owner_url": "https://github.com/dadiengalfred",
+    "url": "https://github.com/dadiengalfred/solana-intel-agent",
+    "title": "dadiengalfred/solana-intel-agent",
+    "evidence": "2nd place, OOBE x Ace Data Cloud Bounty 2026. Autonomous AI blockchain-intelligence agent on Solana: discovers, analyses and inscribes findings every 10 minutes and pays for each run through an on-chain x402 escrow on SAP mainnet.",
+    "published_at": "2026-12-26T02:15:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e70c329ccb6c4e4598ca7724",
+    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.576771+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@simon4040",
+    "owner_url": "https://github.com/simon4040",
+    "url": "https://github.com/simon4040/tailfolio",
+    "title": "simon4040/tailfolio",
+    "evidence": "Track every token you hold on Solana (including tokenized stocks), discover what’s moving beyond the top 100, and get live CoinGecko-priced insights in every token you hold (including tokenized stocks), discover what’s moving beyond the top 100, and get live CoinGecko-priced insights in one clean app.",
+    "published_at": "2026-12-26T08:55:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d87f89ba7951ac543dc88736",
+    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.704628+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@arbuthnot-eth",
+    "owner_url": "https://github.com/arbuthnot-eth",
+    "url": "https://github.com/arbuthnot-eth/passki",
+    "title": "arbuthnot-eth/passki",
+    "evidence": "Passkey wallet with one free name (you.passki.eth) across Sui, Ethereum, Base, Solana, Bitcoin and TRON — no seed phrase, optional ML-DSA-65 post-quantum signing, Sign in with Passki, ERC-5564 stealth.",
+    "published_at": "2026-12-26T15:40:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 3
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7341e2423349d9b5f8237632",
+    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.834803+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nottoseethesun",
+    "owner_url": "https://github.com/nottoseethesun",
+    "url": "https://github.com/nottoseethesun/gofurs-del-sol-staking-fun",
+    "title": "nottoseethesun/gofurs-del-sol-staking-fun",
+    "evidence": "Web front-end for staking Gofurs del Sol (GOFURS) on Solana. Easily either self-hosted, or alternatively, hosted on the Internet as a public app. Connect a browser wallet, stake, claim, unstake, and explore the pool's stats!",
+    "published_at": "2026-12-27T09:08:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet, staking",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e5d661f8ca2059d9f2523cca",
+    "first_seen_at": "2026-12-27T09:27:05.512094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:05.891738+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@UltravioletaDAO",
+    "owner_url": "https://github.com/UltravioletaDAO",
+    "url": "https://github.com/UltravioletaDAO/uvd-x402-sdk-python",
+    "title": "UltravioletaDAO/uvd-x402-sdk-python",
+    "evidence": "Multi-chain x402 payment SDK for Python - EVM/Solana/NEAR/Stellar support, framework integrations, gasless USDC transfers",
+    "published_at": "2026-12-27T09:23:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "87c17c0548b7928a9d6cf7eb",
+    "first_seen_at": "2026-12-27T09:27:05.512094+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T09:27:06.021649+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -21911,87 +22136,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@Solizardking",
-    "owner_url": "https://github.com/Solizardking",
-    "url": "https://github.com/Solizardking/pqai",
-    "title": "Solizardking/pqai",
-    "evidence": "Help build and test a path toward post-quantum authorization for Solana applications.",
-    "published_at": "2026-12-24T17:08:08+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 2
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "7d21a0fcc309f1a482ecefe9",
-    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@cryptuon",
-    "owner_url": "https://github.com/cryptuon",
-    "url": "https://github.com/cryptuon/switchboard",
-    "title": "cryptuon/switchboard",
-    "evidence": "Cross-chain state sync using Solana as a coordination layer: Anchor programs, TypeScript services and SDK (alpha).",
-    "published_at": "2026-12-24T17:06:28+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 2
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: sdk",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e8fd103fb363a26b65b55e61",
-    "first_seen_at": "2026-12-24T17:27:28.638259+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@ShinjukuStaition",
-    "owner_url": "https://github.com/ShinjukuStaition",
-    "url": "https://github.com/ShinjukuStaition/shinjuku-sak-plugin",
-    "title": "ShinjukuStaition/shinjuku-sak-plugin",
-    "evidence": "Solana Agent Kit plugin for the Shinjuku Shield private x402 wallet: pay x402 APIs on Solana from a shielded USDC balance; on chain Shinjuku pays the seller, not your wallet.",
-    "published_at": "2026-12-24T21:55:15+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e1bd82ddfd8f97f40cd90df8",
-    "first_seen_at": "2026-12-24T22:12:05.884136+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@builderz-labs",
     "owner_url": "https://github.com/builderz-labs",
     "url": "https://github.com/builderz-labs/builderz-xNFT-scaffold-next",
@@ -22017,60 +22161,6 @@
     "delivery_state": "PENDING"
   },
   {
-    "source": "GitHub",
-    "handle": "@dadiengalfred",
-    "owner_url": "https://github.com/dadiengalfred",
-    "url": "https://github.com/dadiengalfred/solana-intel-agent",
-    "title": "dadiengalfred/solana-intel-agent",
-    "evidence": "2nd place, OOBE x Ace Data Cloud Bounty 2026. Autonomous AI blockchain-intelligence agent on Solana: discovers, analyses and inscribes findings every 10 minutes and pays for each run through an on-chain x402 escrow on SAP mainnet.",
-    "published_at": "2026-12-26T02:15:07+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: mainnet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e70c329ccb6c4e4598ca7724",
-    "first_seen_at": "2026-12-26T02:19:08.913183+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@simon4040",
-    "owner_url": "https://github.com/simon4040",
-    "url": "https://github.com/simon4040/tailfolio",
-    "title": "simon4040/tailfolio",
-    "evidence": "Track every token you hold on Solana (including tokenized stocks), discover what’s moving beyond the top 100, and get live CoinGecko-priced insights in every token you hold (including tokenized stocks), discover what’s moving beyond the top 100, and get live CoinGecko-priced insights in one clean app.",
-    "published_at": "2026-12-26T08:55:58+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "d87f89ba7951ac543dc88736",
-    "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
     "source": "X search index",
     "handle": "@solana_devs",
     "url": "https://x.com/solana_devs",
@@ -22087,33 +22177,6 @@
     "verification": "Indexed public X result. Confirm profile/post manually.",
     "id": "5b82538aeca095ad300ecc4b",
     "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@arbuthnot-eth",
-    "owner_url": "https://github.com/arbuthnot-eth",
-    "url": "https://github.com/arbuthnot-eth/passki",
-    "title": "arbuthnot-eth/passki",
-    "evidence": "Passkey wallet with one free name (you.passki.eth) across Sui, Ethereum, Base, Solana, Bitcoin and TRON — no seed phrase, optional ML-DSA-65 post-quantum signing, Sign in with Passki, ERC-5564 stealth.",
-    "published_at": "2026-12-26T15:40:47+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 3
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "7341e2423349d9b5f8237632",
-    "first_seen_at": "2026-12-26T15:40:51.996726+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
