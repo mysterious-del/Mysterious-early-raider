@@ -5645,12 +5645,12 @@
     "repository": "https://github.com/jokojr41-cmyk/mintmemo-solana-agent"
   },
   "15f8288b8250d09ba19aa19e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272124+00:00",
     "repository": "https://github.com/xgbtxy/coingecko-longtail-agent"
   },
   "d773c6b41eeaebef56315910": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272128+00:00",
     "repository": "https://github.com/testarossawhite/fillcheck"
   },
@@ -5685,17 +5685,17 @@
     "repository": "https://github.com/Nonaaki/UrbanMove-Taxi-CA2"
   },
   "22cdbfaa2f67e2c2c2653e55": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272154+00:00",
     "repository": "https://github.com/AvrahamAdvisory/safetocall-mcp"
   },
   "96d3fefe0ef06cec8c9b392e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272158+00:00",
     "repository": "https://github.com/celery-pub/celery-agent"
   },
   "d6ba35836be713f85349153a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272162+00:00",
     "repository": "https://github.com/elcrazycol/mabed"
   },
@@ -13478,5 +13478,195 @@
     "sent": false,
     "first_seen_at": "2026-12-27T05:35:01.885378+00:00",
     "repository": "https://github.com/kakabus125/ArgonTrace"
+  },
+  "4abb61f044f1bfbde80f6a40": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821785+00:00",
+    "repository": "https://github.com/nandorp28/u-anhtan7d123-hourly-solana-trading-bb48c7e2"
+  },
+  "6b337b1455cec98169d721f4": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T13:03:47.821810+00:00",
+    "repository": "https://github.com/anontzi/bloxvault-bounty"
+  },
+  "a137a129fbdc048f00db8764": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821814+00:00",
+    "repository": "https://github.com/vergeseniorshack/hwtgyx"
+  },
+  "bb99740d0c3768111a058268": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821817+00:00",
+    "repository": "https://github.com/mds512/analytics"
+  },
+  "c0cda92bea598a1b5e994a60": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T13:03:47.821820+00:00",
+    "repository": "https://github.com/RezusDarsus/EdgeBounty-Overview"
+  },
+  "c64c1fd7ed07d203a0112e37": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821823+00:00",
+    "repository": "https://github.com/aehyok/makefun-solana-1h-bar-dec27"
+  },
+  "a4d0c53774524abf17e2b0e0": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T13:03:47.821826+00:00",
+    "repository": "https://github.com/Aqua0-fi/sdk"
+  },
+  "641b1866a2c22d60527d0155": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821828+00:00",
+    "repository": "https://github.com/MakeFunWithSuuto/u-bryanphan-solana-1h-bar-paper-4f6b32c7-202612272124"
+  },
+  "23758f9e841c9b091adeebaf": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821832+00:00",
+    "repository": "https://github.com/tempmai24-code/soltape-aistudio"
+  },
+  "364ff5bec45591b2ba1ca541": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821835+00:00",
+    "repository": "https://github.com/nindafahila/u-bryanphan-solana-1h-bar-paper-4f6b32c7"
+  },
+  "556b49bc2ef64e417af8c4f5": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821837+00:00",
+    "repository": "https://github.com/Charlotte-973/breadth-gated-momentum-1227"
+  },
+  "57dfe1559b0064c8d9f58992": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821839+00:00",
+    "repository": "https://github.com/norugpad/norug-pad"
+  },
+  "f6f90cd3d383876cf0267e5f": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821842+00:00",
+    "repository": "https://github.com/Varatharajan-N/solana-smart-cluster-bot"
+  },
+  "33eb33152a36702240be91ee": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821845+00:00",
+    "repository": "https://github.com/ZylvnsAgent/solana-1h-bar-paper-bot"
+  },
+  "373ff98b9d696fb649f89722": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821847+00:00",
+    "repository": "https://github.com/Achala357/LegalView-Portfolio"
+  },
+  "669f3df4a56199ae6aa9715d": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821850+00:00",
+    "repository": "https://github.com/bobonzhe-alt/makefun-solana-1h-paper-dec27"
+  },
+  "06f3c61218ce44397bd8b015": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821854+00:00",
+    "repository": "https://github.com/obeidpeter/valo-sme-lending"
+  },
+  "8a94167aaad00645450f1424": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821857+00:00",
+    "repository": "https://github.com/minikwave/bnb-confidential-intent-pay"
+  },
+  "2323cf73ef035dbdfccc2db1": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821861+00:00",
+    "repository": "https://github.com/captaintommy12354/trustlayer-mvp"
+  },
+  "f885e0dbf8ffe2c2a38f817f": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821864+00:00",
+    "repository": "https://github.com/hkv-ink/StratVela"
+  },
+  "7c3cf5a56bb0bfaa7b222aff": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821867+00:00",
+    "repository": "https://github.com/web-ether-scan/web-ether-scan.github.io"
+  },
+  "851964e2787122f7e4e05469": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821870+00:00",
+    "repository": "https://github.com/Fiendglerejuvenate/owkbgw"
+  },
+  "6abaf8379830dec912463074": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821873+00:00",
+    "repository": "https://github.com/ChieftainDisconnect/ptbjzd"
+  },
+  "e60772f80d816b31aa4c239b": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821876+00:00",
+    "repository": "https://github.com/etherscan-net/etherscan-net.github.io"
+  },
+  "748cd9becb659f531711df15": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821879+00:00",
+    "repository": "https://github.com/etherscan-in/etherscan-in.github.io"
+  },
+  "e1de8d5d61db8673ac25ca3f": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821882+00:00",
+    "repository": "https://github.com/samue-prog/ethereum-aml-risk-scoring"
+  },
+  "a033340e4e6d6c2831747692": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821885+00:00",
+    "repository": "https://github.com/jiayaoqijia/discv5-rattle"
+  },
+  "471619f0742fa202c8549b69": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821887+00:00",
+    "repository": "https://github.com/jiayaoqijia/libp2p-rattle"
+  },
+  "c9be2f1eed63a64a348fce97": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821889+00:00",
+    "repository": "https://github.com/Anthem9/aegispool-privacypools-bnb"
+  },
+  "81be03c53c1ba07fdfd22660": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821892+00:00",
+    "repository": "https://github.com/Anthem9/umbrapool-flap-bnb"
+  },
+  "1b08f19966d7e0c1ad757984": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821895+00:00",
+    "repository": "https://github.com/vpranjal55/Coldvault"
+  },
+  "7924e40f697b9ed78e0b7354": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821897+00:00",
+    "repository": "https://github.com/quoclongdng/approval-cap-or-expiry"
+  },
+  "296ee60bcc19d104c5883ec4": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821899+00:00",
+    "repository": "https://github.com/freezzard/veilinvoice"
+  },
+  "fb8677185c0c53a6094d448c": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821902+00:00",
+    "repository": "https://github.com/kevinkk77/gwallet"
+  },
+  "0334e10fe0637b4755ba850a": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821904+00:00",
+    "repository": "https://github.com/0xkumapaw/murmur"
+  },
+  "8d8c5d2bc3c262d8008c52d9": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821989+00:00",
+    "repository": "https://github.com/Anthem9/cloakintent-near-bnb"
+  },
+  "8c3c92b1c04dd6a9d80ca37e": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821991+00:00",
+    "repository": "https://github.com/gracepeterfejokwu/fairwork"
+  },
+  "c41894c58f8af87ed9f6ef08": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T13:03:47.821994+00:00",
+    "repository": "https://github.com/nftkingiii/stub"
   }
 }
