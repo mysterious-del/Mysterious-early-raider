@@ -6398,5 +6398,90 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-27T09:27:06.021649+00:00"
+  },
+  "15eee751e93fd7a39ec3f2a6": {
+    "url": "https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:07.608467+00:00"
+  },
+  "ccfede5aaa431a6f316ba0d8": {
+    "url": "https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:07.873931+00:00"
+  },
+  "878926db589b5d013a725dba": {
+    "url": "https://github.com/podpay/podpay-protocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.048137+00:00"
+  },
+  "0504791282b352ef5d141a8c": {
+    "url": "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.229549+00:00"
+  },
+  "1e6ce1829af10b56a697baa6": {
+    "url": "https://github.com/Aqua0-fi/sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.414435+00:00"
+  },
+  "de24a751e8bea8f7b94f3c10": {
+    "url": "https://github.com/buildonfork/fork",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.601460+00:00"
+  },
+  "d9f14806eaa79473378c74f1": {
+    "url": "https://github.com/paraboladeveloper/parabola",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.815730+00:00"
+  },
+  "123f6d2d08fa39c69d7517ee": {
+    "url": "https://github.com/tuananh810-fake/solana-winter-demo",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.984444+00:00"
+  },
+  "07d29fb9df6c15d3027af718": {
+    "url": "https://github.com/aidenrichtwitter-glitch/solgridbot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f3b85945d52b68006a8ef151": {
+    "url": "https://github.com/thedigamber/digamber-wallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 58,
+    "delivery_state": "PENDING"
+  },
+  "3f5629d40dded6063eb6acc7": {
+    "url": "https://github.com/aidenrichtwitter-glitch/mm-watcher",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }

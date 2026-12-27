@@ -21830,6 +21830,241 @@
   },
   {
     "source": "GitHub",
+    "handle": "@aidenrichtwitter-glitch",
+    "owner_url": "https://github.com/aidenrichtwitter-glitch",
+    "url": "https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp",
+    "title": "aidenrichtwitter-glitch/solana-volume-bot-mcp",
+    "evidence": "Non-custodial Solana Volume Bot starter: atomic [N] buys + 1 sell cycles via Jupiter, offline atomic-cycle cost, DEX fee, priority fee and net budget simulator (TypeScript + Python), keyless OpenGrid MCP discovery and read-only Volume Bot status examples.",
+    "published_at": "2026-12-27T16:13:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "15eee751e93fd7a39ec3f2a6",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:07.608467+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@aidenrichtwitter-glitch",
+    "owner_url": "https://github.com/aidenrichtwitter-glitch",
+    "url": "https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading",
+    "title": "aidenrichtwitter-glitch/jupiter-perps-paper-trading",
+    "evidence": "Jupiter Perps paper trading toolkit: free Solana devnet paper leverage (SOL/ETH/BTC up to 500x, daily test USDC/SOL faucet) through the OpenGrid MCP server, plus an offline liquidation, margin, borrow-rate and PnL calculator in TypeScript and Python.",
+    "published_at": "2026-12-27T16:13:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ccfede5aaa431a6f316ba0d8",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:07.873931+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@podpay",
+    "owner_url": "https://github.com/podpay",
+    "url": "https://github.com/podpay/podpay-protocol",
+    "title": "podpay/podpay-protocol",
+    "evidence": "A Peer-to-Peer Proof-of-Delivery Value System on Solana.",
+    "published_at": "2026-12-27T16:28:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "878926db589b5d013a725dba",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.048137+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@aidenrichtwitter-glitch",
+    "owner_url": "https://github.com/aidenrichtwitter-glitch",
+    "url": "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp",
+    "title": "aidenrichtwitter-glitch/solana-paper-trading-mcp",
+    "evidence": "Free Solana paper trading for AI agents: paper grid bot + Jupiter Perps devnet paper leverage (up to 500x) through the hosted OpenGrid MCP server. Keyless quickstart, Cursor & Claude Desktop configs, TypeScript and Python examples.",
+    "published_at": "2026-12-27T16:13:33+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0504791282b352ef5d141a8c",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.229549+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Aqua0-fi",
+    "owner_url": "https://github.com/Aqua0-fi",
+    "url": "https://github.com/Aqua0-fi/sdk",
+    "title": "Aqua0-fi/sdk",
+    "evidence": "TypeScript SDK for liquidity and swaps on Aqua0",
+    "published_at": "2026-12-27T16:10:54+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1e6ce1829af10b56a697baa6",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.414435+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@buildonfork",
+    "owner_url": "https://github.com/buildonfork",
+    "url": "https://github.com/buildonfork/fork",
+    "title": "buildonfork/fork",
+    "evidence": "Every coin gets its own chain. Site, chain server, engine and apps of buildonfork.com",
+    "published_at": "2026-12-27T16:32:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "de24a751e8bea8f7b94f3c10",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.601460+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@paraboladeveloper",
+    "owner_url": "https://github.com/paraboladeveloper",
+    "url": "https://github.com/paraboladeveloper/parabola",
+    "title": "paraboladeveloper/parabola",
+    "evidence": "Power tokens on Solana: tokens that follow a power of a market price.",
+    "published_at": "2026-12-27T16:32:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d9f14806eaa79473378c74f1",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.815730+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@tuananh810-fake",
+    "owner_url": "https://github.com/tuananh810-fake",
+    "url": "https://github.com/tuananh810-fake/solana-winter-demo",
+    "title": "tuananh810-fake/solana-winter-demo",
+    "evidence": "SolCheck VN — Zero-dependency Solana Mainnet wallet privacy & transaction inspector",
+    "published_at": "2026-12-27T16:09:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "123f6d2d08fa39c69d7517ee",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T16:38:08.984444+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -22258,6 +22493,87 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "8f88d50b8b21e15005c97272",
     "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@aidenrichtwitter-glitch",
+    "owner_url": "https://github.com/aidenrichtwitter-glitch",
+    "url": "https://github.com/aidenrichtwitter-glitch/solgridbot",
+    "title": "aidenrichtwitter-glitch/solgridbot",
+    "evidence": "Early 2025 Solana grid bot prototype (TypeScript, Vite, Express, Drizzle). The project evolved into OpenGrid, non-custodial automated Solana grid trading on Jupiter with free paper trading grid bots.",
+    "published_at": "2026-12-27T16:25:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "07d29fb9df6c15d3027af718",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thedigamber",
+    "owner_url": "https://github.com/thedigamber",
+    "url": "https://github.com/thedigamber/digamber-wallet",
+    "title": "thedigamber/digamber-wallet",
+    "evidence": "Digamber Wallet: your recovery phrase and keys stay on your device",
+    "published_at": "2026-12-27T16:21:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 11,
+      "forks": 7
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f3b85945d52b68006a8ef151",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@aidenrichtwitter-glitch",
+    "owner_url": "https://github.com/aidenrichtwitter-glitch",
+    "url": "https://github.com/aidenrichtwitter-glitch/mm-watcher",
+    "title": "aidenrichtwitter-glitch/mm-watcher",
+    "evidence": "Market-maker wallet watcher -> Telegram (scheduled GitHub Actions)",
+    "published_at": "2026-12-27T16:33:20+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3f5629d40dded6063eb6acc7",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
