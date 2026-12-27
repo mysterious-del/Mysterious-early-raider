@@ -6351,7 +6351,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.516603+00:00"
   },
   "fde84b5eb83696e21b5c7f87": {
     "url": "https://github.com/anontzi/bloxvault-bounty",
@@ -6374,7 +6375,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.644566+00:00"
   },
   "8f88d50b8b21e15005c97272": {
     "url": "https://github.com/NA-DEGEN-GIRL/your-wallet",
@@ -6468,19 +6470,67 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.909870+00:00"
   },
   "f3b85945d52b68006a8ef151": {
     "url": "https://github.com/thedigamber/digamber-wallet",
     "source": "GitHub",
     "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
     "score": 58,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.359054+00:00"
   },
   "3f5629d40dded6063eb6acc7": {
     "url": "https://github.com/aidenrichtwitter-glitch/mm-watcher",
     "source": "GitHub",
     "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "19d619208b767a6cd181cf49": {
+    "url": "https://github.com/SolanaPerc/perc",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.439140+00:00"
+  },
+  "b7fe739c690f0c98cda6e6c7": {
+    "url": "https://github.com/beautyofhelin/wallet-world",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.568055+00:00"
+  },
+  "d8ea98b97eb6d51cfc7a93b1": {
+    "url": "https://github.com/Edward-Sirofsky/error402-dex",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.708661+00:00"
+  },
+  "1241db67b37e0836abb4da7d": {
+    "url": "https://github.com/BohemiaHQ/kuro",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.178457+00:00"
+  },
+  "929011f7283de4752d29ab4c": {
+    "url": "https://github.com/carbium-sh/skills",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "77f7dee6fff6ba9a81c64e8d": {
+    "url": "https://github.com/piggygang/indexer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }

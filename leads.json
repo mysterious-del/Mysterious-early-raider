@@ -22065,6 +22065,233 @@
   },
   {
     "source": "GitHub",
+    "handle": "@MFTTT11",
+    "owner_url": "https://github.com/MFTTT11",
+    "url": "https://github.com/MFTTT11/wallet-guard",
+    "title": "MFTTT11/wallet-guard",
+    "evidence": "Read-only EVM & Solana wallet safety scanner (CLI, GitHub Action, SARIF 2.1.0, and zero-dependency browser tool)",
+    "published_at": "2026-12-26T22:48:25+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "454b3689cdc7319370607b97",
+    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.516603+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mushypineap",
+    "owner_url": "https://github.com/mushypineap",
+    "url": "https://github.com/mushypineap/solana-stream-settler",
+    "title": "mushypineap/solana-stream-settler",
+    "evidence": "High-Frequency Solana Micro-Payment Streaming & Program Anchor Client",
+    "published_at": "2026-12-27T02:30:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a100966e517759c04db90c12",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.644566+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@aidenrichtwitter-glitch",
+    "owner_url": "https://github.com/aidenrichtwitter-glitch",
+    "url": "https://github.com/aidenrichtwitter-glitch/solgridbot",
+    "title": "aidenrichtwitter-glitch/solgridbot",
+    "evidence": "Early 2025 Solana grid bot prototype (TypeScript, Vite, Express, Drizzle). The project evolved into OpenGrid, non-custodial automated Solana grid trading on Jupiter with free paper trading grid bots.",
+    "published_at": "2026-12-27T16:25:15+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "07d29fb9df6c15d3027af718",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.909870+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thedigamber",
+    "owner_url": "https://github.com/thedigamber",
+    "url": "https://github.com/thedigamber/digamber-wallet",
+    "title": "thedigamber/digamber-wallet",
+    "evidence": "Digamber Wallet: your recovery phrase and keys stay on your device",
+    "published_at": "2026-12-27T16:21:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 11,
+      "forks": 7
+    },
+    "score": 58,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f3b85945d52b68006a8ef151",
+    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.359054+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@SolanaPerc",
+    "owner_url": "https://github.com/SolanaPerc",
+    "url": "https://github.com/SolanaPerc/perc",
+    "title": "SolanaPerc/perc",
+    "evidence": "Launch and trade perpetual markets on Solana mainnet with Percolator. Client rules, unsigned transaction builders, tests and Lean governance proofs.",
+    "published_at": "2026-12-27T20:37:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "19d619208b767a6cd181cf49",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.439140+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@beautyofhelin",
+    "owner_url": "https://github.com/beautyofhelin",
+    "url": "https://github.com/beautyofhelin/wallet-world",
+    "title": "beautyofhelin/wallet-world",
+    "evidence": "Turn any public Solana address into an interactive 2.5D island city with goals, exploration, and City-vs-City battles.",
+    "published_at": "2026-12-27T20:20:30+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b7fe739c690f0c98cda6e6c7",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.568055+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Edward-Sirofsky",
+    "owner_url": "https://github.com/Edward-Sirofsky",
+    "url": "https://github.com/Edward-Sirofsky/error402-dex",
+    "title": "Edward-Sirofsky/error402-dex",
+    "evidence": "error402, your agentic DEX in open beta: swaps on Solana, card packs, battles, the 402 wallet and tools for Claude and Codex",
+    "published_at": "2026-12-27T20:42:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, dex, beta",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d8ea98b97eb6d51cfc7a93b1",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:41.708661+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@BohemiaHQ",
+    "owner_url": "https://github.com/BohemiaHQ",
+    "url": "https://github.com/BohemiaHQ/kuro",
+    "title": "BohemiaHQ/kuro",
+    "evidence": "Why a Solana transaction failed, in plain words. Clients for TypeScript, Python, the terminal and AI agents.",
+    "published_at": "2026-12-27T20:20:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1241db67b37e0836abb4da7d",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-27T21:00:42.178457+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -22417,60 +22644,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@MFTTT11",
-    "owner_url": "https://github.com/MFTTT11",
-    "url": "https://github.com/MFTTT11/wallet-guard",
-    "title": "MFTTT11/wallet-guard",
-    "evidence": "Read-only EVM & Solana wallet safety scanner (CLI, GitHub Action, SARIF 2.1.0, and zero-dependency browser tool)",
-    "published_at": "2026-12-26T22:48:25+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "454b3689cdc7319370607b97",
-    "first_seen_at": "2026-12-26T23:01:17.165186+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@mushypineap",
-    "owner_url": "https://github.com/mushypineap",
-    "url": "https://github.com/mushypineap/solana-stream-settler",
-    "title": "mushypineap/solana-stream-settler",
-    "evidence": "High-Frequency Solana Micro-Payment Streaming & Program Anchor Client",
-    "published_at": "2026-12-27T02:30:11+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "a100966e517759c04db90c12",
-    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@NA-DEGEN-GIRL",
     "owner_url": "https://github.com/NA-DEGEN-GIRL",
     "url": "https://github.com/NA-DEGEN-GIRL/your-wallet",
@@ -22500,60 +22673,6 @@
     "source": "GitHub",
     "handle": "@aidenrichtwitter-glitch",
     "owner_url": "https://github.com/aidenrichtwitter-glitch",
-    "url": "https://github.com/aidenrichtwitter-glitch/solgridbot",
-    "title": "aidenrichtwitter-glitch/solgridbot",
-    "evidence": "Early 2025 Solana grid bot prototype (TypeScript, Vite, Express, Drizzle). The project evolved into OpenGrid, non-custodial automated Solana grid trading on Jupiter with free paper trading grid bots.",
-    "published_at": "2026-12-27T16:25:15+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi, dex",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "07d29fb9df6c15d3027af718",
-    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@thedigamber",
-    "owner_url": "https://github.com/thedigamber",
-    "url": "https://github.com/thedigamber/digamber-wallet",
-    "title": "thedigamber/digamber-wallet",
-    "evidence": "Digamber Wallet: your recovery phrase and keys stay on your device",
-    "published_at": "2026-12-27T16:21:58+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 11,
-      "forks": 7
-    },
-    "score": 58,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "f3b85945d52b68006a8ef151",
-    "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@aidenrichtwitter-glitch",
-    "owner_url": "https://github.com/aidenrichtwitter-glitch",
     "url": "https://github.com/aidenrichtwitter-glitch/mm-watcher",
     "title": "aidenrichtwitter-glitch/mm-watcher",
     "evidence": "Market-maker wallet watcher -> Telegram (scheduled GitHub Actions)",
@@ -22574,6 +22693,60 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "3f5629d40dded6063eb6acc7",
     "first_seen_at": "2026-12-27T16:38:07.070297+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@carbium-sh",
+    "owner_url": "https://github.com/carbium-sh",
+    "url": "https://github.com/carbium-sh/skills",
+    "title": "carbium-sh/skills",
+    "evidence": "Agent skills for Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and quotes, for Claude Code, Cursor and Codex",
+    "published_at": "2026-12-27T20:51:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "929011f7283de4752d29ab4c",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@piggygang",
+    "owner_url": "https://github.com/piggygang",
+    "url": "https://github.com/piggygang/indexer",
+    "title": "piggygang/indexer",
+    "evidence": "NFT indexer and REST API for the Piggy Solana collections — DAS backfill, live streaming, faceted attributes, owners and full transaction history.",
+    "published_at": "2026-12-27T20:53:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "77f7dee6fff6ba9a81c64e8d",
+    "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
