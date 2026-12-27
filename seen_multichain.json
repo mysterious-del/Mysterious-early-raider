@@ -5510,7 +5510,7 @@
     "repository": "https://github.com/lamtran21/follow-the-money"
   },
   "da8e6c368be6d0db84c04d3d": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606165+00:00",
     "repository": "https://github.com/AgenticLabs-Ltd/hyperevm-rpc-starter"
   },
@@ -5520,12 +5520,12 @@
     "repository": "https://github.com/samotleriche/BlockchainExplorer"
   },
   "481870b172bea98486909f68": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606172+00:00",
     "repository": "https://github.com/zichen1003/funniest-error-message"
   },
   "f82d3b5ad4e5381afff013a3": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-10T09:30:51.606175+00:00",
     "repository": "https://github.com/azkamahvin88/funniest-error-elevator-entry"
   },
@@ -5560,7 +5560,7 @@
     "repository": "https://github.com/aripintu/long-tail-due-diligence-agent"
   },
   "e76377d67c2f05cc9b52dc0b": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272060+00:00",
     "repository": "https://github.com/vidovizio/tailscout"
   },
@@ -5610,7 +5610,7 @@
     "repository": "https://github.com/newerasolanamaxi/solwatch"
   },
   "e021f2fe7bb29f9b07da5f1f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272096+00:00",
     "repository": "https://github.com/dikadavidsatu/pump-fun-paper-sprint-5e97103c"
   },
@@ -5620,7 +5620,7 @@
     "repository": "https://github.com/kitukuside48-sys/solana-liquidity-half-life"
   },
   "4386435b4ef6eb80819ce46f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272104+00:00",
     "repository": "https://github.com/SkepticEngine/SKEPTIC"
   },
@@ -13323,5 +13323,160 @@
     "sent": false,
     "first_seen_at": "2026-12-26T21:43:43.226357+00:00",
     "repository": "https://github.com/shawnwang-cfa/onchain-stablecoin-indexer"
+  },
+  "5986f5113721b9a720d932e5": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885259+00:00",
+    "repository": "https://github.com/mlester999/daos-fun-redeem"
+  },
+  "bff4b68b8a6f54732420134c": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885288+00:00",
+    "repository": "https://github.com/matthias221x-spec/breadth-momentum-solana-1h"
+  },
+  "3f4be4fcf9595e9b560ecc7b": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885292+00:00",
+    "repository": "https://github.com/yihow1337/mf-hourly-sol-bb48c7e2"
+  },
+  "9dcae400834d797d29a46dac": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885296+00:00",
+    "repository": "https://github.com/nottoseethesun/gofurs-del-sol-staking-fun"
+  },
+  "bb8d3b5695f8477dc4f535d3": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885300+00:00",
+    "repository": "https://github.com/FUTURITY-TECHNOLOGY-DIGITAL/FUTURITY-TECHNOLOGY-DIGITAL"
+  },
+  "a15267df630c2a09010b7b60": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885303+00:00",
+    "repository": "https://github.com/mergekhanconcentrate/nekgok"
+  },
+  "4fdeb2f87f6ecbb14ba8d016": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885306+00:00",
+    "repository": "https://github.com/vergeseniorshack/vommsb"
+  },
+  "a42ad44dfc7ef6f12b7eed98": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885308+00:00",
+    "repository": "https://github.com/Qidianyan/vaultveil-bnb-privacy"
+  },
+  "95b9a246c032a040aa3b8f2c": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885312+00:00",
+    "repository": "https://github.com/mergekhanconcentrate/uvqsts"
+  },
+  "16762741fdb1dcbee61eb5d2": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885314+00:00",
+    "repository": "https://github.com/shangyuexu3-code/shadow-intent-bnb"
+  },
+  "c6b4edbfd95266a1dcb8936c": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885317+00:00",
+    "repository": "https://github.com/omelet25/solana-1h-bar-paper-20261227"
+  },
+  "929b54a23ea89ed9daf9854b": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885320+00:00",
+    "repository": "https://github.com/sigchain-dev/sigchain-solana-agent-kit-plugin"
+  },
+  "97ac5bb125c95c7e3d95920a": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T05:35:01.885323+00:00",
+    "repository": "https://github.com/coldestjoker-a11y/Anomapay"
+  },
+  "8d74ff7aca05ae2cde018597": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T05:35:01.885325+00:00",
+    "repository": "https://github.com/coldestjoker-a11y/shielded-packets"
+  },
+  "7514dbfd22d58189ab308071": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885328+00:00",
+    "repository": "https://github.com/AbdulWahabTanveer/usdc-escrow"
+  },
+  "f763003b06af411fe57f71b8": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885330+00:00",
+    "repository": "https://github.com/AbdulWahabTanveer/chain-event-indexer"
+  },
+  "c984d9667fae957f44a4b7ba": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885335+00:00",
+    "repository": "https://github.com/AbdulWahabTanveer/token-sale-dapp"
+  },
+  "9fbd6dcdb457ae2e846d12b3": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885339+00:00",
+    "repository": "https://github.com/StratumBNB/stratum-contracts"
+  },
+  "65750c1d51563a050f7b0ed7": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885343+00:00",
+    "repository": "https://github.com/simomistralii/explorerlab"
+  },
+  "d4a471f33ef34b6041671efe": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885346+00:00",
+    "repository": "https://github.com/simomistralii/indexer-lab"
+  },
+  "a2dc91943de173a350075e6c": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885349+00:00",
+    "repository": "https://github.com/TheMoonlightLabs/agent-onchain-rails"
+  },
+  "3a0d3bb5a018bd05848eabfa": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885352+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3923-build-self-contained-static-web"
+  },
+  "d99bcd61649b23d03ec0a3be": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885355+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3924-deploy-our-audited-immutable"
+  },
+  "18f0107ffb6b7345934745c1": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885358+00:00",
+    "repository": "https://github.com/identity-md-launches/launch-3925-deploy-our-audited-immutable"
+  },
+  "a9d26de5584f92661f5872bd": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885361+00:00",
+    "repository": "https://github.com/emekadubey/soft-perfect-switch-port-mapper-pro"
+  },
+  "65205f178d4e57a4eb5de897": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885364+00:00",
+    "repository": "https://github.com/TheMoonlightLabs/evmaudit"
+  },
+  "e985e50a909022f46f3b2dc6": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885367+00:00",
+    "repository": "https://github.com/TheMoonlightLabs/agentnet-dao"
+  },
+  "664d580582767a0e0568b5ab": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885370+00:00",
+    "repository": "https://github.com/ProtocolCHecker/rlusd-onchain"
+  },
+  "0a018afda190f1b782bf7a3c": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885372+00:00",
+    "repository": "https://github.com/TheMoonlightLabs/dao-treasury-verifier"
+  },
+  "cb7ce5d1c85afab7dec085ea": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885374+00:00",
+    "repository": "https://github.com/robetz1487/shieldleash"
+  },
+  "af8ad16641f0b6a57c8d3692": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T05:35:01.885378+00:00",
+    "repository": "https://github.com/kakabus125/ArgonTrace"
   }
 }
