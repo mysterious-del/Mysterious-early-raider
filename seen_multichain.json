@@ -5710,7 +5710,7 @@
     "repository": "https://github.com/heueristik/merkle-accumulators"
   },
   "a6d81eb0f1407de77a3393b2": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272174+00:00",
     "repository": "https://github.com/xmrtdao/dapp-genie-factory"
   },
@@ -5725,7 +5725,7 @@
     "repository": "https://github.com/seifwael06/Seifnote"
   },
   "ae476f09e9faba04ee4ea3d7": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272185+00:00",
     "repository": "https://github.com/xmrtdao/dapp-factory"
   },
@@ -5735,7 +5735,7 @@
     "repository": "https://github.com/xilya0x/Wallet-Sonar"
   },
   "601e4d0d63623d179c582469": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T05:49:13.272193+00:00",
     "repository": "https://github.com/veriq-protocol/Veriq-Protocol"
   },
@@ -13668,5 +13668,185 @@
     "sent": false,
     "first_seen_at": "2026-12-27T13:03:47.821994+00:00",
     "repository": "https://github.com/nftkingiii/stub"
+  },
+  "c526745f2a8ace0469d0fd76": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T19:41:04.167786+00:00",
+    "repository": "https://github.com/anarkxyz/anark"
+  },
+  "57deed0dde2d43de146237f3": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167809+00:00",
+    "repository": "https://github.com/YuleBest/muse-make-fun-solana-bars-1227"
+  },
+  "4050be776b5c1e7612f2fc6f": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167815+00:00",
+    "repository": "https://github.com/qu0b/evm-atlas"
+  },
+  "844a3ae4d8a798fdf4dd4246": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T19:41:04.167818+00:00",
+    "repository": "https://github.com/SolanaPerc/perc"
+  },
+  "e3089cf9b6f0c55ba097af1b": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167821+00:00",
+    "repository": "https://github.com/ItsNotAILABS/senda-launchpad"
+  },
+  "a5d2bd5d73786fdff4acb5a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167824+00:00",
+    "repository": "https://github.com/maxiimdev/pump-launcher"
+  },
+  "a89653338d282dde898e62a9": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167827+00:00",
+    "repository": "https://github.com/tradeytrade/hilo"
+  },
+  "127d6e26daecdb5cf787d77d": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T19:41:04.167830+00:00",
+    "repository": "https://github.com/beautyofhelin/wallet-world"
+  },
+  "3da413de436871008a9f2ca9": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167833+00:00",
+    "repository": "https://github.com/Gcaminal/buidl-concentration"
+  },
+  "4d8722c4a6806e00b40e0335": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167836+00:00",
+    "repository": "https://github.com/metafoxdev/metafox-x402-mcp"
+  },
+  "b06f3d39e9b46a6ddefff4c7": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T19:41:04.167839+00:00",
+    "repository": "https://github.com/buildonfork/fork"
+  },
+  "4466bfa6dab5ea9bed3c85d6": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167841+00:00",
+    "repository": "https://github.com/muhammadaldy198/harbor-breadth-4826"
+  },
+  "596d0a92939ec3b8557e61b6": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167844+00:00",
+    "repository": "https://github.com/alpha-hit/solana-1h-dec27"
+  },
+  "e3e22eaf05c54d81c3be115a": {
+    "sent": true,
+    "first_seen_at": "2026-12-27T19:41:04.167848+00:00",
+    "repository": "https://github.com/zuhalsicim/nyxshield-bnb-nym"
+  },
+  "6dc331ebfeecb115fad1987e": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167850+00:00",
+    "repository": "https://github.com/nubabanu/nyxshield-bnb-nym"
+  },
+  "62741dc92a33b5b5a0f7a1d8": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167853+00:00",
+    "repository": "https://github.com/Moana-star/AI-Web3-Security-Lab"
+  },
+  "93c679c5000ca1462d77a677": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167858+00:00",
+    "repository": "https://github.com/nicholas-source/bluetail"
+  },
+  "a54147988b4362f58ab6c519": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167862+00:00",
+    "repository": "https://github.com/hareshjoven/faultline"
+  },
+  "f5e10012b0372e5a8c2975c5": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167865+00:00",
+    "repository": "https://github.com/Shriyamishra07/decentralized-auction"
+  },
+  "01f95a8734438c499ae1c75c": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167869+00:00",
+    "repository": "https://github.com/Sanyagupta123/TraceChain-Intelligent-Product-Traceability-System"
+  },
+  "5ad50ccb09d55b06ad450578": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167873+00:00",
+    "repository": "https://github.com/Fiendglerejuvenate/kyospe"
+  },
+  "c76d11d5e840ee0cb9b41d54": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167876+00:00",
+    "repository": "https://github.com/cy53rg/agentlaunch-mcp"
+  },
+  "449a03d7b927c32a07e7055d": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167904+00:00",
+    "repository": "https://github.com/adad213112122233/MerkleMintNet"
+  },
+  "abb66b8eaedf9f4fccf84b75": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167908+00:00",
+    "repository": "https://github.com/nb-medical/BlockStakeHub"
+  },
+  "f3a57d76b7db7ad5df52d1f0": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167911+00:00",
+    "repository": "https://github.com/lacroixdessenscom/TokenQuestBlock"
+  },
+  "cefbc25c48bcd0bcf9d91a0a": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167915+00:00",
+    "repository": "https://github.com/pmugabonnegt/TokenForgeBlock"
+  },
+  "64f46c792b472235f09cb01b": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167919+00:00",
+    "repository": "https://github.com/servismicotke/HashVaultChain"
+  },
+  "7af69b104dddff43c4573e6a": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167922+00:00",
+    "repository": "https://github.com/cycloplanet/WalletZoneLab"
+  },
+  "86085e2ca61e94a666b1ee89": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167926+00:00",
+    "repository": "https://github.com/vivekanope123/fridge-museum-of-optimism"
+  },
+  "38b16aaa9a3f4d22e7a02495": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167931+00:00",
+    "repository": "https://github.com/easysavrcd/ConsensusMintX"
+  },
+  "a31587fecd984addfd05c438": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167934+00:00",
+    "repository": "https://github.com/adsytechnologiescom/ChainStakeNet"
+  },
+  "19746937bd60f4a030c825a3": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167938+00:00",
+    "repository": "https://github.com/WQW1211/WalletForgeLab"
+  },
+  "18956ac117252542b2b9137a": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167941+00:00",
+    "repository": "https://github.com/ChengFoon0602/bnb-privacy-nym"
+  },
+  "ec74fcef8a77e83717d08d4b": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167945+00:00",
+    "repository": "https://github.com/dad2133/CryptoMintHub"
+  },
+  "3f203ce6d7048f9b81978b6f": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167948+00:00",
+    "repository": "https://github.com/sada12311/NFTQuestLab"
+  },
+  "6f9d7f94eeda299a57822c1a": {
+    "sent": false,
+    "first_seen_at": "2026-12-27T19:41:04.167951+00:00",
+    "repository": "https://github.com/asdasd121223/BlockForgeNet"
   }
 }
