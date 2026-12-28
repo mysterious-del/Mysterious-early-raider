@@ -6590,5 +6590,76 @@
     "score": 60,
     "delivery_state": "SENT",
     "alerted_at": "2026-12-28T01:02:34.968479+00:00"
+  },
+  "997f726f434a32b9bf737d7e": {
+    "url": "https://github.com/Rapidshaterminal46/qbfnfi",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:43.810719+00:00"
+  },
+  "3b7f48d0f9dfc4aabc23bb0a": {
+    "url": "https://github.com/outlawcode/nextjs-crypto-checkout-starter",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:44.005592+00:00"
+  },
+  "52874c67ab81173acf8b5b98": {
+    "url": "https://github.com/packsaviorcleanse/lqmfbc",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:44.201917+00:00"
+  },
+  "032329663d94145297bf88b2": {
+    "url": "https://github.com/VersoXBT/lurk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:44.387844+00:00"
+  },
+  "30436d996273695dcd5d2d3f": {
+    "url": "https://github.com/speedalchemistremain/vmxryn",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:44.642977+00:00"
+  },
+  "2cc38fd8c01ee13dec740dc5": {
+    "url": "https://github.com/MaksimGalatin/fillproof",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:44.810042+00:00"
+  },
+  "adc1049ffc65f164af1efe7e": {
+    "url": "https://github.com/Rapidshaterminal46/aybglj",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:45.026684+00:00"
+  },
+  "728b276752b3d800effcfdd0": {
+    "url": "https://github.com/CrossProductionSense/wgnjkr",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T08:03:45.214079+00:00"
+  },
+  "68cc99cd70923243d497dc47": {
+    "url": "https://github.com/boltutil/boltutil-payments-for-whmcs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
   }
 }
