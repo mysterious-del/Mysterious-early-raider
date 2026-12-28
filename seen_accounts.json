@@ -6660,6 +6660,70 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
     "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.010672+00:00"
+  },
+  "f02de5d96585f8376e570075": {
+    "url": "https://github.com/Uniterra-Solutions/uniclaviger",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:55.438949+00:00"
+  },
+  "ae2abf1fde0f1e7982f97855": {
+    "url": "https://github.com/IdoLabAI/idolab",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:55.641309+00:00"
+  },
+  "15ef40817c251ff6e6695ef8": {
+    "url": "https://github.com/Pr3eve6ti2o/bawa",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:55.830022+00:00"
+  },
+  "f87a53d9d2873db681f84ef5": {
+    "url": "https://github.com/pabloamazonantigravity/survival-agent-skills",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.217321+00:00"
+  },
+  "81046a50eb74aeb6612517f7": {
+    "url": "https://github.com/zerocentplus/zerocentplus-global-hub",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.406172+00:00"
+  },
+  "03980b00578fbdff52331021": {
+    "url": "https://github.com/pabloamazonantigravity/solana-agent-wallet-guard-demo",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.980176+00:00"
+  },
+  "bf8011b885db041c7d397856": {
+    "url": "https://github.com/BLOCKCHAINMORPHEUS/BLOCKCHAINMORPHEUS",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:57.220616+00:00"
+  },
+  "cc11038eddbd2b7ef8112918": {
+    "url": "https://github.com/X-Vlad/go-hdwallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }

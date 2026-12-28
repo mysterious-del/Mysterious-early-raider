@@ -22753,6 +22753,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@boltutil",
+    "owner_url": "https://github.com/boltutil",
+    "url": "https://github.com/boltutil/boltutil-payments-for-whmcs",
+    "title": "boltutil/boltutil-payments-for-whmcs",
+    "evidence": "WHMCS crypto payment gateway for USDT & USDC. Non-custodial stablecoin invoice payments on TRC20, ERC20, BEP20, Polygon, Solana and Base; hosted checkout, signed webhooks and reconciliation for VPS, hosting and digital services.",
+    "published_at": "2026-12-28T07:56:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "68cc99cd70923243d497dc47",
+    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.010672+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Uniterra-Solutions",
+    "owner_url": "https://github.com/Uniterra-Solutions",
+    "url": "https://github.com/Uniterra-Solutions/uniclaviger",
+    "title": "Uniterra-Solutions/uniclaviger",
+    "evidence": "Uniclaviger is an agent crypto wallet and protocol interaction toolkit, currently focused on Kamino Lend on Solana: Agent Plugins 1.0.0 skills plus Rust CLI (uniclaviger / uniclaviger-signer) for read-only portfolio queries and simulate-first collateral and debt operations with explicit digest confirmation.",
+    "published_at": "2026-12-28T18:57:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet, defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f02de5d96585f8376e570075",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:55.438949+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@IdoLabAI",
+    "owner_url": "https://github.com/IdoLabAI",
+    "url": "https://github.com/IdoLabAI/idolab",
+    "title": "IdoLabAI/idolab",
+    "evidence": "AI character creation and Solana token launch platform.",
+    "published_at": "2026-12-28T18:46:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "pre-launch: token launch",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ae2abf1fde0f1e7982f97855",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:55.641309+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Pr3eve6ti2o",
+    "owner_url": "https://github.com/Pr3eve6ti2o",
+    "url": "https://github.com/Pr3eve6ti2o/bawa",
+    "title": "Pr3eve6ti2o/bawa",
+    "evidence": "Open-source AI Wallet Builder guide with functional example web and Android wallets: a self-custodial, multi-chain HD wallet reference across 95 chains.",
+    "published_at": "2026-12-28T18:43:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, payment, defi",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "15ef40817c251ff6e6695ef8",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:55.830022+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pabloamazonantigravity",
+    "owner_url": "https://github.com/pabloamazonantigravity",
+    "url": "https://github.com/pabloamazonantigravity/survival-agent-skills",
+    "title": "pabloamazonantigravity/survival-agent-skills",
+    "evidence": "6 MIT-licensed Agent Skills (SKILL.md) for MCP security, PR review, Solana x402 wallet guardrails, LLM cost circuit breakers, crypto alerts, and invoice reconciliation.",
+    "published_at": "2026-12-28T18:54:04+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f87a53d9d2873db681f84ef5",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.217321+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@zerocentplus",
+    "owner_url": "https://github.com/zerocentplus",
+    "url": "https://github.com/zerocentplus/zerocentplus-global-hub",
+    "title": "zerocentplus/zerocentplus-global-hub",
+    "evidence": "",
+    "published_at": "2026-12-28T18:28:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "81046a50eb74aeb6612517f7",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.406172+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pabloamazonantigravity",
+    "owner_url": "https://github.com/pabloamazonantigravity",
+    "url": "https://github.com/pabloamazonantigravity/solana-agent-wallet-guard-demo",
+    "title": "pabloamazonantigravity/solana-agent-wallet-guard-demo",
+    "evidence": "Public demo & specs for Solana Agent Wallet Guard Kit ($19 USDC)",
+    "published_at": "2026-12-28T18:27:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "03980b00578fbdff52331021",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:56.980176+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@BLOCKCHAINMORPHEUS",
+    "owner_url": "https://github.com/BLOCKCHAINMORPHEUS",
+    "url": "https://github.com/BLOCKCHAINMORPHEUS/BLOCKCHAINMORPHEUS",
+    "title": "BLOCKCHAINMORPHEUS/BLOCKCHAINMORPHEUS",
+    "evidence": "Blockchain development portfolio | XRP Ledger NFTs, Solidity contracts, Solana programs and Web3 applications",
+    "published_at": "2026-12-28T18:17:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "bf8011b885db041c7d397856",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T18:58:57.220616+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -23186,28 +23418,28 @@
   },
   {
     "source": "GitHub",
-    "handle": "@boltutil",
-    "owner_url": "https://github.com/boltutil",
-    "url": "https://github.com/boltutil/boltutil-payments-for-whmcs",
-    "title": "boltutil/boltutil-payments-for-whmcs",
-    "evidence": "WHMCS crypto payment gateway for USDT & USDC. Non-custodial stablecoin invoice payments on TRC20, ERC20, BEP20, Polygon, Solana and Base; hosted checkout, signed webhooks and reconciliation for VPS, hosting and digital services.",
-    "published_at": "2026-12-28T07:56:48+00:00",
+    "handle": "@X-Vlad",
+    "owner_url": "https://github.com/X-Vlad",
+    "url": "https://github.com/X-Vlad/go-hdwallet",
+    "title": "X-Vlad/go-hdwallet",
+    "evidence": "🔐 Multi-chain HD Wallet library for Go  - Bitcoin (Legacy, SegWit, Native SegWit) - Ethereum & EVM chains (BSC, Polygon, etc.) - Solana (Phantom & Trust Wallet compatible) - TON (Native & BIP39 modes) - Tron, Litecoin, Dogecoin, Bitcoin Cash  Features: BIP39 mnemonics, BIP44/SLIP-0010 derivation, custom paths, multiple address formats",
+    "published_at": "2026-12-28T18:39:27+00:00",
     "followers": null,
     "engagement": {
-      "stars": 1,
-      "forks": 0
+      "stars": 4,
+      "forks": 2
     },
-    "score": 60,
+    "score": 56,
     "reasons": [
       "Solana relevance",
       "Published within 24 hours",
-      "Product/build signals: payments, payment",
+      "Product/build signals: wallet",
       "Repository updated within 3 days",
       "Low-star early-stage repository"
     ],
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "68cc99cd70923243d497dc47",
-    "first_seen_at": "2026-12-28T08:03:43.304115+00:00",
+    "id": "cc11038eddbd2b7ef8112918",
+    "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
