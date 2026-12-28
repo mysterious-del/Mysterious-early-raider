@@ -22292,6 +22292,235 @@
   },
   {
     "source": "GitHub",
+    "handle": "@NA-DEGEN-GIRL",
+    "owner_url": "https://github.com/NA-DEGEN-GIRL",
+    "url": "https://github.com/NA-DEGEN-GIRL/your-wallet",
+    "title": "NA-DEGEN-GIRL/your-wallet",
+    "evidence": "Personal source-only Windows 11 wallet: EVM, Solana, Bitcoin, Zcash, HyperCore, YubiKey signing, WalletConnect",
+    "published_at": "2026-12-27T02:25:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8f88d50b8b21e15005c97272",
+    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:35.116660+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@josephtanihana4-arch",
+    "owner_url": "https://github.com/josephtanihana4-arch",
+    "url": "https://github.com/josephtanihana4-arch/aegis-crypto-wallets",
+    "title": "josephtanihana4-arch/aegis-crypto-wallets",
+    "evidence": "Separate Android Hot Wallet and Air-Gapped Cold Vault APKs for Bitcoin Mainnet (BIP-84) and Solana Mainnet-Beta (Ed25519)",
+    "published_at": "2026-12-28T00:13:45+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, app, wallet, beta",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0acbe643a892f93b8ee96971",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.026793+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bitpont",
+    "owner_url": "https://github.com/bitpont",
+    "url": "https://github.com/bitpont/route-benchmark",
+    "title": "bitpont/route-benchmark",
+    "evidence": "Compare live SOL to USDC quotes on Bitpont.com and check the minimum, network costs and final receipt.",
+    "published_at": "2026-12-28T00:53:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "be1a5861b29633977ae5f06f",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.173572+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nema1502",
+    "owner_url": "https://github.com/nema1502",
+    "url": "https://github.com/nema1502/rumbo",
+    "title": "nema1502/rumbo",
+    "evidence": "Build your event like a game: an island with its gate, food, secret vote and a sponsor who pays for each person who came. On Stellar testnet.",
+    "published_at": "2026-12-28T01:00:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet, game, payments, payment",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "21e8cc20b9635009418133c7",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.320567+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Mesub-io",
+    "owner_url": "https://github.com/Mesub-io",
+    "url": "https://github.com/Mesub-io/react-sdk",
+    "title": "Mesub-io/react-sdk",
+    "evidence": "React SDK for Mesub: prove a wallet and subscribe, from the merchant's own site",
+    "published_at": "2026-12-28T00:45:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3603f5806b3d84678da1bcb8",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.469780+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@LeopardDetonate",
+    "owner_url": "https://github.com/LeopardDetonate",
+    "url": "https://github.com/LeopardDetonate/ifbryz",
+    "title": "LeopardDetonate/ifbryz",
+    "evidence": "Zero-dependency Solana Mainnet L1 perps funding, basis & prediction-market event-risk guard + 4-tool MCP server · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-28T01:00:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f9286ebf122cbe84e5ee312f",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.641062+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@speedalchemistremain",
+    "owner_url": "https://github.com/speedalchemistremain",
+    "url": "https://github.com/speedalchemistremain/sxexym",
+    "title": "speedalchemistremain/sxexym",
+    "evidence": "Launch and trade perpetual markets on Solana mainnet with Percolator. Client rules, unsigned transaction builders, tests and Lean governance proofs. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-28T00:33:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7effce10d71cd7bd43923822",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.804419+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@amaduesCS",
+    "owner_url": "https://github.com/amaduesCS",
+    "url": "https://github.com/amaduesCS/devcrypto-hub",
+    "title": "amaduesCS/devcrypto-hub",
+    "evidence": "Free zero-tracker client-side Web3, Solana, EVM, MCP & Local AI micro-tools, security research & royalty-free audio packs.",
+    "published_at": "2026-12-28T00:24:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "db4976bf85d22d32b2296423",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.968479+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -22639,33 +22868,6 @@
     "verification": "Indexed public X result. Confirm profile/post manually.",
     "id": "5b82538aeca095ad300ecc4b",
     "first_seen_at": "2026-12-26T09:04:53.567984+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@NA-DEGEN-GIRL",
-    "owner_url": "https://github.com/NA-DEGEN-GIRL",
-    "url": "https://github.com/NA-DEGEN-GIRL/your-wallet",
-    "title": "NA-DEGEN-GIRL/your-wallet",
-    "evidence": "Personal source-only Windows 11 wallet: EVM, Solana, Bitcoin, Zcash, HyperCore, YubiKey signing, WalletConnect",
-    "published_at": "2026-12-27T02:25:45+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 56,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8f88d50b8b21e15005c97272",
-    "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },

@@ -6383,7 +6383,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-27T02:33:06.808888+00:00",
     "score": 56,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:35.116660+00:00"
   },
   "e5d661f8ca2059d9f2523cca": {
     "url": "https://github.com/nottoseethesun/gofurs-del-sol-staking-fun",
@@ -6533,5 +6534,61 @@
     "first_seen_at": "2026-12-27T21:00:41.122690+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "0acbe643a892f93b8ee96971": {
+    "url": "https://github.com/josephtanihana4-arch/aegis-crypto-wallets",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.026793+00:00"
+  },
+  "be1a5861b29633977ae5f06f": {
+    "url": "https://github.com/bitpont/route-benchmark",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.173572+00:00"
+  },
+  "21e8cc20b9635009418133c7": {
+    "url": "https://github.com/nema1502/rumbo",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.320567+00:00"
+  },
+  "3603f5806b3d84678da1bcb8": {
+    "url": "https://github.com/Mesub-io/react-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.469780+00:00"
+  },
+  "f9286ebf122cbe84e5ee312f": {
+    "url": "https://github.com/LeopardDetonate/ifbryz",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.641062+00:00"
+  },
+  "7effce10d71cd7bd43923822": {
+    "url": "https://github.com/speedalchemistremain/sxexym",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.804419+00:00"
+  },
+  "db4976bf85d22d32b2296423": {
+    "url": "https://github.com/amaduesCS/devcrypto-hub",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-28T01:02:33.604170+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-28T01:02:34.968479+00:00"
   }
 }
