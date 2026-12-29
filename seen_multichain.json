@@ -6040,7 +6040,7 @@
     "repository": "https://github.com/eurocleartoken/eurx"
   },
   "25593a356c4b2314201dcb26": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364791+00:00",
     "repository": "https://github.com/PurpleDNA/kairos"
   },
@@ -6060,7 +6060,7 @@
     "repository": "https://github.com/vsathvika2710/Trustly"
   },
   "2490871f7e8664149e7b4eee": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364803+00:00",
     "repository": "https://github.com/rudypras1/solana-position-sizer-risk-planner"
   },
@@ -6100,12 +6100,12 @@
     "repository": "https://github.com/Ansh397/defi-yield-simulator"
   },
   "6f2002decb69629e8fc41c3a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364826+00:00",
     "repository": "https://github.com/jagdevs646/ProofMark-ip-ledger"
   },
   "397788a61145a7394a9b16f8": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364829+00:00",
     "repository": "https://github.com/Stayfinmatch/skverity-x402-compliance"
   },
@@ -6120,7 +6120,7 @@
     "repository": "https://github.com/sushant-0611/smart-internship-ecosystem"
   },
   "0d8fef004778e331247c7a14": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364838+00:00",
     "repository": "https://github.com/gentianmevlani/guardefi-cli"
   },
@@ -14620,7 +14620,7 @@
     "repository": "https://github.com/vickman787/masque"
   },
   "2691f64a7638ac7a200018e2": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-29T17:11:28.445200+00:00",
     "repository": "https://github.com/uzairbaigdev/Wrapped-Ethereum"
   },
@@ -14753,5 +14753,105 @@
     "sent": false,
     "first_seen_at": "2026-12-29T17:11:28.445265+00:00",
     "repository": "https://github.com/houzhongyu/hinkal-rail"
+  },
+  "45e4fc2771ba0ca303ed986d": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363515+00:00",
+    "repository": "https://github.com/solana-wallet-2027/solana-wallet-Plus-2027"
+  },
+  "23a6f93a72f6e419cba0831e": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363542+00:00",
+    "repository": "https://github.com/ethereum-wallet-2027/ethereum-wallet-Plus-2027"
+  },
+  "90faa287f025a908b543e8a3": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363546+00:00",
+    "repository": "https://github.com/solana-wallet-2027/solana-wallet-Pro-2027"
+  },
+  "3941baf15a4de366fb90ad89": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363548+00:00",
+    "repository": "https://github.com/ethereum-wallet-2027/ethereum-wallet-Pro-2027"
+  },
+  "6d4958e201f7ede7b99eb6b8": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363551+00:00",
+    "repository": "https://github.com/JaeSwiftxyz/Just-Another-Explorer"
+  },
+  "dc9784df8a79747a659a4489": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363554+00:00",
+    "repository": "https://github.com/parksiihu7/quietkey"
+  },
+  "d2ac67b909172d0fed6d4173": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363557+00:00",
+    "repository": "https://github.com/jlgas2023-maker/sharp-vault"
+  },
+  "0c308f93ca52d20a4996725c": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363559+00:00",
+    "repository": "https://github.com/Anonss77/aegis-web3-audit"
+  },
+  "b77eebbc67610fd675b2530b": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363562+00:00",
+    "repository": "https://github.com/6529-Collections/6529-agents"
+  },
+  "4be37919e24491a2a8b2d3ff": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363565+00:00",
+    "repository": "https://github.com/jjpaterson110-eng/analisis-forense-wallets"
+  },
+  "68a44f17c8ca7dce57e6c08f": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363567+00:00",
+    "repository": "https://github.com/AlyssonM/pixro"
+  },
+  "70f035d12f11b138ea279abd": {
+    "sent": true,
+    "first_seen_at": "2026-12-29T23:29:57.363570+00:00",
+    "repository": "https://github.com/Onegeex/mirror"
+  },
+  "53596a1e752f6510f3f30d40": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363572+00:00",
+    "repository": "https://github.com/Fly2Law/wallet-finder"
+  },
+  "54ea9368a973611e3c4094a6": {
+    "sent": true,
+    "first_seen_at": "2026-12-29T23:29:57.363575+00:00",
+    "repository": "https://github.com/austintgriffith/instant-wallet"
+  },
+  "33b91a2e642499b917f7a712": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363578+00:00",
+    "repository": "https://github.com/Johnnn3/traza"
+  },
+  "5d57d0ef4c264ecfb2c93bb1": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363581+00:00",
+    "repository": "https://github.com/SajidSafeerSardar/terranexus"
+  },
+  "8de4e3d50cf5a2533166e42a": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363585+00:00",
+    "repository": "https://github.com/abujahaleth/agentflow-ink"
+  },
+  "bb09889b28f118f91143d6d3": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363589+00:00",
+    "repository": "https://github.com/evmts/scaffold-tevm-eth"
+  },
+  "dc05d6c2fe954d7f039a0950": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363592+00:00",
+    "repository": "https://github.com/monickverma/sieve-bnb-nym"
+  },
+  "775d4096c870a22364745596": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T23:29:57.363596+00:00",
+    "repository": "https://github.com/isnoop4/veilcap-anomapay"
   }
 }
