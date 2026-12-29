@@ -6803,21 +6803,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:57.830964+00:00"
   },
   "f05b4b7597b92a10dbe2d4fe": {
     "url": "https://github.com/FronkChain/FronkChain",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:57.986484+00:00"
   },
   "70c5111a5149fde1002df73f": {
     "url": "https://github.com/honetix/sol-alert-bot",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:58.145290+00:00"
   },
   "b13e265af6fcc276da16f2af": {
     "url": "https://github.com/digitalfuture/digitalfuture.github.io",
@@ -6880,14 +6883,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:58.296197+00:00"
   },
   "29d887eeba73b54fd92b3a17": {
     "url": "https://github.com/defi0x1/cu-diff",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:58.446526+00:00"
   },
   "e944abf1c07edb3419f5292b": {
     "url": "https://github.com/cumpute-coder/cumpute-examples",
@@ -6986,7 +6991,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
     "score": 62,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:57.670282+00:00"
   },
   "19dd6021643ee38681e96e8d": {
     "url": "https://github.com/fly-go-fly/solana-dex-routing-engine",
@@ -7020,6 +7026,85 @@
     "url": "https://github.com/gumonoid/blockradia",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "e80351fd02c7906aa4e827a8": {
+    "url": "https://github.com/solana-wallet-2027/solana-wallet-Plus-2027",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:57.264664+00:00"
+  },
+  "29a4bdf84e9856efa948a0f7": {
+    "url": "https://github.com/solana-wallet-2027/solana-wallet-Pro-2027",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T23:32:57.465309+00:00"
+  },
+  "57103f945c8019737a8ff2b5": {
+    "url": "https://github.com/TotoLinDev/solieum-bounty",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ea817d4fddae914504db6cea": {
+    "url": "https://github.com/solana-wallet-2027/.github",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ef51bb5bba671b970a0deb9d": {
+    "url": "https://github.com/ItsNotAILABS/senda-launchpad",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ff3bcedfe2e1be4518fda07d": {
+    "url": "https://github.com/JaeSwiftxyz/Just-Another-Explorer",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "04c2c87ce6957c85de112dbc": {
+    "url": "https://github.com/jjpaterson110-eng/analisis-forense-wallets",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "818681c66feb99f290cbe2a7": {
+    "url": "https://github.com/Lilly13gb-commits/solana-rug-check",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9a813f1b5f6c29164bd35fa2": {
+    "url": "https://github.com/xianwen/flickwallet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "95ea78e2f6a6f0488f451a59": {
+    "url": "https://github.com/LegendLattice/chaindesk-tracker-crypto",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "score": 58,
+    "delivery_state": "PENDING"
+  },
+  "81b815b47eafd3ad7dda9447": {
+    "url": "https://github.com/FreddyCreates/Senda-Liquify-",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
