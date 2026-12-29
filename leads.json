@@ -23217,6 +23217,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@Fiendglerejuvenate",
+    "owner_url": "https://github.com/Fiendglerejuvenate",
+    "url": "https://github.com/Fiendglerejuvenate/kdmxyu",
+    "title": "Fiendglerejuvenate/kdmxyu",
+    "evidence": "Blokbay Decentralized Crypto Payment Gateway for WooCommerce, on WordPress.org with Live Preview: accept USDT, USDC, Bitcoin, ETH and SOL on Ethereum, BNB Chain, Polygon, Base, Arbitrum and Solana. No · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-29T01:57:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c0eec99fd9a0bce28a6a68ff",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:41.211878+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@digitalfuture",
+    "owner_url": "https://github.com/digitalfuture",
+    "url": "https://github.com/digitalfuture/digitalfuture.github.io",
+    "title": "digitalfuture/digitalfuture.github.io",
+    "evidence": "DigitalFuture — AI Agent Infrastructure Hub (8 x402 & Remote MCP APIs)",
+    "published_at": "2026-12-29T09:13:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, infrastructure",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b13e265af6fcc276da16f2af",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.081495+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@camerxnduff",
+    "owner_url": "https://github.com/camerxnduff",
+    "url": "https://github.com/camerxnduff/x402-router-mcp",
+    "title": "camerxnduff/x402-router-mcp",
+    "evidence": "Official x402 Router MCP server for x402route.com. Run it with: npx -y x402-mcp-router. Search 80,000+ live-verified x402 endpoints across 5,000+ hosts, free preflight before you pay, verified-live badges. USDC on Base, Solana and more.",
+    "published_at": "2026-12-29T09:47:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, payments, payment, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9535ecb3f63458ceaec7316c",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.240664+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@xKa4n",
+    "owner_url": "https://github.com/xKa4n",
+    "url": "https://github.com/xKa4n/recurla",
+    "title": "xKa4n/recurla",
+    "evidence": "Recurla — non-custodial crypto subscription infrastructure on Solana (native Subscriptions program, 0.99% fee, Next.js dashboard, checkout, portal, SDK)",
+    "published_at": "2026-12-29T09:42:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure, sdk, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "78ef8c858c22c36b581ee3ba",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.400616+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@digitalfuture",
+    "owner_url": "https://github.com/digitalfuture",
+    "url": "https://github.com/digitalfuture/docparse-x402",
+    "title": "digitalfuture/docparse-x402",
+    "evidence": "DocParse — Zero-dependency PDF, DOCX, XLSX & HTML to Markdown/JSON tables API (x402 v2 Base & Solana USDC, Polar.sh, Remote MCP TDQS 4.5+)",
+    "published_at": "2026-12-29T09:13:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d403c6852807fef0a79b8595",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.571847+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Aidev-42",
+    "owner_url": "https://github.com/Aidev-42",
+    "url": "https://github.com/Aidev-42/solc-burn-leaderboard",
+    "title": "Aidev-42/solc-burn-leaderboard",
+    "evidence": "Which wallets have burned $SOLC on Solana mainnet, checked transaction by transaction.",
+    "published_at": "2026-12-29T09:23:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c84fa13e81bcd053ed5fa101",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.722995+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@edgerdev",
+    "owner_url": "https://github.com/edgerdev",
+    "url": "https://github.com/edgerdev/edgerdev",
+    "title": "edgerdev/edgerdev",
+    "evidence": "One trading terminal for perpetuals on Hyperliquid and Aster, live on mainnet. Non-custodial: Hyperliquid orders signed in your browser, Aster orders by your own agent key that can never withdraw. EVM and Solana money in, STTMA chart signals and a reloadable virtual Visa card paid in USDT on Solana. CA: 8Pm76xQ49QZJLmFeLtQkpbicnwHvjb9LkKr4acgdpump",
+    "published_at": "2026-12-29T09:35:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "476edc2997be6584989bbcf6",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.879106+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ChainGPT-org",
+    "owner_url": "https://github.com/ChainGPT-org",
+    "url": "https://github.com/ChainGPT-org/chaingpt-claude-skill",
+    "title": "ChainGPT-org/chaingpt-claude-skill",
+    "evidence": "154 Web3 MCP tools for Claude Code, custody-free. Plus an agent wallet prompt injection can't drain: per-tx, daily, and on-chain (ERC-4337) spending caps the model can't bypass. EVM + Solana + Tron DEX/DeFi, perps, prediction markets, contract deploy + audit.",
+    "published_at": "2026-12-29T09:59:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 7,
+      "forks": 3
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi, dex",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "25b8b95141563c4e532558fe",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:41.040667+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -23677,34 +23909,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@Fiendglerejuvenate",
-    "owner_url": "https://github.com/Fiendglerejuvenate",
-    "url": "https://github.com/Fiendglerejuvenate/kdmxyu",
-    "title": "Fiendglerejuvenate/kdmxyu",
-    "evidence": "Blokbay Decentralized Crypto Payment Gateway for WooCommerce, on WordPress.org with Live Preview: accept USDT, USDC, Bitcoin, ETH and SOL on Ethereum, BNB Chain, Polygon, Base, Arbitrum and Solana. No · 📡 https://194-242-56-10.sslip.io/m/gh",
-    "published_at": "2026-12-29T01:57:09+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "c0eec99fd9a0bce28a6a68ff",
-    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@eduardcoddd0708",
     "owner_url": "https://github.com/eduardcoddd0708",
     "url": "https://github.com/eduardcoddd0708/solana-pay-helius-nextjs",
@@ -23784,6 +23988,172 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "70c5111a5149fde1002df73f",
     "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mgalihpp",
+    "owner_url": "https://github.com/mgalihpp",
+    "url": "https://github.com/mgalihpp/tideonix",
+    "title": "mgalihpp/tideonix",
+    "evidence": "Meteora DLMM pool screener for Solana. See a pool's LP returns, its risks, and who holds the token before you open a position. On web, terminal, and Telegram.",
+    "published_at": "2026-12-29T09:54:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 3,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "edf79a525f817f6b64e0df13",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@defi0x1",
+    "owner_url": "https://github.com/defi0x1",
+    "url": "https://github.com/defi0x1/cu-diff",
+    "title": "defi0x1/cu-diff",
+    "evidence": "Explains why two builds of a Solana program cost different compute units",
+    "published_at": "2026-12-29T09:24:51+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "29d887eeba73b54fd92b3a17",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cumpute-coder",
+    "owner_url": "https://github.com/cumpute-coder",
+    "url": "https://github.com/cumpute-coder/cumpute-examples",
+    "title": "cumpute-coder/cumpute-examples",
+    "evidence": "Plain HTTP, curl, Python, x402 & BYOS examples + agent skills for Cumpute (./apps/cumpute-oss/publish-to-cumpute-coder.sh.04/s unfiltered 736p AI video + audio)",
+    "published_at": "2026-12-29T09:17:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e944abf1c07edb3419f5292b",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@NefasApp",
+    "owner_url": "https://github.com/NefasApp",
+    "url": "https://github.com/NefasApp/nefas",
+    "title": "NefasApp/nefas",
+    "evidence": "Open source uncensored AI that runs on your own computer. Chat, ask your files and hand over whole tasks.",
+    "published_at": "2026-12-29T08:58:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "74c9ab6ad3cfd227db0c9ac5",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@sane-apps",
+    "owner_url": "https://github.com/sane-apps",
+    "url": "https://github.com/sane-apps/lanatax",
+    "title": "sane-apps/lanatax",
+    "evidence": "Free browser-based Solana tax export tool by SaneApps.",
+    "published_at": "2026-12-29T09:56:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7453d34e5d6994f7c903756b",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Majikah",
+    "owner_url": "https://github.com/Majikah",
+    "url": "https://github.com/Majikah/majik-key",
+    "title": "Majikah/majik-key",
+    "evidence": "Majik Key is a next-generation seed phrase account library for creating and managing mnemonic-based identities. It provides a post-quantum ready, high-security bridge between BIP39 mnemonics and the Majikah ecosystem.",
+    "published_at": "2026-12-29T09:53:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 2,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "062b289cf4dff1653be2d6e5",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

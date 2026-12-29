@@ -6795,7 +6795,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:41.211878+00:00"
   },
   "c9cdcb2059da0531a7ea4781": {
     "url": "https://github.com/eduardcoddd0708/solana-pay-helius-nextjs",
@@ -6816,6 +6817,104 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b13e265af6fcc276da16f2af": {
+    "url": "https://github.com/digitalfuture/digitalfuture.github.io",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.081495+00:00"
+  },
+  "9535ecb3f63458ceaec7316c": {
+    "url": "https://github.com/camerxnduff/x402-router-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.240664+00:00"
+  },
+  "78ef8c858c22c36b581ee3ba": {
+    "url": "https://github.com/xKa4n/recurla",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.400616+00:00"
+  },
+  "d403c6852807fef0a79b8595": {
+    "url": "https://github.com/digitalfuture/docparse-x402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.571847+00:00"
+  },
+  "c84fa13e81bcd053ed5fa101": {
+    "url": "https://github.com/Aidev-42/solc-burn-leaderboard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.722995+00:00"
+  },
+  "476edc2997be6584989bbcf6": {
+    "url": "https://github.com/edgerdev/edgerdev",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:40.879106+00:00"
+  },
+  "25b8b95141563c4e532558fe": {
+    "url": "https://github.com/ChainGPT-org/chaingpt-claude-skill",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T10:00:41.040667+00:00"
+  },
+  "edf79a525f817f6b64e0df13": {
+    "url": "https://github.com/mgalihpp/tideonix",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "29d887eeba73b54fd92b3a17": {
+    "url": "https://github.com/defi0x1/cu-diff",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "e944abf1c07edb3419f5292b": {
+    "url": "https://github.com/cumpute-coder/cumpute-examples",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "74c9ab6ad3cfd227db0c9ac5": {
+    "url": "https://github.com/NefasApp/nefas",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7453d34e5d6994f7c903756b": {
+    "url": "https://github.com/sane-apps/lanatax",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "062b289cf4dff1653be2d6e5": {
+    "url": "https://github.com/Majikah/majik-key",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
