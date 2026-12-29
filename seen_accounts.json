@@ -6916,5 +6916,111 @@
     "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "d2f08534fc4102e61d80c07f": {
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-ruby",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.246824+00:00"
+  },
+  "30895fa8bd8b5191d61b6290": {
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-java",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.468283+00:00"
+  },
+  "c4ed73cdff926e685c59cf28": {
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-dotnet",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.714442+00:00"
+  },
+  "2ea424bac835d4f4c973f7f9": {
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-go",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.948092+00:00"
+  },
+  "26250162fca392575f4cffea": {
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-python",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.150693+00:00"
+  },
+  "632fc447581d8b7001d78073": {
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-php",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.357362+00:00"
+  },
+  "0c5c38e78b0cfa14de3a68d5": {
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-nodejs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.580416+00:00"
+  },
+  "148d7bbd09e1d37bb0f051b6": {
+    "url": "https://github.com/01pay-io/woocommerce-crypto-payment-gateway",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.811268+00:00"
+  },
+  "4280582d73ea2af5adb04dee": {
+    "url": "https://github.com/streamflow-finance/js-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 62,
+    "delivery_state": "PENDING"
+  },
+  "19dd6021643ee38681e96e8d": {
+    "url": "https://github.com/fly-go-fly/solana-dex-routing-engine",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "daa18af263686be14160ba23": {
+    "url": "https://github.com/Onegeex/mirror",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d3761fb6ed3d0bd86b7800e3": {
+    "url": "https://github.com/Jack1893/rwalp-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "4333e2b2b03a62865f04b639": {
+    "url": "https://github.com/burnrate-ai/burnrate-bench",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "12cb368636cbf93501b2585e": {
+    "url": "https://github.com/gumonoid/blockradia",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
   }
 }

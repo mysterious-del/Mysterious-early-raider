@@ -23449,6 +23449,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-ruby",
+    "title": "01pay-io/crypto-payment-gateway-ruby",
+    "evidence": "Crypto payment gateway SDK for Ruby 2.7+ and Rails: accept USDT, USDC, Bitcoin, Ethereum and Solana, create invoices, verify signed webhooks. Standard library only.",
+    "published_at": "2026-12-29T17:57:43+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d2f08534fc4102e61d80c07f",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.246824+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-java",
+    "title": "01pay-io/crypto-payment-gateway-java",
+    "evidence": "Crypto payment gateway SDK for Java 11+ and Kotlin: accept USDT, USDC, Bitcoin, Ethereum and Solana, verify webhooks in Spring Boot, sell in Minecraft servers. No dependencies.",
+    "published_at": "2026-12-29T17:56:46+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "30895fa8bd8b5191d61b6290",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.468283+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-dotnet",
+    "title": "01pay-io/crypto-payment-gateway-dotnet",
+    "evidence": "Crypto payment gateway SDK for C# and .NET 8, 9, 10: accept USDT, USDC, Bitcoin, Ethereum and Solana in ASP.NET Core, create invoices, verify webhooks. No NuGet dependencies.",
+    "published_at": "2026-12-29T17:55:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c4ed73cdff926e685c59cf28",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.714442+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-go",
+    "title": "01pay-io/crypto-payment-gateway-go",
+    "evidence": "Crypto payment gateway SDK for Go (Golang): accept USDT, USDC, Bitcoin, Ethereum and Solana, create invoices, verify signed webhooks from net/http. Go 1.21+, standard library only.",
+    "published_at": "2026-12-29T17:54:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2ea424bac835d4f4c973f7f9",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:50.948092+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-python",
+    "title": "01pay-io/crypto-payment-gateway-python",
+    "evidence": "Crypto payment gateway SDK for Python 3.8+: accept USDT, USDC, Bitcoin, Ethereum and Solana, create invoices and verify webhooks in Django, Flask or FastAPI. Standard library only.",
+    "published_at": "2026-12-29T17:54:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "26250162fca392575f4cffea",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.150693+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-php",
+    "title": "01pay-io/crypto-payment-gateway-php",
+    "evidence": "Crypto payment gateway SDK for PHP 7.4+: accept USDT, USDC, Bitcoin, Ethereum and Solana on any PHP site, create invoices and verify webhooks. One file, curl and json only.",
+    "published_at": "2026-12-29T17:52:56+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "632fc447581d8b7001d78073",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.357362+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/crypto-payment-gateway-nodejs",
+    "title": "01pay-io/crypto-payment-gateway-nodejs",
+    "evidence": "Crypto payment gateway SDK for Node.js and TypeScript: accept USDT, USDC, Bitcoin, Ethereum and Solana, create invoices, verify webhooks. Works in Bun and Deno too. No dependencies.",
+    "published_at": "2026-12-29T17:51:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0c5c38e78b0cfa14de3a68d5",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.580416+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/woocommerce-crypto-payment-gateway",
+    "title": "01pay-io/woocommerce-crypto-payment-gateway",
+    "evidence": "WooCommerce crypto payment gateway plugin: accept USDT, USDC, Bitcoin, Ethereum and Solana in a WordPress store. Classic and block checkout, HPOS, automatic order status. 0.4% fee.",
+    "published_at": "2026-12-29T17:49:44+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "148d7bbd09e1d37bb0f051b6",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T17:57:51.811268+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -24154,6 +24386,170 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "062b289cf4dff1653be2d6e5",
     "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@streamflow-finance",
+    "owner_url": "https://github.com/streamflow-finance",
+    "url": "https://github.com/streamflow-finance/js-sdk",
+    "title": "streamflow-finance/js-sdk",
+    "evidence": "Web3 Distribution Layer. For Token vesting and Airdrops",
+    "published_at": "2026-12-29T17:56:00+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 168,
+      "forks": 55
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, sdk",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4280582d73ea2af5adb04dee",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fly-go-fly",
+    "owner_url": "https://github.com/fly-go-fly",
+    "url": "https://github.com/fly-go-fly/solana-dex-routing-engine",
+    "title": "fly-go-fly/solana-dex-routing-engine",
+    "evidence": "High-performance low-level Rust execution engine for Solana DEX routing and atomic swap cycles",
+    "published_at": "2026-12-29T17:45:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "19dd6021643ee38681e96e8d",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Onegeex",
+    "owner_url": "https://github.com/Onegeex",
+    "url": "https://github.com/Onegeex/mirror",
+    "title": "Onegeex/mirror",
+    "evidence": "Audit Solana wallets for real follower profit after late entry, fees, and pool impact — built with Vibed Terminal, virtual cards, and Telegram.",
+    "published_at": "2026-12-29T17:30:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "daa18af263686be14160ba23",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Jack1893",
+    "owner_url": "https://github.com/Jack1893",
+    "url": "https://github.com/Jack1893/rwalp-mcp",
+    "title": "Jack1893/rwalp-mcp",
+    "evidence": "Free RWA LP pools REST API (OpenAPI 3.1) & zero-install Remote MCP server for live on-chain tokenized stock liquidity pools across Ethereum, Solana, Base, BSC & Robinhood Chain.",
+    "published_at": "2026-12-29T17:11:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d3761fb6ed3d0bd86b7800e3",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@burnrate-ai",
+    "owner_url": "https://github.com/burnrate-ai",
+    "url": "https://github.com/burnrate-ai/burnrate-bench",
+    "title": "burnrate-ai/burnrate-bench",
+    "evidence": "Independent benchmark for AI-agent wallet containment: no shield vs Burnrate Shield, external fork judge, 10 attack primitives (EVM + Solana). Built to fail the product.",
+    "published_at": "2026-12-29T17:42:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, product",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4333e2b2b03a62865f04b639",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@gumonoid",
+    "owner_url": "https://github.com/gumonoid",
+    "url": "https://github.com/gumonoid/blockradia",
+    "title": "gumonoid/blockradia",
+    "evidence": "Self-hosted multichain blockchain explorer with AML screening and an interactive wallet relationship graph. Runs locally in Docker.",
+    "published_at": "2026-12-29T17:57:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "12cb368636cbf93501b2585e",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
