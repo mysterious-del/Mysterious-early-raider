@@ -5895,7 +5895,7 @@
     "repository": "https://github.com/6529-Collections/6529chain-approvals"
   },
   "1cf71a88cf4e3c12a79df7ce": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T23:19:55.748450+00:00",
     "repository": "https://github.com/deyman12/crypto-forensics-lab"
   },
@@ -5920,12 +5920,12 @@
     "repository": "https://github.com/Willianfc/dex-arb-scanner"
   },
   "c920364d4fa08eab82933040": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T23:19:55.748468+00:00",
     "repository": "https://github.com/Furkanaydn44/circom-lens"
   },
   "79dd41a6344f950aabf9df03": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-11T23:19:55.748472+00:00",
     "repository": "https://github.com/AlekseyKostikov66/vechecodex-dao-eth"
   },
@@ -5955,7 +5955,7 @@
     "repository": "https://github.com/hazin-collab/DDT-CA2-UrbanMove"
   },
   "251e324e521c056e493db46e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364719+00:00",
     "repository": "https://github.com/oxkirisaki/alphatrace-coingecko-solana"
   },
@@ -5990,7 +5990,7 @@
     "repository": "https://github.com/sanjayahari1996-beep/bitcoin-like"
   },
   "4e439594c3deca1e3d436099": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364765+00:00",
     "repository": "https://github.com/vaultro/public"
   },
@@ -14428,5 +14428,125 @@
     "sent": false,
     "first_seen_at": "2026-12-28T22:21:50.358332+00:00",
     "repository": "https://github.com/duongynhi000006-tech/memeveil-bnb"
+  },
+  "d37db2e7a7aabcee1406bbb1": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101153+00:00",
+    "repository": "https://github.com/usezigs/ZigsOS"
+  },
+  "4783a141e0afc86371c487b4": {
+    "sent": true,
+    "first_seen_at": "2026-12-29T06:58:50.101176+00:00",
+    "repository": "https://github.com/jusalion/jusa-onchain-archive"
+  },
+  "cf82fbb43600e1fbdf8bdcaa": {
+    "sent": true,
+    "first_seen_at": "2026-12-29T06:58:50.101181+00:00",
+    "repository": "https://github.com/tangentmathematics/tangent"
+  },
+  "60a9cfd0245d40e566acaf1d": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101184+00:00",
+    "repository": "https://github.com/ummershiyass-lang/scrapnet"
+  },
+  "c922bc01b002b16eeb60f668": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101187+00:00",
+    "repository": "https://github.com/tinhenintowsilian-ai/BEREA-Research-Technology"
+  },
+  "90ff2a3fc8f8855f0c0cd915": {
+    "sent": true,
+    "first_seen_at": "2026-12-29T06:58:50.101191+00:00",
+    "repository": "https://github.com/ravelinshield/ravelin"
+  },
+  "05df8035761a921691ac3d3c": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101194+00:00",
+    "repository": "https://github.com/evmlift/evmlift-perf"
+  },
+  "aaeadd74b70e12d0bc0ff805": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101196+00:00",
+    "repository": "https://github.com/phuckc11102005/crowdfunding-dapp"
+  },
+  "74cc5dd3faed84f1543cc056": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101199+00:00",
+    "repository": "https://github.com/roc-alan/solguard"
+  },
+  "b566814d84e759147375e378": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101202+00:00",
+    "repository": "https://github.com/Fiagainster/dsh-crypto-tracker"
+  },
+  "56e157e4f8d7f45c0ef7448c": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101205+00:00",
+    "repository": "https://github.com/TotoLinDev/solieum-bounty"
+  },
+  "700301ff8b8c35d80eebe7f8": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101209+00:00",
+    "repository": "https://github.com/EzequielLech/mcpguard-suite"
+  },
+  "f12e0694488041334b39d35d": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101212+00:00",
+    "repository": "https://github.com/AegonZhan/The-Last-Token"
+  },
+  "5da9b9589959a77238818652": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101216+00:00",
+    "repository": "https://github.com/MI-rcilomba/artchain"
+  },
+  "4c44a58557d16e97adc9efd8": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101218+00:00",
+    "repository": "https://github.com/flipwf/flip-contracts"
+  },
+  "61eb1f469911b51e65357688": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101221+00:00",
+    "repository": "https://github.com/houzhongyu/shade-intent"
+  },
+  "72244a1eeeb1e7191c4c964c": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101227+00:00",
+    "repository": "https://github.com/sonsatte-cyber/sonsatte-Cyr"
+  },
+  "a79caa818a8afa278c4a161a": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101230+00:00",
+    "repository": "https://github.com/slawt/nearwire-protocols"
+  },
+  "938cf19a86a977387c20c129": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101235+00:00",
+    "repository": "https://github.com/ChieftainDisconnect/drovyy"
+  },
+  "f78912cc256d3af127867330": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101241+00:00",
+    "repository": "https://github.com/Forcechelocate/wvcfhd"
+  },
+  "713b237e70e4dfe36ef6015f": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101244+00:00",
+    "repository": "https://github.com/Fiendglerejuvenate/kdmxyu"
+  },
+  "630940cc4685a2005f925a99": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101247+00:00",
+    "repository": "https://github.com/zhangzhen5210722-coder/hinkaldesk-bnb"
+  },
+  "674cb8408f76a368760782af": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101252+00:00",
+    "repository": "https://github.com/feralcloudshaft/fhmejr"
+  },
+  "01c96d11019af5c832918596": {
+    "sent": false,
+    "first_seen_at": "2026-12-29T06:58:50.101256+00:00",
+    "repository": "https://github.com/jeffers97/sui-wallet-tracker"
   }
 }
