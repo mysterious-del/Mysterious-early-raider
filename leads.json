@@ -22985,6 +22985,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@sayedyousif86-afk",
+    "owner_url": "https://github.com/sayedyousif86-afk",
+    "url": "https://github.com/sayedyousif86-afk/solana-launchpad",
+    "title": "sayedyousif86-afk/solana-launchpad",
+    "evidence": "Community-powered token launch and trading platform built on Solana.",
+    "published_at": "2026-12-29T02:23:06+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "pre-launch: token launch",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8dc81a0c3d4b2b4291cdcd6f",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:29.627000+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thehumanintelligence",
+    "owner_url": "https://github.com/thehumanintelligence",
+    "url": "https://github.com/thehumanintelligence/human-intelligence-memory",
+    "title": "thehumanintelligence/human-intelligence-memory",
+    "evidence": "HIM asks people about their lives, and AI finally learns what it means to be human. Consented, anonymized, open data that any agent can read through MCP.",
+    "published_at": "2026-12-29T01:44:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9db29b3a8ce6434f0fb8752f",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:29.777306+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ButterflyDive",
+    "owner_url": "https://github.com/ButterflyDive",
+    "url": "https://github.com/ButterflyDive/dvefbw",
+    "title": "ButterflyDive/dvefbw",
+    "evidence": "Solana research platform for tracking emerging narratives, discovering tokens, and evaluating smart-money wallets with evidence-based analytics. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-29T02:09:53+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f25e93a5c7b767176ac3407a",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:29.907631+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@speedalchemistremain",
+    "owner_url": "https://github.com/speedalchemistremain",
+    "url": "https://github.com/speedalchemistremain/cesuwe",
+    "title": "speedalchemistremain/cesuwe",
+    "evidence": "Official Go SDK for offline crypto wallet generation and transaction signing. Supports EVM networks, Bitcoin, Litecoin, Bitcoin Cash, Dogecoin, TRON, TON, XRP Ledger and Solana. For non-custodial Cryp · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-29T02:01:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "10db6ac704741eb0083e934c",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.038051+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bitget-wallet-ai-lab",
+    "owner_url": "https://github.com/bitget-wallet-ai-lab",
+    "url": "https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill",
+    "title": "bitget-wallet-ai-lab/bitget-wallet-skill",
+    "evidence": "AI agent skill for Bitget Wallet — token swap, cross-chain bridge, and gasless transactions via Order Mode API. Supports 7 EVM chains + Solana.",
+    "published_at": "2026-12-29T02:02:23+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 268,
+      "forks": 72
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi, bridge",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e77a6136cac6f8de648300d4",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.191576+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ConvergeStorekeeper",
+    "owner_url": "https://github.com/ConvergeStorekeeper",
+    "url": "https://github.com/ConvergeStorekeeper/mjlimf",
+    "title": "ConvergeStorekeeper/mjlimf",
+    "evidence": "SnapEX Pay payment adapter for FOSSBilling: accept USDT (TRC20, ERC20, BEP20, Solana, TON and more) and 70+ coins on invoices · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-29T02:12:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4b9c3ba3d4f88bd24d386840",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.325448+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ButterflyDive",
+    "owner_url": "https://github.com/ButterflyDive",
+    "url": "https://github.com/ButterflyDive/mgqwkn",
+    "title": "ButterflyDive/mgqwkn",
+    "evidence": "Solana coin checks from Conyr's API: coordinated wallet bundles on a coin and the kinds of wallets buying it, free with no signup. Any        /v1 route with a key · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-29T02:09:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "15e94ca7ffca1c77b223aab6",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.472822+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@indieeduck",
+    "owner_url": "https://github.com/indieeduck",
+    "url": "https://github.com/indieeduck/mintrisk",
+    "title": "indieeduck/mintrisk",
+    "evidence": "Solana token risk JSON API — 3 USDC per report on Base",
+    "published_at": "2026-12-29T02:00:36+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "faca565724314d8a5f983c98",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.617902+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -23440,6 +23672,118 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "cc11038eddbd2b7ef8112918",
     "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Fiendglerejuvenate",
+    "owner_url": "https://github.com/Fiendglerejuvenate",
+    "url": "https://github.com/Fiendglerejuvenate/kdmxyu",
+    "title": "Fiendglerejuvenate/kdmxyu",
+    "evidence": "Blokbay Decentralized Crypto Payment Gateway for WooCommerce, on WordPress.org with Live Preview: accept USDT, USDC, Bitcoin, ETH and SOL on Ethereum, BNB Chain, Polygon, Base, Arbitrum and Solana. No · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "published_at": "2026-12-29T01:57:09+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c0eec99fd9a0bce28a6a68ff",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@eduardcoddd0708",
+    "owner_url": "https://github.com/eduardcoddd0708",
+    "url": "https://github.com/eduardcoddd0708/solana-pay-helius-nextjs",
+    "title": "eduardcoddd0708/solana-pay-helius-nextjs",
+    "evidence": "Minimal Next.js App Router starter for automated Solana Pay checkout+Helius webhooks",
+    "published_at": "2026-12-29T01:47:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c9cdcb2059da0531a7ea4781",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@FronkChain",
+    "owner_url": "https://github.com/FronkChain",
+    "url": "https://github.com/FronkChain/FronkChain",
+    "title": "FronkChain/FronkChain",
+    "evidence": "A game chain powered by ORE. Test version on Solana devnet, FRONK has no price.",
+    "published_at": "2026-12-29T01:38:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f05b4b7597b92a10dbe2d4fe",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@honetix",
+    "owner_url": "https://github.com/honetix",
+    "url": "https://github.com/honetix/sol-alert-bot",
+    "title": "honetix/sol-alert-bot",
+    "evidence": "Telegram alert bot for Solana wallets and crypto price moves, with risk tools (Honetix Studio)",
+    "published_at": "2026-12-29T01:30:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "70c5111a5149fde1002df73f",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

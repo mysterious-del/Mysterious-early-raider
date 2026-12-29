@@ -6725,5 +6725,97 @@
     "first_seen_at": "2026-12-28T18:58:54.874948+00:00",
     "score": 56,
     "delivery_state": "PENDING"
+  },
+  "8dc81a0c3d4b2b4291cdcd6f": {
+    "url": "https://github.com/sayedyousif86-afk/solana-launchpad",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:29.627000+00:00"
+  },
+  "9db29b3a8ce6434f0fb8752f": {
+    "url": "https://github.com/thehumanintelligence/human-intelligence-memory",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:29.777306+00:00"
+  },
+  "f25e93a5c7b767176ac3407a": {
+    "url": "https://github.com/ButterflyDive/dvefbw",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:29.907631+00:00"
+  },
+  "10db6ac704741eb0083e934c": {
+    "url": "https://github.com/speedalchemistremain/cesuwe",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.038051+00:00"
+  },
+  "e77a6136cac6f8de648300d4": {
+    "url": "https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.191576+00:00"
+  },
+  "4b9c3ba3d4f88bd24d386840": {
+    "url": "https://github.com/ConvergeStorekeeper/mjlimf",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.325448+00:00"
+  },
+  "15e94ca7ffca1c77b223aab6": {
+    "url": "https://github.com/ButterflyDive/mgqwkn",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.472822+00:00"
+  },
+  "faca565724314d8a5f983c98": {
+    "url": "https://github.com/indieeduck/mintrisk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 60,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-29T02:23:30.617902+00:00"
+  },
+  "c0eec99fd9a0bce28a6a68ff": {
+    "url": "https://github.com/Fiendglerejuvenate/kdmxyu",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c9cdcb2059da0531a7ea4781": {
+    "url": "https://github.com/eduardcoddd0708/solana-pay-helius-nextjs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f05b4b7597b92a10dbe2d4fe": {
+    "url": "https://github.com/FronkChain/FronkChain",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "70c5111a5149fde1002df73f": {
+    "url": "https://github.com/honetix/sol-alert-bot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-29T02:23:29.278527+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
   }
 }
