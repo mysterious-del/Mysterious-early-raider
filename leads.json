@@ -24142,6 +24142,240 @@
   },
   {
     "source": "GitHub",
+    "handle": "@burnrate-ai",
+    "owner_url": "https://github.com/burnrate-ai",
+    "url": "https://github.com/burnrate-ai/burnrate-bench",
+    "title": "burnrate-ai/burnrate-bench",
+    "evidence": "Independent benchmark for AI-agent wallet containment: no shield vs Burnrate Shield, external fork judge, 10 attack primitives (EVM + Solana). Built to fail the product.",
+    "published_at": "2026-12-29T17:42:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, product",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4333e2b2b03a62865f04b639",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.399797+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@TotoLinDev",
+    "owner_url": "https://github.com/TotoLinDev",
+    "url": "https://github.com/TotoLinDev/solieum-bounty",
+    "title": "TotoLinDev/solieum-bounty",
+    "evidence": "My Solieum Testnet Builder Bounty entry: testnet transfers with web3.js, a CradleScript contract, an unsafe_math fix, and a short write-up.",
+    "published_at": "2026-12-29T23:29:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "57103f945c8019737a8ff2b5",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.550768+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@OnefoldPad",
+    "owner_url": "https://github.com/OnefoldPad",
+    "url": "https://github.com/OnefoldPad/onefold",
+    "title": "OnefoldPad/onefold",
+    "evidence": "Open source token launchpad on Solana where every idea launches once. Join the first token as a partner instead of making a copy.",
+    "published_at": "2026-12-30T11:12:31+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "pre-launch: token launch",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0b43efca24e78e850c9951d1",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.598367+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@zyvoraprotocol12",
+    "owner_url": "https://github.com/zyvoraprotocol12",
+    "url": "https://github.com/zyvoraprotocol12/zyvora-protocol",
+    "title": "zyvoraprotocol12/zyvora-protocol",
+    "evidence": "Privacy and security tools for Solana. Check tokens, see what a wallet reveals, and encrypt notes and messages in your browser.",
+    "published_at": "2026-12-30T10:58:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 72,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "4db0140b365bd386924a10de",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.728099+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@digitalfuture",
+    "owner_url": "https://github.com/digitalfuture",
+    "url": "https://github.com/digitalfuture/mcp-x402-quickstart",
+    "title": "digitalfuture/mcp-x402-quickstart",
+    "evidence": "30-second quickstart: connect all 9 DigitalFuture Remote MCP & x402 APIs to Claude Code, Cursor, LangGraph & OpenAI Agents",
+    "published_at": "2026-12-30T11:13:16+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "be9a0753ac2ad144ee61e1a6",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.857979+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@HarryAnalyzer",
+    "owner_url": "https://github.com/HarryAnalyzer",
+    "url": "https://github.com/HarryAnalyzer/analyzer-agent-api",
+    "title": "HarryAnalyzer/analyzer-agent-api",
+    "evidence": "Market intelligence and non-custodial trading tools for AI agents. 31 products and services, 56 MCP tools, 27 A2A skills, and x402 payments across 9 networks. Crypto and stock data, trading signals, backtesting, optimization, DeFi lending, Polymarket, Hyperliquid, and token security. No API key required.",
+    "published_at": "2026-12-30T10:28:03+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, defi, lending",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "f7c76203dac631c5f4d78628",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.992006+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@muhammadali200311s",
+    "owner_url": "https://github.com/muhammadali200311s",
+    "url": "https://github.com/muhammadali200311s/Solgizz",
+    "title": "muhammadali200311s/Solgizz",
+    "evidence": "Free, open-source non-custodial Solana toolkit built with Next.js, TypeScript & Tailwind — 40 tools, zero fees, client-side signing.",
+    "published_at": "2026-12-30T10:49:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "05139c349ce764de579711f5",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.135739+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Lucas-FManager",
+    "owner_url": "https://github.com/Lucas-FManager",
+    "url": "https://github.com/Lucas-FManager/solieum-proof-sdk",
+    "title": "Lucas-FManager/solieum-proof-sdk",
+    "evidence": "Solieum-Proof-SDK: @solana/web3.js L2 Compatibility Wrapper, Solve/Cradle Zero-Disclosure Merkle Anchor & Empirical RPC Friction Benchmark Suite",
+    "published_at": "2026-12-30T10:30:35+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "af6043874edef4a453cb6ac2",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.267937+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -24656,33 +24890,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@burnrate-ai",
-    "owner_url": "https://github.com/burnrate-ai",
-    "url": "https://github.com/burnrate-ai/burnrate-bench",
-    "title": "burnrate-ai/burnrate-bench",
-    "evidence": "Independent benchmark for AI-agent wallet containment: no shield vs Burnrate Shield, external fork judge, 10 attack primitives (EVM + Solana). Built to fail the product.",
-    "published_at": "2026-12-29T17:42:24+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet, product",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "4333e2b2b03a62865f04b639",
-    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@gumonoid",
     "owner_url": "https://github.com/gumonoid",
     "url": "https://github.com/gumonoid/blockradia",
@@ -24705,34 +24912,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "12cb368636cbf93501b2585e",
     "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@TotoLinDev",
-    "owner_url": "https://github.com/TotoLinDev",
-    "url": "https://github.com/TotoLinDev/solieum-bounty",
-    "title": "TotoLinDev/solieum-bounty",
-    "evidence": "My Solieum Testnet Builder Bounty entry: testnet transfers with web3.js, a CradleScript contract, an unsafe_math fix, and a short write-up.",
-    "published_at": "2026-12-29T23:29:11+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: testnet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "57103f945c8019737a8ff2b5",
-    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -24982,6 +25161,173 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "1edbd60b7519771b1de6e538",
     "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Schultzenator",
+    "owner_url": "https://github.com/Schultzenator",
+    "url": "https://github.com/Schultzenator/neisse-hop-payroll",
+    "title": "Schultzenator/neisse-hop-payroll",
+    "evidence": "Agent-native Solana payout routing demo built on MultiHopper (devnet): CSV payroll to multi-hop transfers with an approval policy and receipts.",
+    "published_at": "2026-12-30T11:09:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8cf963fb55a0ff16fe8a4243",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ColdProofAudits",
+    "owner_url": "https://github.com/ColdProofAudits",
+    "url": "https://github.com/ColdProofAudits/coldcheck",
+    "title": "ColdProofAudits/coldcheck",
+    "evidence": "Free crypto audit tool for smart contract security. Quick AI check of Solidity, Vyper and Solana code with ChatGPT, Gemini or any model, plus a Claude Code skill. PDF report to use before your full audit. For DeFi, token, web3 and blockchain teams.",
+    "published_at": "2026-12-30T11:05:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8300f2c4c929b8d5fe77fd92",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@rumenyavorov",
+    "owner_url": "https://github.com/rumenyavorov",
+    "url": "https://github.com/rumenyavorov/solana-arb-bot",
+    "title": "rumenyavorov/solana-arb-bot",
+    "evidence": "Raydium <-> Orca arbitrage bot for Solana",
+    "published_at": "2026-12-30T11:02:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "626be0e74860c24019767458",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@WA4564654",
+    "owner_url": "https://github.com/WA4564654",
+    "url": "https://github.com/WA4564654/solieum-testnet-bounty",
+    "title": "WA4564654/solieum-testnet-bounty",
+    "evidence": "Solieum Solana L2 Testnet Bounty submission",
+    "published_at": "2026-12-30T10:45:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8ba9603e9bdc24276cc00cc7",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ELVAFINANCE",
+    "owner_url": "https://github.com/ELVAFINANCE",
+    "url": "https://github.com/ELVAFINANCE/elva-docs",
+    "title": "ELVAFINANCE/elva-docs",
+    "evidence": "Guides for Elva, post-quantum payment receipts for Solana",
+    "published_at": "2026-12-30T11:00:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5e8873df1eedbbe50e77b822",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@liqflow-llc",
+    "owner_url": "https://github.com/liqflow-llc",
+    "url": "https://github.com/liqflow-llc/spot-terminal",
+    "title": "liqflow-llc/spot-terminal",
+    "evidence": "Open-source trading terminal for Solana: limit orders on Manifest order books for any token, Jupiter swaps, automatic payouts, and order history and tax exports read from the chain.",
+    "published_at": "2026-12-30T11:01:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3c2fb6802949e6edce387139",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

@@ -7025,7 +7025,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.399797+00:00"
   },
   "12cb368636cbf93501b2585e": {
     "url": "https://github.com/gumonoid/blockradia",
@@ -7055,7 +7056,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.550768+00:00"
   },
   "ea817d4fddae914504db6cea": {
     "url": "https://github.com/solana-wallet-2027/.github",
@@ -7141,6 +7143,96 @@
     "url": "https://github.com/0motionguy/pnl-trader-kit",
     "source": "GitHub",
     "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0b43efca24e78e850c9951d1": {
+    "url": "https://github.com/OnefoldPad/onefold",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.598367+00:00"
+  },
+  "4db0140b365bd386924a10de": {
+    "url": "https://github.com/zyvoraprotocol12/zyvora-protocol",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.728099+00:00"
+  },
+  "be9a0753ac2ad144ee61e1a6": {
+    "url": "https://github.com/digitalfuture/mcp-x402-quickstart",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.857979+00:00"
+  },
+  "f7c76203dac631c5f4d78628": {
+    "url": "https://github.com/HarryAnalyzer/analyzer-agent-api",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:03.992006+00:00"
+  },
+  "05139c349ce764de579711f5": {
+    "url": "https://github.com/muhammadali200311s/Solgizz",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.135739+00:00"
+  },
+  "af6043874edef4a453cb6ac2": {
+    "url": "https://github.com/Lucas-FManager/solieum-proof-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T11:17:04.267937+00:00"
+  },
+  "8cf963fb55a0ff16fe8a4243": {
+    "url": "https://github.com/Schultzenator/neisse-hop-payroll",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8300f2c4c929b8d5fe77fd92": {
+    "url": "https://github.com/ColdProofAudits/coldcheck",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "626be0e74860c24019767458": {
+    "url": "https://github.com/rumenyavorov/solana-arb-bot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8ba9603e9bdc24276cc00cc7": {
+    "url": "https://github.com/WA4564654/solieum-testnet-bounty",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5e8873df1eedbbe50e77b822": {
+    "url": "https://github.com/ELVAFINANCE/elva-docs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3c2fb6802949e6edce387139": {
+    "url": "https://github.com/liqflow-llc/spot-terminal",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
     "delivery_state": "PENDING"
   }
