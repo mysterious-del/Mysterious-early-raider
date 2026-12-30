@@ -6175,12 +6175,12 @@
     "repository": "https://github.com/DacityLabs/vectra-protocol"
   },
   "c07340111ff0a6bd25790c49": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553552+00:00",
     "repository": "https://github.com/Velt89/longtail-receipts"
   },
   "496f3c544ca82538987e7ee9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553554+00:00",
     "repository": "https://github.com/Loy1DA/uvutrades"
   },
@@ -6215,7 +6215,7 @@
     "repository": "https://github.com/FSA-G/scanfirst"
   },
   "f75373afcb01ba6016303c64": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553569+00:00",
     "repository": "https://github.com/magery-ai/agent-pocket-money"
   },
@@ -15118,5 +15118,170 @@
     "sent": false,
     "first_seen_at": "2026-12-30T14:10:03.852392+00:00",
     "repository": "https://github.com/shang309073819/shieldedflow-bnb"
+  },
+  "f60219006dcf2a814c2b2436": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492189+00:00",
+    "repository": "https://github.com/Uniterra-Solutions/uniclaviger"
+  },
+  "0f804386ea1aca72900a41bb": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492217+00:00",
+    "repository": "https://github.com/andreugarinko-jpg/flutter-mobile-wallet-recovery-kit"
+  },
+  "bd03da55e64fb2490d6c525e": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492220+00:00",
+    "repository": "https://github.com/ayolyn/solbounty-radar"
+  },
+  "56cdd755fdd78a01063809b8": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T21:17:23.492223+00:00",
+    "repository": "https://github.com/beautyofhelin/percolator-watch"
+  },
+  "664f0446d6d164df0fb7054f": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T21:17:23.492225+00:00",
+    "repository": "https://github.com/fwmu/gameboy-signer"
+  },
+  "e02709abb4ac0983c43b69f2": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T21:17:23.492228+00:00",
+    "repository": "https://github.com/pq402/pq-guard"
+  },
+  "b6abb5b08bcb11f7a60531b5": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T21:17:23.492230+00:00",
+    "repository": "https://github.com/matomoniwano/proofboy"
+  },
+  "aaae26353cae1808e9247bfa": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492232+00:00",
+    "repository": "https://github.com/AlamsyahJuned/quietinvoice"
+  },
+  "5daaeb380d712bd08db16805": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T21:17:23.492235+00:00",
+    "repository": "https://github.com/anontzi/bloxvault-gate"
+  },
+  "a3a56a6bffe8e9c63a9a5ce2": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492238+00:00",
+    "repository": "https://github.com/bnwwzf8sbh-cell/glamsterdam-ready"
+  },
+  "97ecf58872e49de1f3ab1921": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492240+00:00",
+    "repository": "https://github.com/Giulio2002/fv-ai-collections"
+  },
+  "014ba603451f396f351b3e71": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492242+00:00",
+    "repository": "https://github.com/FronkChain/FronkChain"
+  },
+  "f5d7754ac9aa040ad7de2b14": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492244+00:00",
+    "repository": "https://github.com/balegabme/BeatTheChain"
+  },
+  "031af4569c7b0f5be6b8335b": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492247+00:00",
+    "repository": "https://github.com/Jung2010/solana-pulse-longtail"
+  },
+  "d80ea9e02cb41938ce7d4c19": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492249+00:00",
+    "repository": "https://github.com/abdul-kabe-ER/WrappedEthereum"
+  },
+  "e9a67e2ee303e0a67a41b5c0": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492252+00:00",
+    "repository": "https://github.com/andreugarinko-jpg/new-l1-integration-doctor"
+  },
+  "e8baea09685113ea11b865ee": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492255+00:00",
+    "repository": "https://github.com/soreyalabs/soreya-indexer"
+  },
+  "e39f5c8cd9544329d11b1277": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492258+00:00",
+    "repository": "https://github.com/01pay-io/opencart-crypto-payment-gateway"
+  },
+  "896b9bcf382fe01e042ea72a": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492260+00:00",
+    "repository": "https://github.com/01pay-io/prestashop-crypto-payment-gateway"
+  },
+  "066d26871529d3f20eca87b9": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492262+00:00",
+    "repository": "https://github.com/01pay-io/woocommerce-crypto-payment-gateway"
+  },
+  "5612e75553aa066a5aa3a974": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492264+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-ruby"
+  },
+  "5da42944f81d1b1b0d023329": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492266+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-java"
+  },
+  "7127564fb3c96d9cd55ef07b": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492268+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-dotnet"
+  },
+  "11c19c30fa56efd7ee0eace5": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492270+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-go"
+  },
+  "c2849e2d3550b2e079aa8f22": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492272+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-laravel"
+  },
+  "8aa665a722fbd66fcad682fb": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492274+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-php"
+  },
+  "5795bc8a74ccf93c69a11290": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492276+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-python"
+  },
+  "7de81d2118f5b422cc4a3bc1": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492279+00:00",
+    "repository": "https://github.com/sagorroy844/basedashboard"
+  },
+  "658cfc28321241c8c08df54f": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492281+00:00",
+    "repository": "https://github.com/cp0x-org/pi-maple-interface"
+  },
+  "3052ce96ea08f7ca930c3477": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492283+00:00",
+    "repository": "https://github.com/lhaifeng424-blip/token-risk-x402-sdk"
+  },
+  "b15133062cecd415343834a8": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492285+00:00",
+    "repository": "https://github.com/jadhavgaurav/kaun-dekh-sakta-hai"
+  },
+  "507ec436d4a40775724ea636": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492288+00:00",
+    "repository": "https://github.com/farrashaykar/boncos-token"
+  },
+  "d1e77013f0f3c0cbc59d713a": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T21:17:23.492290+00:00",
+    "repository": "https://github.com/walkeradmin/quietroute"
   }
 }
