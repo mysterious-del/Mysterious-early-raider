@@ -23911,6 +23911,237 @@
   },
   {
     "source": "GitHub",
+    "handle": "@cumpute-coder",
+    "owner_url": "https://github.com/cumpute-coder",
+    "url": "https://github.com/cumpute-coder/cumpute-examples",
+    "title": "cumpute-coder/cumpute-examples",
+    "evidence": "Plain HTTP, curl, Python, x402 & BYOS examples + agent skills for Cumpute (./apps/cumpute-oss/publish-to-cumpute-coder.sh.04/s unfiltered 736p AI video + audio)",
+    "published_at": "2026-12-29T09:17:55+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e944abf1c07edb3419f5292b",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.331032+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@NefasApp",
+    "owner_url": "https://github.com/NefasApp",
+    "url": "https://github.com/NefasApp/nefas",
+    "title": "NefasApp/nefas",
+    "evidence": "Open source uncensored AI that runs on your own computer. Chat, ask your files and hand over whole tasks.",
+    "published_at": "2026-12-29T08:58:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "74c9ab6ad3cfd227db0c9ac5",
+    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.487533+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fly-go-fly",
+    "owner_url": "https://github.com/fly-go-fly",
+    "url": "https://github.com/fly-go-fly/solana-dex-routing-engine",
+    "title": "fly-go-fly/solana-dex-routing-engine",
+    "evidence": "High-performance low-level Rust execution engine for Solana DEX routing and atomic swap cycles",
+    "published_at": "2026-12-29T17:45:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "19dd6021643ee38681e96e8d",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.635660+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Onegeex",
+    "owner_url": "https://github.com/Onegeex",
+    "url": "https://github.com/Onegeex/mirror",
+    "title": "Onegeex/mirror",
+    "evidence": "Audit Solana wallets for real follower profit after late entry, fees, and pool impact — built with Vibed Terminal, virtual cards, and Telegram.",
+    "published_at": "2026-12-29T17:30:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "daa18af263686be14160ba23",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.784297+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Jack1893",
+    "owner_url": "https://github.com/Jack1893",
+    "url": "https://github.com/Jack1893/rwalp-mcp",
+    "title": "Jack1893/rwalp-mcp",
+    "evidence": "Free RWA LP pools REST API (OpenAPI 3.1) & zero-install Remote MCP server for live on-chain tokenized stock liquidity pools across Ethereum, Solana, Base, BSC & Robinhood Chain.",
+    "published_at": "2026-12-29T17:11:41+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 1
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d3761fb6ed3d0bd86b7800e3",
+    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.946220+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@megneto",
+    "owner_url": "https://github.com/megneto",
+    "url": "https://github.com/megneto/opencielo",
+    "title": "megneto/opencielo",
+    "evidence": "Self-hosted multi-chain on-chain wallet tracker (ETH, BSC, Base, Arbitrum, HyperEVM, Robinhood Chain & Solana) with DEX/DeFi behavior parsing, anti-spoof token icons, spam filtering, MC/Token Age & Multi-Buy signals.",
+    "published_at": "2026-12-30T03:31:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a453f109e88c4d3ce506d388",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:58.897318+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@WPPlugins",
+    "owner_url": "https://github.com/WPPlugins",
+    "url": "https://github.com/WPPlugins/zorvanx-payment-gateway-for-usdt-and-woocommerce",
+    "title": "WPPlugins/zorvanx-payment-gateway-for-usdt-and-woocommerce",
+    "evidence": "Accept USDT to your own wallet on TRON, BNB Chain, Ethereum, Polygon, Arbitrum, Base, Solana and TON. Non-custodial, no plugin fees.",
+    "published_at": "2026-12-30T02:43:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "998258c90ad765b10c2f1235",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.036072+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@tangentmathematics",
+    "owner_url": "https://github.com/tangentmathematics",
+    "url": "https://github.com/tangentmathematics/tangent",
+    "title": "tangentmathematics/tangent",
+    "evidence": "A market maker for a pump.fun coin, inside a Solana program. The rules, the attack search, the tests, and the exact code that runs on mainnet.",
+    "published_at": "2026-12-30T03:24:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 14,
+      "forks": 4
+    },
+    "score": 62,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, defi",
+      "Repository updated within 3 days",
+      "Recently created repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ca3ccdf4d3b5e69a39a1da53",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.191504+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -24371,62 +24602,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@cumpute-coder",
-    "owner_url": "https://github.com/cumpute-coder",
-    "url": "https://github.com/cumpute-coder/cumpute-examples",
-    "title": "cumpute-coder/cumpute-examples",
-    "evidence": "Plain HTTP, curl, Python, x402 & BYOS examples + agent skills for Cumpute (./apps/cumpute-oss/publish-to-cumpute-coder.sh.04/s unfiltered 736p AI video + audio)",
-    "published_at": "2026-12-29T09:17:55+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e944abf1c07edb3419f5292b",
-    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@NefasApp",
-    "owner_url": "https://github.com/NefasApp",
-    "url": "https://github.com/NefasApp/nefas",
-    "title": "NefasApp/nefas",
-    "evidence": "Open source uncensored AI that runs on your own computer. Chat, ask your files and hand over whole tasks.",
-    "published_at": "2026-12-29T08:58:32+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "74c9ab6ad3cfd227db0c9ac5",
-    "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@sane-apps",
     "owner_url": "https://github.com/sane-apps",
     "url": "https://github.com/sane-apps/lanatax",
@@ -24476,90 +24651,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "062b289cf4dff1653be2d6e5",
     "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@fly-go-fly",
-    "owner_url": "https://github.com/fly-go-fly",
-    "url": "https://github.com/fly-go-fly/solana-dex-routing-engine",
-    "title": "fly-go-fly/solana-dex-routing-engine",
-    "evidence": "High-performance low-level Rust execution engine for Solana DEX routing and atomic swap cycles",
-    "published_at": "2026-12-29T17:45:10+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "19dd6021643ee38681e96e8d",
-    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Onegeex",
-    "owner_url": "https://github.com/Onegeex",
-    "url": "https://github.com/Onegeex/mirror",
-    "title": "Onegeex/mirror",
-    "evidence": "Audit Solana wallets for real follower profit after late entry, fees, and pool impact — built with Vibed Terminal, virtual cards, and Telegram.",
-    "published_at": "2026-12-29T17:30:22+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "daa18af263686be14160ba23",
-    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Jack1893",
-    "owner_url": "https://github.com/Jack1893",
-    "url": "https://github.com/Jack1893/rwalp-mcp",
-    "title": "Jack1893/rwalp-mcp",
-    "evidence": "Free RWA LP pools REST API (OpenAPI 3.1) & zero-install Remote MCP server for live on-chain tokenized stock liquidity pools across Ethereum, Solana, Base, BSC & Robinhood Chain.",
-    "published_at": "2026-12-29T17:11:41+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 1
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "d3761fb6ed3d0bd86b7800e3",
-    "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -24863,6 +24954,34 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "81b815b47eafd3ad7dda9447",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@0motionguy",
+    "owner_url": "https://github.com/0motionguy",
+    "url": "https://github.com/0motionguy/pnl-trader-kit",
+    "title": "0motionguy/pnl-trader-kit",
+    "evidence": "Hyperliquid trader API and MCP server for AI agents: named traders' positions, PnL leaderboards, who is long and who is short, Solana memecoin traders and crypto KOL calls. 20 read tools without a key. Let your agent trade: one tap from you, or its own wallet. Claude Code plugin, Gemini CLI extension.",
+    "published_at": "2026-12-30T02:40:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1edbd60b7519771b1de6e538",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

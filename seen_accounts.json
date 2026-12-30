@@ -6899,14 +6899,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.331032+00:00"
   },
   "74c9ab6ad3cfd227db0c9ac5": {
     "url": "https://github.com/NefasApp/nefas",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T10:00:39.603729+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.487533+00:00"
   },
   "7453d34e5d6994f7c903756b": {
     "url": "https://github.com/sane-apps/lanatax",
@@ -6999,21 +7001,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.635660+00:00"
   },
   "daa18af263686be14160ba23": {
     "url": "https://github.com/Onegeex/mirror",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.784297+00:00"
   },
   "d3761fb6ed3d0bd86b7800e3": {
     "url": "https://github.com/Jack1893/rwalp-mcp",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T17:57:49.621347+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.946220+00:00"
   },
   "4333e2b2b03a62865f04b639": {
     "url": "https://github.com/burnrate-ai/burnrate-bench",
@@ -7106,6 +7111,37 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "a453f109e88c4d3ce506d388": {
+    "url": "https://github.com/megneto/opencielo",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:58.897318+00:00"
+  },
+  "998258c90ad765b10c2f1235": {
+    "url": "https://github.com/WPPlugins/zorvanx-payment-gateway-for-usdt-and-woocommerce",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.036072+00:00"
+  },
+  "ca3ccdf4d3b5e69a39a1da53": {
+    "url": "https://github.com/tangentmathematics/tangent",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T03:43:59.191504+00:00"
+  },
+  "1edbd60b7519771b1de6e538": {
+    "url": "https://github.com/0motionguy/pnl-trader-kit",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
