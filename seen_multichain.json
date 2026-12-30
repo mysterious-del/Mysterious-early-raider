@@ -6140,7 +6140,7 @@
     "repository": "https://github.com/lenkgg/lilishare"
   },
   "72cc89594b2825f8c647f24e": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-12T14:44:29.364876+00:00",
     "repository": "https://github.com/mbahjito087-stack/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15"
   },
@@ -6160,12 +6160,12 @@
     "repository": "https://github.com/deltaforesight/long-tail-index"
   },
   "c7c9081ee29852870987a7a9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553545+00:00",
     "repository": "https://github.com/gyfps/plimsol"
   },
   "26660c998b177f9ccba864c2": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553547+00:00",
     "repository": "https://github.com/x1scroll-io/starport-mcp-connector"
   },
@@ -14968,5 +14968,155 @@
     "sent": false,
     "first_seen_at": "2026-12-30T06:07:21.994282+00:00",
     "repository": "https://github.com/gofractally/ethereum"
+  },
+  "56a07dcc525f4087836954b7": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852301+00:00",
+    "repository": "https://github.com/timotheia-protocol/timotheia"
+  },
+  "890738de19a31efd1ab23b32": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852327+00:00",
+    "repository": "https://github.com/rumenyavorov/solana-arb-bot"
+  },
+  "c64a3c99e50217dcba727b57": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852332+00:00",
+    "repository": "https://github.com/rumenyavorov/solana-sniper-bot"
+  },
+  "8519f2a90dbd0ae3bd52a804": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T14:10:03.852334+00:00",
+    "repository": "https://github.com/veilmerexyz/veilmere"
+  },
+  "82d2d22964ca5bc7c30af84d": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T14:10:03.852338+00:00",
+    "repository": "https://github.com/vardekxyz/solana-pq-readiness"
+  },
+  "42ffcceb9c911853f21a5e10": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852340+00:00",
+    "repository": "https://github.com/cryptolover10k/aliaspad"
+  },
+  "459182bdf12ed2ac20901b24": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852342+00:00",
+    "repository": "https://github.com/danielfox03/nexora-pay"
+  },
+  "6158bdda5a64848dc76b2840": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852344+00:00",
+    "repository": "https://github.com/wangdaoyou-lab/ai-in-action-agent-pipeline"
+  },
+  "5cbf4c5b032e7e29e1e3bb42": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T14:10:03.852345+00:00",
+    "repository": "https://github.com/zenyisky/culturepunks.app"
+  },
+  "e29fdfd31766295ca3bd893c": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852348+00:00",
+    "repository": "https://github.com/NoteReall/SepEthWM"
+  },
+  "f6d90f90a2f9e9a4c4eab4c9": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852350+00:00",
+    "repository": "https://github.com/Thepluto1412/nft-marketplace"
+  },
+  "6b37e595a0d8b6b332675554": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T14:10:03.852351+00:00",
+    "repository": "https://github.com/MichaelOG-pow/quotaseal"
+  },
+  "5801aa5469609efc8090e56f": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852353+00:00",
+    "repository": "https://github.com/mumuAP/solana-ambassador-videos-2027"
+  },
+  "f921643a7157b24454fe4ad9": {
+    "sent": true,
+    "first_seen_at": "2026-12-30T14:10:03.852354+00:00",
+    "repository": "https://github.com/abrzezinski94/ride-markets-mcp"
+  },
+  "dd658a8068d7c4a99487c127": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852356+00:00",
+    "repository": "https://github.com/fnot-dev/solana-token-diff"
+  },
+  "f75acf2acdad860360ae3dc5": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852357+00:00",
+    "repository": "https://github.com/plan-network/plan-core"
+  },
+  "04e2df64d9564e2265933a25": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852361+00:00",
+    "repository": "https://github.com/Ishmail1/truce-chain"
+  },
+  "f4bd5c8f8ff5119f4c1d0a0f": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852363+00:00",
+    "repository": "https://github.com/OnefoldPad/onefold"
+  },
+  "fb6b5943674cbca4e45f9a09": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852366+00:00",
+    "repository": "https://github.com/LSUDOKO/realized"
+  },
+  "9002b311f6f8f243da89f0ce": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852368+00:00",
+    "repository": "https://github.com/ranajahanzaib/threshold-funding-protocol"
+  },
+  "b28cab0d400ca677c6374b76": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852370+00:00",
+    "repository": "https://github.com/sevenmilmarko/pq-check-ethereum"
+  },
+  "28591eabf270ceb527e99936": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852373+00:00",
+    "repository": "https://github.com/WPPlugins/cryptapi-payment-gateway-for-woocommerce"
+  },
+  "7e7285ee876dad73e8a2ae48": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852375+00:00",
+    "repository": "https://github.com/WPPlugins/blockbee-cryptocurrency-payment-gateway"
+  },
+  "2e0bb3704197a2958623c5e5": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852379+00:00",
+    "repository": "https://github.com/Johnpii1/VeilPay"
+  },
+  "a72ad4c4dd56bb527d5bbc21": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852381+00:00",
+    "repository": "https://github.com/ColdProofAudits/coldcheck"
+  },
+  "73948237633e4da1c8d57540": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852383+00:00",
+    "repository": "https://github.com/jkislew/agent-privacy-lens-bnb"
+  },
+  "8ec59297c8581acc8b460f11": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852385+00:00",
+    "repository": "https://github.com/lhoestpierre/asv-pyrite"
+  },
+  "c633aed6d82f58d19e09d579": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852387+00:00",
+    "repository": "https://github.com/IshanLabs/USDH-Stablecoin"
+  },
+  "cded8c414c556137b50c4c0a": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852390+00:00",
+    "repository": "https://github.com/goal31121/siam-commerce"
+  },
+  "c7668e8f66d5b0b62a4c5e57": {
+    "sent": false,
+    "first_seen_at": "2026-12-30T14:10:03.852392+00:00",
+    "repository": "https://github.com/shang309073819/shieldedflow-bnb"
   }
 }
