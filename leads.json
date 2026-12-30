@@ -24376,6 +24376,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@solana-wallet-2027",
+    "owner_url": "https://github.com/solana-wallet-2027",
+    "url": "https://github.com/solana-wallet-2027/.github",
+    "title": "solana-wallet-2027/.github",
+    "evidence": "Organization profile and brand assets for Solana Wallet 2027",
+    "published_at": "2026-12-29T23:27:48+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ea817d4fddae914504db6cea",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.586967+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ItsNotAILABS",
+    "owner_url": "https://github.com/ItsNotAILABS",
+    "url": "https://github.com/ItsNotAILABS/senda-launchpad",
+    "title": "ItsNotAILABS/senda-launchpad",
+    "evidence": "Standalone Solana launch planning and receipts for Senda; wallet owners retain signing control.",
+    "published_at": "2026-12-29T23:26:50+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ef51bb5bba671b970a0deb9d",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.751786+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@JaeSwiftxyz",
+    "owner_url": "https://github.com/JaeSwiftxyz",
+    "url": "https://github.com/JaeSwiftxyz/Just-Another-Explorer",
+    "title": "JaeSwiftxyz/Just-Another-Explorer",
+    "evidence": "A Solana explorer: transactions, wallets, tokens, swaps, validators and more, with plain-English explanations.",
+    "published_at": "2026-12-29T23:24:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ff3bcedfe2e1be4518fda07d",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.892946+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jjpaterson110-eng",
+    "owner_url": "https://github.com/jjpaterson110-eng",
+    "url": "https://github.com/jjpaterson110-eng/analisis-forense-wallets",
+    "title": "jjpaterson110-eng/analisis-forense-wallets",
+    "evidence": "Análisis forense on-chain de wallets en Solana: historial completo, resultados verificables, reconstrucción de saldos, perfil de comportamiento, clústeres y contabilidad de grupo.",
+    "published_at": "2026-12-29T22:56:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "04c2c87ce6957c85de112dbc",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:06.036442+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Lilly13gb-commits",
+    "owner_url": "https://github.com/Lilly13gb-commits",
+    "url": "https://github.com/Lilly13gb-commits/solana-rug-check",
+    "title": "Lilly13gb-commits/solana-rug-check",
+    "evidence": "Free Solana rug pull checker in 14 languages, with an hourly list of coins whose pool was emptied. Not financial advice.",
+    "published_at": "2026-12-29T23:07:03+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "818681c66feb99f290cbe2a7",
+    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:06.178440+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@balegabme",
+    "owner_url": "https://github.com/balegabme",
+    "url": "https://github.com/balegabme/BeatTheChain",
+    "title": "balegabme/BeatTheChain",
+    "evidence": "Times how long you wait until a blockchain confirms your transaction. Real runs on Stellar and nine other testnets, no wallet needed for the free ones.",
+    "published_at": "2026-12-30T18:13:20+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet, wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6620aea2033e6a4e8f09cd1f",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.121171+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/telegram-crypto-payments-nodejs",
+    "title": "01pay-io/telegram-crypto-payments-nodejs",
+    "evidence": "Crypto payments for Telegram bots in Node.js: accept USDT, Bitcoin and Solana in grammY, Telegraf or node-telegram-bot-api. Payment button, check, delivery. Working example.",
+    "published_at": "2026-12-30T18:13:10+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d94e2ca3ecea5fd8de2f3e9f",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.268111+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@01pay-io",
+    "owner_url": "https://github.com/01pay-io",
+    "url": "https://github.com/01pay-io/telegram-crypto-payments-python",
+    "title": "01pay-io/telegram-crypto-payments-python",
+    "evidence": "Crypto payments for Telegram bots in Python: accept USDT, Bitcoin and Solana in aiogram, python-telegram-bot or pyTelegramBotAPI. Payment button, check, delivery. Working example.",
+    "published_at": "2026-12-30T18:13:06+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "bae606981c813c6fc5ea10bb",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.431595+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -24917,146 +25149,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@solana-wallet-2027",
-    "owner_url": "https://github.com/solana-wallet-2027",
-    "url": "https://github.com/solana-wallet-2027/.github",
-    "title": "solana-wallet-2027/.github",
-    "evidence": "Organization profile and brand assets for Solana Wallet 2027",
-    "published_at": "2026-12-29T23:27:48+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ea817d4fddae914504db6cea",
-    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@ItsNotAILABS",
-    "owner_url": "https://github.com/ItsNotAILABS",
-    "url": "https://github.com/ItsNotAILABS/senda-launchpad",
-    "title": "ItsNotAILABS/senda-launchpad",
-    "evidence": "Standalone Solana launch planning and receipts for Senda; wallet owners retain signing control.",
-    "published_at": "2026-12-29T23:26:50+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ef51bb5bba671b970a0deb9d",
-    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@JaeSwiftxyz",
-    "owner_url": "https://github.com/JaeSwiftxyz",
-    "url": "https://github.com/JaeSwiftxyz/Just-Another-Explorer",
-    "title": "JaeSwiftxyz/Just-Another-Explorer",
-    "evidence": "A Solana explorer: transactions, wallets, tokens, swaps, validators and more, with plain-English explanations.",
-    "published_at": "2026-12-29T23:24:32+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 1,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "ff3bcedfe2e1be4518fda07d",
-    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@jjpaterson110-eng",
-    "owner_url": "https://github.com/jjpaterson110-eng",
-    "url": "https://github.com/jjpaterson110-eng/analisis-forense-wallets",
-    "title": "jjpaterson110-eng/analisis-forense-wallets",
-    "evidence": "Análisis forense on-chain de wallets en Solana: historial completo, resultados verificables, reconstrucción de saldos, perfil de comportamiento, clústeres y contabilidad de grupo.",
-    "published_at": "2026-12-29T22:56:22+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "04c2c87ce6957c85de112dbc",
-    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@Lilly13gb-commits",
-    "owner_url": "https://github.com/Lilly13gb-commits",
-    "url": "https://github.com/Lilly13gb-commits/solana-rug-check",
-    "title": "Lilly13gb-commits/solana-rug-check",
-    "evidence": "Free Solana rug pull checker in 14 languages, with an hourly list of coins whose pool was emptied. Not financial advice.",
-    "published_at": "2026-12-29T23:07:03+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "818681c66feb99f290cbe2a7",
-    "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@xianwen",
     "owner_url": "https://github.com/xianwen",
     "url": "https://github.com/xianwen/flickwallet",
@@ -25328,6 +25420,60 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "3c2fb6802949e6edce387139",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ChartRunner",
+    "owner_url": "https://github.com/ChartRunner",
+    "url": "https://github.com/ChartRunner/chartrunner-onchain",
+    "title": "ChartRunner/chartrunner-onchain",
+    "evidence": "ChartRunner on-chain verification: memo anchor spec, Merkle proofs, verify SDK and CLI (Solana)",
+    "published_at": "2026-12-30T18:27:13+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: sdk",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "48f8f9f4cd168432b71dd3e4",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@WeatherXM",
+    "owner_url": "https://github.com/WeatherXM",
+    "url": "https://github.com/WeatherXM/wxm-bridge",
+    "title": "WeatherXM/wxm-bridge",
+    "evidence": "Official WXM Bridge — Move WXM 1:1 across Ethereum, Arbitrum, Base, and Solana",
+    "published_at": "2026-12-30T18:22:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8c9f39db6abbbdebafc31260",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

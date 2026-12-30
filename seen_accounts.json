@@ -7064,35 +7064,40 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.586967+00:00"
   },
   "ef51bb5bba671b970a0deb9d": {
     "url": "https://github.com/ItsNotAILABS/senda-launchpad",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.751786+00:00"
   },
   "ff3bcedfe2e1be4518fda07d": {
     "url": "https://github.com/JaeSwiftxyz/Just-Another-Explorer",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.892946+00:00"
   },
   "04c2c87ce6957c85de112dbc": {
     "url": "https://github.com/jjpaterson110-eng/analisis-forense-wallets",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:06.036442+00:00"
   },
   "818681c66feb99f290cbe2a7": {
     "url": "https://github.com/Lilly13gb-commits/solana-rug-check",
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:06.178440+00:00"
   },
   "9a813f1b5f6c29164bd35fa2": {
     "url": "https://github.com/xianwen/flickwallet",
@@ -7234,6 +7239,44 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6620aea2033e6a4e8f09cd1f": {
+    "url": "https://github.com/balegabme/BeatTheChain",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.121171+00:00"
+  },
+  "d94e2ca3ecea5fd8de2f3e9f": {
+    "url": "https://github.com/01pay-io/telegram-crypto-payments-nodejs",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.268111+00:00"
+  },
+  "bae606981c813c6fc5ea10bb": {
+    "url": "https://github.com/01pay-io/telegram-crypto-payments-python",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-30T18:30:05.431595+00:00"
+  },
+  "48f8f9f4cd168432b71dd3e4": {
+    "url": "https://github.com/ChartRunner/chartrunner-onchain",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "8c9f39db6abbbdebafc31260": {
+    "url": "https://github.com/WeatherXM/wxm-bridge",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
