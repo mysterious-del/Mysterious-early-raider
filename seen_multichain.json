@@ -6395,7 +6395,7 @@
     "repository": "https://github.com/roman-yatsemirskyi/token-scout"
   },
   "42a8a733b04769a73600a1b9": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265118+00:00",
     "repository": "https://github.com/theedragon999-bot/LiteDoge-Wallet"
   },
@@ -6430,7 +6430,7 @@
     "repository": "https://github.com/Luxor-Foundation/luxor-protocol"
   },
   "30040c2a728d7670ba8cb521": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265147+00:00",
     "repository": "https://github.com/Asembris/PayDay"
   },
@@ -6440,12 +6440,12 @@
     "repository": "https://github.com/ChemistDeFi/catalyst"
   },
   "3b9578b0c01a0d9792021f27": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265152+00:00",
     "repository": "https://github.com/damifresh/solvsize"
   },
   "036b531600e87c3965d15e2f": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265157+00:00",
     "repository": "https://github.com/apexfaucet-hub/apex-arcade-x402"
   },
@@ -15553,5 +15553,130 @@
     "sent": false,
     "first_seen_at": "2026-12-31T14:23:20.224956+00:00",
     "repository": "https://github.com/TheAmirGhassemi/evm-wallet-checker"
+  },
+  "0dfe4d8015e08c6a783c9a9a": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590631+00:00",
+    "repository": "https://github.com/htimsk/pq-staking-guide"
+  },
+  "07da7e5ffafd01d90fea5c54": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590651+00:00",
+    "repository": "https://github.com/pokfinder/FIRST-PROMPT"
+  },
+  "1433b333e1dfaaba532124fa": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590654+00:00",
+    "repository": "https://github.com/Chijulybuilds/a-PQ-Labs"
+  },
+  "f33bc51c0f9d58135d1cf6ae": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T21:21:38.590657+00:00",
+    "repository": "https://github.com/Akinbola247/outis"
+  },
+  "57603fc1d9ff8cbfa7a0f14b": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590659+00:00",
+    "repository": "https://github.com/dnxtech/tillbell"
+  },
+  "01e2a95074bb986c0da073d9": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590662+00:00",
+    "repository": "https://github.com/ibrahimubunayya/solana-guardian"
+  },
+  "1d33bbd79d4c74c30dbf19eb": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590664+00:00",
+    "repository": "https://github.com/inanc-dev/blockwake"
+  },
+  "affede25c294cd4af590d6e3": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590666+00:00",
+    "repository": "https://github.com/agentfoxies/odicoin"
+  },
+  "a8f17c259e3928e5cbc5c29a": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590668+00:00",
+    "repository": "https://github.com/Synxneuos/slowdrip"
+  },
+  "822e96f1adca4e6f168d2cb6": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590670+00:00",
+    "repository": "https://github.com/faroukbala289-ui/solana-8agent-paper-bot"
+  },
+  "8f31c4e543da96e873662eac": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590672+00:00",
+    "repository": "https://github.com/bull-bear-archive/bull-bear-mythos"
+  },
+  "3d1d5994dc1935a705968f1b": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590674+00:00",
+    "repository": "https://github.com/legend-2134/pokeliquid-v3"
+  },
+  "3baac097cb9600e6ea59a8a5": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590675+00:00",
+    "repository": "https://github.com/AgentLogicHQ/agentlogic-n8n-templates"
+  },
+  "e670334024095d6ae6cb2710": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T21:21:38.590677+00:00",
+    "repository": "https://github.com/OxBenji/yo-labs"
+  },
+  "825ff4880d549d17e4245b67": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T21:21:38.590679+00:00",
+    "repository": "https://github.com/malikdevhunk/clearledger-usdg-arbitrum"
+  },
+  "689a27dac661c937844b6866": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T21:21:38.590681+00:00",
+    "repository": "https://github.com/lionman888/sealrun"
+  },
+  "c27cd645152e6afd55968e9e": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590685+00:00",
+    "repository": "https://github.com/hudakjoseph28/aftershock"
+  },
+  "ab1dfc167f94fc20c70ae132": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590687+00:00",
+    "repository": "https://github.com/01pay-io/01pay-io"
+  },
+  "1de2928cac6e0c3b60c1e95a": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590690+00:00",
+    "repository": "https://github.com/MadeOnSol/onchain-ai-agent"
+  },
+  "5ad0f8d26801155d834ab935": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590691+00:00",
+    "repository": "https://github.com/01pay-io/magento-2-crypto-payment-gateway"
+  },
+  "807ec41fc6ead74f7f8410f9": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590693+00:00",
+    "repository": "https://github.com/01pay-io/telegram-crypto-payments-nodejs"
+  },
+  "39f844c52531a2c8fe1c8883": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590696+00:00",
+    "repository": "https://github.com/01pay-io/crypto-payment-gateway-nodejs"
+  },
+  "fc2f81a145795d532798c044": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590699+00:00",
+    "repository": "https://github.com/MajestyAtenkhu/majestify-research"
+  },
+  "ac87d8faa190d9183e64f0c1": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590701+00:00",
+    "repository": "https://github.com/giovdk21/testnet-wallet-mcp"
+  },
+  "01ae5dd1fa4699302e4d4007": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T21:21:38.590703+00:00",
+    "repository": "https://github.com/Tolex081/e-don-enter"
   }
 }
