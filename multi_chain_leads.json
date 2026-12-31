@@ -33269,7 +33269,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-13T05:56:57.553595+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "fb25f77086e9db64989c1f98",
@@ -33324,7 +33324,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-13T05:56:57.553601+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "60e74dd094b9cfc6c725f6c2",
@@ -33487,7 +33487,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-13T05:56:57.553615+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "70daeffdb5ad1133d87be6f2",
@@ -33596,7 +33596,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-13T05:56:57.553624+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "a74d9f8fe692e6ead2b88852",
@@ -33867,7 +33867,7 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-13T21:23:19.265105+00:00",
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT"
   },
   {
     "id": "2519f767f54a2766328d8e0f",
@@ -84616,6 +84616,846 @@
       "Very early GitHub footprint; visibility is not proven"
     ],
     "first_seen_at": "2026-12-31T06:07:24.100725+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "8d1ec1952c132cf44ca19a1b",
+    "ecosystem": "Solana",
+    "project": "digitalfuture/sanctionsguard-x402",
+    "description": "Zero-dependency live OFAC SDN, UN, EU & UK sanctions & crypto-wallet AML screener for AI agents (x402 v2 Base/Solana USDC, Polar.sh & Remote MCP)",
+    "github_owner": "digitalfuture",
+    "github_profile": "https://github.com/digitalfuture",
+    "repository": "https://github.com/digitalfuture/sanctionsguard-x402",
+    "homepage": "https://sanctionsguard.cloud.run",
+    "created_at": "2026-12-30T11:20:43Z",
+    "last_updated": "2026-12-31T14:16:11Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224867+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "cdac8d5de4a80b09390b8b94",
+    "ecosystem": "Solana",
+    "project": "VouchForge/VouchForge.github.io",
+    "description": "VouchForge — a transparency-focused Solana launchpad.",
+    "github_owner": "VouchForge",
+    "github_profile": "https://github.com/VouchForge",
+    "repository": "https://github.com/VouchForge/VouchForge.github.io",
+    "homepage": null,
+    "created_at": "2026-12-31T06:32:45Z",
+    "last_updated": "2026-12-31T14:11:06Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224879+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "e6c451667a0a8cc51f163a6b",
+    "ecosystem": "Solana",
+    "project": "EazyHood/afterpass",
+    "description": "Was it paid? Two passes through four MetaDAO proposals and seven Solana transactions, in English and Spanish. No wallet required.",
+    "github_owner": "EazyHood",
+    "github_profile": "https://github.com/EazyHood",
+    "repository": "https://github.com/EazyHood/afterpass",
+    "homepage": "https://eazyhood.github.io/afterpass/",
+    "created_at": "2026-12-31T14:07:58Z",
+    "last_updated": "2026-12-31T14:08:15Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224884+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "aec0a17a3209017021eaedd1",
+    "ecosystem": "Ethereum",
+    "project": "ikhsan0x/jabat",
+    "description": "Open protocol and SDK for connecting crypto wallets to apps. No API key, no project ID, no account. End-to-end encrypted QR and deep link pairing, self-hosted relay, for React, wagmi and plain JavaScript.",
+    "github_owner": "ikhsan0x",
+    "github_profile": "https://github.com/ikhsan0x",
+    "repository": "https://github.com/ikhsan0x/jabat",
+    "homepage": "https://jabat.kevincode.space",
+    "created_at": "2026-12-22T06:47:31Z",
+    "last_updated": "2026-12-31T14:07:51Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224887+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "b9e18ee17bc8d45444c830dc",
+    "ecosystem": "Ethereum",
+    "project": "Blood-Libs/eth-rlp",
+    "description": "Pure-Blood (caps: [], 0 unsafe, freestanding wasm32) zero-dep Ethereum Yellow Paper Appendix B RLP binary codec: strict canonical headers, U128/U256, zero-alloc RlpReader/SliceRlpWriter/validate_rlp, RlpValue DOM & 100% alloy-rlp 0.3.17 parity",
+    "github_owner": "Blood-Libs",
+    "github_profile": "https://github.com/Blood-Libs",
+    "repository": "https://github.com/Blood-Libs/eth-rlp",
+    "homepage": "https://github.com/Blood-Libs/benchmarks",
+    "created_at": "2026-12-31T13:25:18Z",
+    "last_updated": "2026-12-31T14:05:19Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224890+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "97d857b32ba2ef162572a12e",
+    "ecosystem": "Solana",
+    "project": "AlgoTradeBots/MULTI-ARB-SPREAD-SCANNER",
+    "description": "Real-time local DEX/CEX & CEX/CEX crypto arbitrage spread scanner in Python (Solana, Base, BSC, Bybit, Binance, MEXC, OKX)",
+    "github_owner": "AlgoTradeBots",
+    "github_profile": "https://github.com/AlgoTradeBots",
+    "repository": "https://github.com/AlgoTradeBots/MULTI-ARB-SPREAD-SCANNER",
+    "homepage": "https://youtu.be/_olIQ7j3xHM?si=hGpxlCkE5Lyrr7tF",
+    "created_at": "2026-12-31T12:10:48Z",
+    "last_updated": "2026-12-31T14:05:01Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224894+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "5c4f3f27201efea3eca30475",
+    "ecosystem": "Solana",
+    "project": "Uvori-Labs/uvori",
+    "description": "Compile Solana transaction policies into on-chain checks. TypeScript SDK, CLI, MCP server and reproducible LiteSVM tests for wallets and agents.",
+    "github_owner": "Uvori-Labs",
+    "github_profile": "https://github.com/Uvori-Labs",
+    "repository": "https://github.com/Uvori-Labs/uvori",
+    "homepage": "https://www.npmjs.com/package/@uvori/sdk",
+    "created_at": "2026-12-30T08:22:34Z",
+    "last_updated": "2026-12-31T14:01:45Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 61,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": {
+      "url": "https://x.com/chantellecam",
+      "confidence": "Low",
+      "evidence": "Post by Chantelle Cameron on X:"
+    },
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Possible X account found in search index; manually verify",
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224897+00:00",
+    "delivery_state": "SENT"
+  },
+  {
+    "id": "8308ed510e8e60b8a176d4b6",
+    "ecosystem": "Solana",
+    "project": "socialitehermit/gameboy",
+    "description": "Lean 4 formally verified Solana Legacy/V0/V1/V2-PQ clear-signer Game Boy ROM + 19.4 KB on-chain sBPFv3 Game Boy emulator",
+    "github_owner": "socialitehermit",
+    "github_profile": "https://github.com/socialitehermit",
+    "repository": "https://github.com/socialitehermit/gameboy",
+    "homepage": null,
+    "created_at": "2026-12-31T10:31:36Z",
+    "last_updated": "2026-12-31T13:45:47Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 65,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": {
+      "url": "https://x.com/socialitehermit",
+      "confidence": "High",
+      "evidence": "Explicit GitHub social-account link"
+    },
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Explicit X link on public GitHub profile/site",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224899+00:00",
+    "delivery_state": "SENT"
+  },
+  {
+    "id": "cc4d817e8be15c26e5969cd1",
+    "ecosystem": "Solana",
+    "project": "AppeiYA/subora-backend",
+    "description": "A subscription guard built on vibed(solana)",
+    "github_owner": "AppeiYA",
+    "github_profile": "https://github.com/AppeiYA",
+    "repository": "https://github.com/AppeiYA/subora-backend",
+    "homepage": null,
+    "created_at": "2026-12-31T09:46:43Z",
+    "last_updated": "2026-12-31T13:32:34Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224902+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "7856e06ae5b42d1140416f94",
+    "ecosystem": "Solana",
+    "project": "AppeiYA/subora-frontend",
+    "description": "An application for managing subscription that is built on Vibed (Solana)",
+    "github_owner": "AppeiYA",
+    "github_profile": "https://github.com/AppeiYA",
+    "repository": "https://github.com/AppeiYA/subora-frontend",
+    "homepage": null,
+    "created_at": "2026-12-31T13:30:35Z",
+    "last_updated": "2026-12-31T13:30:37Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224904+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "1ba0f91481b8bc35a331fe94",
+    "ecosystem": "BNB Chain",
+    "project": "KamyarTaher/nightkeel",
+    "description": "Watches a loan on Venus and orders repayments from a confidential NEAR Intents balance. BNB Chain Privacy Hackathon",
+    "github_owner": "KamyarTaher",
+    "github_profile": "https://github.com/KamyarTaher",
+    "repository": "https://github.com/KamyarTaher/nightkeel",
+    "homepage": "https://kamyartaher.github.io/nightkeel/",
+    "created_at": "2026-12-28T11:49:28Z",
+    "last_updated": "2026-12-31T13:11:52Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224906+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "8f34f13a2131c1e9ead2dbea",
+    "ecosystem": "BNB Chain",
+    "project": "nialthony/nulltrace",
+    "description": "Your agent. No trace. Private Telegram AI agent for BNB Chain, routed through the Nym mixnet.",
+    "github_owner": "nialthony",
+    "github_profile": "https://github.com/nialthony",
+    "repository": "https://github.com/nialthony/nulltrace",
+    "homepage": null,
+    "created_at": "2026-12-31T10:42:12Z",
+    "last_updated": "2026-12-31T13:09:21Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224908+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "be26888b68c3547e3ab2a3fd",
+    "ecosystem": "Ethereum",
+    "project": "yaramhameed/TOONBID-DAPP-",
+    "description": "Decentralized auction platform for original cartoon-character NFTs on Ethereum Sepolia. English and sealed-bid auctions, ERC-20 / ERC-721 / ERC-2981, React + ethers.js front end",
+    "github_owner": "yaramhameed",
+    "github_profile": "https://github.com/yaramhameed",
+    "repository": "https://github.com/yaramhameed/TOONBID-DAPP-",
+    "homepage": null,
+    "created_at": "2026-12-31T13:01:09Z",
+    "last_updated": "2026-12-31T13:06:29Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224911+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "7994de8d885b345fae3b323d",
+    "ecosystem": "Ethereum",
+    "project": "BahaaQabani/toonbid-dapp",
+    "description": "Decentralized auction platform for original cartoon-character NFTs on Ethereum Sepolia. English and sealed-bid auctions, ERC-20 / ERC-721 / ERC-2981, React + ethers.js front end",
+    "github_owner": "BahaaQabani",
+    "github_profile": "https://github.com/BahaaQabani",
+    "repository": "https://github.com/BahaaQabani/toonbid-dapp",
+    "homepage": null,
+    "created_at": "2026-12-31T11:31:10Z",
+    "last_updated": "2026-12-31T12:57:54Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224913+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "8278b616fd435647f9d34a15",
+    "ecosystem": "Solana",
+    "project": "masonmarker/solana-memecoin-data",
+    "description": "Solana memecoin and pump.fun datasets: 12,720 graduated coins, 153,262 closed wallet positions, 18,825 X calls. Free CSV samples and notebooks.",
+    "github_owner": "masonmarker",
+    "github_profile": "https://github.com/masonmarker",
+    "repository": "https://github.com/masonmarker/solana-memecoin-data",
+    "homepage": "https://www.masonmarker.com/research?ref=github",
+    "created_at": "2026-12-30T15:43:59Z",
+    "last_updated": "2026-12-31T12:46:36Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224916+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "3ff7552a3837e21d71dfd32e",
+    "ecosystem": "Solana",
+    "project": "scrapertweeter3-prog/solana-rent-reclaimer",
+    "description": "Vaultline Reclaim: scan a Solana wallet for empty SPL token accounts and close them in one transaction to recover the rent (20% success fee).",
+    "github_owner": "scrapertweeter3-prog",
+    "github_profile": "https://github.com/scrapertweeter3-prog",
+    "repository": "https://github.com/scrapertweeter3-prog/solana-rent-reclaimer",
+    "homepage": "https://scrapertweeter3-prog.github.io/solana-rent-reclaimer/",
+    "created_at": "2026-12-21T11:04:36Z",
+    "last_updated": "2026-12-31T12:44:10Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 70,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": {
+      "url": "https://x.com/MarioNawfal",
+      "confidence": "High",
+      "evidence": "Explicit X link on GitHub owner's website"
+    },
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Explicit X link on public GitHub profile/site",
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224918+00:00",
+    "delivery_state": "SENT"
+  },
+  {
+    "id": "03e333dfe8cfdac920356e8d",
+    "ecosystem": "Solana",
+    "project": "MetalLegBob/pipeline-cpmm",
+    "description": "Constant-product pools for Pipeline on Solana: launches graduate into them, liquidity is locked for good",
+    "github_owner": "MetalLegBob",
+    "github_profile": "https://github.com/MetalLegBob",
+    "repository": "https://github.com/MetalLegBob/pipeline-cpmm",
+    "homepage": null,
+    "created_at": "2026-12-31T11:31:38Z",
+    "last_updated": "2026-12-31T12:38:52Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224921+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "7d7442e62d1e3919f63e22e7",
+    "ecosystem": "Ethereum",
+    "project": "joaodiniscosta/akhet",
+    "description": "Paste an address and see how much of your DeFi deposits you could withdraw right now. It simulates every exit on-chain. No wallet, no server.",
+    "github_owner": "joaodiniscosta",
+    "github_profile": "https://github.com/joaodiniscosta",
+    "repository": "https://github.com/joaodiniscosta/akhet",
+    "homepage": "https://joaodiniscosta.github.io/akhet/",
+    "created_at": "2026-12-26T03:10:06Z",
+    "last_updated": "2026-12-31T12:38:19Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224924+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "37aaf7b599c2a3e798637623",
+    "ecosystem": "Solana",
+    "project": "VargoPerps/vargo",
+    "description": "Many AI agents on one USDC margin account. A netted perpetuals book on Solana.",
+    "github_owner": "VargoPerps",
+    "github_profile": "https://github.com/VargoPerps",
+    "repository": "https://github.com/VargoPerps/vargo",
+    "homepage": "https://vargo.run",
+    "created_at": "2026-12-31T12:20:35Z",
+    "last_updated": "2026-12-31T12:26:25Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Solana ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224928+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "1b72e5d5cf0a7b063b2e178c",
+    "ecosystem": "Polygon",
+    "project": "ReptoTeam/BlockMind",
+    "description": "Web3 AI chat dApp with wallet connect and on-chain NFT membership — Next.js, Solidity and GPT. | چت‌بات هوش مصنوعی Web3 با اتصال کیف پول و عضویت NFT روی بلاک‌چین — ساخته تیم رپتو",
+    "github_owner": "ReptoTeam",
+    "github_profile": "https://github.com/ReptoTeam",
+    "repository": "https://github.com/ReptoTeam/BlockMind",
+    "homepage": null,
+    "created_at": "2026-12-31T11:51:04Z",
+    "last_updated": "2026-12-31T12:17:35Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Polygon ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224931+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "1c8bae69fcc2792f533433a9",
+    "ecosystem": "Ethereum",
+    "project": "Renee0115/IFTE0007-Assessment-2-ARES-Habitat-Token",
+    "description": "IFTE0007 Assessment 2 – Asset Tokenisation with an AI Agent. An ERC-20 accommodation entitlement prototype deployed on Ethereum Sepolia, featuring capacity-backed issuance, AI-assisted decision-making, human approval and redemption controls.",
+    "github_owner": "Renee0115",
+    "github_profile": "https://github.com/Renee0115",
+    "repository": "https://github.com/Renee0115/IFTE0007-Assessment-2-ARES-Habitat-Token",
+    "homepage": null,
+    "created_at": "2026-12-29T14:30:08Z",
+    "last_updated": "2026-12-31T12:00:35Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224933+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "f56a2fc0bd6c84262497e829",
+    "ecosystem": "BNB Chain",
+    "project": "caelum0x/tacet",
+    "description": "A sealed call auction on BNB Chain: side, limit and size stay encrypted with Zama's FHE. One price, one volume, no open book. Testnet.",
+    "github_owner": "caelum0x",
+    "github_profile": "https://github.com/caelum0x",
+    "repository": "https://github.com/caelum0x/tacet",
+    "homepage": "https://tacet.ereboslab.com",
+    "created_at": "2026-12-31T11:47:24Z",
+    "last_updated": "2026-12-31T11:47:30Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "BNB Chain ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224936+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "b2883c4b7b7626549a22bb62",
+    "ecosystem": "Base",
+    "project": "rizkimaryanto7-creator/coffeechain-explorer",
+    "description": "Coffeechain blockchain explorer based on Ping Dashboard.",
+    "github_owner": "rizkimaryanto7-creator",
+    "github_profile": "https://github.com/rizkimaryanto7-creator",
+    "repository": "https://github.com/rizkimaryanto7-creator/coffeechain-explorer",
+    "homepage": null,
+    "created_at": "2026-12-31T11:02:06Z",
+    "last_updated": "2026-12-31T11:02:08Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224939+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "d4a561f27ebc552919db4195",
+    "ecosystem": "Ethereum",
+    "project": "asimcreative/crypto-research-skills",
+    "description": "Crypto research agent skills: token due diligence and scam checks",
+    "github_owner": "asimcreative",
+    "github_profile": "https://github.com/asimcreative",
+    "repository": "https://github.com/asimcreative/crypto-research-skills",
+    "homepage": "https://asimcreative.github.io/crypto-research-skills/",
+    "created_at": "2026-12-30T05:34:09Z",
+    "last_updated": "2026-12-31T10:44:19Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224941+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "c3c7336dffb267c4484de1c4",
+    "ecosystem": "Ethereum",
+    "project": "Mariopv/StakingApp",
+    "description": "Fixed-amount ERC20 staking protocol with ETH rewards, built with Solidity, Foundry and OpenZeppelin",
+    "github_owner": "Mariopv",
+    "github_profile": "https://github.com/Mariopv",
+    "repository": "https://github.com/Mariopv/StakingApp",
+    "homepage": null,
+    "created_at": "2026-12-30T19:26:37Z",
+    "last_updated": "2026-12-31T10:43:55Z",
+    "stars": 1,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224944+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "d93524d67fea5a7d76c6149f",
+    "ecosystem": "Base",
+    "project": "Kshitij1231/CryptoChain-Intelligence-AI",
+    "description": "Blockchain Wallet Investigation and ML-Based Bitcoin Transaction Analytics",
+    "github_owner": "Kshitij1231",
+    "github_profile": "https://github.com/Kshitij1231",
+    "repository": "https://github.com/Kshitij1231/CryptoChain-Intelligence-AI",
+    "homepage": null,
+    "created_at": "2026-12-31T10:02:22Z",
+    "last_updated": "2026-12-31T10:39:46Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224947+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "6c07837ecbf73fb287dce1ee",
+    "ecosystem": "Arbitrum",
+    "project": "collector32/prisma-dex-sdk",
+    "description": "PRISMA DEX — Arbitrum One 0.000% Fee Perpetuals Bot SDK & Verified Smart Contracts | Discord: https://discord.gg/azyCys62Jr",
+    "github_owner": "collector32",
+    "github_profile": "https://github.com/collector32",
+    "repository": "https://github.com/collector32/prisma-dex-sdk",
+    "homepage": "https://prismadex.xyz",
+    "created_at": "2026-12-31T08:45:28Z",
+    "last_updated": "2026-12-31T10:27:52Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Arbitrum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224949+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "a229f4c9427827bedfae7ec8",
+    "ecosystem": "Base",
+    "project": "SILVIA902/split-key-attribution",
+    "description": "Code and data for \"From Traceability to Attribution: A Split-Key Protocol for Verifiable Evidence in Blockchain-Based Supply Chains\"",
+    "github_owner": "SILVIA902",
+    "github_profile": "https://github.com/SILVIA902",
+    "repository": "https://github.com/SILVIA902/split-key-attribution",
+    "homepage": null,
+    "created_at": "2026-12-31T10:06:33Z",
+    "last_updated": "2026-12-31T10:21:20Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Base ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224952+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "14ed5cb559b3b2d387e86a24",
+    "ecosystem": "Ethereum",
+    "project": "WPPlugins/bitrequest-for-woocommerce",
+    "description": "Accept Bitcoin, Lightning, Monero, Ethereum and more on WooCommerce. Non-custodial, no KYC, no fees — payments go straight to your own wallet.",
+    "github_owner": "WPPlugins",
+    "github_profile": "https://github.com/WPPlugins",
+    "repository": "https://github.com/WPPlugins/bitrequest-for-woocommerce",
+    "homepage": "https://wordpress.org/plugins/bitrequest-for-woocommerce/",
+    "created_at": "2026-12-31T09:27:06Z",
+    "last_updated": "2026-12-31T09:27:13Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 58,
+    "signals": [
+      "Ethereum ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Project lists a website/demo to investigate",
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224954+00:00",
+    "delivery_state": "PENDING"
+  },
+  {
+    "id": "3929bec5dc10b143b0fceb04",
+    "ecosystem": "Optimism",
+    "project": "TheAmirGhassemi/evm-wallet-checker",
+    "description": "Zero-dependency CLI to inspect EVM wallet balances, nonces, and contract status across Ethereum, Base, Arbitrum, Optimism, and Ink Chain.",
+    "github_owner": "TheAmirGhassemi",
+    "github_profile": "https://github.com/TheAmirGhassemi",
+    "repository": "https://github.com/TheAmirGhassemi/evm-wallet-checker",
+    "homepage": null,
+    "created_at": "2026-12-31T06:20:04Z",
+    "last_updated": "2026-12-31T06:20:17Z",
+    "stars": 0,
+    "project_score": 53,
+    "outreach_score": 53,
+    "signals": [
+      "Optimism ecosystem match",
+      "Recent repository with a product/build description",
+      "Updated within 3 days"
+    ],
+    "possible_x_profile": null,
+    "verification": "Potential builder/project lead only. GitHub ownership does not prove founder status; verify before outreach.",
+    "outreach_signals": [
+      "Very early GitHub footprint; visibility is not proven"
+    ],
+    "first_seen_at": "2026-12-31T14:23:20.224956+00:00",
     "delivery_state": "PENDING"
   }
 ]

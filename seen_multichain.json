@@ -6270,7 +6270,7 @@
     "repository": "https://github.com/eurocleartoken/hundred"
   },
   "49450c87e0c7f2a7cabb3f13": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553595+00:00",
     "repository": "https://github.com/Lakshmikanth-3/Impostr"
   },
@@ -6280,7 +6280,7 @@
     "repository": "https://github.com/eurocleartoken/weur"
   },
   "60a58a0c5ba091f032ef53d7": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553601+00:00",
     "repository": "https://github.com/System-jsBackend/takt-protocol"
   },
@@ -6310,7 +6310,7 @@
     "repository": "https://github.com/clawdbotatg/iw-history"
   },
   "ce9e08e6a86844d569df8b97": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553615+00:00",
     "repository": "https://github.com/rajupramana370/wallet-day-after-payday"
   },
@@ -6330,7 +6330,7 @@
     "repository": "https://github.com/faridaasoliman/BugBountyX"
   },
   "6de549f522290429954571de": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553624+00:00",
     "repository": "https://github.com/dinhkhang199/poidh-wrapped-2026"
   },
@@ -6380,7 +6380,7 @@
     "repository": "https://github.com/julianahonour/KinShield"
   },
   "7fe4d2d720f1cb9b1112ab77": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265105+00:00",
     "repository": "https://github.com/Polylog-Labs/seal-mono-repo"
   },
@@ -15403,5 +15403,155 @@
     "sent": false,
     "first_seen_at": "2026-12-31T06:07:24.100725+00:00",
     "repository": "https://github.com/SukunaCorinthiano1910/cripto-vs-indices"
+  },
+  "8d1ec1952c132cf44ca19a1b": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224867+00:00",
+    "repository": "https://github.com/digitalfuture/sanctionsguard-x402"
+  },
+  "cdac8d5de4a80b09390b8b94": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224879+00:00",
+    "repository": "https://github.com/VouchForge/VouchForge.github.io"
+  },
+  "e6c451667a0a8cc51f163a6b": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224884+00:00",
+    "repository": "https://github.com/EazyHood/afterpass"
+  },
+  "aec0a17a3209017021eaedd1": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224887+00:00",
+    "repository": "https://github.com/ikhsan0x/jabat"
+  },
+  "b9e18ee17bc8d45444c830dc": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224890+00:00",
+    "repository": "https://github.com/Blood-Libs/eth-rlp"
+  },
+  "97d857b32ba2ef162572a12e": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224894+00:00",
+    "repository": "https://github.com/AlgoTradeBots/MULTI-ARB-SPREAD-SCANNER"
+  },
+  "5c4f3f27201efea3eca30475": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T14:23:20.224897+00:00",
+    "repository": "https://github.com/Uvori-Labs/uvori"
+  },
+  "8308ed510e8e60b8a176d4b6": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T14:23:20.224899+00:00",
+    "repository": "https://github.com/socialitehermit/gameboy"
+  },
+  "cc4d817e8be15c26e5969cd1": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224902+00:00",
+    "repository": "https://github.com/AppeiYA/subora-backend"
+  },
+  "7856e06ae5b42d1140416f94": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224904+00:00",
+    "repository": "https://github.com/AppeiYA/subora-frontend"
+  },
+  "1ba0f91481b8bc35a331fe94": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224906+00:00",
+    "repository": "https://github.com/KamyarTaher/nightkeel"
+  },
+  "8f34f13a2131c1e9ead2dbea": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224908+00:00",
+    "repository": "https://github.com/nialthony/nulltrace"
+  },
+  "be26888b68c3547e3ab2a3fd": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224911+00:00",
+    "repository": "https://github.com/yaramhameed/TOONBID-DAPP-"
+  },
+  "7994de8d885b345fae3b323d": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224913+00:00",
+    "repository": "https://github.com/BahaaQabani/toonbid-dapp"
+  },
+  "8278b616fd435647f9d34a15": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224916+00:00",
+    "repository": "https://github.com/masonmarker/solana-memecoin-data"
+  },
+  "3ff7552a3837e21d71dfd32e": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T14:23:20.224918+00:00",
+    "repository": "https://github.com/scrapertweeter3-prog/solana-rent-reclaimer"
+  },
+  "03e333dfe8cfdac920356e8d": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224921+00:00",
+    "repository": "https://github.com/MetalLegBob/pipeline-cpmm"
+  },
+  "7d7442e62d1e3919f63e22e7": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224924+00:00",
+    "repository": "https://github.com/joaodiniscosta/akhet"
+  },
+  "37aaf7b599c2a3e798637623": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224928+00:00",
+    "repository": "https://github.com/VargoPerps/vargo"
+  },
+  "1b72e5d5cf0a7b063b2e178c": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224931+00:00",
+    "repository": "https://github.com/ReptoTeam/BlockMind"
+  },
+  "1c8bae69fcc2792f533433a9": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224933+00:00",
+    "repository": "https://github.com/Renee0115/IFTE0007-Assessment-2-ARES-Habitat-Token"
+  },
+  "f56a2fc0bd6c84262497e829": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224936+00:00",
+    "repository": "https://github.com/caelum0x/tacet"
+  },
+  "b2883c4b7b7626549a22bb62": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224939+00:00",
+    "repository": "https://github.com/rizkimaryanto7-creator/coffeechain-explorer"
+  },
+  "d4a561f27ebc552919db4195": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224941+00:00",
+    "repository": "https://github.com/asimcreative/crypto-research-skills"
+  },
+  "c3c7336dffb267c4484de1c4": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224944+00:00",
+    "repository": "https://github.com/Mariopv/StakingApp"
+  },
+  "d93524d67fea5a7d76c6149f": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224947+00:00",
+    "repository": "https://github.com/Kshitij1231/CryptoChain-Intelligence-AI"
+  },
+  "6c07837ecbf73fb287dce1ee": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224949+00:00",
+    "repository": "https://github.com/collector32/prisma-dex-sdk"
+  },
+  "a229f4c9427827bedfae7ec8": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224952+00:00",
+    "repository": "https://github.com/SILVIA902/split-key-attribution"
+  },
+  "14ed5cb559b3b2d387e86a24": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224954+00:00",
+    "repository": "https://github.com/WPPlugins/bitrequest-for-woocommerce"
+  },
+  "3929bec5dc10b143b0fceb04": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T14:23:20.224956+00:00",
+    "repository": "https://github.com/TheAmirGhassemi/evm-wallet-checker"
   }
 }
