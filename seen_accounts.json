@@ -7316,28 +7316,32 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:05.602674+00:00"
   },
   "3ea30e8c3ecdab29130893f0": {
     "url": "https://github.com/hypeprinter007-stack/anchor-agent-skills",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:05.785771+00:00"
   },
   "78c5909c14d21613a1d45b45": {
     "url": "https://github.com/LiamBRT/glassfloor-recovery",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:05.988605+00:00"
   },
   "c375f2a1838b5fc9784d771f": {
     "url": "https://github.com/Spectrum-Staking/solana-pq-bench",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:06.197210+00:00"
   },
   "8fa3e9f7a8b07959808b3cb2": {
     "url": "https://github.com/abrzezinski94/ride-markets-mcp",
@@ -7412,6 +7416,108 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "848cdb1f3e513cb9b49f6106": {
+    "url": "https://github.com/ikhsan0x/jabat",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:04.899288+00:00"
+  },
+  "a57f186251fb568432357039": {
+    "url": "https://github.com/sdsaw3/vesper-sypherscore-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:05.086258+00:00"
+  },
+  "04aaef7480216ac8be6e2d3d": {
+    "url": "https://github.com/Uvori-Labs/uvori",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:05.266666+00:00"
+  },
+  "51658d67b1329b36e6ef9289": {
+    "url": "https://github.com/solburainfo/solar-sweep",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T14:30:05.443977+00:00"
+  },
+  "c818eb25f273c7c8884d0693": {
+    "url": "https://github.com/digitalfuture/sanctionsguard-x402",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "1b2d57053778be7e0d39a610": {
+    "url": "https://github.com/EazyHood/afterpass",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ac1b3120dc69beb7032c6de3": {
+    "url": "https://github.com/AlgoTradeBots/MULTI-ARB-SPREAD-SCANNER",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3589790f3937c0fb9e918be1": {
+    "url": "https://github.com/Uvori-Labs/.github",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "951599c7b9ce5e8546761538": {
+    "url": "https://github.com/socialitehermit/gameboy",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b6069c355b9144b7ffdec12c": {
+    "url": "https://github.com/anontzi/bloxvault-gate",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3f7aaa3b1a037b7b45046074": {
+    "url": "https://github.com/AppeiYA/subora-backend",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3f68da7a5272ddc63764dba3": {
+    "url": "https://github.com/AppeiYA/subora-frontend",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6004027fca9be7817a447309": {
+    "url": "https://github.com/Diam0naz/attention-fi",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "bc8f12be5fb2fbc1343fe55d": {
+    "url": "https://github.com/ValidatorsDAO/solana-stream",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }
