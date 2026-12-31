@@ -6220,7 +6220,7 @@
     "repository": "https://github.com/magery-ai/agent-pocket-money"
   },
   "e080564c5008478d018cdf44": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553571+00:00",
     "repository": "https://github.com/FSA-G/token-autopsy"
   },
@@ -6240,7 +6240,7 @@
     "repository": "https://github.com/liuqian77777777-hue/long-tail-agent"
   },
   "efd59ebd3dfafa5c3cd23761": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553580+00:00",
     "repository": "https://github.com/Lovlace777/pump-sharpest-quant"
   },
@@ -6260,7 +6260,7 @@
     "repository": "https://github.com/unattended-backpack/aseity"
   },
   "8169c583caaa664938271e99": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T05:56:57.553590+00:00",
     "repository": "https://github.com/vohungbk/stakeflow"
   },
@@ -15283,5 +15283,125 @@
     "sent": false,
     "first_seen_at": "2026-12-30T21:17:23.492290+00:00",
     "repository": "https://github.com/walkeradmin/quietroute"
+  },
+  "ec944bc05929c86f9d4a4aa5": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100587+00:00",
+    "repository": "https://github.com/LocalPadAI/LocalPad-AI"
+  },
+  "a8e4ca22e3ff8f1ecdc29601": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100606+00:00",
+    "repository": "https://github.com/mason-northstar/cloakpayroll"
+  },
+  "9bf942431df9029730e17bf9": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100612+00:00",
+    "repository": "https://github.com/zengjiajun0623/pq-frames-wallet"
+  },
+  "3c7476a906d6cc35436bcf6c": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100616+00:00",
+    "repository": "https://github.com/heartypicket/solana-rust-arbitrage-bot"
+  },
+  "0a42aca642ce7f7c577ca6ec": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T06:07:24.100619+00:00",
+    "repository": "https://github.com/sonu9699/launchpay"
+  },
+  "bb949f707710f753756b85cb": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100622+00:00",
+    "repository": "https://github.com/Labhesh08/E-Waste-Trace-Blockchain-Traceability-System"
+  },
+  "6272179eec3fc181f8f2bff5": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100625+00:00",
+    "repository": "https://github.com/CalibratedGhosts/slot-receipts"
+  },
+  "7e4717b69b6883b147413bb8": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T06:07:24.100628+00:00",
+    "repository": "https://github.com/pq402/pq-guard-kit"
+  },
+  "2adf78554a01a9fe0fae4eb1": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T06:07:24.100631+00:00",
+    "repository": "https://github.com/ewagmig/blockchain-live-coding"
+  },
+  "c0ffb3121abfea80d3702bd3": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100634+00:00",
+    "repository": "https://github.com/alittleO/SealPay"
+  },
+  "4b819671434117688e433ae2": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100638+00:00",
+    "repository": "https://github.com/saitamabaldsensei/apps-for-windows-games-for-fps-like-counter-strike-use-arbitrum-chain"
+  },
+  "89478dc0fbaa88e5c8766bc0": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100643+00:00",
+    "repository": "https://github.com/James1221-dev/SignalLab"
+  },
+  "6e242bc32907ab7c8e10ea10": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100646+00:00",
+    "repository": "https://github.com/AnityaLab/anitya-mcp-server"
+  },
+  "9afc6bf7e15d4e5e3b799cf6": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100649+00:00",
+    "repository": "https://github.com/1Clide1/crypto-trading-bot"
+  },
+  "50ea35192644f324c42d4f94": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T06:07:24.100653+00:00",
+    "repository": "https://github.com/blojectlabs/solventify"
+  },
+  "fe75c49b02cf6123b640bc00": {
+    "sent": true,
+    "first_seen_at": "2026-12-31T06:07:24.100656+00:00",
+    "repository": "https://github.com/Kuriare7Rz/memeveil"
+  },
+  "355e3a70fa7aae50ba7f2faa": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100660+00:00",
+    "repository": "https://github.com/0xSandile/txveto"
+  },
+  "94b1ff1c61407821e6017623": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100665+00:00",
+    "repository": "https://github.com/skyxy13/receipt-pair-check"
+  },
+  "ee4ea75f8288a605620aa5c0": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100670+00:00",
+    "repository": "https://github.com/agentfreela/hushpool"
+  },
+  "9ee98919551eb69b8fb9c467": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100674+00:00",
+    "repository": "https://github.com/bugshunter666/upgradediff"
+  },
+  "5c401f6b40feb9c4e8b8b7a7": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100679+00:00",
+    "repository": "https://github.com/Tobexrail/veilpay"
+  },
+  "1aad7f9ecc8f18cb0dc97376": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100684+00:00",
+    "repository": "https://github.com/NeuramanceHQ/confidrisk-bnb-zama"
+  },
+  "71ea6af34d2699b049c965a6": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100687+00:00",
+    "repository": "https://github.com/Sir-Ripley/WalletPermissionAuditor"
+  },
+  "e5636054bf7707e7949d94e1": {
+    "sent": false,
+    "first_seen_at": "2026-12-31T06:07:24.100725+00:00",
+    "repository": "https://github.com/SukunaCorinthiano1910/cripto-vs-indices"
   }
 }
