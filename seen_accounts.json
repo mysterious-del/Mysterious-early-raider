@@ -7348,7 +7348,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:48.771142+00:00"
   },
   "0e910076a4dde7a48a946944": {
     "url": "https://github.com/CalibratedGhosts/slot-receipts",
@@ -7395,14 +7396,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:48.916204+00:00"
   },
   "9502beb7683981471f883394": {
     "url": "https://github.com/pq402/pq-guard",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:49.066109+00:00"
   },
   "16915db8930884ccdac782b2": {
     "url": "https://github.com/ewagmig/blockchain-live-coding",
@@ -7518,6 +7521,74 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 54,
+    "delivery_state": "PENDING"
+  },
+  "f5d0c8a13803a16bd20925c5": {
+    "url": "https://github.com/wlakos/memes-assets",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 72,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:48.042753+00:00"
+  },
+  "3c5ddcc327bb850f1bd8231b": {
+    "url": "https://github.com/Okeson453/MTIP-EFOS",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:48.180363+00:00"
+  },
+  "3704786c26c0439784028c6b": {
+    "url": "https://github.com/LSUDOKO/realized",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:48.316482+00:00"
+  },
+  "8f000b33055540ba99c8f5c2": {
+    "url": "https://github.com/faroukbala289-ui/solana-8agent-paper-bot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:48.454249+00:00"
+  },
+  "dc6b887434f2fe705c96fba4": {
+    "url": "https://github.com/Anekenonso/Basis",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T21:03:48.633780+00:00"
+  },
+  "89c06fdb5c6ca501735e315a": {
+    "url": "https://github.com/pokfinder/FIRST-PROMPT",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "398e5ba1859de7bf563662eb": {
+    "url": "https://github.com/octaquant/intentproof",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "f906007b9d8b027129e4cf69": {
+    "url": "https://github.com/legend-2134/pokeliquid-v3",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "400bb2964fbfc596b2cef58a": {
+    "url": "https://github.com/BadmonLano/flow-cycle",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
