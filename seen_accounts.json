@@ -7104,7 +7104,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-29T23:32:56.810638+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:21.947054+00:00"
   },
   "95ea78e2f6a6f0488f451a59": {
     "url": "https://github.com/LegendLattice/chaindesk-tracker-crypto",
@@ -7149,7 +7150,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-30T03:43:58.502914+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:22.177442+00:00"
   },
   "0b43efca24e78e850c9951d1": {
     "url": "https://github.com/OnefoldPad/onefold",
@@ -7204,21 +7206,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:22.390049+00:00"
   },
   "8300f2c4c929b8d5fe77fd92": {
     "url": "https://github.com/ColdProofAudits/coldcheck",
     "source": "GitHub",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:22.590307+00:00"
   },
   "626be0e74860c24019767458": {
     "url": "https://github.com/rumenyavorov/solana-arb-bot",
     "source": "GitHub",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:22.791709+00:00"
   },
   "8ba9603e9bdc24276cc00cc7": {
     "url": "https://github.com/WA4564654/solieum-testnet-bounty",
@@ -7277,6 +7282,65 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-30T18:30:04.730974+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "f2f2ba1fc321dc17c42dc4c9": {
+    "url": "https://github.com/vardekxyz/solana-pq-readiness",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:21.326981+00:00"
+  },
+  "9e4b0ea74eb5c860a1abfafc": {
+    "url": "https://github.com/TheOloyede/paeyme-hybrid-reconciliation",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:21.538659+00:00"
+  },
+  "f0e625a236ede26a0e1a2e94": {
+    "url": "https://github.com/0motionguy/touch-grass-stadium",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T00:02:21.739832+00:00"
+  },
+  "d930dcba98a2f7a480a226fc": {
+    "url": "https://github.com/Xieons-Gaming-Corner/XGC_Solana_Development",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3ea30e8c3ecdab29130893f0": {
+    "url": "https://github.com/hypeprinter007-stack/anchor-agent-skills",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "78c5909c14d21613a1d45b45": {
+    "url": "https://github.com/LiamBRT/glassfloor-recovery",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c375f2a1838b5fc9784d771f": {
+    "url": "https://github.com/Spectrum-Staking/solana-pq-bench",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "8fa3e9f7a8b07959808b3cb2": {
+    "url": "https://github.com/abrzezinski94/ride-markets-mcp",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 60,
     "delivery_state": "PENDING"
   }
 }
