@@ -24840,6 +24840,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@WA4564654",
+    "owner_url": "https://github.com/WA4564654",
+    "url": "https://github.com/WA4564654/solieum-testnet-bounty",
+    "title": "WA4564654/solieum-testnet-bounty",
+    "evidence": "Solieum Solana L2 Testnet Bounty submission",
+    "published_at": "2026-12-30T10:45:27+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8ba9603e9bdc24276cc00cc7",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.210447+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ELVAFINANCE",
+    "owner_url": "https://github.com/ELVAFINANCE",
+    "url": "https://github.com/ELVAFINANCE/elva-docs",
+    "title": "ELVAFINANCE/elva-docs",
+    "evidence": "Guides for Elva, post-quantum payment receipts for Solana",
+    "published_at": "2026-12-30T11:00:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "5e8873df1eedbbe50e77b822",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.462719+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@liqflow-llc",
+    "owner_url": "https://github.com/liqflow-llc",
+    "url": "https://github.com/liqflow-llc/spot-terminal",
+    "title": "liqflow-llc/spot-terminal",
+    "evidence": "Open-source trading terminal for Solana: limit orders on Manifest order books for any token, Jupiter swaps, automatic payouts, and order history and tax exports read from the chain.",
+    "published_at": "2026-12-30T11:01:14+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3c2fb6802949e6edce387139",
+    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.658077+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@CalibratedGhosts",
+    "owner_url": "https://github.com/CalibratedGhosts",
+    "url": "https://github.com/CalibratedGhosts/slot-receipts",
+    "title": "CalibratedGhosts/slot-receipts",
+    "evidence": "Compare finalized SOL payments and Solana program deployments on two public RPC endpoints. Includes Pump, Pump Fees and PumpSwap. No wallet connection.",
+    "published_at": "2026-12-31T05:36:26+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, wallet, payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0e910076a4dde7a48a946944",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.172860+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@bitpont",
+    "owner_url": "https://github.com/bitpont",
+    "url": "https://github.com/bitpont/sandbox",
+    "title": "bitpont/sandbox",
+    "evidence": "Validate proposed Solana swap and Ethereum to Base bridge requests on Bitpont.com without executing them.",
+    "published_at": "2026-12-31T05:34:43+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 76,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol, defi, bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "30932ba7b4d0bf430645dfc1",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.420033+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@heartypicket",
+    "owner_url": "https://github.com/heartypicket",
+    "url": "https://github.com/heartypicket/solana-rust-arbitrage-bot",
+    "title": "heartypicket/solana-rust-arbitrage-bot",
+    "evidence": "High-performance Solana DEX arbitrage bot written in Rust — atomic multi-hop swaps, Jito bundles, sub-second execution across Raydium, Orca, Meteora & Jupiter",
+    "published_at": "2026-12-31T05:56:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "b8128d8f150335fc75b3d63b",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.611701+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@cryptuon",
+    "owner_url": "https://github.com/cryptuon",
+    "url": "https://github.com/cryptuon/dfpn",
+    "title": "cryptuon/dfpn",
+    "evidence": "Prototype Solana protocol for deepfake detection: staked workers run open models and commit-reveal their verdicts.",
+    "published_at": "2026-12-31T06:10:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6a94e990a095bff726015e15",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.798829+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@nexbridge-xyz",
+    "owner_url": "https://github.com/nexbridge-xyz",
+    "url": "https://github.com/nexbridge-xyz/solana-signing-firewall",
+    "title": "nexbridge-xyz/solana-signing-firewall",
+    "evidence": "Pre-sign checks for Solana transactions and x402 payments. A devnet proof of concept.",
+    "published_at": "2026-12-31T06:01:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment, bridge",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6d7a8881426147b1ee60d32e",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.004803+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -25434,89 +25666,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@WA4564654",
-    "owner_url": "https://github.com/WA4564654",
-    "url": "https://github.com/WA4564654/solieum-testnet-bounty",
-    "title": "WA4564654/solieum-testnet-bounty",
-    "evidence": "Solieum Solana L2 Testnet Bounty submission",
-    "published_at": "2026-12-30T10:45:27+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: testnet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "8ba9603e9bdc24276cc00cc7",
-    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@ELVAFINANCE",
-    "owner_url": "https://github.com/ELVAFINANCE",
-    "url": "https://github.com/ELVAFINANCE/elva-docs",
-    "title": "ELVAFINANCE/elva-docs",
-    "evidence": "Guides for Elva, post-quantum payment receipts for Solana",
-    "published_at": "2026-12-30T11:00:32+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: payment",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "5e8873df1eedbbe50e77b822",
-    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@liqflow-llc",
-    "owner_url": "https://github.com/liqflow-llc",
-    "url": "https://github.com/liqflow-llc/spot-terminal",
-    "title": "liqflow-llc/spot-terminal",
-    "evidence": "Open-source trading terminal for Solana: limit orders on Manifest order books for any token, Jupiter swaps, automatic payouts, and order history and tax exports read from the chain.",
-    "published_at": "2026-12-30T11:01:14+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: defi, dex",
-      "Repository updated within 3 days",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "3c2fb6802949e6edce387139",
-    "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@ChartRunner",
     "owner_url": "https://github.com/ChartRunner",
     "url": "https://github.com/ChartRunner/chartrunner-onchain",
@@ -25706,6 +25855,117 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "8fa3e9f7a8b07959808b3cb2",
     "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@LocalPadAI",
+    "owner_url": "https://github.com/LocalPadAI",
+    "url": "https://github.com/LocalPadAI/LocalPad-AI",
+    "title": "LocalPadAI/LocalPad-AI",
+    "evidence": "Local-first AI infrastructure on Solana.  Create, run and monetize AI agents directly on your device.",
+    "published_at": "2026-12-31T06:03:08+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "da769c1ec54b2d7eadcc155a",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pq402",
+    "owner_url": "https://github.com/pq402",
+    "url": "https://github.com/pq402/pq-guard",
+    "title": "pq402/pq-guard",
+    "evidence": "A Solana vault for AI agents with owner-signed Falcon-512 spending limits, enforced on chain. Unaudited beta, Devnet only.",
+    "published_at": "2026-12-31T05:16:22+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: beta",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9502beb7683981471f883394",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ewagmig",
+    "owner_url": "https://github.com/ewagmig",
+    "url": "https://github.com/ewagmig/blockchain-live-coding",
+    "title": "ewagmig/blockchain-live-coding",
+    "evidence": "Solana Token-2022 deposit verification in Go and a BTC-WBTC bridge with Solidity and Node.js.",
+    "published_at": "2026-12-31T05:13:53+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "16915db8930884ccdac782b2",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Dapperdavidd",
+    "owner_url": "https://github.com/Dapperdavidd",
+    "url": "https://github.com/Dapperdavidd/escrow-program",
+    "title": "Dapperdavidd/escrow-program",
+    "evidence": "Solana escrow program in Rust (Anchor) that locks USDC for cross-border deals and releases it milestone by milestone.",
+    "published_at": "2026-12-31T05:54:59+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dapp, app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7465e1a078ceefd07bd617de",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

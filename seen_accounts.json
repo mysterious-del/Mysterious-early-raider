@@ -7230,21 +7230,24 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.210447+00:00"
   },
   "5e8873df1eedbbe50e77b822": {
     "url": "https://github.com/ELVAFINANCE/elva-docs",
     "source": "GitHub",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.462719+00:00"
   },
   "3c2fb6802949e6edce387139": {
     "url": "https://github.com/liqflow-llc/spot-terminal",
     "source": "GitHub",
     "first_seen_at": "2026-12-30T11:17:03.212911+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.658077+00:00"
   },
   "6620aea2033e6a4e8f09cd1f": {
     "url": "https://github.com/balegabme/BeatTheChain",
@@ -7340,6 +7343,74 @@
     "url": "https://github.com/abrzezinski94/ride-markets-mcp",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T00:02:20.729030+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "0e910076a4dde7a48a946944": {
+    "url": "https://github.com/CalibratedGhosts/slot-receipts",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.172860+00:00"
+  },
+  "30932ba7b4d0bf430645dfc1": {
+    "url": "https://github.com/bitpont/sandbox",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 76,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.420033+00:00"
+  },
+  "b8128d8f150335fc75b3d63b": {
+    "url": "https://github.com/heartypicket/solana-rust-arbitrage-bot",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.611701+00:00"
+  },
+  "6a94e990a095bff726015e15": {
+    "url": "https://github.com/cryptuon/dfpn",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:45.798829+00:00"
+  },
+  "6d7a8881426147b1ee60d32e": {
+    "url": "https://github.com/nexbridge-xyz/solana-signing-firewall",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2026-12-31T06:13:46.004803+00:00"
+  },
+  "da769c1ec54b2d7eadcc155a": {
+    "url": "https://github.com/LocalPadAI/LocalPad-AI",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9502beb7683981471f883394": {
+    "url": "https://github.com/pq402/pq-guard",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "16915db8930884ccdac782b2": {
+    "url": "https://github.com/ewagmig/blockchain-live-coding",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7465e1a078ceefd07bd617de": {
+    "url": "https://github.com/Dapperdavidd/escrow-program",
+    "source": "GitHub",
+    "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
     "score": 60,
     "delivery_state": "PENDING"
   }
