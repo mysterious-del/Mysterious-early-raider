@@ -21,21 +21,24 @@ SESSION.headers.update({"User-Agent": "Mysterious-New-Account-Scout/2.0"})
 # Search user profiles directly: this can surface accounts even when tweets_count is zero.
 # Search exact profile phrases: /search-users matches a keyword or phrase in bio, name or handle; it does not interpret Boolean OR queries.
 SEARCH_TERMS = [
-    "launching our token", "our token launch", "token launching soon",
-    "we are launching", "presale soon", "fair launch", "stealth launch",
-    "TGE soon", "tokenomics", "CA soon", "token coming soon",
-    "new memecoin", "new meme coin", "community token",
-    "Solana token launch", "Base token launch", "Ethereum token launch",
-    "BNB token launch", "Sui token launch", "TON token launch",
-    "Monad token launch", "Aptos token launch", "Arbitrum token launch",
-    "Avalanche token launch", "Cosmos token launch", "Near token launch",
-    "Berachain token launch", "Sei token launch"
+    "our token", "our upcoming token", "our presale", "our TGE",
+    "launching our token", "we are launching our", "we're launching our",
+    "we are preparing our", "we're preparing our", "we will launch our",
+    "official token", "official memecoin", "official project account",
+    "our memecoin", "our meme coin", "our community token",
+    "Solana our token", "Base our token", "Ethereum our token",
+    "BNB our token", "Sui our token", "TON our token",
+    "Monad our token", "Aptos our token", "Arbitrum our token",
+    "Avalanche our token", "Cosmos our token", "Near our token",
+    "Berachain our token", "Sei our token"
 ]
+
 TWEET_SEARCH_QUERIES = [
-    '("we are launching" OR "we\'re launching" OR "launching our token" OR "token launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet -giveaway -airdrop -signals -news -jobs',
-    '("presale soon" OR "fair launch" OR "stealth launch" OR "TGE soon" OR tokenomics) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs',
-    '("CA soon" OR "contract address soon" OR "token coming soon" OR "our token launches") (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet -giveaway -airdrop -signals -news -jobs'
+    '("launching our token" OR "our upcoming token" OR "our token launches" OR "our token will launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("our presale" OR "our TGE" OR "we are preparing our" OR "we\\'re preparing our" OR "we will launch our") (token OR memecoin OR crypto OR blockchain) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("our contract address" OR "our CA" OR "our fair launch" OR "our stealth launch") (token OR memecoin OR crypto) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet -giveaway -airdrop -signals -news -jobs'
 ]
+
 
 ECOSYSTEMS = [
     "Solana", "Base", "Ethereum", "BNB Chain", "Arbitrum", "Optimism",
@@ -61,12 +64,15 @@ TOKEN_CUES = [
     "memecoin", "meme coin", "ticker", "contract address", "ca soon"
 ]
 LAUNCH_INTENT_CUES = [
-    "launching our token", "our token launch", "token launching soon",
-    "we are launching", "we're launching", "launching soon", "launch date",
-    "token launch", "presale soon", "presale live", "fair launch",
-    "stealth launch", "tge soon", "tokenomics", "ca soon",
-    "contract address soon", "token coming soon", "our token launches"
+    "launching our token", "our token launch", "our upcoming token",
+    "our token launches", "our token will launch", "our presale",
+    "our tge", "our contract address", "our ca", "our fair launch",
+    "our stealth launch", "we are launching our", "we're launching our",
+    "we are preparing our", "we're preparing our", "we will launch our",
+    "we'll launch our", "we plan to launch our", "we're planning our",
+    "we are planning our", "we intend to launch our"
 ]
+
 CHAIN_CUES = [
     "solana", "base", "ethereum", "bnb", "bsc", "arbitrum", "optimism",
     "polygon", "avalanche", "sui", "ton", "cosmos", "near", "monad",
