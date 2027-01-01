@@ -6460,7 +6460,7 @@
     "repository": "https://github.com/Jennycruzy/harvo-record"
   },
   "8ccd4c17f71639d7fd370152": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265172+00:00",
     "repository": "https://github.com/Art4k/automated-solidity-abi-markdown-documenter"
   },
@@ -15678,5 +15678,125 @@
     "sent": false,
     "first_seen_at": "2026-12-31T21:21:38.590703+00:00",
     "repository": "https://github.com/Tolex081/e-don-enter"
+  },
+  "70253460386b17d84084417c": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T06:41:40.012933+00:00",
+    "repository": "https://github.com/timtaamz/timtamz-network"
+  },
+  "0cedafbf80e4ec07156aba27": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012955+00:00",
+    "repository": "https://github.com/manobotfun/mano"
+  },
+  "7cb9320210fb6d436bc53d4b": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T06:41:40.012957+00:00",
+    "repository": "https://github.com/useGIWAdex/lean-lab"
+  },
+  "d929966f7f0abeac697c8918": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T06:41:40.012959+00:00",
+    "repository": "https://github.com/nostalgicgarethdev/leanwave"
+  },
+  "77137239d5e209b8f042f39e": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012961+00:00",
+    "repository": "https://github.com/KavyanshRajput/CredX"
+  },
+  "87fe89cf1c4f90a3ab491c13": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012963+00:00",
+    "repository": "https://github.com/digitalfuture/tokenguard-mcp"
+  },
+  "342c885d2f111ac4c6a57f3d": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T06:41:40.012966+00:00",
+    "repository": "https://github.com/ELVAFINANCE/elva-docs"
+  },
+  "466a7dd2d94b33f85b963450": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T06:41:40.012968+00:00",
+    "repository": "https://github.com/ELVAFINANCE/elva-sdk"
+  },
+  "301a43086b8c1e7fe7170d88": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012969+00:00",
+    "repository": "https://github.com/system-optional/zkfun"
+  },
+  "7386d8c06df72bcf234778c6": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012971+00:00",
+    "repository": "https://github.com/0xMigzy/cow-settlement-checker"
+  },
+  "ed444db0e0b58e0a5d990f34": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012973+00:00",
+    "repository": "https://github.com/duclucky/blot-wallet"
+  },
+  "646332c8cc7551b18aa38038": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012976+00:00",
+    "repository": "https://github.com/ResetSophia/agent-identity"
+  },
+  "d3443e2beb525f4d142e03d8": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T06:41:40.012978+00:00",
+    "repository": "https://github.com/NubsCarson/forever"
+  },
+  "6885f4fe3002e9582886e05e": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012980+00:00",
+    "repository": "https://github.com/podpay/podpay-protocol"
+  },
+  "553bda4e5ea42d52f0acb45e": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012981+00:00",
+    "repository": "https://github.com/digitalfuture/docforge-x402"
+  },
+  "d69b45e37b32f28b059d2095": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T06:41:40.012984+00:00",
+    "repository": "https://github.com/LordEmonad/monocyte"
+  },
+  "a2e610cc04fbf3fb6e74a1b7": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012987+00:00",
+    "repository": "https://github.com/liberta-labs/azad-bitcoin-bridge-prototype"
+  },
+  "407e7565c00d7e7c486d5c37": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012989+00:00",
+    "repository": "https://github.com/Shweta-ICB/IOT-Dashboard"
+  },
+  "955bb461abd120eafd6b8516": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012993+00:00",
+    "repository": "https://github.com/dzakwannajmi/ethereum-fraud-detection"
+  },
+  "3d038dc7fd2c83ad2c861ec9": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012996+00:00",
+    "repository": "https://github.com/Paulo-byt/earnmark"
+  },
+  "36f4f770e90e27bd7685363a": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.012998+00:00",
+    "repository": "https://github.com/ogeth777/chainpulse"
+  },
+  "741b4cde3485d958c8b1436a": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.013001+00:00",
+    "repository": "https://github.com/JhaSaraansh/Educhain-Student-Portal"
+  },
+  "88df9ec80dbcb2403014683e": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.013003+00:00",
+    "repository": "https://github.com/dnxtech/same-seller-seal"
+  },
+  "dcf4a626fe5269166d4021d9": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T06:41:40.013006+00:00",
+    "repository": "https://github.com/Uba-Ivasi/mayak-wallet-monitor"
   }
 }
