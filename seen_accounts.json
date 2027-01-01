@@ -7626,14 +7626,16 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:54:00.386687+00:00"
   },
   "eda84ab5fc0a992de0816363": {
     "url": "https://github.com/mobydih/lean-badge",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:54:00.582490+00:00"
   },
   "d751eca7c111b10eb307d79a": {
     "url": "https://github.com/ELVAFINANCE/elva-sdk",
@@ -7680,21 +7682,24 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:54:00.728607+00:00"
   },
   "ddf4766a8b05ba384cd12f23": {
     "url": "https://github.com/chillbillumbria/x402-agnm",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:54:00.906979+00:00"
   },
   "7cd9b34095c9f42e06670537": {
     "url": "https://github.com/hiteshsuthar018/solana-intentbench",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:54:01.092259+00:00"
   },
   "2b61b2cfbaf584b6c742798d": {
     "url": "https://github.com/krzysztofpazdyk/prestocks-dca-mainnet",
@@ -7766,6 +7771,107 @@
     "url": "https://github.com/ledgerform/ledgerform",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "5dcd8954f0c865514066f466": {
+    "url": "https://github.com/EmblemDestroyerSpark/solana-rust-anchor-audits",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:53:59.828220+00:00"
+  },
+  "ba77445b5f5ff50a695218d9": {
+    "url": "https://github.com/MajestyWidowBeam/solana-spl-anchor-kit",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:54:00.000082+00:00"
+  },
+  "67e9e912c1e2e13f5ca2e1c3": {
+    "url": "https://github.com/wishsnaildevastate/solana-anchor-guides",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 62,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T22:54:00.158133+00:00"
+  },
+  "da3db7da019eb4839d2b9efa": {
+    "url": "https://github.com/yuin-ai-monitor/solieum-testnet-task1",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "edaf61fd7f96f15bf564ddd9": {
+    "url": "https://github.com/quantumquirkxyz/twine",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9e46621bccab85b2f1b57903": {
+    "url": "https://github.com/fwmu/gameboy-signer",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3a2bfaf81038f08b6fca2f96": {
+    "url": "https://github.com/grubbyhat/lean-badge",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6210a9a18479cbfc3fb00019": {
+    "url": "https://github.com/ElixirClientapp/elixirclient",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "319fb85b80f9d1236851085d": {
+    "url": "https://github.com/DeFadeLtd/DeFadeLtd",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "17d521ebffd3139784c95fff": {
+    "url": "https://github.com/rtazzikro96/hypertrade-market-adapters",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "597600aef5004daaa1a03178": {
+    "url": "https://github.com/christosano171299-svg/frafast-rpc",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "5e9d9634ba8a8f6417c45c88": {
+    "url": "https://github.com/Varatharajan-N/solana-smart-cluster-bot",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "b90c7a9c380e9f7a71e996cd": {
+    "url": "https://github.com/arseniy-nikitochkin/CryptoSudoku",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "4fa28be0b62f11c885c78507": {
+    "url": "https://github.com/Iam-jayant/capora",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 56,
     "delivery_state": "PENDING"
   }
