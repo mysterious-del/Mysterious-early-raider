@@ -10,8 +10,8 @@ API = "https://api.sorsa.io/v3"
 KEY = os.getenv("SORSA_API_KEY", "").strip()
 BOT = os.getenv("BOT_TOKEN", "").strip()
 CHAT = os.getenv("CHAT_ID", "").strip()
-MAX_SEARCH_REQUESTS = 2
-MAX_TWEET_SEARCH_REQUESTS = 1
+MAX_SEARCH_REQUESTS = 4
+MAX_TWEET_SEARCH_REQUESTS = 3
 MAX_ALERTS = 5
 MAX_ACCOUNT_AGE_DAYS = 30
 MAX_FOLLOWERS = 10
@@ -29,7 +29,11 @@ SEARCH_TERMS = [
     "Arbitrum token", "Avalanche token", "Cosmos token", "Near token",
     "Berachain token", "Sei token", "launching soon", "token soon"
 ]
-TWEET_SEARCH_QUERY = '(presale OR "fair launch" OR "stealth launch" OR "launching soon" OR "token launch" OR "TGE") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos)'
+TWEET_SEARCH_QUERIES = [
+    '("launching soon" OR "launch date" OR "token launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet',
+    '(presale OR "fair launch" OR "stealth launch" OR TGE) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet',
+    '("our token" OR "new token" OR "official token" OR tokenomics) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet'
+]
 
 ECOSYSTEMS = [
     "Solana", "Base", "Ethereum", "BNB Chain", "Arbitrum", "Optimism",
@@ -306,7 +310,7 @@ def send_alert(lead):
 def main():
     print("Mysterious New Account Scout — MANUAL TEST")
     print("Rules: account age 0–30 days; 0–10 followers; project name + bio; crypto/token clue; custom avatar URL.")
-    print("Discovery combines exact profile keyword searches (including zero-post accounts) with one latest-first launch-tweet search; X does not expose a public global feed of every newly created account.")
+    print("Discovery combines rotating profile keyword searches (including zero-post accounts) with three targeted latest-first launch searches limited to the last 30 days; X does not expose a public global feed of every newly created account.")
     print("No-post accounts are allowed. Profile-picture meaning is flagged for human visual review.")
     if not KEY:
         print("STOP: SORSA_API_KEY is missing.")
@@ -419,7 +423,7 @@ def main():
     seen["_meta"] = {
         "search_rotation": (rotation + MAX_SEARCH_REQUESTS) % len(SEARCH_TERMS),
         "last_search_terms": selected,
-        "last_tweet_search": TWEET_SEARCH_QUERY,
+        "last_tweet_searches": selected_tweet_queries,\n        "tweet_rotation": (tweet_rotation + MAX_TWEET_SEARCH_REQUESTS) % len(TWEET_SEARCH_QUERIES),
         "updated_at": utcnow().isoformat()
     }
     save_json(SEEN_FILE, seen)
