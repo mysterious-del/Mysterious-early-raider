@@ -408,33 +408,66 @@ def candidate(item, stats=None):
     if not any(word in lower for word in PROJECT_WORDS):
         return reject("no_project_context")
 
-    # Require first-person evidence that this account represents the project.
+    # Accept varied first-person launch/build language without loosening token evidence.
+    profile_description = clean(item.get("profile_description", ""))
+    profile_lower = profile_description.lower()
+    bio_owner_signal = bool(re.search(
+        r"\\b(?:official(?: account)?|founder|co-founder|cofounder|creator|"
+        r"core team|project team|team behind)\\b",
+        profile_lower
+    ))
+
     owner_signals = [
         "our token", "our project", "our presale", "our launch",
         "our tge", "our contract", "our tokenomics", "our mainnet",
-        "our protocol", "our platform", "our app",
+        "our protocol", "our platform", "our app", "our ecosystem",
+        "our telegram", "our discord", "our community", "our beta",
+        "our testnet", "our dapp", "our game", "our wallet",
         "we are launching", "we're launching", "we will launch",
         "we'll launch", "we are building", "we're building",
         "we are preparing", "we're preparing", "we built",
         "we have built", "we've built", "announcing our",
         "introducing our", "launching our", "my token", "my project",
-        "our ecosystem", "we're developing", "we are developing",
-        "our telegram", "our discord", "our community", "join our telegram",
-        "join our discord", "we opened our telegram", "we launched our telegram",
+        "we're developing", "we are developing",
+        "join our telegram", "join our discord",
+        "we opened our telegram", "we launched our telegram",
         "we just launched", "we've launched", "we have launched",
-        "i'm building", "i am building", "i launched"
+        "i'm building", "i am building", "i launched",
+        "we're live", "we are live", "we just shipped",
+        "we've shipped", "we have shipped", "our beta is live",
+        "our testnet is live", "our mainnet is live"
     ]
 
     owner_patterns = [
-        r"\b(?:we|we're|we are|we've|we have)\s+(?:now\s+)?"
-        r"(?:launching|building|preparing|developing|releasing|introducing|announcing)\b",
-        r"\b(?:our|my)\s+(?:new\s+)?"
-        r"(?:token|memecoin|meme coin|presale|project|protocol|app|platform|mainnet|launch|ticker|contract|telegram|discord|community)\b"
+        r"\\b(?:we|we're|we are|we've|we have|i|i'm|i am)\\s+"
+        r"(?:(?:just|now)\\s+)?"
+        r"(?:launch(?:ed|ing)?|build(?:ing)?|built|ship(?:ped|ping)?|"
+        r"develop(?:ed|ing)?|prepar(?:ed|ing)|releas(?:ed|ing)|"
+        r"deploy(?:ed|ing)|open(?:ed|ing)|unveil(?:ed|ing)|"
+        r"announc(?:ed|ing)|roll(?:ed|ing) out)\\b",
+        r"\\b(?:we|we're|we are|we've|we have|i|i'm|i am)\\s+"
+        r"(?:going to|plan to|will)\\s+"
+        r"(?:launch|release|ship|build|deploy|introduce)\\b",
+        r"\\b(?:our|my)\\s+(?:new\\s+)?"
+        r"(?:token|memecoin|meme coin|presale|project|protocol|app|"
+        r"platform|mainnet|launch|ticker|contract|telegram|discord|"
+        r"community|beta|testnet|dapp|game|wallet|marketplace|ecosystem)\\b"
     ]
 
-    owner_signal = (
+    first_person_owner_signal = (
         any(word in lower for word in owner_signals)
         or any(re.search(pattern, lower) for pattern in owner_patterns)
+    )
+    # An explicit founder/official/team bio can support a launch post that
+    # uses brand-style wording instead of "we" or "our".
+    bio_supported_owner_signal = (
+        bio_owner_signal and bool(launch or utility) and bool(token_terms)
+    )
+    owner_signal = first_person_owner_signal or bio_supported_owner_signal
+    owner_signal_reason = (
+        "First-person project-owner wording"
+        if first_person_owner_signal
+        else "Founder/official project bio plus token-launch evidence"
     )
 
     third_party_signals = [
@@ -473,7 +506,7 @@ def candidate(item, stats=None):
 
 
     score = 35
-    reasons = ["First-person project-owner evidence detected"]
+    reasons = [owner_signal_reason]
     if isinstance(followers, int):
         if followers <= 200:
             score += 25
