@@ -333,9 +333,16 @@ def main():
              "unique_profiles": 0, "shortlisted": 0, "qualified": 0,
              "alerts_sent": 0, "rejections": {}}
     profiles = []
+    source_query_by_user = {}
     for query in queries:
         print("Profile search query:", query)
-        profiles.extend(api_search_users(query, stats))
+        found_profiles = api_search_users(query, stats)
+        profiles.extend(found_profiles)
+        for found_user in found_profiles:
+            if isinstance(found_user, dict):
+                found_username = str(found_user.get("username") or "").strip().lower().lstrip("@")
+                if found_username:
+                    source_query_by_user.setdefault(found_username, query)
 
     # Use two of three launch-intent searches per run, rotating by two so all
     # query families are covered across consecutive runs. Profile searches
@@ -361,12 +368,14 @@ def main():
             username = str(author.get("username") or "").strip().lower().lstrip("@")
             if not username:
                 continue
-            tweet_text = re.sub(r"\\s+", " ", str(tweet.get("full_text") or "")).strip()
+            tweet_text = re.sub(r"\s+", " ", str(tweet.get("full_text") or "")).strip()
             tweet_id = str(tweet.get("id") or "")
+            source_query_by_user.setdefault(username, query)
             if username not in evidence_by_user and tweet_text:
                 evidence_by_user[username] = {
                     "text": tweet_text[:320],
-                    "url": f"https://x.com/{username}/status/{tweet_id}" if tweet_id else f"https://x.com/{username}"
+                    "url": f"https://x.com/{username}/status/{tweet_id}" if tweet_id else f"https://x.com/{username}",
+                    "query": query
                 }
             profiles.append(author)
             tweet_authors[username] = author
@@ -403,11 +412,23 @@ def main():
     stats["unique_profiles"] = len(unique)
 
     ranked = []
-    for username, user in unique.items():
+    print("CANDIDATE DIAGNOSTICS (max 40):")
+    for index, (username, user) in enumerate(unique.items()):
         if username in seen:
             continue
         lead = assess(user)
         lead["discovery_evidence"] = evidence_by_user.get(username)
+        source_query = source_query_by_user.get(username, "unknown")
+        evidence = lead.get("discovery_evidence") or {}
+        snippet = re.sub(r"\\s+", " ", str(evidence.get("text") or ""))[:180]
+        print(json.dumps({
+            "username": username,
+            "age_days": lead["age_days"],
+            "followers": lead["followers_count"],
+            "source_query": source_query,
+            "tweet_evidence": snippet or "No matching tweet evidence; profile search candidate",
+            "rejection": lead["rejection"] or "qualified"
+        }, ensure_ascii=False))
         if not lead["eligible"]:
             reason = lead["rejection"]
             stats["rejections"][reason] = stats["rejections"].get(reason, 0) + 1
