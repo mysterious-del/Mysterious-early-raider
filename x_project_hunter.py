@@ -209,41 +209,30 @@ def search(query, stats):
 
 
 def sorsa_search(stats):
-    """Bounded X-native search; scheduled runs use at most two free requests per day."""
+    """Bounded X-native search; keep each query within practical X operator limits."""
     if not SORSA_API_KEY:
         stats["sorsa_skipped_no_key"] = 1
         return []
-    # The workflow runs every two hours. Limit Sorsa to 00:23 and 12:23 UTC
-    # on scheduled runs so the 100-request free allowance lasts about 50 days.
+    # Preserve the existing two-request-per-day scheduled budget.
     if os.getenv("GITHUB_EVENT_NAME") == "schedule" and datetime.now(timezone.utc).hour not in (0, 12):
         stats["sorsa_skipped_schedule_interval"] = 1
         return []
 
-    # Keep the existing two-request-per-day scheduled budget, but split discovery
-    # into launch and utility-token searches so one noisy topic cannot dominate.
-    launch_query = (
-        '("our token" OR "our presale" OR "we are launching" OR "we\'re launching" OR '
-        '"launching our" OR "fair launch" OR "stealth launch" OR "ticker soon" OR '
-        '"contract address soon" OR "CA soon") '
-        '(token OR memecoin OR presale OR coin) '
-        '(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR '
-        'Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR '
-        'Berachain OR Aptos) lang:en -filter:replies -filter:retweets'
-    )
-    utility_query = (
-        '("we are building" OR "we\'re building" OR "our protocol" OR "our app" OR '
-        '"our platform" OR "our ecosystem" OR "native token") '
-        '(TGE OR tokenomics OR "token coming" OR "upcoming token" OR "token launch") '
-        '(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR '
-        'Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR '
-        'Berachain OR Aptos) lang:en -filter:replies -filter:retweets'
-    )
-    # Scheduled 00:23 UTC focuses on launches; 12:23 UTC focuses on utility/TGE.
-    # Manual runs combine both themes and still use only one Sorsa request.
+    # Sorsa follows X search syntax. Keep OR groups short: oversized queries
+    # can return no matches. First-person ownership is checked after retrieval.
+    signals = '("fair launch" OR "stealth launch" OR presale OR tokenomics OR TGE OR "CA soon")'
+    group_a = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism)"
+    group_b = "(Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
+    all_chains = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
+
     if os.getenv("GITHUB_EVENT_NAME") == "schedule":
-        query = launch_query if datetime.now(timezone.utc).hour == 0 else utility_query
+        ecosystems = group_a if datetime.now(timezone.utc).hour == 0 else group_b
+        query = f'{signals} {ecosystems} lang:en -filter:replies'
     else:
-        query = f'({launch_query}) OR ({utility_query})'
+        # One manual request covers all target ecosystems with a compact query.
+        query = f'{signals} {all_chains} lang:en -filter:replies'
+
+    print("Sorsa query characters:", len(query))
     try:
         response = S.post(
             "https://api.sorsa.io/v3/search-tweets",
@@ -255,8 +244,8 @@ def sorsa_search(stats):
         stats[code_key] = stats.get(code_key, 0) + 1
         if response.status_code != 200:
             print("Sorsa search response:", response.status_code, response.text[:250])
-            if response.status_code == 402:
-                print("Sorsa free request allowance may be exhausted; no paid fallback is configured.")
+            if response.status_code in (402, 403):
+                print("Sorsa quota/key may be unavailable; no paid fallback is configured.")
             return []
 
         payload = response.json()
