@@ -493,7 +493,8 @@ def candidate(item, stats=None):
         score += min(25, 10 + 3 * len(launch))
         reasons.append("Token launch evidence detected")
 
-    if utility:        score += 15
+    if utility:
+        score += 15
         reasons.append("Possible utility project with token/TGE evidence")
 
     if token_terms:
