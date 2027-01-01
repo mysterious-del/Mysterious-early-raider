@@ -20,9 +20,10 @@ NOISE = [
 ]
 LAUNCH_WORDS = [
     "launching soon", "token launch", "fair launch", "stealth launch", "ca soon",
-    "contract address", "presale", "launch date", "memecoin", "meme coin",
+    "contract address", "presale", "launch date",
     "launching today", "launching this week", "token is live", "token goes live",
     "ticker soon", "coin launch", "coming soon", "launch soon",
+    "just launched", "new token", "token deployed", "contract deployed",
     "telegram is live", "telegram community", "join our telegram",
     "discord is live", "join our discord", "community is live",
     "community now live", "our telegram is live", "our discord is live"
@@ -390,6 +391,10 @@ def candidate(item, stats=None):
         return reject("large_account_over_10000_followers")
 
     launch = [word for word in LAUNCH_WORDS if word in lower]
+    # A contract-address marker is useful launch evidence; "memecoin" alone
+    # is not proof that a new launch is happening.
+    if re.search(r"\bCA\s*:", evidence, re.I):
+        launch.append("contract address (CA)")
     utility = [word for word in UTILITY_WORDS if word in lower]
 
     token_terms = [
@@ -400,7 +405,12 @@ def candidate(item, stats=None):
         ] if word in lower
     ]
 
-    chains = [word for word in CHAIN_WORDS if word in lower]
+    # Match ecosystem names as whole words. This prevents "ton" matching
+    # inside unrelated words such as "tokenomics".
+    chains = [
+        word for word in CHAIN_WORDS
+        if re.search(r"(?<![a-z0-9])" + re.escape(word) + r"(?![a-z0-9])", lower)
+    ]
 
     if not (launch or utility):
         return reject("no_launch_or_token_plan_signal")
@@ -425,7 +435,7 @@ def candidate(item, stats=None):
         "market insights", "daily crypto updates", "data provider"
     ]
     clear_project_role = bool(re.search(
-        r"\\b(?:founder|co-founder|cofounder|creator|core team|project team|team behind)\\b",
+        r"\b(?:founder|co-founder|cofounder|creator|core team|project team|team behind)\b",
         profile_lower
     ))
     if (
@@ -434,9 +444,12 @@ def candidate(item, stats=None):
     ):
         return reject("research_news_education_or_commentary_account")
 
+    # A generic founder bio is not enough: tie the person to a named project/team,
+    # or explicitly identify the account as that project's official account.
     bio_owner_signal = bool(re.search(
-        r"\b(?:official(?: account)?|founder|co-founder|cofounder|creator|"
-        r"core team|project team|team behind)\b",
+        r"\b(?:official (?:project )?account (?:for|of)|founder of|co-founder of|"
+        r"cofounder of|creator of|core team (?:at|for)|project team (?:at|for)|"
+        r"team behind)\b",
         profile_lower
     ))
 
