@@ -1,18 +1,17 @@
 {
   "_meta": {
-    "search_rotation": 21,
+    "search_rotation": 25,
     "last_search_terms": [
-      "Sui token",
-      "TON token",
-      "Monad token",
-      "Aptos token"
+      "Monad token launch",
+      "Aptos token launch",
+      "Arbitrum token launch",
+      "Avalanche token launch"
     ],
     "last_tweet_searches": [
       "(\"launching soon\" OR \"launch date\" OR \"token launch\") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet",
-      "(presale OR \"fair launch\" OR \"stealth launch\" OR TGE) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet",
-      "(\"our token\" OR \"new token\" OR \"official token\" OR tokenomics) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet"
+      "(presale OR \"fair launch\" OR \"stealth launch\" OR TGE) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet"
     ],
-    "tweet_rotation": 0,
-    "updated_at": "2027-01-01T18:35:14.209592+00:00"
+    "tweet_rotation": 2,
+    "updated_at": "2027-01-01T18:37:54.404792+00:00"
   }
 }
