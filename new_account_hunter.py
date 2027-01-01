@@ -96,11 +96,30 @@ def api_get(path, params, stats):
         print("Sorsa request failed:", path, str(e)[:180])
         return None
 
+def api_post(path, body, stats):
+    if not KEY:
+        stats["missing_api_key"] = 1
+        return None
+    try:
+        r = S.post(API + path, headers={"ApiKey": KEY, "Content-Type": "application/json"},
+                   json=body, timeout=25)
+        stats["api_calls"] += 1
+        stats["http_" + str(r.status_code)] = stats.get("http_" + str(r.status_code), 0) + 1
+        if r.status_code != 200:
+            print("Sorsa", path, "HTTP", r.status_code, r.text[:220])
+            return None
+        payload = r.json()
+        return payload if isinstance(payload, dict) else None
+    except (requests.RequestException, ValueError) as e:
+        stats["api_errors"] += 1
+        print("Sorsa request failed:", path, str(e)[:180])
+        return None
+
 def search_accounts(stats):
     term = SEARCH_TERMS[utcnow().timetuple().tm_yday % len(SEARCH_TERMS)]
     query = term
     print("Account discovery query:", query)
-    payload = api_get("/search-users", {"query": query}, stats)
+    payload = api_post("/search-users", {"query": query}, stats)
     users = payload.get("users", []) if payload else []
     print("Search-users profiles:", len(users))
     return users
@@ -237,7 +256,7 @@ def main():
                 "bio_urls": user.get("bio_urls") or []
             })
 
-    ranked.sort(key=lambda x: (x["score"], -(x["age_days"] or 999)), reverse=True)
+    ranked.sort(key=lambda x: (x["score"], -(x["age_days"] if x["age_days"] is not None else 999)), reverse=True)
     shortlist = ranked[:MAX_FOLLOW_CHECKS]
     stats["shortlisted"] = len(shortlist)
     print("New project-like profiles shortlisted:", len(shortlist))
