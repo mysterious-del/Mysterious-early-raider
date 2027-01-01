@@ -10,7 +10,8 @@ API = "https://api.sorsa.io/v3"
 KEY = os.getenv("SORSA_API_KEY", "").strip()
 BOT = os.getenv("BOT_TOKEN", "").strip()
 CHAT = os.getenv("CHAT_ID", "").strip()
-MAX_SEARCH_REQUESTS = 3
+MAX_SEARCH_REQUESTS = 2
+MAX_TWEET_SEARCH_REQUESTS = 1
 MAX_ALERTS = 5
 MAX_ACCOUNT_AGE_DAYS = 30
 MAX_FOLLOWERS = 10
@@ -28,6 +29,8 @@ SEARCH_TERMS = [
     "Arbitrum token", "Avalanche token", "Cosmos token", "Near token",
     "Berachain token", "Sei token", "launching soon", "token soon"
 ]
+TWEET_SEARCH_QUERY = '(presale OR "fair launch" OR "stealth launch" OR "launching soon" OR "token launch" OR "TGE") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos)'
+
 ECOSYSTEMS = [
     "Solana", "Base", "Ethereum", "BNB Chain", "Arbitrum", "Optimism",
     "Polygon", "Avalanche", "Sui", "TON", "Cosmos", "Near", "Monad",
@@ -116,6 +119,28 @@ def api_search_users(query, stats):
     except (requests.RequestException, ValueError, AttributeError) as error:
         stats["api_errors"] += 1
         print("Profile search failed:", str(error)[:180])
+        return []
+
+def api_search_tweets(query, stats):
+    try:
+        response = SESSION.post(
+            API + "/search-tweets",
+            headers={"ApiKey": KEY, "Content-Type": "application/json"},
+            json={"query": query, "order": "latest"},
+            timeout=25
+        )
+        stats["api_calls"] += 1
+        stats["http_" + str(response.status_code)] = stats.get("http_" + str(response.status_code), 0) + 1
+        if response.status_code != 200:
+            print("Sorsa /search-tweets HTTP", response.status_code, response.text[:180])
+            return []
+        payload = response.json()
+        tweets = payload.get("tweets") or (payload.get("data") or {}).get("tweets") or []
+        print("Latest tweet results:", len(tweets))
+        return tweets if isinstance(tweets, list) else []
+    except (requests.RequestException, ValueError, AttributeError) as error:
+        stats["api_errors"] += 1
+        print("Latest tweet search failed:", str(error)[:180])
         return []
 
 def whole_word_hits(text, cues):
@@ -215,7 +240,8 @@ def assess(user):
         "ecosystem_signals": chain_hits,
         "score": min(100, score),
         "reasons": reasons,
-        "bio_urls": user.get("bio_urls") or []
+        "bio_urls": user.get("bio_urls") or [],
+        "discovery_evidence": None
     }
 
 def send_alert(lead):
@@ -232,6 +258,7 @@ def send_alert(lead):
         f'🧩 Bio: {lead["description"] or "No bio"}\n'
         f'🖼️ Profile image: {lead["profile_image_url"] or "Unavailable"}\n'
         f'🎯 Score: {lead["score"]}/100\n'
+        f'🧾 Evidence: {lead.get("discovery_evidence") or "Profile keyword match; verify manually"}\n'
         f'🔎 https://x.com/{lead["username"]}\n\n'
         "Why flagged:\n- " + "\n- ".join(lead["reasons"]) + "\n\n"
         "⚠️ Prospect, not confirmed launch. Check the avatar visually and verify the project before outreach."
@@ -254,7 +281,7 @@ def send_alert(lead):
 def main():
     print("Mysterious New Account Scout — MANUAL TEST")
     print("Rules: account age 0–30 days; 0–10 followers; project name + bio; crypto/token clue; custom avatar URL.")
-    print("Discovery uses exact profile keyword searches, rotated over many launch/project phrases; X does not expose a public global feed of every newly created account.")
+    print("Discovery combines exact profile keyword searches (including zero-post accounts) with one latest-first launch-tweet search; X does not expose a public global feed of every newly created account.")
     print("No-post accounts are allowed. Profile-picture meaning is flagged for human visual review.")
     if not KEY:
         print("STOP: SORSA_API_KEY is missing.")
@@ -276,9 +303,32 @@ def main():
              "alerts_sent": 0, "rejections": {}}
     profiles = []
     for query in queries:
-        print("Search query:", query)
+        print("Profile search query:", query)
         profiles.extend(api_search_users(query, stats))
+
+    # Complement profile search with one latest-first launch-post search.
+    # Profile search remains the discovery path for accounts with zero posts.
+    evidence_by_user = {}
+    tweet_searches = 0
+    for tweet in api_search_tweets(TWEET_SEARCH_QUERY, stats):
+        tweet_searches += 1
+        if not isinstance(tweet, dict):
+            continue
+        author = tweet.get("user") or {}
+        username = str(author.get("username") or "").strip().lower().lstrip("@")
+        if not username:
+            continue
+        tweet_text = re.sub(r"\s+", " ", str(tweet.get("full_text") or "")).strip()
+        tweet_id = str(tweet.get("id") or "")
+        if username not in evidence_by_user and tweet_text:
+            evidence_by_user[username] = {
+                "text": tweet_text[:320],
+                "url": f"https://x.com/{username}/status/{tweet_id}" if tweet_id else f"https://x.com/{username}"
+            }
+        profiles.append(author)
+
     stats["profiles_received"] = len(profiles)
+    stats["latest_tweets_received"] = tweet_searches
 
     unique = {}
     for user in profiles:
@@ -294,6 +344,7 @@ def main():
         if username in seen:
             continue
         lead = assess(user)
+        lead["discovery_evidence"] = evidence_by_user.get(username)
         if not lead["eligible"]:
             reason = lead["rejection"]
             stats["rejections"][reason] = stats["rejections"].get(reason, 0) + 1
@@ -322,6 +373,7 @@ def main():
     seen["_meta"] = {
         "search_rotation": (rotation + MAX_SEARCH_REQUESTS) % len(SEARCH_TERMS),
         "last_search_terms": selected,
+        "last_tweet_search": TWEET_SEARCH_QUERY,
         "updated_at": utcnow().isoformat()
     }
     save_json(SEEN_FILE, seen)
