@@ -850,5 +850,70 @@
     "first_seen": "2027-01-01T16:18:09.570082+00:00",
     "status": "SENT",
     "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "89d7c7e6f8d551374afdfd62",
+    "x_handle": "Lornik0x",
+    "x_profile": "https://x.com/Lornik0x",
+    "source_post": "https://x.com/Lornik0x/status/2139035341847736652",
+    "project_links": {
+      "website": [
+        "https://www.reddit.com/r/KenduInu_Ecosystem/s/fumPrUT3zd"
+      ]
+    },
+    "evidence": "Bonne année my warriors! Kendu is the most bullish memecoin on Ethereum blockchain! Look at the last top100 wallets analysis. Kendu did very well in 2026 and will offer a wonderful 2027 year for all kendu warriors! Kendu Renaissance! https://www.reddit.com/r/KenduInu_Ecosystem/s/fumPrUT3zd Bonne année my warriors! Kendu is the most bullish memecoin on Ethereum blockchain! Look at the last top100 wallets analysis. Kendu did very well in 2026 and will offer a wonderful 2027 year for all kendu warriors! Kendu Renaissance! https://www.reddit.com/r/KenduInu_Ecosystem/s/fumPrUT3zd",
+    "search_date": "Fri Jan 01 16:25:41 +0000 2027",
+    "ecosystems": [
+      "ethereum"
+    ],
+    "followers": 632,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "memecoin"
+    ],
+    "utility_token_signals": [],
+    "score": 64,
+    "reasons": [
+      "Founder/official project bio plus token-launch evidence",
+      "Smaller account: 632 followers",
+      "Token launch evidence detected",
+      "Token-related evidence detected",
+      "Ecosystem: ethereum",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2027-01-01T16:26:29.153338+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "fab62855a0a53cae2f941e6e",
+    "x_handle": "sammgrgn",
+    "x_profile": "https://x.com/sammgrgn",
+    "source_post": "https://x.com/sammgrgn/status/2139034886572847243",
+    "project_links": {},
+    "evidence": "Some stones stay still. This one grows a clover. 🍀🪨 CA: BdtTk7DZehjCL844nbCV4dJXdvx4DvxKznf6vo9Mpump No promise of returns. #memecoin #Solana #pumpfun #Cracklesprout Some stones stay still. This one grows a clover. 🍀🪨 CA: BdtTk7DZehjCL844nbCV4dJXdvx4DvxKznf6vo9Mpump No promise of returns. #memecoin #Solana #pumpfun #Cracklesprout",
+    "search_date": "Fri Jan 01 16:23:52 +0000 2027",
+    "ecosystems": [
+      "solana",
+      "ton"
+    ],
+    "followers": 68,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "memecoin"
+    ],
+    "utility_token_signals": [],
+    "score": 81,
+    "reasons": [
+      "Founder/official project bio plus token-launch evidence",
+      "Very low visibility: 68 followers",
+      "Token launch evidence detected",
+      "Token-related evidence detected",
+      "Ecosystem: solana, ton",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2027-01-01T16:26:29.153935+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
   }
 ]
