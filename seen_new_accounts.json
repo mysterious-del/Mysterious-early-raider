@@ -1,17 +1,17 @@
 {
   "_meta": {
-    "search_rotation": 12,
+    "search_rotation": 16,
     "last_search_terms": [
-      "our token",
-      "our upcoming token",
-      "our presale",
-      "our TGE"
+      "launching our token",
+      "we are launching our",
+      "we will launch our",
+      "our memecoin"
     ],
     "last_tweet_searches": [
-      "(\"our contract address\" OR \"our CA\" OR \"our fair launch\" OR \"our stealth launch\") (token OR memecoin OR crypto) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet -giveaway -airdrop -signals -news -jobs",
-      "(\"token coming soon\" OR \"ticker soon\" OR \"CA soon\" OR \"launching soon\") (our OR we OR official OR project) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche) -is:retweet -giveaway -airdrop -signals -news -jobs"
+      "(\"we are launching\" OR \"we are launching on\" OR \"we will launch\" OR \"we plan to launch\") (token OR memecoin OR \"meme coin\" OR coin) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Aptos OR Berachain) -is:retweet -giveaway -airdrop -signals -news -jobs",
+      "(\"our memecoin\" OR \"our meme coin\" OR \"our coin\" OR \"our utility token\") (launch OR launching OR presale OR TGE OR soon) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs"
     ],
-    "tweet_rotation": 4,
-    "updated_at": "2027-01-01T20:17:10.086118+00:00"
+    "tweet_rotation": 0,
+    "updated_at": "2027-01-01T20:21:22.114942+00:00"
   }
 }
