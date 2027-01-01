@@ -228,14 +228,23 @@ def sorsa_search(stats):
         stats["sorsa_skipped_schedule_interval"] = 1
         return []
 
+    # Require both a launch/token signal and first-person project language.
+    # This reduces third-party commentary and repeated news/promo accounts.
     query = (
         '("CA soon" OR "contract address soon" OR "ticker soon" OR '
         '"fair launch" OR "stealth launch" OR "launching soon" OR '
         '"launching this week" OR presale OR tokenomics OR TGE OR '
-        '"upcoming token") '
+        '"upcoming token" OR "token launch") '
+        '("our token" OR "our project" OR "our presale" OR "our launch" OR '
+        '"our TGE" OR "our tokenomics" OR "our app" OR "our protocol" OR '
+        '"our platform" OR "we are launching" OR "we are building" OR '
+        '"we are preparing" OR "we are developing" OR "we are introducing" OR '
+        '"we are announcing" OR "we are launching" OR "we\'re building" OR '
+        '"we\'re launching" OR "we\'re preparing" OR "we\'re developing" OR '
+        '"launching our" OR "introducing our" OR "announcing our") '
         '(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR '
         'Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR '
-        'Berachain OR Aptos) -filter:replies'
+        'Berachain OR Aptos) -filter:replies -filter:retweets'
     )
     try:
         response = S.post(
