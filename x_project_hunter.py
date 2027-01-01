@@ -348,11 +348,11 @@ def candidate(item, stats=None):
     }
 
     if handle_lower in excluded_handles:
-        return None
+        return reject("excluded_platform_or_news_account")
 
     followers = item.get("followers")
     if isinstance(followers, int) and followers > 10000:
-        return None
+        return reject("large_account_over_10000_followers")
 
     launch = [word for word in LAUNCH_WORDS if word in lower]
     utility = [word for word in UTILITY_WORDS if word in lower]
@@ -368,10 +368,10 @@ def candidate(item, stats=None):
     chains = [word for word in CHAIN_WORDS if word in lower]
 
     if not (launch or utility):
-        return None
+        return reject("no_launch_or_token_plan_signal")
 
     if not any(word in lower for word in PROJECT_WORDS):
-        return None
+        return reject("no_project_context")
 
     # Require first-person evidence that this account represents the project.
     owner_signals = [
@@ -410,7 +410,7 @@ def candidate(item, stats=None):
     ]
 
     if any(word in lower for word in third_party_signals):
-        return None
+        return reject("third_party_commentary_or_promotion")
 
     names_another_account = bool(re.search(
         r"@\w+\s+(?:is|are)\s+(?:preparing|launching|moving closer)",
@@ -418,10 +418,10 @@ def candidate(item, stats=None):
     ))
 
     if names_another_account:
-        return None
+        return reject("post_describes_another_account")
 
     if not owner_signal:
-        return None
+        return reject("no_first_person_project_owner_evidence")
 
     crypto_context = bool(chains) or bool(re.search(
         r"\$[A-Za-z][A-Za-z0-9]{1,11}\b|\b(?:crypto|blockchain|on-chain|web3)\b",
@@ -429,7 +429,7 @@ def candidate(item, stats=None):
     ))
 
     if not token_terms or not crypto_context:
-        return None
+        return reject("missing_token_or_crypto_context")
 
 
     score = 35
