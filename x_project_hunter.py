@@ -96,6 +96,7 @@ def original_url(raw):
     match = re.search(r"https?://(?:www\.)?(?:x|twitter)\.com/[^\s&<>\"']+", raw, re.I)
     return match.group(0).rstrip(").,]") if match else raw
 
+
 def get_handle(raw_url):
     try:
         parsed = urlparse(original_url(raw_url))
@@ -195,7 +196,8 @@ def search(query, stats):
             response = S.get(
                 "https://html.duckduckgo.com/html/",
                 params={"q": query},
-                timeout=15            )
+                timeout=15
+            )
             code_key = "ddg_http_" + str(response.status_code)
             stats[code_key] = stats.get(code_key, 0) + 1
             if response.status_code == 202:
@@ -219,8 +221,7 @@ def sorsa_search(stats):
         stats["sorsa_skipped_schedule_interval"] = 1
         return []
 
-    # Broader discovery terms improve recall. The candidate filter below
-    # still requires project-owner evidence, token context and launch signals.
+    # Broader discovery terms improve recall. Candidate filters below remain strict.
     core_signals = '(token OR memecoin OR presale OR tokenomics OR TGE OR "native token" OR "telegram is live" OR "discord is live" OR "our token" OR "launching our")'
     group_a = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism)"
     group_b = "(Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
@@ -230,7 +231,7 @@ def sorsa_search(stats):
         ecosystems = group_a if datetime.now(timezone.utc).hour == 0 else group_b
         query = f'{core_signals} {ecosystems} lang:en -filter:replies'
     else:
-        # One manual request covers all target ecosystems with a shorter query.
+        # One manual request covers all target ecosystems with a compact query.
         query = f'{core_signals} {all_chains} lang:en -filter:replies'
 
     print("Sorsa query characters:", len(query))
@@ -394,7 +395,8 @@ def candidate(item, stats=None):
     token_terms = [
         word for word in [
             "token", "memecoin", "meme coin", "ticker",
-            "contract address", "ca soon", "presale",            "tge", "tokenomics"
+            "contract address", "ca soon", "presale",
+            "tge", "tokenomics"
         ] if word in lower
     ]
 
@@ -645,3 +647,24 @@ def main():
         seen[lead["x_handle"].lower()] = {"first_seen": lead["first_seen"], "sent": False}
     pending = sorted(
         [lead for lead in old.values()
+         if lead.get("status") == "PENDING"
+         and not seen.get(lead.get("x_handle", "").lower(), {}).get("sent")],
+        key=lambda lead: lead.get("score", 0), reverse=True
+    )
+    sent = 0
+    for lead in pending[:MAX]:
+        if send(lead):
+            lead["status"] = "SENT"
+            seen.setdefault(lead["x_handle"].lower(), {})["sent"] = True
+            sent += 1
+        else:
+            break
+    save(SEEN, seen)
+    save(LEADS, list(old.values())[-5000:])
+    print("Search diagnostics:", json.dumps(stats, sort_keys=True))
+    print(f"Unique accounts: {len(found)} | Fresh: {len(fresh)} | Pending: {len(pending)} | Sent: {sent}")
+    print("Public search/API discovery only; not full X API coverage.")
+
+
+if __name__ == "__main__":
+    main()
