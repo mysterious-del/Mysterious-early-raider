@@ -116,24 +116,15 @@ def get_handle(raw_url):
 
 
 def queries():
-    """High-intent public searches aimed at project launch posts, not generic Web3."""
-    ecosystems = [
-        "Solana", "Base", "Ethereum", "BNB Chain", "Sui", "TON",
-        "Arbitrum", "Optimism", "Avalanche", "Polygon", "Cosmos",
-        "Near", "Monad", "Berachain", "Aptos"
+    """Small set of high-intent searches; avoid noisy CA acronym and generic launch queries."""
+    return [
+        'site:x.com ("fair launch" OR "stealth launch" OR "launching soon") (Solana OR Base OR Ethereum OR BNB)',
+        'site:x.com ("CA soon" OR "ticker soon" OR "contract address soon") (Solana OR Base OR Ethereum OR BNB)',
+        'site:x.com ("our token" OR "our presale" OR "we are launching" OR "we\'re launching") (Sui OR TON OR Arbitrum OR Optimism OR Avalanche)',
+        'site:x.com ("TGE" OR "tokenomics" OR "native token") ("we are building" OR "we\'re building" OR "our protocol" OR "our app")',
+        'site:twitter.com ("fair launch" OR "stealth launch" OR "ticker soon" OR "CA soon") (Solana OR Base OR Ethereum OR BNB)',
+        'site:twitter.com ("our token" OR "our presale" OR "TGE" OR "tokenomics") (Sui OR TON OR Monad OR Berachain OR Aptos)'
     ]
-    output = []
-    for chain in ecosystems:
-        output.append(f'site:x.com "CA soon" "{chain}"')
-        output.append(f'site:x.com "launching soon" "{chain}"')
-    output.extend([
-        'site:x.com "fair launch" token crypto',
-        'site:x.com "stealth launch" token crypto',
-        'site:x.com "contract address soon" crypto',
-        'site:x.com "tokenomics" "TGE" project',
-        'site:x.com "upcoming token" utility project'
-    ])
-    return output
 
 
 def parse_rss(content):
@@ -228,17 +219,31 @@ def sorsa_search(stats):
         stats["sorsa_skipped_schedule_interval"] = 1
         return []
 
-    # Search broadly for launch signals, then enforce project-owner evidence
-    # in candidate(). Keeping ownership out of the search query avoids zero-result runs.
-    query = (
-        '("CA soon" OR "contract address soon" OR "ticker soon" OR '
-        '"fair launch" OR "stealth launch" OR "launching soon" OR '
-        '"launching this week" OR presale OR tokenomics OR TGE OR '
-        '"upcoming token" OR "token launch") '
+    # Keep the existing two-request-per-day scheduled budget, but split discovery
+    # into launch and utility-token searches so one noisy topic cannot dominate.
+    launch_query = (
+        '("our token" OR "our presale" OR "we are launching" OR "we\'re launching" OR '
+        '"launching our" OR "fair launch" OR "stealth launch" OR "ticker soon" OR '
+        '"contract address soon" OR "CA soon") '
+        '(token OR memecoin OR presale OR coin) '
         '(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR '
         'Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR '
-        'Berachain OR Aptos) -filter:replies -filter:retweets'
+        'Berachain OR Aptos) lang:en -filter:replies -filter:retweets'
     )
+    utility_query = (
+        '("we are building" OR "we\'re building" OR "our protocol" OR "our app" OR '
+        '"our platform" OR "our ecosystem" OR "native token") '
+        '(TGE OR tokenomics OR "token coming" OR "upcoming token" OR "token launch") '
+        '(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR '
+        'Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR '
+        'Berachain OR Aptos) lang:en -filter:replies -filter:retweets'
+    )
+    # Scheduled 00:23 UTC focuses on launches; 12:23 UTC focuses on utility/TGE.
+    # Manual runs combine both themes and still use only one Sorsa request.
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule":
+        query = launch_query if datetime.now(timezone.utc).hour == 0 else utility_query
+    else:
+        query = f'({launch_query}) OR ({utility_query})'
     try:
         response = S.post(
             "https://api.sorsa.io/v3/search-tweets",
@@ -388,7 +393,10 @@ def candidate(item, stats=None):
         "we'll launch", "we are building", "we're building",
         "we are preparing", "we're preparing", "we built",
         "we have built", "we've built", "announcing our",
-        "introducing our", "launching our"
+        "introducing our", "launching our", "my token", "my project",
+        "our ecosystem", "we're developing", "we are developing",
+        "we just launched", "we've launched", "we have launched",
+        "i'm building", "i am building", "i launched"
     ]
 
     owner_patterns = [
