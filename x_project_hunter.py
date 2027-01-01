@@ -750,12 +750,11 @@ def main():
     search_list = queries()
     print("Search queries:", len(search_list))
 
-    # Keep one Sorsa request per run: tweet search at 00 UTC, profile search at 12 UTC,
-    # and profile search for manual tests. No additional API calls are introduced.
-    if os.getenv("GITHUB_EVENT_NAME") != "schedule" or datetime.now(timezone.utc).hour == 12:
-        sorsa_rows = sorsa_user_search(stats)
-    else:
-        sorsa_rows = sorsa_search(stats)
+    # Keep one Sorsa request per run, but always search X posts rather than profile bios.
+    # Scheduled runs retain the existing two daily UTC query slots; manual runs use
+    # the focused owner-led launch query. Profile search remains available for a
+    # future, separately tested discovery experiment and is not used by this Hunter.
+    sorsa_rows = sorsa_search(stats)
     for item in sorsa_rows:
         handle = get_handle(item.get("url", ""))
         if not handle:
