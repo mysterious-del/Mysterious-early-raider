@@ -7508,14 +7508,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.372720+00:00"
   },
   "3f68da7a5272ddc63764dba3": {
     "url": "https://github.com/AppeiYA/subora-frontend",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.580968+00:00"
   },
   "6004027fca9be7817a447309": {
     "url": "https://github.com/Diam0naz/attention-fi",
@@ -7576,7 +7578,8 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.769503+00:00"
   },
   "398e5ba1859de7bf563662eb": {
     "url": "https://github.com/octaquant/intentproof",
@@ -7625,6 +7628,88 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
     "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "d751eca7c111b10eb307d79a": {
+    "url": "https://github.com/ELVAFINANCE/elva-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.402764+00:00"
+  },
+  "8173f51c4cf79facb9a57871": {
+    "url": "https://github.com/jlam000/solana-perp-funding-econometrics",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.599907+00:00"
+  },
+  "71b49cf532f8afba593ad098": {
+    "url": "https://github.com/zerofear-trade/zerofear-recovery",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.791645+00:00"
+  },
+  "34475de36a4cf08c91bcb6c1": {
+    "url": "https://github.com/mimittt16/arus-terminal-dlmm",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.983749+00:00"
+  },
+  "d8b637c4ae69e39493c17372": {
+    "url": "https://github.com/xAryes/prism",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.187706+00:00"
+  },
+  "95f2328f655ecd47e297a152": {
+    "url": "https://github.com/tony8713/first-call",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ddf4766a8b05ba384cd12f23": {
+    "url": "https://github.com/chillbillumbria/x402-agnm",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "7cd9b34095c9f42e06670537": {
+    "url": "https://github.com/hiteshsuthar018/solana-intentbench",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "2b61b2cfbaf584b6c742798d": {
+    "url": "https://github.com/krzysztofpazdyk/prestocks-dca-mainnet",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "0b7ab34fc1f2486131b9e886": {
+    "url": "https://github.com/vue-solana/vue-solana",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "9aa342a17ca3c5a836e4a1ad": {
+    "url": "https://github.com/HazEOskA/osa-proof",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }

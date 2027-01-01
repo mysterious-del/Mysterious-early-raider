@@ -25767,6 +25767,239 @@
   },
   {
     "source": "GitHub",
+    "handle": "@AppeiYA",
+    "owner_url": "https://github.com/AppeiYA",
+    "url": "https://github.com/AppeiYA/subora-backend",
+    "title": "AppeiYA/subora-backend",
+    "evidence": "A subscription guard built on vibed(solana)",
+    "published_at": "2026-12-31T13:32:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3f7aaa3b1a037b7b45046074",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.372720+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@AppeiYA",
+    "owner_url": "https://github.com/AppeiYA",
+    "url": "https://github.com/AppeiYA/subora-frontend",
+    "title": "AppeiYA/subora-frontend",
+    "evidence": "An application for managing subscription that is built on Vibed (Solana)",
+    "published_at": "2026-12-31T13:30:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3f68da7a5272ddc63764dba3",
+    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.580968+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pokfinder",
+    "owner_url": "https://github.com/pokfinder",
+    "url": "https://github.com/pokfinder/FIRST-PROMPT",
+    "title": "pokfinder/FIRST-PROMPT",
+    "evidence": "Open-source, verifiable AI distribution infrastructure powered by Solana and Lean 4.",
+    "published_at": "2026-12-31T20:58:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "89c06fdb5c6ca501735e315a",
+    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.769503+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ELVAFINANCE",
+    "owner_url": "https://github.com/ELVAFINANCE",
+    "url": "https://github.com/ELVAFINANCE/elva-sdk",
+    "title": "ELVAFINANCE/elva-sdk",
+    "evidence": "Post-quantum payment receipts for Solana apps",
+    "published_at": "2027-01-01T08:26:38+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, payment, sdk",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d751eca7c111b10eb307d79a",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.402764+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@jlam000",
+    "owner_url": "https://github.com/jlam000",
+    "url": "https://github.com/jlam000/solana-perp-funding-econometrics",
+    "title": "jlam000/solana-perp-funding-econometrics",
+    "evidence": "Replication package and SSRN working paper: Funding-rate dispersion, mean reversion, and liquidation cascades across CEXs and Drift Protocol on Solana.",
+    "published_at": "2027-01-01T08:14:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8173f51c4cf79facb9a57871",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.599907+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@zerofear-trade",
+    "owner_url": "https://github.com/zerofear-trade",
+    "url": "https://github.com/zerofear-trade/zerofear-recovery",
+    "title": "zerofear-trade/zerofear-recovery",
+    "evidence": "ZeroFear (Zero Fear Trade) backup page: close a vault on Solana and take the money out with only an RPC and your wallet",
+    "published_at": "2027-01-01T09:39:39+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "71b49cf532f8afba593ad098",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.791645+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@mimittt16",
+    "owner_url": "https://github.com/mimittt16",
+    "url": "https://github.com/mimittt16/arus-terminal-dlmm",
+    "title": "mimittt16/arus-terminal-dlmm",
+    "evidence": "Terminal DLMM live publik (Meteora/Solana): pool, fee/TVL, funnel generik real-time dari API publik. Read-only, bukan saran finansial.",
+    "published_at": "2027-01-01T08:35:02+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dashboard",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "34475de36a4cf08c91bcb6c1",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:44.983749+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@xAryes",
+    "owner_url": "https://github.com/xAryes",
+    "url": "https://github.com/xAryes/prism",
+    "title": "xAryes/prism",
+    "evidence": "The best perp DEXs on one screen: live prices, order books, funding, open interest, liquidations and large positions, each figure against what is usual. Free, runs on your machine.",
+    "published_at": "2027-01-01T08:12:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: defi, dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d8b637c4ae69e39493c17372",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T09:43:45.187706+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -26415,62 +26648,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@AppeiYA",
-    "owner_url": "https://github.com/AppeiYA",
-    "url": "https://github.com/AppeiYA/subora-backend",
-    "title": "AppeiYA/subora-backend",
-    "evidence": "A subscription guard built on vibed(solana)",
-    "published_at": "2026-12-31T13:32:34+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "3f7aaa3b1a037b7b45046074",
-    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@AppeiYA",
-    "owner_url": "https://github.com/AppeiYA",
-    "url": "https://github.com/AppeiYA/subora-frontend",
-    "title": "AppeiYA/subora-frontend",
-    "evidence": "An application for managing subscription that is built on Vibed (Solana)",
-    "published_at": "2026-12-31T13:30:37+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "3f68da7a5272ddc63764dba3",
-    "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@Diam0naz",
     "owner_url": "https://github.com/Diam0naz",
     "url": "https://github.com/Diam0naz/attention-fi",
@@ -26519,34 +26696,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "bc8f12be5fb2fbc1343fe55d",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@pokfinder",
-    "owner_url": "https://github.com/pokfinder",
-    "url": "https://github.com/pokfinder/FIRST-PROMPT",
-    "title": "pokfinder/FIRST-PROMPT",
-    "evidence": "Open-source, verifiable AI distribution infrastructure powered by Solana and Lean 4.",
-    "published_at": "2026-12-31T20:58:24+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: infrastructure",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "89c06fdb5c6ca501735e315a",
-    "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -26742,6 +26891,171 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "eda84ab5fc0a992de0816363",
     "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@tony8713",
+    "owner_url": "https://github.com/tony8713",
+    "url": "https://github.com/tony8713/first-call",
+    "title": "tony8713/first-call",
+    "evidence": "Preview x402 USDC quotes in a single offline file. Check the network, mint and exact price on Base or Solana. Get a live API review by an AI agent for 1 USDC after acceptance.",
+    "published_at": "2027-01-01T09:34:16+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "95f2328f655ecd47e297a152",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@chillbillumbria",
+    "owner_url": "https://github.com/chillbillumbria",
+    "url": "https://github.com/chillbillumbria/x402-agnm",
+    "title": "chillbillumbria/x402-agnm",
+    "evidence": "Non-custodial AGNM-on-Solana x402 v2 payment scheme specification and TypeScript/Python reference implementations (MIT)",
+    "published_at": "2027-01-01T09:21:58+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ddf4766a8b05ba384cd12f23",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@hiteshsuthar018",
+    "owner_url": "https://github.com/hiteshsuthar018",
+    "url": "https://github.com/hiteshsuthar018/solana-intentbench",
+    "title": "hiteshsuthar018/solana-intentbench",
+    "evidence": "Open-source offline benchmark for Solana AI-agent payment intent review. Synthetic transaction fixtures, reproducible checks and independent local LiteSVM validation. AI-assisted prototype.",
+    "published_at": "2027-01-01T09:10:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7cd9b34095c9f42e06670537",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@krzysztofpazdyk",
+    "owner_url": "https://github.com/krzysztofpazdyk",
+    "url": "https://github.com/krzysztofpazdyk/prestocks-dca-mainnet",
+    "title": "krzysztofpazdyk/prestocks-dca-mainnet",
+    "evidence": "Automated weekly DCA into tokenized pre-IPO stocks on Solana — built with Grok Build",
+    "published_at": "2027-01-01T09:39:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2b61b2cfbaf584b6c742798d",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@vue-solana",
+    "owner_url": "https://github.com/vue-solana",
+    "url": "https://github.com/vue-solana/vue-solana",
+    "title": "vue-solana/vue-solana",
+    "evidence": "Vue and Nuxt libraries for building Solana applications.",
+    "published_at": "2027-01-01T09:27:29+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "0b7ab34fc1f2486131b9e886",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@HazEOskA",
+    "owner_url": "https://github.com/HazEOskA",
+    "url": "https://github.com/HazEOskA/osa-proof",
+    "title": "HazEOskA/osa-proof",
+    "evidence": "Verifiable AI agent execution infrastructure: durable runtime, deterministic ProofReceipt V2, Ed25519 action receipts and Merkle commitments on Solana Devnet.",
+    "published_at": "2027-01-01T09:26:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: infrastructure",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9aa342a17ca3c5a836e4a1ad",
+    "first_seen_at": "2027-01-01T09:43:43.837194+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
