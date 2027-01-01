@@ -21,20 +21,20 @@ SESSION.headers.update({"User-Agent": "Mysterious-New-Account-Scout/2.0"})
 # Search user profiles directly: this can surface accounts even when tweets_count is zero.
 # Search exact profile phrases: /search-users matches a keyword or phrase in bio, name or handle; it does not interpret Boolean OR queries.
 SEARCH_TERMS = [
-    "launching soon", "token launch", "new memecoin", "new meme coin",
-    "fair launch", "stealth launch", "presale soon", "presale live",
-    "TGE soon", "tokenomics", "our token", "official token",
-    "token coming soon", "launch date", "community token",
-    "Solana presale", "Base presale", "Ethereum presale", "BNB presale",
-    "Sui token launch", "TON token launch", "Monad token launch",
-    "Aptos token launch", "Arbitrum token launch", "Avalanche token launch",
-    "Cosmos token launch", "Near token launch", "Berachain token launch",
-    "Sei token launch"
+    "launching our token", "our token launch", "token launching soon",
+    "we are launching", "presale soon", "fair launch", "stealth launch",
+    "TGE soon", "tokenomics", "CA soon", "token coming soon",
+    "new memecoin", "new meme coin", "community token",
+    "Solana token launch", "Base token launch", "Ethereum token launch",
+    "BNB token launch", "Sui token launch", "TON token launch",
+    "Monad token launch", "Aptos token launch", "Arbitrum token launch",
+    "Avalanche token launch", "Cosmos token launch", "Near token launch",
+    "Berachain token launch", "Sei token launch"
 ]
 TWEET_SEARCH_QUERIES = [
-    '("launching soon" OR "launch date" OR "token launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet',
-    '(presale OR "fair launch" OR "stealth launch" OR TGE) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet',
-    '("our token" OR "new token" OR "official token" OR tokenomics OR "CA soon") (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet'
+    '("we are launching" OR "we\'re launching" OR "launching our token" OR "token launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("presale soon" OR "fair launch" OR "stealth launch" OR "TGE soon" OR tokenomics) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("CA soon" OR "contract address soon" OR "token coming soon" OR "our token launches") (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet -giveaway -airdrop -signals -news -jobs'
 ]
 
 ECOSYSTEMS = [
@@ -59,6 +59,13 @@ PROJECT_BIO_CUES = [
 TOKEN_CUES = [
     "token", "tokenomics", "tge", "presale", "fair launch", "stealth launch",
     "memecoin", "meme coin", "ticker", "contract address", "ca soon"
+]
+LAUNCH_INTENT_CUES = [
+    "launching our token", "our token launch", "token launching soon",
+    "we are launching", "we're launching", "launching soon", "launch date",
+    "token launch", "presale soon", "presale live", "fair launch",
+    "stealth launch", "tge soon", "tokenomics", "ca soon",
+    "contract address soon", "token coming soon", "our token launches"
 ]
 CHAIN_CUES = [
     "solana", "base", "ethereum", "bnb", "bsc", "arbitrum", "optimism",
@@ -177,7 +184,7 @@ def api_search_tweets(query, stats):
 def whole_word_hits(text, cues):
     return [cue for cue in cues if re.search(r"(?<![a-z0-9])" + re.escape(cue) + r"(?![a-z0-9])", text)]
 
-def assess(user):
+def assess(user, evidence_text=""):
     username = str(user.get("username") or "").strip().lstrip("@")
     display = str(user.get("display_name") or "").strip()
     bio = str(user.get("description") or "").strip()
@@ -201,6 +208,8 @@ def assess(user):
     name_hits = whole_word_hits((display + " " + username).lower(), PROJECT_NAME_CUES)
     bio_hits = whole_word_hits(bio_lower, PROJECT_BIO_CUES)
     token_hits = [cue for cue in TOKEN_CUES if cue in combined]
+    launch_text = combined + " " + str(evidence_text or "").lower()
+    launch_hits = [cue for cue in LAUNCH_INTENT_CUES if cue in launch_text]
     chain_hits = whole_word_hits(combined, CHAIN_CUES)
     noise_hits = [cue for cue in NOISE_CUES if cue in combined]
 
@@ -253,8 +262,10 @@ def assess(user):
         reject = "no_project_identity_in_bio"
     elif not (token_hits or chain_hits):
         reject = "no_crypto_token_or_chain_signal"
-    elif noise_hits and not token_hits:
+    elif noise_hits and not launch_hits:
         reject = "developer_tool_or_noise_profile"
+    elif not launch_hits:
+        reject = "no_specific_launch_intent"
 
     return {
         "eligible": reject is None,
@@ -268,6 +279,7 @@ def assess(user):
         "profile_image_url": avatar or None,
         "avatar_check": "Custom image URL present; visual identity still needs manual review" if not avatar_is_default else "Missing/default image",
         "token_signals": token_hits,
+        "launch_intent_signals": launch_hits,
         "ecosystem_signals": chain_hits,
         "score": min(100, score),
         "reasons": reasons,
@@ -286,6 +298,7 @@ def send_alert(lead):
         f'📝 Posts: {posts} (zero posts is allowed)\n'
         f'🌐 Ecosystem clues: {", ".join(lead["ecosystem_signals"]) or "None"}\n'
         f'🚀 Token clues: {", ".join(lead["token_signals"]) or "None"}\n'
+        f'📣 Launch intent: {", ".join(lead.get("launch_intent_signals", [])) or "None"}\n'
         f'🧩 Bio: {lead["description"] or "No bio"}\n'
         f'🖼️ Profile image: {lead["profile_image_url"] or "Unavailable"}\n'
         f'🎯 Score: {lead["score"]}/100\n'
@@ -416,7 +429,8 @@ def main():
     for index, (username, user) in enumerate(unique.items()):
         if username in seen:
             continue
-        lead = assess(user)
+        evidence_record = evidence_by_user.get(username) or {}
+        lead = assess(user, evidence_record.get("text", ""))
         lead["discovery_evidence"] = evidence_by_user.get(username)
         source_query = source_query_by_user.get(username, "unknown")
         evidence = lead.get("discovery_evidence") or {}
@@ -427,6 +441,7 @@ def main():
             "followers": lead["followers_count"],
             "source_query": source_query,
             "tweet_evidence": snippet or "No matching tweet evidence; profile search candidate",
+            "launch_intent": lead["launch_intent_signals"],
             "rejection": lead["rejection"] or "qualified"
         }, ensure_ascii=False))
         if not lead["eligible"]:
