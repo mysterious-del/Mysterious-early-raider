@@ -420,7 +420,7 @@ def main():
         lead["discovery_evidence"] = evidence_by_user.get(username)
         source_query = source_query_by_user.get(username, "unknown")
         evidence = lead.get("discovery_evidence") or {}
-        snippet = re.sub(r"\\s+", " ", str(evidence.get("text") or ""))[:180]
+        snippet = re.sub(r"\s+", " ", str(evidence.get("text") or ""))[:180]
         print(json.dumps({
             "username": username,
             "age_days": lead["age_days"],
