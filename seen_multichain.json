@@ -6520,7 +6520,7 @@
     "repository": "https://github.com/safetocall/recipes"
   },
   "d01df28994a952a7a1ac7399": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265221+00:00",
     "repository": "https://github.com/hungraw/proofmart"
   },
@@ -6540,12 +6540,12 @@
     "repository": "https://github.com/NataliaKulyk/gravity-dex"
   },
   "64fb7f5b4885cff67ad2cbb7": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265238+00:00",
     "repository": "https://github.com/NON-OS/shielded-pool"
   },
   "7915f0cf63bd84db6edb8acf": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265242+00:00",
     "repository": "https://github.com/bitquery/token-unlock-alert"
   },
@@ -6560,7 +6560,7 @@
     "repository": "https://github.com/larmork/wsteth-dynamic-leverage"
   },
   "a46e6b70da9eaaf4bc1e2aee": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265253+00:00",
     "repository": "https://github.com/pkoin22-bridge/StarBridgePKOIN22"
   },
@@ -15963,5 +15963,155 @@
     "sent": false,
     "first_seen_at": "2027-01-01T17:19:09.608666+00:00",
     "repository": "https://github.com/parnika-07/smart-lending-platform"
+  },
+  "2670d034379b39eeca7f2574": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944030+00:00",
+    "repository": "https://github.com/rtazzikro96/hypertrade-market-adapters"
+  },
+  "674d6fa18d593c2f30e7e8c0": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944047+00:00",
+    "repository": "https://github.com/grubbyhat/lean-badge"
+  },
+  "b174972c2383a6bd324e30bc": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944051+00:00",
+    "repository": "https://github.com/kasbsquall/baitless"
+  },
+  "513bbf9aa5401762fd46be59": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T23:31:07.944056+00:00",
+    "repository": "https://github.com/quantumquirkxyz/twine"
+  },
+  "ab786a36ccc1bd67a4abc2eb": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944059+00:00",
+    "repository": "https://github.com/Stephan-dv78/crypto-checkout-api"
+  },
+  "8b6f63de6be1d36af78a0f57": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T23:31:07.944061+00:00",
+    "repository": "https://github.com/no-hive/sui_dashboard"
+  },
+  "cffa475e9997e136015a4437": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944064+00:00",
+    "repository": "https://github.com/digitalfuture/digitalfuture.github.io"
+  },
+  "d72277ac546a670f77a801f8": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944067+00:00",
+    "repository": "https://github.com/yuin-ai-monitor/solieum-testnet-task1"
+  },
+  "311ee7c1590dda03cb9c2eb3": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T23:31:07.944071+00:00",
+    "repository": "https://github.com/DeFadeLtd/DeFadeLtd"
+  },
+  "195e531f4880e3f4ff49b29e": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944074+00:00",
+    "repository": "https://github.com/omakasekim/Mantis"
+  },
+  "cc08cdb71c31dba593cf6d22": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944076+00:00",
+    "repository": "https://github.com/christosano171299-svg/frafast-rpc"
+  },
+  "a19996dcdc65bb06ee17e0ec": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944079+00:00",
+    "repository": "https://github.com/MajestyWidowBeam/solana-spl-anchor-kit"
+  },
+  "f96c96e308513d0659079779": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944082+00:00",
+    "repository": "https://github.com/wishsnaildevastate/solana-anchor-guides"
+  },
+  "91a26f77328a6f537ce0be4c": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944085+00:00",
+    "repository": "https://github.com/mohamedhashim844/onchain-analytics"
+  },
+  "221f40fa3bb5a01c8afbfb30": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944090+00:00",
+    "repository": "https://github.com/Mehedi7875/goponpay"
+  },
+  "7fe8657c962eeb2b26da2523": {
+    "sent": true,
+    "first_seen_at": "2027-01-01T23:31:07.944092+00:00",
+    "repository": "https://github.com/Abbagigo13/Atomic-Deposit"
+  },
+  "1d9ef34ad7abb2c05d4b1c82": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944096+00:00",
+    "repository": "https://github.com/Feizhuooo/SponsorKit"
+  },
+  "ad8ad8f423a536a160728925": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944100+00:00",
+    "repository": "https://github.com/Strussa/strussa"
+  },
+  "a810de7f570984cd1aa03179": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944104+00:00",
+    "repository": "https://github.com/nguyengiakhang19122007-droid/axonpay"
+  },
+  "96c5d23b49092eaf4ce0c895": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944107+00:00",
+    "repository": "https://github.com/Marcdylan250/ibimina-dApp"
+  },
+  "de24b7aa7a8fa124a74a962d": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944111+00:00",
+    "repository": "https://github.com/geeera/milestone-escrow-dapp"
+  },
+  "1489cba8f65e9fcc714800df": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944115+00:00",
+    "repository": "https://github.com/sanjeevkurma867-maker/baton"
+  },
+  "2fafb53a4b6fd3406bde9748": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944118+00:00",
+    "repository": "https://github.com/YQGHL/warden-stealer-etherhiding-tracker"
+  },
+  "ef5d369b14634a99e32be337": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944121+00:00",
+    "repository": "https://github.com/CedarloopDataAI/poidh-2026-audit"
+  },
+  "886ca9ddeb455881c6bd8f27": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944124+00:00",
+    "repository": "https://github.com/AirDropMor/privacy-lens-bnb-chain"
+  },
+  "5fdb1d6ecae2470ab10d56b5": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944128+00:00",
+    "repository": "https://github.com/ChannelDamselInertia/Airdrop-Sniper-Bot-2027"
+  },
+  "7def27d29a106ebdfed5bfcc": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944132+00:00",
+    "repository": "https://github.com/abdqshi/solidity-auction"
+  },
+  "54f5400b64f5444771236bcd": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944136+00:00",
+    "repository": "https://github.com/alijdst/defi-orderbook-liquidity-engine"
+  },
+  "cdc8d2b87b7adb0d735cab43": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944139+00:00",
+    "repository": "https://github.com/NguyenDucTrung21/dApp-Milestone-Crowdfunding-with-Ethereum-Escrow-"
+  },
+  "58406c44f267e78cb1d8e2b2": {
+    "sent": false,
+    "first_seen_at": "2027-01-01T23:31:07.944142+00:00",
+    "repository": "https://github.com/Jubayer340/arbitrum-pay"
   }
 }
