@@ -412,8 +412,8 @@ def candidate(item, stats=None):
     profile_description = clean(item.get("profile_description", ""))
     profile_lower = profile_description.lower()
     bio_owner_signal = bool(re.search(
-        r"\\b(?:official(?: account)?|founder|co-founder|cofounder|creator|"
-        r"core team|project team|team behind)\\b",
+        r"\b(?:official(?: account)?|founder|co-founder|cofounder|creator|"
+        r"core team|project team|team behind)\b",
         profile_lower
     ))
 
@@ -439,19 +439,19 @@ def candidate(item, stats=None):
     ]
 
     owner_patterns = [
-        r"\\b(?:we|we're|we are|we've|we have|i|i'm|i am)\\s+"
-        r"(?:(?:just|now)\\s+)?"
+        r"\b(?:we|we're|we are|we've|we have|i|i'm|i am)\s+"
+        r"(?:(?:just|now)\s+)?"
         r"(?:launch(?:ed|ing)?|build(?:ing)?|built|ship(?:ped|ping)?|"
         r"develop(?:ed|ing)?|prepar(?:ed|ing)|releas(?:ed|ing)|"
         r"deploy(?:ed|ing)|open(?:ed|ing)|unveil(?:ed|ing)|"
-        r"announc(?:ed|ing)|roll(?:ed|ing) out)\\b",
-        r"\\b(?:we|we're|we are|we've|we have|i|i'm|i am)\\s+"
-        r"(?:going to|plan to|will)\\s+"
-        r"(?:launch|release|ship|build|deploy|introduce)\\b",
-        r"\\b(?:our|my)\\s+(?:new\\s+)?"
+        r"announc(?:ed|ing)|roll(?:ed|ing) out)\b",
+        r"\b(?:we|we're|we are|we've|we have|i|i'm|i am)\s+"
+        r"(?:going to|plan to|will)\s+"
+        r"(?:launch|release|ship|build|deploy|introduce)\b",
+        r"\b(?:our|my)\s+(?:new\s+)?"
         r"(?:token|memecoin|meme coin|presale|project|protocol|app|"
         r"platform|mainnet|launch|ticker|contract|telegram|discord|"
-        r"community|beta|testnet|dapp|game|wallet|marketplace|ecosystem)\\b"
+        r"community|beta|testnet|dapp|game|wallet|marketplace|ecosystem)\b"
     ]
 
     first_person_owner_signal = (
