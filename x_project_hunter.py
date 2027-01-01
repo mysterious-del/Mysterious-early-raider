@@ -294,7 +294,8 @@ def sorsa_search(stats):
                 "source": "Sorsa X search"
             })
         stats["sorsa_results"] += len(rows)
-        return rows    except (requests.RequestException, ValueError) as error:
+        return rows
+    except (requests.RequestException, ValueError) as error:
         stats["sorsa_errors"] += 1
         print("Sorsa request failed:", str(error)[:200])
         return []
