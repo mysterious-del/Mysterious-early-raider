@@ -335,28 +335,38 @@ def main():
         print("Profile search query:", query)
         profiles.extend(api_search_users(query, stats))
 
-    # Complement profile search with one latest-first launch-post search.
-    # Profile search remains the discovery path for accounts with zero posts.
+    # Use several narrow, latest-first launch searches with a rolling 30-day window.
+    # Direct profile searches remain active so zero-post accounts can still qualify.
     evidence_by_user = {}
     tweet_authors = {}
     tweet_searches = 0
-    for tweet in api_search_tweets(TWEET_SEARCH_QUERY, stats):
-        tweet_searches += 1
-        if not isinstance(tweet, dict):
-            continue
-        author = tweet.get("user") or {}
-        username = str(author.get("username") or "").strip().lower().lstrip("@")
-        if not username:
-            continue
-        tweet_text = re.sub(r"\s+", " ", str(tweet.get("full_text") or "")).strip()
-        tweet_id = str(tweet.get("id") or "")
-        if username not in evidence_by_user and tweet_text:
-            evidence_by_user[username] = {
-                "text": tweet_text[:320],
-                "url": f"https://x.com/{username}/status/{tweet_id}" if tweet_id else f"https://x.com/{username}"
-            }
-        profiles.append(author)
-        tweet_authors[username] = author
+    from datetime import timedelta
+    since = (utcnow() - timedelta(days=MAX_ACCOUNT_AGE_DAYS)).date().isoformat()
+    tweet_rotation = int(meta.get("tweet_rotation", 0)) % len(TWEET_SEARCH_QUERIES)
+    selected_tweet_queries = [
+        TWEET_SEARCH_QUERIES[(tweet_rotation + i) % len(TWEET_SEARCH_QUERIES)]
+        for i in range(MAX_TWEET_SEARCH_REQUESTS)
+    ]
+    for base_query in selected_tweet_queries:
+        query = f"{base_query} since:{since}"
+        print("Launch tweet search query:", query)
+        for tweet in api_search_tweets(query, stats):
+            tweet_searches += 1
+            if not isinstance(tweet, dict):
+                continue
+            author = tweet.get("user") or {}
+            username = str(author.get("username") or "").strip().lower().lstrip("@")
+            if not username:
+                continue
+            tweet_text = re.sub(r"\\s+", " ", str(tweet.get("full_text") or "")).strip()
+            tweet_id = str(tweet.get("id") or "")
+            if username not in evidence_by_user and tweet_text:
+                evidence_by_user[username] = {
+                    "text": tweet_text[:320],
+                    "url": f"https://x.com/{username}/status/{tweet_id}" if tweet_id else f"https://x.com/{username}"
+                }
+            profiles.append(author)
+            tweet_authors[username] = author
 
     # Some search-tweet responses may omit profile fields. Hydrate those
     # authors in one batch so account-age checks remain evidence-based.
