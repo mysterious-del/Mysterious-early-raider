@@ -782,5 +782,34 @@
     "first_seen": "2027-01-01T15:08:25.415089+00:00",
     "status": "SENT",
     "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "23d17a24bb09ba6e50fe8bd9",
+    "x_handle": "Freerai_",
+    "x_profile": "https://x.com/Freerai_",
+    "source_post": "https://x.com/Freerai_/status/2139031030027735218",
+    "project_links": {},
+    "evidence": "THE NEXT WAVE OF SOLANA PROJECTS STARTS HERE. Meet FreerAI Launchpad. Vibe code your app. Launch your token. Grow your community. All on Freerai. Powered by @MeteoraAG with three launch paths: 🚀 Direct Launch: Permissionless token launches through bonding curves. 🤝 Community Launch: Raise funds for your project and its liquidity, split 50/50. 💎 Freer Select: Exclusive launches for promising projects selected and incubated by FreerAI. Our first selected project is ready to lead the way. 👀 JAN 4: $FREER launches. Very Soon: FreerAI Launchpad opens. 🔊 Sound on. Let's have some fun! 🐻 THE NEXT WAVE OF SOLANA PROJECTS STARTS HERE. Meet FreerAI Launchpad. Vibe code your app. Launch your token. Gro",
+    "search_date": "Fri Jan 01 16:08:33 +0000 2027",
+    "ecosystems": [
+      "solana"
+    ],
+    "followers": 2637,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "token launch"
+    ],
+    "utility_token_signals": [],
+    "score": 56,
+    "reasons": [
+      "First-person project-owner wording",
+      "Token launch evidence detected",
+      "Token-related evidence detected",
+      "Ecosystem: solana",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2027-01-01T16:08:49.649261+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
   }
 ]
