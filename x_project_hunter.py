@@ -337,7 +337,7 @@ def candidate(item, stats=None):
     ]
 
     if any(word in lower for word in NOISE + promo_signals):
-        return None
+    return reject("noise_or_promotion")
 
     # Avoid major platforms, listing services and news accounts.
     excluded_handles = {
