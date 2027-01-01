@@ -417,46 +417,23 @@ def candidate(item, stats=None):
         profile_lower
     ))
 
-    owner_signals = [
+    # Require a clear claim of project ownership, not generic first-person
+    # wording such as "I launched" or "we are building", which promoters use too.
+    explicit_owner_signals = [
         "our token", "our project", "our presale", "our launch",
         "our tge", "our contract", "our tokenomics", "our mainnet",
         "our protocol", "our platform", "our app", "our ecosystem",
-        "our telegram", "our discord", "our community", "our beta",
         "our testnet", "our dapp", "our game", "our wallet",
-        "we are launching", "we're launching", "we will launch",
-        "we'll launch", "we are building", "we're building",
-        "we are preparing", "we're preparing", "we built",
-        "we have built", "we've built", "announcing our",
-        "introducing our", "launching our", "my token", "my project",
-        "we're developing", "we are developing",
-        "join our telegram", "join our discord",
-        "we opened our telegram", "we launched our telegram",
-        "we just launched", "we've launched", "we have launched",
-        "i'm building", "i am building", "i launched",
-        "we're live", "we are live", "we just shipped",
-        "we've shipped", "we have shipped", "our beta is live",
-        "our testnet is live", "our mainnet is live"
+        "launching our token", "launching our project",
+        "we are launching our", "we're launching our",
+        "we will launch our", "we'll launch our",
+        "we plan to launch our", "we're building our",
+        "we are building our", "my token", "my project",
+        "my presale", "my launch"
     ]
 
-    owner_patterns = [
-        r"\b(?:we|we're|we are|we've|we have|i|i'm|i am)\s+"
-        r"(?:(?:just|now)\s+)?"
-        r"(?:launch(?:ed|ing)?|build(?:ing)?|built|ship(?:ped|ping)?|"
-        r"develop(?:ed|ing)?|prepar(?:ed|ing)|releas(?:ed|ing)|"
-        r"deploy(?:ed|ing)|open(?:ed|ing)|unveil(?:ed|ing)|"
-        r"announc(?:ed|ing)|roll(?:ed|ing) out)\b",
-        r"\b(?:we|we're|we are|we've|we have|i|i'm|i am)\s+"
-        r"(?:going to|plan to|will)\s+"
-        r"(?:launch|release|ship|build|deploy|introduce)\b",
-        r"\b(?:our|my)\s+(?:new\s+)?"
-        r"(?:token|memecoin|meme coin|presale|project|protocol|app|"
-        r"platform|mainnet|launch|ticker|contract|telegram|discord|"
-        r"community|beta|testnet|dapp|game|wallet|marketplace|ecosystem)\b"
-    ]
-
-    first_person_owner_signal = (
-        any(word in lower for word in owner_signals)
-        or any(re.search(pattern, lower) for pattern in owner_patterns)
+    first_person_owner_signal = any(
+        phrase in lower for phrase in explicit_owner_signals
     )
     # An explicit founder/official/team bio can support a launch post that
     # uses brand-style wording instead of "we" or "our".
