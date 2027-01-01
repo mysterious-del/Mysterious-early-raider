@@ -290,6 +290,9 @@ def sorsa_search(stats):
                 "snippet": text,
                 "date": tweet.get("created_at") or tweet.get("created_at_datetime") or "",
                 "followers": followers,
+                "profile_description": clean(user.get("description") or user.get("bio") or ""),
+                "profile_url": user.get("url") or "",
+                "profile_entities": user.get("entities") or {},
                 "source": "Sorsa X search"
             })
         stats["sorsa_results"] += len(rows)
@@ -508,7 +511,12 @@ def candidate(item, stats=None):
         )
 
     post_url = original_url(item.get("url", ""))
-    project_links = extract_project_links(evidence)
+    profile_link_text = " ".join([
+        item.get("profile_description", "") or "",
+        item.get("profile_url", "") or "",
+        json.dumps(item.get("profile_entities", {}), ensure_ascii=False)
+    ])
+    project_links = extract_project_links(evidence + " " + profile_link_text)
 
     if "/status/" in post_url:
         reasons.append("Direct X post evidence")
