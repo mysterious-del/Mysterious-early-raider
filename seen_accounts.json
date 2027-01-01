@@ -7412,14 +7412,16 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:12.131936+00:00"
   },
   "7465e1a078ceefd07bd617de": {
     "url": "https://github.com/Dapperdavidd/escrow-program",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T06:13:44.644116+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:12.456539+00:00"
   },
   "848cdb1f3e513cb9b49f6106": {
     "url": "https://github.com/ikhsan0x/jabat",
@@ -7458,42 +7460,48 @@
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:13.120518+00:00"
   },
   "1b2d57053778be7e0d39a610": {
     "url": "https://github.com/EazyHood/afterpass",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:13.265400+00:00"
   },
   "ac1b3120dc69beb7032c6de3": {
     "url": "https://github.com/AlgoTradeBots/MULTI-ARB-SPREAD-SCANNER",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:13.413880+00:00"
   },
   "3589790f3937c0fb9e918be1": {
     "url": "https://github.com/Uvori-Labs/.github",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:13.560685+00:00"
   },
   "951599c7b9ce5e8546761538": {
     "url": "https://github.com/socialitehermit/gameboy",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:13.707990+00:00"
   },
   "b6069c355b9144b7ffdec12c": {
     "url": "https://github.com/anontzi/bloxvault-gate",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T14:30:04.452775+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-01T01:54:13.863421+00:00"
   },
   "3f7aaa3b1a037b7b45046074": {
     "url": "https://github.com/AppeiYA/subora-backend",
@@ -7588,6 +7596,34 @@
     "url": "https://github.com/BadmonLano/flow-cycle",
     "source": "GitHub",
     "first_seen_at": "2026-12-31T21:03:47.677042+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "6c06a71075e2b5070ba48a8e": {
+    "url": "https://github.com/useGIWAdex/lean-lab",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "c60ff5254ae5121012ecb65b": {
+    "url": "https://github.com/LongevityManiac/provian-agent-sdk",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "9cab5580833cf3836d99eaaa": {
+    "url": "https://github.com/endotoken/solana-guardian",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "eda84ab5fc0a992de0816363": {
+    "url": "https://github.com/mobydih/lean-badge",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-01T01:54:11.591618+00:00",
     "score": 60,
     "delivery_state": "PENDING"
   }
