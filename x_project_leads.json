@@ -753,5 +753,34 @@
     "first_seen": "2026-12-29T12:45:33.634295+00:00",
     "status": "SENT",
     "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "ed44b42d396fda648fae398a",
+    "x_handle": "veinzxyz",
+    "x_profile": "https://x.com/veinzxyz",
+    "source_post": "https://x.com/veinzxyz/status/2139005823778988528",
+    "evidence": "VEINZ is more than daily mining Points. 👀 We're building an AI-powered Web3 ecosystem on BNB Chain, with its own native token. 🤖 AI-powered bot ⛏️ Daily point mining 🔥 Streaks & referral boosts ⛔ VEINZ Token No Presale Planned. We're building the ecosystem step by step. https://pbs.twimg.com/media/Ha9DVWdXwAAr2gg.jpg VEINZ is more than daily mining Points. 👀 We're building an AI-powered Web3 ecosystem on BNB Chain, with its own native token. 🤖 AI-powered bot ⛏️ Daily point mining 🔥 Streaks & referral boosts ⛔ VEINZ Token No Presale Planned. We're building the ecosystem step by step. https://pbs.twimg.com/media/Ha9DVWdXwAAr2gg.jpg",
+    "search_date": "Fri Jan 01 14:28:23 +0000 2027",
+    "ecosystems": [
+      "bnb"
+    ],
+    "followers": 97,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [
+      "presale"
+    ],
+    "utility_token_signals": [],
+    "score": 84,
+    "reasons": [
+      "First-person project-owner evidence detected",
+      "Very low visibility: 97 followers",
+      "Token launch evidence detected",
+      "Token-related evidence detected",
+      "Ecosystem: bnb",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2027-01-01T15:08:25.415089+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
   }
 ]
