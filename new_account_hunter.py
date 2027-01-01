@@ -121,6 +121,31 @@ def api_search_users(query, stats):
         print("Profile search failed:", str(error)[:180])
         return []
 
+def api_info_batch(usernames, stats):
+    usernames = list(dict.fromkeys(name for name in usernames if name))[:100]
+    if not usernames:
+        return []
+    try:
+        response = SESSION.get(
+            API + "/info-batch",
+            headers={"ApiKey": KEY},
+            params=[("usernames", name) for name in usernames],
+            timeout=25
+        )
+        stats["api_calls"] += 1
+        stats["http_" + str(response.status_code)] = stats.get("http_" + str(response.status_code), 0) + 1
+        if response.status_code != 200:
+            print("Sorsa /info-batch HTTP", response.status_code, response.text[:180])
+            return []
+        payload = response.json()
+        users = payload.get("users") or []
+        print("Profile hydration results:", len(users))
+        return users if isinstance(users, list) else []
+    except (requests.RequestException, ValueError, AttributeError) as error:
+        stats["api_errors"] += 1
+        print("Profile hydration failed:", str(error)[:180])
+        return []
+
 def api_search_tweets(query, stats):
     try:
         response = SESSION.post(
@@ -309,6 +334,7 @@ def main():
     # Complement profile search with one latest-first launch-post search.
     # Profile search remains the discovery path for accounts with zero posts.
     evidence_by_user = {}
+    tweet_authors = {}
     tweet_searches = 0
     for tweet in api_search_tweets(TWEET_SEARCH_QUERY, stats):
         tweet_searches += 1
@@ -326,6 +352,26 @@ def main():
                 "url": f"https://x.com/{username}/status/{tweet_id}" if tweet_id else f"https://x.com/{username}"
             }
         profiles.append(author)
+        tweet_authors[username] = author
+
+    # Some search-tweet responses may omit profile fields. Hydrate those
+    # authors in one batch so account-age checks remain evidence-based.
+    missing_profile_data = [
+        username for username, author in tweet_authors.items()
+        if not author.get("created_at") or author.get("followers_count") is None
+        or not author.get("profile_image_url")
+    ]
+    hydrated = api_info_batch(missing_profile_data, stats)
+    hydrated_by_user = {
+        str(user.get("username") or "").strip().lower().lstrip("@"): user
+        for user in hydrated if isinstance(user, dict) and user.get("username")
+    }
+    profiles = [
+        hydrated_by_user.get(
+            str(user.get("username") or "").strip().lower().lstrip("@"), user
+        ) if isinstance(user, dict) else user
+        for user in profiles
+    ]
 
     stats["profiles_received"] = len(profiles)
     stats["latest_tweets_received"] = tweet_searches
