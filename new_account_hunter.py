@@ -31,7 +31,7 @@ NETWORK_HANDLES = {
 PROJECT_CUES = [
     "building", "our project", "our app", "our platform", "our protocol",
     "startup", "founder", "launching", "launch soon", "product", "community",
-    "ecosystem", "web3", "onchain", "on-chain"
+    "ecosystem", "official project", "our team"
 ]
 TOKEN_CUES = [
     "token", "tokenomics", "tge", "presale", "fair launch", "stealth launch",
@@ -45,7 +45,8 @@ CHAIN_CUES = [
 NOISE_CUES = [
     "signals", "airdrop hunter", "giveaway", "trading signals", "copy trading",
     "course", "tutorial", "sdk", "software engineer", "open source contributor",
-    "freelance developer", "hire me", "job seeker"
+    "freelance developer", "hire me", "job seeker", "developer tools",
+    "coding", "infrastructure", "tooling", "api documentation", "library"
 ]
 
 def utcnow():
