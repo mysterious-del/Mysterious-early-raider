@@ -433,7 +433,8 @@ def main():
     seen["_meta"] = {
         "search_rotation": (rotation + MAX_SEARCH_REQUESTS) % len(SEARCH_TERMS),
         "last_search_terms": selected,
-        "last_tweet_searches": selected_tweet_queries,\n        "tweet_rotation": (tweet_rotation + MAX_TWEET_SEARCH_REQUESTS) % len(TWEET_SEARCH_QUERIES),
+        "last_tweet_searches": selected_tweet_queries,
+        "tweet_rotation": (tweet_rotation + MAX_TWEET_SEARCH_REQUESTS) % len(TWEET_SEARCH_QUERIES),
         "updated_at": utcnow().isoformat()
     }
     save_json(SEEN_FILE, seen)
