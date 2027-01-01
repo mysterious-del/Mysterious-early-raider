@@ -411,6 +411,29 @@ def candidate(item, stats=None):
     # Accept varied first-person launch/build language without loosening token evidence.
     profile_description = clean(item.get("profile_description", ""))
     profile_lower = profile_description.lower()
+
+    # Research, news, education and commentary accounts are not project leads.
+    # Only override this exclusion when the bio clearly identifies a project
+    # founder, creator or core/project team member.
+    non_project_profile_signals = [
+        "independent research", "crypto research", "blockchain research",
+        "research analyst", "market analyst", "crypto analyst",
+        "news account", "crypto news", "blockchain news", "web3 news",
+        "crypto media", "blockchain media", "journalist", "news reporter",
+        "educator", "education", "training", "tutorials",
+        "commentary", "commentator", "newsletter",
+        "market insights", "daily crypto updates", "data provider"
+    ]
+    clear_project_role = bool(re.search(
+        r"\\b(?:founder|co-founder|cofounder|creator|core team|project team|team behind)\\b",
+        profile_lower
+    ))
+    if (
+        any(signal in profile_lower for signal in non_project_profile_signals)
+        and not clear_project_role
+    ):
+        return reject("research_news_education_or_commentary_account")
+
     bio_owner_signal = bool(re.search(
         r"\b(?:official(?: account)?|founder|co-founder|cofounder|creator|"
         r"core team|project team|team behind)\b",
