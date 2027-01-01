@@ -18,7 +18,16 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "Mysterious-New-Account-Scout/2.0"})
 
 # Search user profiles directly: this can surface accounts even when tweets_count is zero.
-# Rotate ecosystems so the three-request run gradually covers the Master Brief.
+# Search exact profile phrases: /search-users matches a keyword or phrase in bio, name or handle; it does not interpret Boolean OR queries.
+SEARCH_TERMS = [
+    "new token", "presale", "launching", "meme coin", "tokenomics",
+    "fair launch", "stealth launch", "our token", "crypto project",
+    "web3 project", "utility token", "official token", "new project",
+    "Solana token", "Base token", "Ethereum token", "BNB token",
+    "Sui token", "TON token", "Monad token", "Aptos token",
+    "Arbitrum token", "Avalanche token", "Cosmos token", "Near token",
+    "Berachain token", "Sei token", "launching soon", "token soon"
+]
 ECOSYSTEMS = [
     "Solana", "Base", "Ethereum", "BNB Chain", "Arbitrum", "Optimism",
     "Polygon", "Avalanche", "Sui", "TON", "Cosmos", "Near", "Monad",
@@ -245,6 +254,7 @@ def send_alert(lead):
 def main():
     print("Mysterious New Account Scout — MANUAL TEST")
     print("Rules: account age 0–30 days; 0–10 followers; project name + bio; crypto/token clue; custom avatar URL.")
+    print("Discovery uses exact profile keyword searches, rotated over many launch/project phrases; X does not expose a public global feed of every newly created account.")
     print("No-post accounts are allowed. Profile-picture meaning is flagged for human visual review.")
     if not KEY:
         print("STOP: SORSA_API_KEY is missing.")
@@ -258,9 +268,9 @@ def main():
         leads = []
 
     meta = seen.get("_meta", {}) if isinstance(seen.get("_meta"), dict) else {}
-    rotation = int(meta.get("search_rotation", 0)) % len(ECOSYSTEMS)
-    selected = [ECOSYSTEMS[(rotation + i) % len(ECOSYSTEMS)] for i in range(MAX_SEARCH_REQUESTS)]
-    queries = [f'"{chain}" token OR project OR official OR launching' for chain in selected]
+    rotation = int(meta.get("search_rotation", 0)) % len(SEARCH_TERMS)
+    selected = [SEARCH_TERMS[(rotation + i) % len(SEARCH_TERMS)] for i in range(MAX_SEARCH_REQUESTS)]
+    queries = selected
     stats = {"api_calls": 0, "api_errors": 0, "profiles_received": 0,
              "unique_profiles": 0, "shortlisted": 0, "qualified": 0,
              "alerts_sent": 0, "rejections": {}}
@@ -310,7 +320,7 @@ def main():
             print("Not marked seen because alert delivery failed:", lead["username"])
 
     seen["_meta"] = {
-        "search_rotation": (rotation + MAX_SEARCH_REQUESTS) % len(ECOSYSTEMS),
+        "search_rotation": (rotation + MAX_SEARCH_REQUESTS) % len(SEARCH_TERMS),
         "last_search_terms": selected,
         "updated_at": utcnow().isoformat()
     }
