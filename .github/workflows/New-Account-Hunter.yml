@@ -1,0 +1,35 @@
+name: Mysterious New Account Hunter
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mysterious-new-account-hunter
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependency
+        run: pip install requests
+      - name: Run New Account Hunter (manual only)
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          SORSA_API_KEY: ${{ secrets.SORSA_API_KEY }}
+        run: python new_account_hunter.py
+      - name: Save new account history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen_new_accounts.json new_account_leads.json
+          git diff --cached --quiet || git commit -m "Update new account hunter data"
+          git push
