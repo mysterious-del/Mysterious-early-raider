@@ -811,5 +811,44 @@
     "first_seen": "2027-01-01T16:08:49.649261+00:00",
     "status": "SENT",
     "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
+  },
+  {
+    "id": "7e9a204c76582a07add12d49",
+    "x_handle": "GoldenRecordHQ",
+    "x_profile": "https://x.com/GoldenRecordHQ",
+    "source_post": "https://x.com/GoldenRecordHQ/status/2139032668692234488",
+    "project_links": {
+      "website": [
+        "https://docs.canton.network/overview/reference/canton-coin-tokenomics",
+        "https://docs.canton.network/global-synchronizer/splice-fundamentals/validator-liveness",
+        "https://docs.canton.network/overview/reference/governance-locks",
+        "https://docs.alpend.com/",
+        "https://cantonnews.org/how-can-retail-investors-put-their-cc-to-work"
+      ]
+    },
+    "evidence": "Canton Coin has no staking. Holding CC pays nothing by itself, and the rewards Canton mints go to validators, Super Validators and apps for work they do. So \"where do I stake CC?\" has a different answer from Ethereum. These are the routes a holder can actually look at. 1. Lend it. On Alpend, borrowers pay interest to people who supply CC. Alpend is in mainnet beta, and your wallet must be whitelisted first. 2. Supply a trading pool. Tradecraft and Send's Pool Party pay liquidity providers a share of trading fees. You usually add a second asset, and if CC's price moves, the pool can leave you with less than simply holding. 3. Locking is not a route for you. Canton's locks are for Super Valida",
+    "search_date": "Fri Jan 01 16:15:04 +0000 2027",
+    "ecosystems": [
+      "ethereum",
+      "ton"
+    ],
+    "followers": 749,
+    "discovery_source": "Sorsa X search",
+    "launch_signals": [],
+    "utility_token_signals": [
+      "tokenomics"
+    ],
+    "score": 69,
+    "reasons": [
+      "First-person project-owner wording",
+      "Smaller account: 749 followers",
+      "Possible utility project with token/TGE evidence",
+      "Token-related evidence detected",
+      "Ecosystem: ethereum, ton",
+      "Direct X post evidence"
+    ],
+    "first_seen": "2027-01-01T16:18:09.570082+00:00",
+    "status": "SENT",
+    "note": "Candidate identified through public search/API evidence. Project ownership, account age, token authenticity and launch status require manual verification."
   }
 ]
