@@ -217,7 +217,7 @@ def assess(user, evidence_text=""):
 
     avatar = str(user.get("profile_image_url") or "").strip()
     avatar_is_default = (not avatar) or ("default_profile_images" in avatar.lower())
-    name_hits = whole_word_hits((display + " " + username).lower(), PROJECT_NAME_CUES)
+    # Handles often combine project words without spaces (e.g. shibagoldcoin).\n    name_hits = whole_word_hits(display.lower(), PROJECT_NAME_CUES) + [\n        cue for cue in PROJECT_NAME_CUES if cue in username.lower()\n    ]
     bio_hits = whole_word_hits(bio_lower, PROJECT_BIO_CUES)
     evidence_lower = str(evidence_text or "").lower()
     token_hits = [cue for cue in TOKEN_CUES if cue in (combined + " " + evidence_lower)]
