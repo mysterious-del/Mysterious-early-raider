@@ -11,7 +11,7 @@ KEY = os.getenv("SORSA_API_KEY", "").strip()
 BOT = os.getenv("BOT_TOKEN", "").strip()
 CHAT = os.getenv("CHAT_ID", "").strip()
 MAX_SEARCH_REQUESTS = 4
-MAX_TWEET_SEARCH_REQUESTS = 3
+MAX_TWEET_SEARCH_REQUESTS = 2
 MAX_ALERTS = 5
 MAX_ACCOUNT_AGE_DAYS = 30
 MAX_FOLLOWERS = 10
@@ -21,18 +21,20 @@ SESSION.headers.update({"User-Agent": "Mysterious-New-Account-Scout/2.0"})
 # Search user profiles directly: this can surface accounts even when tweets_count is zero.
 # Search exact profile phrases: /search-users matches a keyword or phrase in bio, name or handle; it does not interpret Boolean OR queries.
 SEARCH_TERMS = [
-    "new token", "presale", "launching", "meme coin", "tokenomics",
-    "fair launch", "stealth launch", "our token", "crypto project",
-    "web3 project", "utility token", "official token", "new project",
-    "Solana token", "Base token", "Ethereum token", "BNB token",
-    "Sui token", "TON token", "Monad token", "Aptos token",
-    "Arbitrum token", "Avalanche token", "Cosmos token", "Near token",
-    "Berachain token", "Sei token", "launching soon", "token soon"
+    "launching soon", "token launch", "new memecoin", "new meme coin",
+    "fair launch", "stealth launch", "presale soon", "presale live",
+    "TGE soon", "tokenomics", "our token", "official token",
+    "token coming soon", "launch date", "community token",
+    "Solana presale", "Base presale", "Ethereum presale", "BNB presale",
+    "Sui token launch", "TON token launch", "Monad token launch",
+    "Aptos token launch", "Arbitrum token launch", "Avalanche token launch",
+    "Cosmos token launch", "Near token launch", "Berachain token launch",
+    "Sei token launch"
 ]
 TWEET_SEARCH_QUERIES = [
     '("launching soon" OR "launch date" OR "token launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet',
-    '(presale OR "fair launch" OR "stealth launch" OR TGE) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet',
-    '("our token" OR "new token" OR "official token" OR tokenomics) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet'
+    '(presale OR "fair launch" OR "stealth launch" OR TGE) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet',
+    '("our token" OR "new token" OR "official token" OR tokenomics OR "CA soon") (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet'
 ]
 
 ECOSYSTEMS = [
@@ -310,7 +312,7 @@ def send_alert(lead):
 def main():
     print("Mysterious New Account Scout — MANUAL TEST")
     print("Rules: account age 0–30 days; 0–10 followers; project name + bio; crypto/token clue; custom avatar URL.")
-    print("Discovery combines rotating profile keyword searches (including zero-post accounts) with three targeted latest-first launch searches limited to the last 30 days; X does not expose a public global feed of every newly created account.")
+    print("Discovery combines rotating launch-intent profile searches (including zero-post accounts) with two rotating latest-first launch searches limited to the last 30 days; X does not expose a public global feed of every newly created account.")
     print("No-post accounts are allowed. Profile-picture meaning is flagged for human visual review.")
     if not KEY:
         print("STOP: SORSA_API_KEY is missing.")
@@ -335,8 +337,9 @@ def main():
         print("Profile search query:", query)
         profiles.extend(api_search_users(query, stats))
 
-    # Use several narrow, latest-first launch searches with a rolling 30-day window.
-    # Direct profile searches remain active so zero-post accounts can still qualify.
+    # Use two of three launch-intent searches per run, rotating by two so all
+    # query families are covered across consecutive runs. Profile searches
+    # remain active so zero-post accounts can still qualify.
     evidence_by_user = {}
     tweet_authors = {}
     tweet_searches = 0
