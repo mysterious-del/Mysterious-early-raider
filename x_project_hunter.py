@@ -323,6 +323,77 @@ def sorsa_search(stats):
 
 
 
+def sorsa_user_search(stats):
+    """Find low-visibility project accounts from profile bios using one Sorsa request."""
+    if not SORSA_API_KEY:
+        stats["sorsa_skipped_no_key"] = 1
+        return []
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and datetime.now(timezone.utc).hour != 12:
+        stats["sorsa_skipped_schedule_interval"] = 1
+        return []
+
+    # Search Users returns profiles (including bio and follower count) in one request.
+    # This is used for the noon scheduled slot and manual tests; it does not add a call.
+    query = "tokenomics"
+    print("Sorsa endpoint: search-users")
+    print("Sorsa profile query:", query)
+    try:
+        response = S.post(
+            "https://api.sorsa.io/v3/search-users",
+            headers={"ApiKey": SORSA_API_KEY, "Content-Type": "application/json"},
+            json={"query": query},
+            timeout=25
+        )
+        code_key = "sorsa_user_http_" + str(response.status_code)
+        stats[code_key] = stats.get(code_key, 0) + 1
+        if response.status_code != 200:
+            print("Sorsa user search response:", response.status_code, response.text[:250])
+            return []
+
+        payload = response.json()
+        if not isinstance(payload, dict) or payload.get("ok") is False:
+            stats["sorsa_user_errors"] += 1
+            print("Sorsa user search returned an unexpected response.")
+            return []
+
+        data = payload.get("data")
+        users = payload.get("users") or (data.get("users") if isinstance(data, dict) else []) or []
+        stats["sorsa_user_profiles_received"] += len(users)
+        rows = []
+        for user in users:
+            handle = user.get("username") or ""
+            if not re.fullmatch(r"[A-Za-z0-9_]{1,15}", str(handle)):
+                continue
+            bio = clean(user.get("description") or "")
+            followers = user.get("followers_count")
+            try:
+                followers = int(followers) if followers is not None else None
+            except (TypeError, ValueError):
+                followers = None
+            bio_urls = user.get("bio_urls") or []
+            rows.append({
+                "title": clean((user.get("display_name") or "") + " " + bio),
+                "url": "https://x.com/" + handle,
+                "snippet": bio,
+                "date": None,
+                "followers": followers,
+                "profile_description": bio,
+                "profile_url": " ".join(str(url) for url in bio_urls),
+                "profile_entities": user.get("entities") or {},
+                "protected": bool(user.get("protected", False)),
+                "source": "Sorsa X profile search"
+            })
+        stats["sorsa_user_results"] += len(rows)
+        if not rows:
+            print("Sorsa user search returned no usable profiles.")
+        return rows
+    except (requests.RequestException, ValueError) as error:
+        stats["sorsa_user_errors"] += 1
+        print("Sorsa user search failed:", str(error)[:200])
+        return []
+
+
+
 def extract_project_links(text):
     """Extract public project links explicitly included in the discovered X post."""
     links = {"telegram": [], "discord": [], "website": [], "other": []}
@@ -373,6 +444,8 @@ def candidate(item, stats=None):
     handle = get_handle(item.get("url", ""))
     if not handle:
         return reject("missing_handle")
+    if item.get("protected"):
+        return reject("protected_account")
 
     evidence = clean(
         item.get("title", "") + " " + item.get("snippet", "")
@@ -670,14 +743,19 @@ def main():
         "bing_results": 0, "ddg_results": 0, "bing_errors": 0,
         "ddg_errors": 0, "ddg_challenges": 0,
         "sorsa_results": 0, "sorsa_tweets_received": 0, "sorsa_errors": 0,
+        "sorsa_user_results": 0, "sorsa_user_profiles_received": 0, "sorsa_user_errors": 0,
         "sorsa_skipped_no_key": 0, "x_urls_extracted": 0, "non_x_results": 0,
         "candidate_rejections": 0, "qualified_candidates": 0, "rejection_samples": []
     }
     search_list = queries()
     print("Search queries:", len(search_list))
 
-    # Sorsa uses one request per run. It never switches to a paid plan automatically.
-    sorsa_rows = sorsa_search(stats)
+    # Keep one Sorsa request per run: tweet search at 00 UTC, profile search at 12 UTC,
+    # and profile search for manual tests. No additional API calls are introduced.
+    if os.getenv("GITHUB_EVENT_NAME") != "schedule" or datetime.now(timezone.utc).hour == 12:
+        sorsa_rows = sorsa_user_search(stats)
+    else:
+        sorsa_rows = sorsa_search(stats)
     for item in sorsa_rows:
         handle = get_handle(item.get("url", ""))
         if not handle:
