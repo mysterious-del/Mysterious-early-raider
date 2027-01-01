@@ -218,19 +218,19 @@ def sorsa_search(stats):
         stats["sorsa_skipped_schedule_interval"] = 1
         return []
 
-    # Sorsa follows X search syntax. Keep OR groups short: oversized queries
-    # can return no matches. First-person ownership is checked after retrieval.
-    signals = '("fair launch" OR "stealth launch" OR presale OR tokenomics OR TGE OR "CA soon")'
+    # Search X for explicit project-owner language plus real token/launch signals.
+    # The candidate filter below still verifies first-person ownership and context.
+    owner_and_launch_signals = '("our token" OR "our presale" OR "our launch" OR "we are launching" OR "we\'re launching" OR "launching our" OR "our protocol" OR "our app" OR "our platform" OR "native token" OR tokenomics OR TGE OR "fair launch" OR "stealth launch")'
     group_a = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism)"
     group_b = "(Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
     all_chains = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
 
     if os.getenv("GITHUB_EVENT_NAME") == "schedule":
         ecosystems = group_a if datetime.now(timezone.utc).hour == 0 else group_b
-        query = f'{signals} {ecosystems} lang:en -filter:replies'
+        query = f'{owner_and_launch_signals} {ecosystems} lang:en -filter:replies'
     else:
         # One manual request covers all target ecosystems with a compact query.
-        query = f'{signals} {all_chains} lang:en -filter:replies'
+        query = f'{owner_and_launch_signals} {all_chains} lang:en -filter:replies'
 
     print("Sorsa query characters:", len(query))
     try:
