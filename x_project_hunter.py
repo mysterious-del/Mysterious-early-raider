@@ -427,7 +427,14 @@ def candidate(item, stats=None):
         "launching our token", "launching our project",
         "we are launching our", "we're launching our",
         "we will launch our", "we'll launch our",
-        "we plan to launch our", "we're building our",
+        "we plan to launch our", "we're planning our",
+        "we are planning our", "we intend to launch our",
+        "we're preparing our", "we are preparing our",
+        "we're developing our", "we are developing our",
+        "we've launched our", "we have launched our",
+        "our upcoming token", "our upcoming presale",
+        "our upcoming launch", "our token is", "our token will",
+        "our project will", "we're building our",
         "we are building our", "my token", "my project",
         "my presale", "my launch"
     ]
