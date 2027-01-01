@@ -10,22 +10,27 @@ API = "https://api.sorsa.io/v3"
 KEY = os.getenv("SORSA_API_KEY", "").strip()
 BOT = os.getenv("BOT_TOKEN", "").strip()
 CHAT = os.getenv("CHAT_ID", "").strip()
+MAX_SEARCH_REQUESTS = 3
 MAX_FOLLOW_CHECKS = 3
 MAX_ALERTS = 5
 S = requests.Session()
 S.headers.update({"User-Agent": "Mysterious-New-Account-Hunter/1.0"})
 
-# One search-users request per manual run. Rotate ecosystem discovery terms by UTC day.
+# Three ecosystem searches per manual run. A saved rotation ensures every target ecosystem is covered over successive runs.
 SEARCH_TERMS = [
-    "Solana", "Base", "Ethereum", "BNB Chain", "Sui", "TON", "Arbitrum",
-    "Avalanche", "Monad", "Aptos", "Berachain", "Cosmos", "Near", "Polygon", "Optimism"
+    "Solana", "Ethereum", "Base", "BNB Chain", "BSC", "Arbitrum", "Optimism",
+    "Polygon", "Avalanche", "Sui", "TON", "Cosmos", "Near", "Monad",
+    "Berachain", "Aptos", "Sei", "Injective", "Celestia", "zkSync", "Starknet",
+    "Scroll", "Linea", "Mantle", "Mode", "Blast", "Fantom", "Sonic", "Celo",
+    "Tron", "Hedera", "Algorand", "Polkadot", "Kusama", "Cardano", "ICP",
+    "Tezos", "Kaspa", "Osmosis", "THORChain", "Cronos", "TONkeeper"
 ]
 NETWORK_HANDLES = {
     "solana": "Solana", "phantom": "Phantom", "elonmusk": "Elon Musk",
     "ethereum": "Ethereum", "base": "Base", "bnbchain": "BNB Chain",
     "coinbase": "Coinbase", "jupiterexchange": "Jupiter", "pumpfun": "Pump.fun",
     "arbitrum": "Arbitrum", "optimism": "Optimism", "avalancheavax": "Avalanche",
-    "sui_network": "Sui", "ton_blockchain": "TON", "0xpolygon": "Polygon",
+    "sui_network": "Sui", "ton_blockchain": "TON", "tonkeeper": "TONkeeper wallet", "0xpolygon": "Polygon",
     "monad": "Monad", "aptos": "Aptos"
 }
 PROJECT_CUES = [
@@ -40,7 +45,10 @@ TOKEN_CUES = [
 CHAIN_CUES = [
     "solana", "sol", "base", "ethereum", " eth ", "bnb", "bsc", "sui",
     "ton", "arbitrum", "optimism", "polygon", "avalanche", "monad",
-    "berachain", "aptos", "cosmos", "near"
+    "berachain", "aptos", "cosmos", "near", "sei", "injective", "celestia",
+    "zksync", "starknet", "scroll", "linea", "mantle", "blast", "sonic",
+    "celo", "tron", "hedera", "algorand", "polkadot", "kusama", "cardano",
+    "internet computer", "icp", "tezos", "kaspa", "osmosis", "thorchain", "cronos"
 ]
 NOISE_CUES = [
     "signals", "airdrop hunter", "giveaway", "trading signals", "copy trading",
@@ -116,13 +124,11 @@ def api_post(path, body, stats):
         print("Sorsa request failed:", path, str(e)[:180])
         return None
 
-def search_accounts(stats):
-    term = SEARCH_TERMS[utcnow().timetuple().tm_yday % len(SEARCH_TERMS)]
-    query = term
-    print("Account discovery query:", query)
-    payload = api_post("/search-users", {"query": query}, stats)
+def search_accounts(term, stats):
+    print("Account discovery query:", term)
+    payload = api_post("/search-users", {"query": term}, stats)
     users = payload.get("users", []) if payload else []
-    print("Search-users profiles:", len(users))
+    print("Search-users profiles for", term, ":", len(users))
     return users
 
 def profile_text(user):
@@ -185,7 +191,7 @@ def inspect_network(username, stats):
         handle = str(followed.get("username") or "").lower().lstrip("@")
         if handle in NETWORK_HANDLES:
             matched.append(NETWORK_HANDLES[handle])
-    return sorted(set(matched)), len(users)
+    return sorted(set(matched)), len(users), payload is not None
 
 def send_alert(lead):
     age_label = "Unknown" if lead["age_days"] is None else f'{lead["age_days"]:.1f} days'
@@ -219,7 +225,7 @@ def send_alert(lead):
 
 def main():
     print("Mysterious New Account Hunter — MANUAL TEST ONLY")
-    print("Request limit: 1 account search + at most 3 following-list checks.")
+    print(f"Request limit: up to {MAX_SEARCH_REQUESTS} account searches + at most {MAX_FOLLOW_CHECKS} following-list checks.")
     if not KEY:
         print("STOP: SORSA_API_KEY is missing.")
         return
@@ -229,23 +235,53 @@ def main():
     if not isinstance(seen, dict): seen = {}
     if not isinstance(leads, list): leads = []
 
+    meta = seen.get("_meta", {}) if isinstance(seen.get("_meta", {}), dict) else {}
+    rotation = int(meta.get("search_rotation", 0)) % len(SEARCH_TERMS)
+    terms = [SEARCH_TERMS[(rotation + i) % len(SEARCH_TERMS)] for i in range(MAX_SEARCH_REQUESTS)]
+    seen["_meta"] = {"search_rotation": (rotation + MAX_SEARCH_REQUESTS) % len(SEARCH_TERMS),
+                     "last_search_terms": terms, "updated_at": utcnow().isoformat()}
     stats = {"api_calls": 0, "api_errors": 0, "profiles": 0, "shortlisted": 0,
-             "follow_checks": 0, "qualified": 0, "alerts": 0}
-    profiles = search_accounts(stats)
+             "follow_checks": 0, "qualified": 0, "alerts": 0, "searches": 0}
+    profiles = []
+    for term in terms:
+        batch = search_accounts(term, stats)
+        stats["searches"] += 1
+        profiles.extend(batch)
     stats["profiles"] = len(profiles)
+    print("Unique ecosystem search terms this run:", ", ".join(terms))
 
     ranked = []
     unique = {}
+    rejection_counts = {"missing_username": 0, "duplicate_profile": 0, "already_seen": 0,
+                        "account_age_unknown": 0, "older_than_30_days": 0,
+                        "missing_project_identity": 0, "missing_chain_or_token_signal": 0,
+                        "noise_profile": 0, "score_below_25": 0}
     for user in profiles:
         username = str(user.get("username") or "").strip().lstrip("@")
         if not username:
+            rejection_counts["missing_username"] += 1
             continue
         key = username.lower()
         if key in unique:
+            rejection_counts["duplicate_profile"] += 1
             continue
         unique[key] = user
         score, reasons, eligible, token_hits, chain_hits = project_score(user)
         age = age_days(user)
+        if key in seen:
+            rejection_counts["already_seen"] += 1
+        elif age is None:
+            rejection_counts["account_age_unknown"] += 1
+        elif age > 30:
+            rejection_counts["older_than_30_days"] += 1
+        elif not project_hits:
+            rejection_counts["missing_project_identity"] += 1
+        elif not (chain_hits or token_hits):
+            rejection_counts["missing_chain_or_token_signal"] += 1
+        elif any(x in profile_text(user) for x in NOISE_CUES) and not token_hits:
+            rejection_counts["noise_profile"] += 1
+        elif score < 25:
+            rejection_counts["score_below_25"] += 1
         if eligible and score >= 25 and key not in seen:
             ranked.append({
                 "username": username, "display_name": user.get("display_name"),
@@ -261,10 +297,14 @@ def main():
     shortlist = ranked[:MAX_FOLLOW_CHECKS]
     stats["shortlisted"] = len(shortlist)
     print("New project-like profiles shortlisted:", len(shortlist))
+    print("Profile rejection counts:", json.dumps(rejection_counts, ensure_ascii=False))
 
     for lead in shortlist:
         stats["follow_checks"] += 1
-        matches, following_count = inspect_network(lead["username"], stats)
+        matches, following_count, check_ok = inspect_network(lead["username"], stats)
+        if not check_ok:
+            print("Following-list check failed; candidate left eligible for a future retry:", lead["username"])
+            continue
         lead["network_matches"] = matches
         lead["following_profiles_checked"] = following_count
         # Require both a real project-like bio and at least two target-network connections.
@@ -291,10 +331,13 @@ def main():
             "lead_id": lead["id"], "network_matches": matches
         }
 
-    save_json(SEEN_FILE, dict(list(seen.items())[-10000:]))
+    meta = seen.pop("_meta", {})
+    trimmed_seen = dict(list(seen.items())[-9999:])
+    trimmed_seen["_meta"] = meta
+    save_json(SEEN_FILE, trimmed_seen)
     save_json(LEADS_FILE, leads[-2000:])
     print("RUN SUMMARY:", json.dumps(stats, ensure_ascii=False))
-    print("No schedule is configured. No existing radar files or workflows were changed.")
+    print("No schedule is configured. Search rotates across all listed ecosystems; TONkeeper is treated as a wallet/ecosystem clue, not a blockchain. No existing radar files or workflows were changed.")
 
 if __name__ == "__main__":
     main()
