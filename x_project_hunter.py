@@ -222,18 +222,37 @@ def sorsa_search(stats):
         stats["sorsa_skipped_schedule_interval"] = 1
         return []
 
-    # Broader discovery terms improve recall. Candidate filters below remain strict.
-    core_signals = '(token OR memecoin OR presale OR tokenomics OR TGE OR "native token" OR "telegram is live" OR "discord is live" OR "our token" OR "launching our")'
+    # Rotate focused searches across the two existing daily Sorsa request slots.
+    # This improves discovery variety without increasing API calls or weakening filters.
     group_a = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism)"
     group_b = "(Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
     all_chains = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
 
     if os.getenv("GITHUB_EVENT_NAME") == "schedule":
-        ecosystems = group_a if datetime.now(timezone.utc).hour == 0 else group_b
-        query = f'{core_signals} {ecosystems} lang:en -filter:replies'
+        if datetime.now(timezone.utc).hour == 0:
+            # Slot A: direct owner-led launches, presales and contract/ticker announcements.
+            query = (
+                '("our token" OR "our presale" OR "our launch" OR "launching our" '
+                'OR "we are launching" OR "we\'re launching" OR "fair launch" '
+                'OR "stealth launch" OR "CA soon" OR "ticker soon") '
+                f'{group_a} lang:en -filter:replies'
+            )
+        else:
+            # Slot B: utility projects with explicit token/TGE plans and live communities.
+            query = (
+                '("tokenomics" OR "native token" OR "upcoming token" OR "token planned" '
+                'OR "utility token" OR "token generation event" OR "our TGE" '
+                'OR "telegram is live" OR "discord is live") '
+                f'{group_b} lang:en -filter:replies'
+            )
     else:
-        # One manual request covers all target ecosystems with a compact query.
-        query = f'{core_signals} {all_chains} lang:en -filter:replies'
+        # Manual run: one focused owner-led query across all target ecosystems.
+        query = (
+            '("our token" OR "our presale" OR "our launch" OR "launching our" '
+            'OR "we are launching" OR "we\'re launching" OR "fair launch" '
+            'OR "stealth launch" OR "tokenomics" OR "native token" OR "upcoming token") '
+            f'{all_chains} lang:en -filter:replies'
+        )
 
     print("Sorsa query characters:", len(query))
     try:
