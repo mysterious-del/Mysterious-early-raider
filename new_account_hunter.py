@@ -134,7 +134,7 @@ def assess(user):
     avatar = str(user.get("profile_image_url") or "").strip()
     avatar_is_default = (not avatar) or ("default_profile_images" in avatar.lower())
     name_hits = whole_word_hits((display + " " + username).lower(), PROJECT_NAME_CUES)
-    bio_hits = [cue for cue in PROJECT_BIO_CUES if cue in bio_lower]
+    bio_hits = whole_word_hits(bio_lower, PROJECT_BIO_CUES)
     token_hits = [cue for cue in TOKEN_CUES if cue in combined]
     chain_hits = whole_word_hits(combined, CHAIN_CUES)
     noise_hits = [cue for cue in NOISE_CUES if cue in combined]
@@ -290,7 +290,7 @@ def main():
             continue
         ranked.append(lead)
 
-    ranked.sort(key=lambda item: (item["score"], -(item["age_days"] or 999)), reverse=True)
+    ranked.sort(key=lambda item: (item["score"], -(item["age_days"] if item["age_days"] is not None else 999)), reverse=True)
     stats["shortlisted"] = len(ranked)
     for lead in ranked[:MAX_ALERTS]:
         lead["id"] = hashlib.sha256(lead["username"].lower().encode()).hexdigest()[:20]
