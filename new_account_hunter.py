@@ -21,22 +21,26 @@ SESSION.headers.update({"User-Agent": "Mysterious-New-Account-Scout/2.0"})
 # Search user profiles directly: this can surface accounts even when tweets_count is zero.
 # Search exact profile phrases: /search-users matches a keyword or phrase in bio, name or handle; it does not interpret Boolean OR queries.
 SEARCH_TERMS = [
+    "token coming soon", "ticker soon", "CA soon", "upcoming token",
+    "token launch", "memecoin launch", "meme coin launch", "launching soon",
     "our token", "our upcoming token", "our presale", "our TGE",
-    "launching our token", "we are launching our", "we're launching our",
-    "we are preparing our", "we're preparing our", "we will launch our",
+    "launching our token", "we are launching our", "we will launch our",
+    "our memecoin", "our meme coin", "our coin", "our community token",
     "official token", "official memecoin", "official project account",
-    "our memecoin", "our meme coin", "our community token",
-    "Solana our token", "Base our token", "Ethereum our token",
-    "BNB our token", "Sui our token", "TON our token",
-    "Monad our token", "Aptos our token", "Arbitrum our token",
-    "Avalanche our token", "Cosmos our token", "Near our token",
-    "Berachain our token", "Sei our token"
+    "Solana token launch", "Base token launch", "BNB token launch",
+    "Sui token launch", "TON token launch", "Monad token launch",
+    "Aptos token launch", "Arbitrum token launch", "Avalanche token launch",
+    "Berachain token launch", "Sei token launch", "Ethereum token launch",
+    "token presale", "TGE soon", "fair launch", "stealth launch"
 ]
 
 TWEET_SEARCH_QUERIES = [
     '("launching our token" OR "our upcoming token" OR "our token launches" OR "our token will launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet -giveaway -airdrop -signals -news -jobs',
     '("our presale" OR "our TGE" OR "we are preparing our" OR "we will launch our") (token OR memecoin OR crypto OR blockchain) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs',
-    '("our contract address" OR "our CA" OR "our fair launch" OR "our stealth launch") (token OR memecoin OR crypto) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet -giveaway -airdrop -signals -news -jobs'
+    '("our contract address" OR "our CA" OR "our fair launch" OR "our stealth launch") (token OR memecoin OR crypto) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("token coming soon" OR "ticker soon" OR "CA soon" OR "launching soon") (our OR we OR official OR project) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("we are launching" OR "we are launching on" OR "we will launch" OR "we plan to launch") (token OR memecoin OR "meme coin" OR coin) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Aptos OR Berachain) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("our memecoin" OR "our meme coin" OR "our coin" OR "our utility token") (launch OR launching OR presale OR TGE OR soon) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs'
 ]
 
 
@@ -67,10 +71,12 @@ LAUNCH_INTENT_CUES = [
     "launching our token", "our token launch", "our upcoming token",
     "our token launches", "our token will launch", "our presale",
     "our tge", "our contract address", "our ca", "our fair launch",
-    "our stealth launch", "we are launching our", "we're launching our",
-    "we are preparing our", "we're preparing our", "we will launch our",
-    "we'll launch our", "we plan to launch our", "we're planning our",
-    "we are planning our", "we intend to launch our"
+    "our stealth launch", "we are launching our", "we will launch our",
+    "we'll launch our", "we plan to launch our", "we are planning our",
+    "we intend to launch our", "token coming soon", "ticker soon", "ca soon",
+    "launching soon", "we are launching on", "we are launching",
+    "we will launch", "we plan to launch", "our memecoin", "our meme coin",
+    "our coin", "our utility token"
 ]
 
 CHAIN_CUES = [
@@ -213,10 +219,11 @@ def assess(user, evidence_text=""):
     avatar_is_default = (not avatar) or ("default_profile_images" in avatar.lower())
     name_hits = whole_word_hits((display + " " + username).lower(), PROJECT_NAME_CUES)
     bio_hits = whole_word_hits(bio_lower, PROJECT_BIO_CUES)
-    token_hits = [cue for cue in TOKEN_CUES if cue in combined]
-    launch_text = combined + " " + str(evidence_text or "").lower()
+    evidence_lower = str(evidence_text or "").lower()
+    token_hits = [cue for cue in TOKEN_CUES if cue in (combined + " " + evidence_lower)]
+    launch_text = combined + " " + evidence_lower
     launch_hits = [cue for cue in LAUNCH_INTENT_CUES if cue in launch_text]
-    chain_hits = whole_word_hits(combined, CHAIN_CUES)
+    chain_hits = whole_word_hits(combined + " " + evidence_lower, CHAIN_CUES)
     noise_hits = [cue for cue in NOISE_CUES if cue in combined]
 
     reasons = []
