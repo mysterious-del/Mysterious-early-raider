@@ -35,7 +35,7 @@ SEARCH_TERMS = [
 
 TWEET_SEARCH_QUERIES = [
     '("launching our token" OR "our upcoming token" OR "our token launches" OR "our token will launch") (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad) -is:retweet -giveaway -airdrop -signals -news -jobs',
-    '("our presale" OR "our TGE" OR "we are preparing our" OR "we\\'re preparing our" OR "we will launch our") (token OR memecoin OR crypto OR blockchain) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs',
+    '("our presale" OR "our TGE" OR "we are preparing our" OR "we will launch our") (token OR memecoin OR crypto OR blockchain) (Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Monad OR Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near) -is:retweet -giveaway -airdrop -signals -news -jobs',
     '("our contract address" OR "our CA" OR "our fair launch" OR "our stealth launch") (token OR memecoin OR crypto) (Arbitrum OR Avalanche OR Aptos OR Berachain OR Sei OR Near OR Cosmos) -is:retweet -giveaway -airdrop -signals -news -jobs'
 ]
 
