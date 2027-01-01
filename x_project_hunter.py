@@ -22,7 +22,10 @@ LAUNCH_WORDS = [
     "launching soon", "token launch", "fair launch", "stealth launch", "ca soon",
     "contract address", "presale", "launch date", "memecoin", "meme coin",
     "launching today", "launching this week", "token is live", "token goes live",
-    "ticker soon", "coin launch", "coming soon", "launch soon"
+    "ticker soon", "coin launch", "coming soon", "launch soon",
+    "telegram is live", "telegram community", "join our telegram",
+    "discord is live", "join our discord", "community is live",
+    "community now live", "our telegram is live", "our discord is live"
 ]
 UTILITY_WORDS = [
     "utility token", "tge", "token generation event", "token coming",
@@ -220,7 +223,7 @@ def sorsa_search(stats):
 
     # Search X for explicit project-owner language plus real token/launch signals.
     # The candidate filter below still verifies first-person ownership and context.
-    owner_and_launch_signals = '("our token" OR "our presale" OR "our launch" OR "we are launching" OR "we\'re launching" OR "launching our" OR "our protocol" OR "our app" OR "our platform" OR "native token" OR tokenomics OR TGE OR "fair launch" OR "stealth launch")'
+    owner_and_launch_signals = '("our token" OR "our presale" OR "our launch" OR "we are launching" OR "we\'re launching" OR "launching our" OR "our protocol" OR "our app" OR "our platform" OR "native token" OR tokenomics OR TGE OR "fair launch" OR "stealth launch" OR "telegram is live" OR "telegram community" OR "join our telegram" OR "discord is live" OR "join our discord")'
     group_a = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism)"
     group_b = "(Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
     all_chains = "(Solana OR Base OR Ethereum OR BNB OR Sui OR TON OR Arbitrum OR Optimism OR Avalanche OR Polygon OR Cosmos OR Near OR Monad OR Berachain OR Aptos)"
@@ -296,6 +299,36 @@ def sorsa_search(stats):
         print("Sorsa request failed:", str(error)[:200])
         return []
 
+
+
+def extract_project_links(text):
+    """Extract public project links explicitly included in the discovered X post."""
+    links = {"telegram": [], "discord": [], "website": [], "other": []}
+    raw_urls = re.findall(r"https?://[^\s<>\"']+", text or "", re.I)
+    for raw in raw_urls:
+        url = raw.rstrip(").,;!?]}")
+        try:
+            parsed = urlparse(url)
+            host = (parsed.netloc or "").lower().split("@")[-1].split(":")[0]
+            if not host:
+                continue
+            if host in ("t.me", "telegram.me", "telegram.dog") or host.endswith(".t.me"):
+                category = "telegram"
+            elif host in ("discord.gg", "discord.com", "www.discord.com"):
+                category = "discord"
+            elif host in ("x.com", "www.x.com", "twitter.com", "www.twitter.com", "t.co"):
+                continue
+            elif host in ("instagram.com", "www.instagram.com", "youtube.com", "www.youtube.com",
+                          "youtu.be", "tiktok.com", "www.tiktok.com", "medium.com",
+                          "github.com", "www.github.com", "warpcast.com", "farcaster.xyz"):
+                category = "other"
+            else:
+                category = "website"
+            if url not in links[category]:
+                links[category].append(url)
+        except Exception:
+            continue
+    return {key: values[:5] for key, values in links.items() if values}
 
 
 def candidate(item, stats=None):
@@ -384,6 +417,8 @@ def candidate(item, stats=None):
         "we have built", "we've built", "announcing our",
         "introducing our", "launching our", "my token", "my project",
         "our ecosystem", "we're developing", "we are developing",
+        "our telegram", "our discord", "our community", "join our telegram",
+        "join our discord", "we opened our telegram", "we launched our telegram",
         "we just launched", "we've launched", "we have launched",
         "i'm building", "i am building", "i launched"
     ]
@@ -392,7 +427,7 @@ def candidate(item, stats=None):
         r"\b(?:we|we're|we are|we've|we have)\s+(?:now\s+)?"
         r"(?:launching|building|preparing|developing|releasing|introducing|announcing)\b",
         r"\b(?:our|my)\s+(?:new\s+)?"
-        r"(?:token|memecoin|meme coin|presale|project|protocol|app|platform|mainnet|launch|ticker|contract)\b"
+        r"(?:token|memecoin|meme coin|presale|project|protocol|app|platform|mainnet|launch|ticker|contract|telegram|discord|community)\b"
     ]
 
     owner_signal = (
@@ -473,6 +508,7 @@ def candidate(item, stats=None):
         )
 
     post_url = original_url(item.get("url", ""))
+    project_links = extract_project_links(evidence)
 
     if "/status/" in post_url:
         reasons.append("Direct X post evidence")
@@ -486,6 +522,7 @@ def candidate(item, stats=None):
         "source_post": (
             post_url if "/status/" in post_url else None
         ),
+        "project_links": project_links,
         "evidence": evidence[:700],
         "search_date": item.get("date") or None,
         "ecosystems": sorted(set(chains)),
@@ -514,6 +551,11 @@ def send(lead):
         "MYSTERIOUS X HUNTER - EARLY TOKEN PROJECT\n\n"
         f"Priority: {lead['score']}/100\nAccount: @{lead['x_handle']}\n"
         f"X: {lead['x_profile']}\nPost: {lead.get('source_post') or 'Not available'}\n"
+        "Project links:\n" + "\n".join(
+            f"{label.title()}: {url}"
+            for label, urls in (lead.get("project_links") or {}).items()
+            for url in urls
+        ) + ("\n" if lead.get("project_links") else "None found in source post\n") +
         f"Followers: {lead.get('followers') if lead.get('followers') is not None else 'Unavailable'}\n"
         f"Source: {lead.get('discovery_source') or 'Unknown'}\n"
         f"Ecosystem: {', '.join(lead['ecosystems']) or 'Unknown'}\n"
