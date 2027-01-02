@@ -1,0 +1,149 @@
+import os
+import json
+import re
+import hashlib
+import html
+import xml.etree.ElementTree as ET
+from urllib.parse import urlparse
+from datetime import datetime, timezone
+import requests
+
+BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+CHAT_ID = os.getenv("CHAT_ID", "").strip()
+STATE_FILE = "dev_finder_seen.json"
+MAX_ALERTS = int(os.getenv("MAX_ALERTS_PER_RUN", "8"))
+session = requests.Session()
+session.headers.update({"User-Agent": "MysteriousDevFinder/1.0"})
+
+QUERIES = [
+    'site:x.com ("looking for a community manager" OR "hiring community manager" OR "community manager wanted") crypto OR web3',
+    'site:x.com ("looking for a moderator" OR "hiring moderators" OR "need moderators") crypto OR web3',
+    'site:x.com ("looking for a shiller" OR "looking for KOLs" OR "KOL campaign") crypto OR web3',
+    'site:x.com ("ambassador program" OR "community contributors" OR "growth partners") web3 project',
+    'site:x.com ("launching soon" OR "just launched" OR "building on Solana") ("community" OR "DM me")'
+]
+INTENT = [
+    "looking for", "hiring", "we are hiring", "we're hiring", "join our team",
+    "community manager", "community moderator", "moderator", "ambassador",
+    "kol", "marketing", "growth partner", "contributors", "shiller",
+    "raider", "community team", "dm me", "reach out"
+]
+NOISE = ["course", "tutorial", "airdrop", "giveaway", "signals", "job board", "salary survey"]
+
+def clean(s):
+    return re.sub(r"\s+", " ", html.unescape(s or "")).strip()
+
+def load_seen():
+    try:
+        with open(STATE_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+        return set(data if isinstance(data, list) else [])
+    except (OSError, ValueError):
+        return set()
+
+def save_seen(seen):
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(sorted(seen), f, indent=2)
+
+def get_handle(url):
+    try:
+        p = urlparse(url)
+        if p.netloc.lower().replace("www.", "") not in ("x.com", "twitter.com"):
+            return ""
+        parts = [x for x in p.path.split("/") if x]
+        if not parts or parts[0].lower() in ("search", "home", "explore", "i", "intent"):
+            return ""
+        return parts[0] if re.fullmatch(r"[A-Za-z0-9_]{1,15}", parts[0]) else ""
+    except Exception:
+        return ""
+
+def search(query):
+    try:
+        r = session.get("https://www.bing.com/search", params={"format": "rss", "q": query}, timeout=20)
+        if r.status_code != 200:
+            print("Search HTTP", r.status_code)
+            return []
+        root = ET.fromstring(r.text)
+        rows = []
+        for item in root.findall(".//item"):
+            title = clean(item.findtext("title"))
+            url = clean(item.findtext("link"))
+            desc = clean(item.findtext("description"))
+            date = clean(item.findtext("pubDate"))
+            rows.append({"title": title, "url": url, "description": desc, "date": date})
+        return rows
+    except (requests.RequestException, ET.ParseError) as e:
+        print("Search error:", str(e)[:160])
+        return []
+
+def score(row):
+    text = (row["title"] + " " + row["description"]).lower()
+    points = sum(2 for word in INTENT if word in text)
+    if any(word in text for word in NOISE):
+        points -= 5
+    if "web3" in text or "crypto" in text or "solana" in text or "token" in text:
+        points += 2
+    if get_handle(row["url"]):
+        points += 2
+    return points
+
+def send(message):
+    if not BOT_TOKEN or not CHAT_ID:
+        print("Missing BOT_TOKEN or CHAT_ID; printing alert only.")
+        print(message)
+        return False
+    try:
+        r = session.post(
+            f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
+            json={"chat_id": CHAT_ID, "text": message, "disable_web_page_preview": True},
+            timeout=20
+        )
+        print("Telegram:", r.status_code, r.text[:180])
+        return r.ok
+    except requests.RequestException as e:
+        print("Telegram error:", str(e)[:160])
+        return False
+
+def main():
+    seen = load_seen()
+    candidates = {}
+    for query in QUERIES:
+        for row in search(query):
+            url = row["url"]
+            if not url or url in candidates or url in seen:
+                continue
+            row["score"] = score(row)
+            row["handle"] = get_handle(url)
+            if row["score"] >= 4 and row["handle"]:
+                candidates[url] = row
+
+    ranked = sorted(candidates.values(), key=lambda x: x["score"], reverse=True)
+    sent = 0
+    for row in ranked:
+        if sent >= MAX_ALERTS:
+            break
+        handle = "@" + row["handle"]
+        msg = (
+            "🕵️ MYSTERIOUS DEV FINDER\n\n"
+            f"Lead: {row['title']}\n"
+            f"X: {handle}\n"
+            f"Match score: {row['score']}\n"
+            f"Context: {row['description'][:500] or 'No snippet returned'}\n"
+            f"Found: {row['date'] or 'Date unavailable'}\n"
+            f"Link: {row['url']}"
+        )
+        if send(msg):
+            seen.add(row["url"])
+            sent += 1
+
+    save_seen(seen)
+    print(json.dumps({
+        "checked_queries": len(QUERIES),
+        "new_candidates": len(ranked),
+        "alerts_sent": sent,
+        "seen_total": len(seen),
+        "checked_at_utc": datetime.now(timezone.utc).isoformat()
+    }, indent=2))
+
+if __name__ == "__main__":
+    main()
