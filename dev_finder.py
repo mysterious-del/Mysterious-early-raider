@@ -12,7 +12,7 @@ CHAT_ID = os.getenv("CHAT_ID", "").strip()
 TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "").strip()
 STATE_FILE = "dev_finder_seen.json"
 MAX_ALERTS = int(os.getenv("MAX_ALERTS_PER_RUN", "8"))
-MAX_AGE_DAYS = int(os.getenv("MAX_LEAD_AGE_DAYS", "60"))
+MAX_AGE_DAYS = int(os.getenv("MAX_LEAD_AGE_DAYS", "30"))
 session = requests.Session()
 session.headers.update({"User-Agent": "MysteriousDevFinder/2.0"})
 
@@ -182,7 +182,12 @@ def classify(row, now):
         return False, "expired_deadline"
 
     post_date = extract_post_date(row)
-    if post_date and (now - post_date).days > MAX_AGE_DAYS:
+    if not post_date:
+        return False, "date_unverified"
+    age_days = (now - post_date).total_seconds() / 86400
+    if age_days < -1:
+        return False, "future_dated_post"
+    if age_days > MAX_AGE_DAYS:
         return False, "stale_post"
 
     aggregator = any(term in text for term in AGGREGATOR_TERMS)
