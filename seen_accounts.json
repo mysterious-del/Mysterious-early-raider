@@ -7751,21 +7751,24 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.500715+00:00"
   },
   "e22828b7039eb488f6746aaf": {
     "url": "https://github.com/KaranSinghBisht/animal-spirits",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.653228+00:00"
   },
   "48e983f1c8d04371b107d7da": {
     "url": "https://github.com/salazarsebas/toketoke",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.804272+00:00"
   },
   "c22667bd2ab5dfea5eea971e": {
     "url": "https://github.com/ledgerform/ledgerform",
@@ -7803,28 +7806,32 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.968695+00:00"
   },
   "edaf61fd7f96f15bf564ddd9": {
     "url": "https://github.com/quantumquirkxyz/twine",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:05.124794+00:00"
   },
   "9e46621bccab85b2f1b57903": {
     "url": "https://github.com/fwmu/gameboy-signer",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:05.271469+00:00"
   },
   "3a2bfaf81038f08b6fca2f96": {
     "url": "https://github.com/grubbyhat/lean-badge",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:05.439866+00:00"
   },
   "6210a9a18479cbfc3fb00019": {
     "url": "https://github.com/ElixirClientapp/elixirclient",
@@ -7873,6 +7880,56 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "aa07b078ac36341129d19473": {
+    "url": "https://github.com/Obsidian-Anvil/ObsidianAnvilWallet",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.355025+00:00"
+  },
+  "ff6614c09ef1f662b382b22c": {
+    "url": "https://github.com/stunlist1/chaindata-x402",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "3f69d2374a9e9f64a6cbf500": {
+    "url": "https://github.com/eminentcodes/plasma",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "92f01292d63604cb2782bc53": {
+    "url": "https://github.com/eiei114/pi-roam-coin-risk",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "dd43e386cc40024fa5c4e71c": {
+    "url": "https://github.com/minerexch/drainguard",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "2aeb949152c30bc3c910100b": {
+    "url": "https://github.com/HumbleDigital/Tadpole",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "score": 56,
+    "delivery_state": "PENDING"
+  },
+  "30bc4effda235d8013df692f": {
+    "url": "https://github.com/dcccrypto/percolator-launch",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "score": 54,
     "delivery_state": "PENDING"
   }
 }

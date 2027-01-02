@@ -26460,6 +26460,238 @@
   },
   {
     "source": "GitHub",
+    "handle": "@gazza3891-cloud",
+    "owner_url": "https://github.com/gazza3891-cloud",
+    "url": "https://github.com/gazza3891-cloud/coin-tracker",
+    "title": "gazza3891-cloud/coin-tracker",
+    "evidence": "Solana Coin Tracker with DexScreener integration and neon style.",
+    "published_at": "2027-01-01T17:29:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "1b53dbb5825289208c58aa72",
+    "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.500715+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@KaranSinghBisht",
+    "owner_url": "https://github.com/KaranSinghBisht",
+    "url": "https://github.com/KaranSinghBisht/animal-spirits",
+    "title": "KaranSinghBisht/animal-spirits",
+    "evidence": "A bar where four animals bluff with tokens. A Solana game dealt by MagicBlock's private rollup.",
+    "published_at": "2027-01-01T17:10:17+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "e22828b7039eb488f6746aaf",
+    "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.653228+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@salazarsebas",
+    "owner_url": "https://github.com/salazarsebas",
+    "url": "https://github.com/salazarsebas/toketoke",
+    "title": "salazarsebas/toketoke",
+    "evidence": "Bridge that moves native BTC, ETH, SOL and STRK into Stellar and back, plus XLM to Project Thruput as an experiment. Test networks only, no independent audit.",
+    "published_at": "2027-01-01T16:55:32+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "48e983f1c8d04371b107d7da",
+    "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.804272+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@yuin-ai-monitor",
+    "owner_url": "https://github.com/yuin-ai-monitor",
+    "url": "https://github.com/yuin-ai-monitor/solieum-testnet-task1",
+    "title": "yuin-ai-monitor/solieum-testnet-task1",
+    "evidence": "Solieum testnet (chain 6666) Task 1 demo: @solana/web3.js transfers, read-back, and a refused transaction",
+    "published_at": "2027-01-01T22:52:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "da3db7da019eb4839d2b9efa",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.968695+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@quantumquirkxyz",
+    "owner_url": "https://github.com/quantumquirkxyz",
+    "url": "https://github.com/quantumquirkxyz/twine",
+    "title": "quantumquirkxyz/twine",
+    "evidence": "Rust-first platform for building, testing, and deploying auditable AI-assisted trading systems—with deterministic backtesting, policy controls, and Solana paper trading.",
+    "published_at": "2027-01-01T22:44:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "edaf61fd7f96f15bf564ddd9",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:05.124794+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fwmu",
+    "owner_url": "https://github.com/fwmu",
+    "url": "https://github.com/fwmu/gameboy-signer",
+    "title": "fwmu/gameboy-signer",
+    "evidence": "A Solana transaction signer for the Game Boy Color",
+    "published_at": "2027-01-01T22:42:53+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: game",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "9e46621bccab85b2f1b57903",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:05.271469+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@grubbyhat",
+    "owner_url": "https://github.com/grubbyhat",
+    "url": "https://github.com/grubbyhat/lean-badge",
+    "title": "grubbyhat/lean-badge",
+    "evidence": "A Solana wallet written in Lean 4, running on the Solana Breakpoint badge",
+    "published_at": "2027-01-01T22:43:07+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3a2bfaf81038f08b6fca2f96",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:05.439866+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Obsidian-Anvil",
+    "owner_url": "https://github.com/Obsidian-Anvil",
+    "url": "https://github.com/Obsidian-Anvil/ObsidianAnvilWallet",
+    "title": "Obsidian-Anvil/ObsidianAnvilWallet",
+    "evidence": "Self-custody, zero-telemetry, multi-chain crypto wallet with a pure-Rust core for Windows, macOS (Apple Silicon), Linux & Android. 77 chains, 80 tokens, 18 staking networks, 0% markup.",
+    "published_at": "2027-01-02T02:52:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform, app, wallet, staking",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "aa07b078ac36341129d19473",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T03:27:04.355025+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -27242,90 +27474,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@gazza3891-cloud",
-    "owner_url": "https://github.com/gazza3891-cloud",
-    "url": "https://github.com/gazza3891-cloud/coin-tracker",
-    "title": "gazza3891-cloud/coin-tracker",
-    "evidence": "Solana Coin Tracker with DexScreener integration and neon style.",
-    "published_at": "2027-01-01T17:29:57+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: dex",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "1b53dbb5825289208c58aa72",
-    "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@KaranSinghBisht",
-    "owner_url": "https://github.com/KaranSinghBisht",
-    "url": "https://github.com/KaranSinghBisht/animal-spirits",
-    "title": "KaranSinghBisht/animal-spirits",
-    "evidence": "A bar where four animals bluff with tokens. A Solana game dealt by MagicBlock's private rollup.",
-    "published_at": "2027-01-01T17:10:17+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "e22828b7039eb488f6746aaf",
-    "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@salazarsebas",
-    "owner_url": "https://github.com/salazarsebas",
-    "url": "https://github.com/salazarsebas/toketoke",
-    "title": "salazarsebas/toketoke",
-    "evidence": "Bridge that moves native BTC, ETH, SOL and STRK into Stellar and back, plus XLM to Project Thruput as an experiment. Test networks only, no independent audit.",
-    "published_at": "2027-01-01T16:55:32+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: bridge",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "48e983f1c8d04371b107d7da",
-    "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@ledgerform",
     "owner_url": "https://github.com/ledgerform",
     "url": "https://github.com/ledgerform/ledgerform",
@@ -27348,118 +27496,6 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "c22667bd2ab5dfea5eea971e",
     "first_seen_at": "2027-01-01T17:44:29.848036+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@yuin-ai-monitor",
-    "owner_url": "https://github.com/yuin-ai-monitor",
-    "url": "https://github.com/yuin-ai-monitor/solieum-testnet-task1",
-    "title": "yuin-ai-monitor/solieum-testnet-task1",
-    "evidence": "Solieum testnet (chain 6666) Task 1 demo: @solana/web3.js transfers, read-back, and a refused transaction",
-    "published_at": "2027-01-01T22:52:05+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: testnet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "da3db7da019eb4839d2b9efa",
-    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@quantumquirkxyz",
-    "owner_url": "https://github.com/quantumquirkxyz",
-    "url": "https://github.com/quantumquirkxyz/twine",
-    "title": "quantumquirkxyz/twine",
-    "evidence": "Rust-first platform for building, testing, and deploying auditable AI-assisted trading systems—with deterministic backtesting, policy controls, and Solana paper trading.",
-    "published_at": "2027-01-01T22:44:21+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: platform",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "edaf61fd7f96f15bf564ddd9",
-    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@fwmu",
-    "owner_url": "https://github.com/fwmu",
-    "url": "https://github.com/fwmu/gameboy-signer",
-    "title": "fwmu/gameboy-signer",
-    "evidence": "A Solana transaction signer for the Game Boy Color",
-    "published_at": "2027-01-01T22:42:53+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: game",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "9e46621bccab85b2f1b57903",
-    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@grubbyhat",
-    "owner_url": "https://github.com/grubbyhat",
-    "url": "https://github.com/grubbyhat/lean-badge",
-    "title": "grubbyhat/lean-badge",
-    "evidence": "A Solana wallet written in Lean 4, running on the Solana Breakpoint badge",
-    "published_at": "2027-01-01T22:43:07+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "3a2bfaf81038f08b6fca2f96",
-    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   },
@@ -27654,6 +27690,170 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "4fa28be0b62f11c885c78507",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@stunlist1",
+    "owner_url": "https://github.com/stunlist1",
+    "url": "https://github.com/stunlist1/chaindata-x402",
+    "title": "stunlist1/chaindata-x402",
+    "evidence": "Lightweight x402 client for StunList ChainData API — multi-chain on-chain reads, token & DEX intelligence, ENS, and read-only JSON-RPC ($0.0005-$0.002 USDC/call on Base & Solana)",
+    "published_at": "2027-01-02T02:43:31+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: dex",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ff6614c09ef1f662b382b22c",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@eminentcodes",
+    "owner_url": "https://github.com/eminentcodes",
+    "url": "https://github.com/eminentcodes/plasma",
+    "title": "eminentcodes/plasma",
+    "evidence": "Solana fee intelligence, wallet audits and a zero-markup swap terminal powered by Blood Client.",
+    "published_at": "2027-01-02T02:40:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "3f69d2374a9e9f64a6cbf500",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@eiei114",
+    "owner_url": "https://github.com/eiei114",
+    "url": "https://github.com/eiei114/pi-roam-coin-risk",
+    "title": "eiei114/pi-roam-coin-risk",
+    "evidence": "Solana coin risk in Pi Roam: scores with reasons, linked wallets as a map, and a button that asks your AI why. Built on Blood Client.",
+    "published_at": "2027-01-02T02:22:37+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "92f01292d63604cb2782bc53",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@minerexch",
+    "owner_url": "https://github.com/minerexch",
+    "url": "https://github.com/minerexch/drainguard",
+    "title": "minerexch/drainguard",
+    "evidence": "Local scanner for every way a crypto wallet can be drained from a Mac: seeds, fake extensions, infostealers, approvals, on-chain risks",
+    "published_at": "2027-01-02T03:09:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app, wallet",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "dd43e386cc40024fa5c4e71c",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@HumbleDigital",
+    "owner_url": "https://github.com/HumbleDigital",
+    "url": "https://github.com/HumbleDigital/Tadpole",
+    "title": "HumbleDigital/Tadpole",
+    "evidence": "A small node app that can subscribe to a liquidity pool and derive real time pricing & state.",
+    "published_at": "2027-01-02T03:25:47+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "2aeb949152c30bc3c910100b",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@dcccrypto",
+    "owner_url": "https://github.com/dcccrypto",
+    "url": "https://github.com/dcccrypto/percolator-launch",
+    "title": "dcccrypto/percolator-launch",
+    "evidence": "Percolator's web app: perpetual futures on Solana devnet. Trade, launch a market, stake. Not audited, test money only.",
+    "published_at": "2027-01-02T03:21:28+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 52,
+      "forks": 41
+    },
+    "score": 54,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "30bc4effda235d8013df692f",
+    "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }
