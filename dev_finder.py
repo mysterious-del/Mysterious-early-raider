@@ -28,13 +28,28 @@ QUERIES = [
     'site:x.com (Solana OR web3 OR crypto) ("looking for moderator" OR "community manager" OR KOL OR ambassador)'
 ]
 
-ROLE_TERMS = [
-    "community manager", "community moderator", "moderator", "mod",
-    "kol", "influencer", "shiller", "raider", "community lead",
-    "community growth", "growth manager", "growth lead", "marketing",
-    "ambassador", "content creator", "content writer", "social media",
-    "partnerships", "business development", "bd manager"
+# Only roles that plausibly match the user's Web3 community and growth work.
+# Use word-boundary patterns: the old substring match for "mod" caused false positives.
+TARGET_ROLE_PATTERNS = {
+    "community manager": r"\\bcommunity\\s+(?:manager|lead)\\b",
+    "moderator": r"\\b(?:community\\s+)?moderator\\b|\\bmod\\b",
+    "kol": r"\\bkol\\b|\\bkey opinion leader\\b",
+    "influencer": r"\\binfluencer\\b",
+    "shiller": r"\\bshiller\\b",
+    "raider": r"\\braider\\b",
+    "ambassador": r"\\bambassador(?:s)?\\b",
+    "community growth": r"\\bcommunity\\s+growth\\b",
+    "growth": r"\\b(?:growth|user acquisition)\\s+(?:manager|lead|specialist|contributor)\\b",
+    "social media": r"\\bsocial\\s+media\\s+(?:manager|lead|specialist|contributor)\\b",
+    "content": r"\\b(?:content creator|content writer|content lead|content manager)\\b",
+    "partnerships": r"\\bpartnerships?\\s+(?:manager|lead|associate|specialist)\\b",
+    "business development": r"\\b(?:business development|bd)\\s+(?:manager|lead|associate|representative)\\b"
+}
+AGGREGATOR_TERMS = [
+    "allweb3jobs", "web3 jobs", "crypto jobs", "web3job", "cryptojobs",
+    "job board", "job listings", "jobs feed", "jobs by"
 ]
+AGGREGATOR_HANDLES = {"crypto_vazima"}
 HIRING_PATTERNS = [
     r"\bwe are hiring\b", r"\bwe're hiring\b", r"\bnow hiring\b",
     r"\bhiring\b", r"\blooking for (?:a |an |the )?(?:community|moderator|mod|kol|influencer|shiller|raider|ambassador|growth|marketing|content|social|partnership|bd)",
@@ -181,16 +196,33 @@ def opportunity_signature(row):
 
 def classify(row, now):
     text = (row["title"] + " " + row["description"]).lower()
+    handle = get_handle(row["url"], row["title"], row["description"]).lower()
+
+    if handle in AGGREGATOR_HANDLES or any(term in text for term in AGGREGATOR_TERMS):
+        return False, "aggregator_or_job_roundup"
     if any(re.search(pattern, text, re.I) for pattern in EDUCATIONAL_PATTERNS):
         return False, "educational_or_explanatory_post"
     if any(term in text for term in NOISE_TERMS):
         return False, "noise_content"
-    role_hits = [term for term in ROLE_TERMS if term in text]
+
+    role_hits = [
+        label for label, pattern in TARGET_ROLE_PATTERNS.items()
+        if re.search(pattern, text, re.I)
+    ]
     hiring_hits = [pattern for pattern in HIRING_PATTERNS if re.search(pattern, text, re.I)]
     if not role_hits:
         return False, "no_relevant_role"
     if not hiring_hits:
         return False, "no_explicit_hiring_signal"
+
+    # A role keyword in a long job roundup or unrelated corporate vacancy
+    # must not be enough. Require a clear Web3/crypto project context.
+    web3_context = re.search(
+        r"\\b(?:web3|crypto|cryptocurrency|blockchain|solana|defi|dao|"
+        r"token|on.chain|digital assets|nft)\\b", text, re.I
+    )
+    if not web3_context:
+        return False, "no_web3_context"
 
     deadline = expired_deadline(text, now)
     if deadline:
@@ -205,14 +237,13 @@ def classify(row, now):
     if age_hours > MAX_AGE_HOURS:
         return False, "stale_post"
 
-    aggregator = any(term in text for term in AGGREGATOR_TERMS)
     row["role_hits"] = role_hits[:3]
     row["post_date"] = post_date.isoformat() if post_date else ""
-    row["lead_type"] = "REPOST / AGGREGATOR" if aggregator else "POTENTIAL DIRECT OPPORTUNITY"
-    row["score"] = 10 + min(len(role_hits), 4) * 2 + min(len(hiring_hits), 3)
-    row["handle"] = get_handle(row["url"], row["title"], row["description"])
+    row["lead_type"] = "DIRECT X OPPORTUNITY"
+    row["score"] = 20 + min(len(role_hits), 3) * 3 + min(len(hiring_hits), 2)
+    row["handle"] = handle
     row["opportunity_signature"] = opportunity_signature(row)
-    return True, "qualified_repost" if aggregator else "qualified_direct"
+    return True, "qualified_direct"
 
 def send(message):
     if not BOT_TOKEN or not CHAT_ID:
