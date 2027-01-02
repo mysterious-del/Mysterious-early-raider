@@ -26692,6 +26692,241 @@
   },
   {
     "source": "GitHub",
+    "handle": "@ElixirClientapp",
+    "owner_url": "https://github.com/ElixirClientapp",
+    "url": "https://github.com/ElixirClientapp/elixirclient",
+    "title": "ElixirClientapp/elixirclient",
+    "evidence": "🧪 A Solana client with its own node. It fetches every block straight from the validators and checks every signature. Swap, live screener, explorer and free RPC on top. Plain JavaScript, zero packages.",
+    "published_at": "2027-01-01T22:31:01+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6210a9a18479cbfc3fb00019",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.935957+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@DeFadeLtd",
+    "owner_url": "https://github.com/DeFadeLtd",
+    "url": "https://github.com/DeFadeLtd/DeFadeLtd",
+    "title": "DeFadeLtd/DeFadeLtd",
+    "evidence": "DEFADE reads the wallets, not the promises. Multi-chain token analyzer for rug pull risk on Solana and nine EVM chains.",
+    "published_at": "2027-01-01T22:30:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "319fb85b80f9d1236851085d",
+    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:22.112623+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Dominion116",
+    "owner_url": "https://github.com/Dominion116",
+    "url": "https://github.com/Dominion116/pelorus",
+    "title": "Dominion116/pelorus",
+    "evidence": "Pelorus is a Solana trading app built on Blood Client, a node that checks every block itself. Set a stop-loss, take-profit or limit buy once, and it's designed to make the trade without ever holding your funds. Early build: live mainnet blocks, sample orders.",
+    "published_at": "2027-01-02T10:49:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: mainnet, app, defi",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "d5e5427af24ea7d099f7da65",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:20.885593+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@Abbagigo13",
+    "owner_url": "https://github.com/Abbagigo13",
+    "url": "https://github.com/Abbagigo13/Atomic-Deposit",
+    "title": "Abbagigo13/Atomic-Deposit",
+    "evidence": "Verified before credit. An independent, fail-closed deposit verification guard for Solana custodians, exchanges, bridges and payment processors, built on Blood Client.",
+    "published_at": "2027-01-02T10:37:29+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment, exchange, bridge",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "847f6596c29711c55c4aee25",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.067430+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@digitalfuture",
+    "owner_url": "https://github.com/digitalfuture",
+    "url": "https://github.com/digitalfuture/scrubfix-x402",
+    "title": "digitalfuture/scrubfix-x402",
+    "evidence": "Deterministic PII/secret redactor, broken JSON repair & RFC-4180 CSV normalizer via x402 (Base USDC) and Remote MCP",
+    "published_at": "2027-01-02T10:01:19+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a92fb5a530c0a24a67417f0c",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.248773+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@digitalfuture",
+    "owner_url": "https://github.com/digitalfuture",
+    "url": "https://github.com/digitalfuture/finmath-x402",
+    "title": "digitalfuture/finmath-x402",
+    "evidence": "Deterministic VAT/tax math, IBAN/SWIFT/LEI/VAT validator & global business-days API via x402 (Base USDC) and Remote MCP",
+    "published_at": "2027-01-02T10:00:57+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "6d92b693a456f186922045c9",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.418555+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@digitalfuture",
+    "owner_url": "https://github.com/digitalfuture",
+    "url": "https://github.com/digitalfuture/agentlint-x402",
+    "title": "digitalfuture/agentlint-x402",
+    "evidence": "Deterministic x402 v1/v2, Official MCP Registry server.json & A2A/OpenAPI spec validator (Base USDC + Remote MCP)",
+    "published_at": "2027-01-02T10:00:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 68,
+    "reasons": [
+      "Solana relevance",
+      "project: protocol",
+      "Published within 24 hours",
+      "Product/build signals: protocol",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "8cbf2eaf84e6d739cddf43a2",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.585787+00:00"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@thesithunyein",
+    "owner_url": "https://github.com/thesithunyein",
+    "url": "https://github.com/thesithunyein/burnercard",
+    "title": "thesithunyein/burnercard",
+    "evidence": "Single-use virtual cards powered by Solana USDC and Vibed Cards: fund an exact checkout cap, auto-freeze after the first charge, block surprise renewals, and recover unused balance. Deployed on Cloudflare Workers.",
+    "published_at": "2027-01-02T10:13:49+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 1,
+      "forks": 0
+    },
+    "score": 64,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payments, payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "7b6207aee07f02edaa753372",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "ALERTED",
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.759696+00:00"
+  },
+  {
+    "source": "GitHub",
     "handle": "@dfinity",
     "owner_url": "https://github.com/dfinity",
     "url": "https://github.com/dfinity/oisy-wallet",
@@ -27501,62 +27736,6 @@
   },
   {
     "source": "GitHub",
-    "handle": "@ElixirClientapp",
-    "owner_url": "https://github.com/ElixirClientapp",
-    "url": "https://github.com/ElixirClientapp/elixirclient",
-    "title": "ElixirClientapp/elixirclient",
-    "evidence": "🧪 A Solana client with its own node. It fetches every block straight from the validators and checks every signature. Swap, live screener, explorer and free RPC on top. Plain JavaScript, zero packages.",
-    "published_at": "2027-01-01T22:31:01+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: app",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "6210a9a18479cbfc3fb00019",
-    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
-    "handle": "@DeFadeLtd",
-    "owner_url": "https://github.com/DeFadeLtd",
-    "url": "https://github.com/DeFadeLtd/DeFadeLtd",
-    "title": "DeFadeLtd/DeFadeLtd",
-    "evidence": "DEFADE reads the wallets, not the promises. Multi-chain token analyzer for rug pull risk on Solana and nine EVM chains.",
-    "published_at": "2027-01-01T22:30:49+00:00",
-    "followers": null,
-    "engagement": {
-      "stars": 0,
-      "forks": 0
-    },
-    "score": 60,
-    "reasons": [
-      "Solana relevance",
-      "Published within 24 hours",
-      "Product/build signals: wallet",
-      "Repository updated within 3 days",
-      "Recently created repository",
-      "Low-star early-stage repository"
-    ],
-    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
-    "id": "319fb85b80f9d1236851085d",
-    "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
-    "pipeline_status": "PENDING_ALERT",
-    "delivery_state": "PENDING"
-  },
-  {
-    "source": "GitHub",
     "handle": "@rtazzikro96",
     "owner_url": "https://github.com/rtazzikro96",
     "url": "https://github.com/rtazzikro96/hypertrade-market-adapters",
@@ -27854,6 +28033,173 @@
     "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
     "id": "30bc4effda235d8013df692f",
     "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@swiftbotlabs",
+    "owner_url": "https://github.com/swiftbotlabs",
+    "url": "https://github.com/swiftbotlabs/handover",
+    "title": "swiftbotlabs/handover",
+    "evidence": "See that a Solana payment is final before you hand over the goods. Your own browser checks the votes of the validators.",
+    "published_at": "2027-01-02T10:45:11+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: payment",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "c9b7e9d347a4870704030f04",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@fxckcomputer",
+    "owner_url": "https://github.com/fxckcomputer",
+    "url": "https://github.com/fxckcomputer/devnet-runway",
+    "title": "fxckcomputer/devnet-runway",
+    "evidence": "See how long a Solana devnet wallet will last",
+    "published_at": "2027-01-02T10:41:21+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "ca8c544273f7aa20f3df5ad2",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@hackid02",
+    "owner_url": "https://github.com/hackid02",
+    "url": "https://github.com/hackid02/blood-drive",
+    "title": "hackid02/blood-drive",
+    "evidence": "Paste a Solana coin. If the wallet that made it signs anything, the coffin opens. Checked in your own browser from raw signed blocks.",
+    "published_at": "2027-01-02T10:40:24+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: wallet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "fe86571f6ab1efbded1313d7",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@ayushsurana2207",
+    "owner_url": "https://github.com/ayushsurana2207",
+    "url": "https://github.com/ayushsurana2207/transfusion",
+    "title": "ayushsurana2207/transfusion",
+    "evidence": "Move your Solana app to Blood Client, and know that it still works.",
+    "published_at": "2027-01-02T10:41:05+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: app",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "db729ee88c7e6f14298f55a3",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@weardo",
+    "owner_url": "https://github.com/weardo",
+    "url": "https://github.com/weardo/solieum-testnet-toolkit",
+    "title": "weardo/solieum-testnet-toolkit",
+    "evidence": "Solieum Solana L2 Testnet verification CLI, CradleScript USVE remediation (7 findings -> 0), and empirical developer friction report",
+    "published_at": "2027-01-02T09:54:34+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 0
+    },
+    "score": 60,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: testnet",
+      "Repository updated within 3 days",
+      "Recently created repository",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "de7b8b1ec797345eb1518a09",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "pipeline_status": "PENDING_ALERT",
+    "delivery_state": "PENDING"
+  },
+  {
+    "source": "GitHub",
+    "handle": "@pandajc",
+    "owner_url": "https://github.com/pandajc",
+    "url": "https://github.com/pandajc/energyfi",
+    "title": "pandajc/energyfi",
+    "evidence": "EnergyFi is a decentralized clean energy trading platform built on Solana blockchain",
+    "published_at": "2027-01-02T10:27:12+00:00",
+    "followers": null,
+    "engagement": {
+      "stars": 0,
+      "forks": 1
+    },
+    "score": 56,
+    "reasons": [
+      "Solana relevance",
+      "Published within 24 hours",
+      "Product/build signals: platform",
+      "Repository updated within 3 days",
+      "Low-star early-stage repository"
+    ],
+    "verification": "Potential Solana product repository. Owner is not confirmed as founder; check README, commits and profile before outreach.",
+    "id": "a048f4b8836c29fcbc528612",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
     "pipeline_status": "PENDING_ALERT",
     "delivery_state": "PENDING"
   }

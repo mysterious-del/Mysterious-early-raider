@@ -7838,14 +7838,16 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.935957+00:00"
   },
   "319fb85b80f9d1236851085d": {
     "url": "https://github.com/DeFadeLtd/DeFadeLtd",
     "source": "GitHub",
     "first_seen_at": "2027-01-01T22:53:59.353115+00:00",
     "score": 60,
-    "delivery_state": "PENDING"
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:22.112623+00:00"
   },
   "17d521ebffd3139784c95fff": {
     "url": "https://github.com/rtazzikro96/hypertrade-market-adapters",
@@ -7930,6 +7932,96 @@
     "source": "GitHub",
     "first_seen_at": "2027-01-02T03:27:03.893226+00:00",
     "score": 54,
+    "delivery_state": "PENDING"
+  },
+  "d5e5427af24ea7d099f7da65": {
+    "url": "https://github.com/Dominion116/pelorus",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:20.885593+00:00"
+  },
+  "847f6596c29711c55c4aee25": {
+    "url": "https://github.com/Abbagigo13/Atomic-Deposit",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.067430+00:00"
+  },
+  "a92fb5a530c0a24a67417f0c": {
+    "url": "https://github.com/digitalfuture/scrubfix-x402",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.248773+00:00"
+  },
+  "6d92b693a456f186922045c9": {
+    "url": "https://github.com/digitalfuture/finmath-x402",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.418555+00:00"
+  },
+  "8cbf2eaf84e6d739cddf43a2": {
+    "url": "https://github.com/digitalfuture/agentlint-x402",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 68,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.585787+00:00"
+  },
+  "7b6207aee07f02edaa753372": {
+    "url": "https://github.com/thesithunyein/burnercard",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 64,
+    "delivery_state": "SENT",
+    "alerted_at": "2027-01-02T10:50:21.759696+00:00"
+  },
+  "c9b7e9d347a4870704030f04": {
+    "url": "https://github.com/swiftbotlabs/handover",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "ca8c544273f7aa20f3df5ad2": {
+    "url": "https://github.com/fxckcomputer/devnet-runway",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "fe86571f6ab1efbded1313d7": {
+    "url": "https://github.com/hackid02/blood-drive",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "db729ee88c7e6f14298f55a3": {
+    "url": "https://github.com/ayushsurana2207/transfusion",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "de7b8b1ec797345eb1518a09": {
+    "url": "https://github.com/weardo/solieum-testnet-toolkit",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 60,
+    "delivery_state": "PENDING"
+  },
+  "a048f4b8836c29fcbc528612": {
+    "url": "https://github.com/pandajc/energyfi",
+    "source": "GitHub",
+    "first_seen_at": "2027-01-02T10:50:20.391339+00:00",
+    "score": 56,
     "delivery_state": "PENDING"
   }
 }
