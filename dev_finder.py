@@ -4,13 +4,13 @@ import re
 from collections import Counter
 import hashlib
 import html
-import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
 from datetime import datetime, timezone
 import requests
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 CHAT_ID = os.getenv("CHAT_ID", "").strip()
+TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "").strip()
 STATE_FILE = "dev_finder_seen.json"
 MAX_ALERTS = int(os.getenv("MAX_ALERTS_PER_RUN", "8"))
 session = requests.Session()
@@ -69,22 +69,47 @@ def get_handle(url, title="", description=""):
     return ""
 
 def search(query):
+    """Search using Tavily, restricting results to direct X/Twitter domains."""
+    headers = {"Content-Type": "application/json"}
+    if TAVILY_API_KEY:
+        headers["Authorization"] = f"Bearer {TAVILY_API_KEY}"
+    else:
+        # Tavily supports limited keyless Search access for testing.
+        headers["X-Tavily-Access-Mode"] = "keyless"
+
+    payload = {
+        "query": query,
+        "search_depth": "basic",
+        "topic": "general",
+        "max_results": 20,
+        "include_answer": False,
+        "include_raw_content": False,
+        "include_domains": ["x.com", "twitter.com"],
+        "include_domains_mode": "restrict",
+        "language": "en"
+    }
     try:
-        r = session.get("https://www.bing.com/search", params={"format": "rss", "q": query}, timeout=20)
+        r = session.post(
+            "https://api.tavily.com/search",
+            headers=headers,
+            json=payload,
+            timeout=30
+        )
         if r.status_code != 200:
-            print("Search HTTP", r.status_code)
+            print("Tavily search HTTP", r.status_code, r.text[:240])
             return []
-        root = ET.fromstring(r.text)
+        data = r.json()
         rows = []
-        for item in root.findall(".//item"):
-            title = clean(item.findtext("title"))
-            url = clean(item.findtext("link"))
-            desc = clean(item.findtext("description"))
-            date = clean(item.findtext("pubDate"))
-            rows.append({"title": title, "url": url, "description": desc, "date": date})
+        for item in data.get("results", []):
+            rows.append({
+                "title": clean(item.get("title", "")),
+                "url": clean(item.get("url", "")),
+                "description": clean(item.get("content", "")),
+                "date": clean(item.get("published_date", "") or "")
+            })
         return rows
-    except (requests.RequestException, ET.ParseError) as e:
-        print("Search error:", str(e)[:160])
+    except (requests.RequestException, ValueError) as e:
+        print("Tavily search error:", str(e)[:200])
         return []
 
 def is_x_source(url):
