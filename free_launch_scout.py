@@ -26,15 +26,15 @@ CHAIN_NAMES = {
     "monad": "Monad", "near": "Near", "cosmos": "Cosmos"
 }
 RELEVANCE = re.compile(
-    r"\\b(token|coin|memecoin|meme coin|launch|presale|tge|utility|"
-    r"ecosystem|on.?chain|web3|crypto)\\b", re.I
+    r"\b(token|coin|memecoin|meme coin|launch|presale|tge|utility|"
+    r"ecosystem|on.?chain|web3|crypto)\b", re.I
 )
 NOISE = re.compile(
-    r"\\b(signal group|price prediction|airdrop checker|trading signals|"
-    r"job board|tutorial|course|sdk|developer tool|code library)\\b", re.I
+    r"\b(signal group|price prediction|airdrop checker|trading signals|"
+    r"job board|tutorial|course|sdk|developer tool|code library)\b", re.I
 )
 X_PROFILE = re.compile(
-    r"^https?://(?:www\\.)?(?:x|twitter)\\.com/([A-Za-z0-9_]{1,15})/?(?:\\?.*)?$",
+    r"^https?://(?:www\.)?(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})/?(?:\?.*)?$",
     re.I
 )
 
@@ -109,7 +109,7 @@ def main():
     for profile in profiles:
         chain = (profile.get("chainId") or "").lower()
         token = (profile.get("tokenAddress") or "").strip()
-        description = re.sub(r"\\s+", " ", (profile.get("description") or "")).strip()
+        description = re.sub(r"\s+", " ", (profile.get("description") or "")).strip()
         handle, x_url = extract_x_profile(profile.get("links"))
         if not handle:
             rejected["no_x_profile"] += 1
@@ -167,7 +167,7 @@ def main():
             "Followers/account age: NOT VERIFIED",
             "Review the X account, ownership, launch status, contract and whether the project could need community growth. Discovery is not an endorsement."
         ]
-        if telegram("\\n".join(lines)):
+        if telegram("\n".join(lines)):
             lead["status"] = "SENT"
             seen[lead["id"]] = lead["first_seen"]
             leads.append(lead)
