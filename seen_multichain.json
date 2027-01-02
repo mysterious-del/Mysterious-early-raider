@@ -6580,12 +6580,12 @@
     "repository": "https://github.com/ind4x/notarial-crowdfunding"
   },
   "6c966161e999d93031dbc5d0": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265268+00:00",
     "repository": "https://github.com/adityawirawan002/agentroute"
   },
   "80c7e05708e1510898253a80": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-13T21:23:19.265272+00:00",
     "repository": "https://github.com/adityawirawan002/loopguard"
   },
@@ -6635,17 +6635,17 @@
     "repository": "https://github.com/sailochanhanumanthu-rgb/peer-to-peer-micro-lending-blockchain"
   },
   "a99630a0c7f24d04a4ccf237": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-14T13:55:58.326347+00:00",
     "repository": "https://github.com/notchx-protocol/notchx"
   },
   "62482abfe90ee41ee9e8449a": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-14T13:55:58.326373+00:00",
     "repository": "https://github.com/risadeden76/hopperpay"
   },
   "76cb6ce3554cfe25718a26ef": {
-    "sent": false,
+    "sent": true,
     "first_seen_at": "2026-12-14T13:55:58.326377+00:00",
     "repository": "https://github.com/poymtechsolution/nairasol-pay"
   },
@@ -16113,5 +16113,85 @@
     "sent": false,
     "first_seen_at": "2027-01-01T23:31:07.944142+00:00",
     "repository": "https://github.com/Jubayer340/arbitrum-pay"
+  },
+  "c25c2bc2196bcab9bdddad80": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302581+00:00",
+    "repository": "https://github.com/Courtofredeem/telegram-bot-miniapps"
+  },
+  "2fe5c0a9f0293f758bb3b2d8": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302602+00:00",
+    "repository": "https://github.com/UniteAssembly/solidity-defi-vault-rules"
+  },
+  "beb9c543039bd4c537359d7a": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302606+00:00",
+    "repository": "https://github.com/juan-elf/Dlmm-PnL-Tracker"
+  },
+  "001fc83ab1dd95337c48369f": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302610+00:00",
+    "repository": "https://github.com/gagbe88/stillwater"
+  },
+  "9812ee5fe45075c8463f4b2e": {
+    "sent": true,
+    "first_seen_at": "2027-01-02T05:57:41.302613+00:00",
+    "repository": "https://github.com/JamesVictor-O/sotto"
+  },
+  "987ad60aefe6bbdfd8e7743a": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302617+00:00",
+    "repository": "https://github.com/socialmediascraper-org/cosmos-scraper-api"
+  },
+  "bb0d152000187609e520235d": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302622+00:00",
+    "repository": "https://github.com/jimmyhype/exitshield-agent-guardrails"
+  },
+  "50a81ef99f466b8abf900ad9": {
+    "sent": true,
+    "first_seen_at": "2027-01-02T05:57:41.302626+00:00",
+    "repository": "https://github.com/TheFarLax/Backstop"
+  },
+  "40266f130b1c2752b488f845": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302629+00:00",
+    "repository": "https://github.com/qdaysolana/qday"
+  },
+  "43a6329401ab436e7d408b81": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302633+00:00",
+    "repository": "https://github.com/Antik21/payment-arrivals"
+  },
+  "0b601cf24e65c8aaf5cd777f": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302637+00:00",
+    "repository": "https://github.com/Obsidian-Anvil/ObsidianAnvilWallet"
+  },
+  "81a68cb21171a336f5661c4e": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302641+00:00",
+    "repository": "https://github.com/JMuse-fleet/veilreceipt"
+  },
+  "1f4adc686cfd7ba4867a475f": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302644+00:00",
+    "repository": "https://github.com/01pay-io/telegram-crypto-payments-python"
+  },
+  "7e5b4adaba1771695aa20959": {
+    "sent": true,
+    "first_seen_at": "2027-01-02T05:57:41.302648+00:00",
+    "repository": "https://github.com/aoyamari/blindreceipt"
+  },
+  "5e1993ae516e722b55704dd7": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302651+00:00",
+    "repository": "https://github.com/zhengrixi/private-agent-checkin"
+  },
+  "055c5123d11f750def43c3c0": {
+    "sent": false,
+    "first_seen_at": "2027-01-02T05:57:41.302654+00:00",
+    "repository": "https://github.com/AbdoViper23/TrustSign"
   }
 }
