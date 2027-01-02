@@ -2,6 +2,7 @@ import os
 import json
 import re
 import html
+import difflib
 from collections import Counter
 from urllib.parse import urlparse
 from datetime import datetime, timezone, timedelta
@@ -12,7 +13,7 @@ CHAT_ID = os.getenv("CHAT_ID", "").strip()
 TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "").strip()
 STATE_FILE = "dev_finder_seen.json"
 MAX_ALERTS = int(os.getenv("MAX_ALERTS_PER_RUN", "8"))
-MAX_AGE_DAYS = int(os.getenv("MAX_LEAD_AGE_DAYS", "30"))
+MAX_AGE_HOURS = int(os.getenv("MAX_LEAD_AGE_HOURS", "48"))
 session = requests.Session()
 session.headers.update({"User-Agent": "MysteriousDevFinder/2.0"})
 
@@ -165,6 +166,19 @@ def expired_deadline(text, now):
                 return deadline
     return None
 
+def opportunity_signature(row):
+    """Build a stable content signature so reposts of the same vacancy deduplicate."""
+    text = clean(row.get("title", "") + " " + row.get("description", "")).lower()
+    # Remove aggregator branding, dates, relative timestamps, links and common boilerplate.
+    text = re.sub(r"allweb3jobs|jobs by crypto vazima|crypto vazima|web3 jobs feed", " ", text)
+    text = re.sub(r"https?://\\S+", " ", text)
+    text = re.sub(r"\\b20\\d{2}-\\d{2}-\\d{2}\\b", " ", text)
+    text = re.sub(r"\\b(?:\\d{1,2}\\s*(?:h|hours|d|days)\\s*ago)\\b", " ", text)
+    text = re.sub(r"\\b(found|original post|please verify the original post|dyor)\\b", " ", text)
+    text = re.sub(r"[^a-z0-9@]+", " ", text)
+    return re.sub(r"\\s+", " ", text).strip()[:1800]
+
+
 def classify(row, now):
     text = (row["title"] + " " + row["description"]).lower()
     if any(re.search(pattern, text, re.I) for pattern in EDUCATIONAL_PATTERNS):
@@ -185,10 +199,10 @@ def classify(row, now):
     post_date = extract_post_date(row)
     if not post_date:
         return False, "date_unverified"
-    age_days = (now - post_date).total_seconds() / 86400
-    if age_days < -1:
+    age_hours = (now - post_date).total_seconds() / 3600
+    if age_hours < -1:
         return False, "future_dated_post"
-    if age_days > MAX_AGE_DAYS:
+    if age_hours > MAX_AGE_HOURS:
         return False, "stale_post"
 
     aggregator = any(term in text for term in AGGREGATOR_TERMS)
@@ -197,6 +211,7 @@ def classify(row, now):
     row["lead_type"] = "REPOST / AGGREGATOR" if aggregator else "POTENTIAL DIRECT OPPORTUNITY"
     row["score"] = 10 + min(len(role_hits), 4) * 2 + min(len(hiring_hits), 3)
     row["handle"] = get_handle(row["url"], row["title"], row["description"])
+    row["opportunity_signature"] = opportunity_signature(row)
     return True, "qualified_repost" if aggregator else "qualified_direct"
 
 def send(message):
@@ -220,6 +235,7 @@ def main():
     now = datetime.now(timezone.utc)
     seen = load_seen()
     candidates = {}
+    seen_signatures = {item.split(":", 1)[1] for item in seen if item.startswith("opportunity:")}
     total_results = 0
     direct_x_results = 0
     rejected_hosts = Counter()
@@ -247,7 +263,26 @@ def main():
                 continue
             accepted, reason = classify(row, now)
             if accepted:
+                signature = row["opportunity_signature"]
+                if signature and signature in seen_signatures:
+                    rejected_reasons["duplicate_opportunity"] += 1
+                    continue
+                # Catch near-identical reposts returned by different X accounts in this run.
+                duplicate = any(
+                    difflib.SequenceMatcher(None, signature, existing).ratio() >= 0.88
+                    for existing in seen_signatures
+                )
+                if not duplicate:
+                    duplicate = any(
+                        difflib.SequenceMatcher(None, signature, existing["opportunity_signature"]).ratio() >= 0.88
+                        for existing in candidates.values()
+                    )
+                if duplicate:
+                    rejected_reasons["duplicate_opportunity"] += 1
+                    continue
                 candidates[url] = row
+                if signature:
+                    seen_signatures.add(signature)
             else:
                 rejected_reasons[reason] += 1
 
@@ -281,6 +316,8 @@ def main():
         )
         if send(message):
             seen.add(row["url"])
+            if row.get("opportunity_signature"):
+                seen.add("opportunity:" + row["opportunity_signature"])
             sent += 1
 
     save_seen(seen)
