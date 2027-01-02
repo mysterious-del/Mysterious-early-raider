@@ -285,6 +285,8 @@ def main():
     direct_x_results = 0
     rejected_hosts = Counter()
     rejected_reasons = Counter()
+    skipped_seen_urls = 0
+    skipped_duplicate_candidate_urls = 0
     query_diagnostics = []
 
     for query in QUERIES:
@@ -304,7 +306,11 @@ def main():
                 rejected_hosts[urlparse(url).netloc.lower() or "(no host)"] += 1
                 continue
             direct_x_results += 1
-            if url in candidates or url in seen:
+            if url in seen:
+                skipped_seen_urls += 1
+                continue
+            if url in candidates:
+                skipped_duplicate_candidate_urls += 1
                 continue
             accepted, reason = classify(row, now)
             if accepted:
@@ -335,6 +341,8 @@ def main():
     print("Dev Finder qualification diagnostics:", json.dumps({
         "search_results_total": total_results,
         "direct_x_results": direct_x_results,
+        "skipped_seen_urls": skipped_seen_urls,
+        "skipped_duplicate_candidate_urls": skipped_duplicate_candidate_urls,
         "rejected_result_hosts": dict(rejected_hosts.most_common(10)),
         "rejected_by_reason": dict(rejected_reasons.most_common())
     }, indent=2))
