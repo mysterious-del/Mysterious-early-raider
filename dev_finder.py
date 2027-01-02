@@ -16,11 +16,14 @@ session = requests.Session()
 session.headers.update({"User-Agent": "MysteriousDevFinder/1.0"})
 
 QUERIES = [
-    'site:x.com ("looking for a community manager" OR "hiring community manager" OR "community manager wanted") crypto OR web3',
-    'site:x.com ("looking for a moderator" OR "hiring moderators" OR "need moderators") crypto OR web3',
-    'site:x.com ("looking for a shiller" OR "looking for KOLs" OR "KOL campaign") crypto OR web3',
-    'site:x.com ("ambassador program" OR "community contributors" OR "growth partners") web3 project',
-    'site:x.com ("launching soon" OR "just launched" OR "building on Solana") ("community" OR "DM me")'
+    'site:x.com "community manager" crypto hiring OR looking OR wanted',
+    'site:x.com moderator crypto web3 hiring OR looking OR team',
+    'site:x.com KOL OR influencer crypto campaign hiring OR looking',
+    'site:x.com web3 "ambassador program" OR "community team" OR contributors',
+    'site:x.com Solana project "DM me" OR "reach out" community',
+    'site:twitter.com crypto web3 "community manager" hiring OR looking',
+    'site:x.com crypto project "we are hiring" OR "join our team"',
+    'Solana web3 crypto project looking for moderator community manager KOL X'
 ]
 INTENT = [
     "looking for", "hiring", "we are hiring", "we're hiring", "join our team",
@@ -45,17 +48,24 @@ def save_seen(seen):
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(sorted(seen), f, indent=2)
 
-def get_handle(url):
+def get_handle(url, title="", description=""):
+    # Search RSS results sometimes place the X URL in the title/snippet.
+    candidates = [url, title, description]
+    for value in candidates:
+        match = re.search(r"(?:https?://)?(?:www\\.)?(?:x\\.com|twitter\\.com)/([A-Za-z0-9_]{1,15})(?:/status/\\d+)?", value or "", re.I)
+        if match and match.group(1).lower() not in ("search", "home", "explore", "i", "intent"):
+            return match.group(1)
     try:
         p = urlparse(url)
-        if p.netloc.lower().replace("www.", "") not in ("x.com", "twitter.com"):
+        host = p.netloc.lower().replace("www.", "")
+        if host not in ("x.com", "twitter.com"):
             return ""
         parts = [x for x in p.path.split("/") if x]
-        if not parts or parts[0].lower() in ("search", "home", "explore", "i", "intent"):
-            return ""
-        return parts[0] if re.fullmatch(r"[A-Za-z0-9_]{1,15}", parts[0]) else ""
+        if parts and parts[0].lower() not in ("search", "home", "explore", "i", "intent"):
+            return parts[0] if re.fullmatch(r"[A-Za-z0-9_]{1,15}", parts[0]) else ""
     except Exception:
-        return ""
+        pass
+    return ""
 
 def search(query):
     try:
