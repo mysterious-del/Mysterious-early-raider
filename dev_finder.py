@@ -31,19 +31,19 @@ QUERIES = [
 # Only roles that plausibly match the user's Web3 community and growth work.
 # Use word-boundary patterns: the old substring match for "mod" caused false positives.
 TARGET_ROLE_PATTERNS = {
-    "community manager": r"\\bcommunity\\s+(?:manager|lead)\\b",
-    "moderator": r"\\b(?:community\\s+)?moderator\\b|\\bmod\\b",
-    "kol": r"\\bkol\\b|\\bkey opinion leader\\b",
-    "influencer": r"\\binfluencer\\b",
-    "shiller": r"\\bshiller\\b",
-    "raider": r"\\braider\\b",
-    "ambassador": r"\\bambassador(?:s)?\\b",
-    "community growth": r"\\bcommunity\\s+growth\\b",
-    "growth": r"\\b(?:growth|user acquisition)\\s+(?:manager|lead|specialist|contributor)\\b",
-    "social media": r"\\bsocial\\s+media\\s+(?:manager|lead|specialist|contributor)\\b",
-    "content": r"\\b(?:content creator|content writer|content lead|content manager)\\b",
-    "partnerships": r"\\bpartnerships?\\s+(?:manager|lead|associate|specialist)\\b",
-    "business development": r"\\b(?:business development|bd)\\s+(?:manager|lead|associate|representative)\\b"
+    "community manager": r"\bcommunity\s+(?:manager|lead)\b",
+    "moderator": r"\b(?:community\s+)?moderator\b|\bmod\b",
+    "kol": r"\bkol\b|\bkey opinion leader\b",
+    "influencer": r"\binfluencer\b",
+    "shiller": r"\bshiller\b",
+    "raider": r"\braider\b",
+    "ambassador": r"\bambassador(?:s)?\b",
+    "community growth": r"\bcommunity\s+growth\b",
+    "growth": r"\b(?:growth|user acquisition)\s+(?:manager|lead|specialist|contributor)\b",
+    "social media": r"\bsocial\s+media\s+(?:manager|lead|specialist|contributor)\b",
+    "content": r"\b(?:content creator|content writer|content lead|content manager)\b",
+    "partnerships": r"\bpartnerships?\s+(?:manager|lead|associate|specialist)\b",
+    "business development": r"\b(?:business development|bd)\s+(?:manager|lead|associate|representative)\b"
 }
 AGGREGATOR_TERMS = [
     "allweb3jobs", "web3 jobs", "crypto jobs", "web3job", "cryptojobs",
@@ -218,8 +218,8 @@ def classify(row, now):
     # A role keyword in a long job roundup or unrelated corporate vacancy
     # must not be enough. Require a clear Web3/crypto project context.
     web3_context = re.search(
-        r"\\b(?:web3|crypto|cryptocurrency|blockchain|solana|defi|dao|"
-        r"token|on.chain|digital assets|nft)\\b", text, re.I
+        r"\b(?:web3|crypto|cryptocurrency|blockchain|solana|defi|dao|"
+        r"token|on.chain|digital assets|nft)\b", text, re.I
     )
     if not web3_context:
         return False, "no_web3_context"
