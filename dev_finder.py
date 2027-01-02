@@ -99,7 +99,7 @@ def search(query):
         headers["X-Tavily-Access-Mode"] = "keyless"
     payload = {
         "query": query, "search_depth": "basic", "topic": "general",
-        "max_results": 20, "include_answer": False,
+        "max_results": 20, "time_range": "week", "include_answer": False,
         "include_raw_content": False,
         "include_domains": ["x.com", "twitter.com"],
         "include_domains_mode": "restrict", "language": "en"
