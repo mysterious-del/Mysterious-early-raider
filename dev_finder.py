@@ -153,8 +153,9 @@ def extract_post_date(row):
 def expired_deadline(text, now):
     # Only reject a clearly stated deadline that can be parsed confidently.
     patterns = [
-        r"(?:deadline|apply by|applications? close|closes? on|before)\s*[:\-]?\s*([A-Z][a-z]+\s+\d{1,2},?\s+20\d{2})",
-        r"(?:deadline|apply by|applications? close|closes? on|before)\s*[:\-]?\s*(20\d{2}-\d{2}-\d{2})"
+        r"(?:deadline|apply by|applications? close|closes? on|before|until|by)\s*[:\-]?\s*([A-Z][a-z]+\s+\d{1,2},?\s+20\d{2})",
+        r"(?:deadline|apply by|applications? close|closes? on|before|until|by)\s*[:\-]?\s*(\d{1,2}\s+[A-Z][a-z]+\s+20\d{2})",
+        r"(?:deadline|apply by|applications? close|closes? on|before|until|by)\s*[:\-]?\s*(20\d{2}-\d{2}-\d{2})"
     ]
     for pattern in patterns:
         match = re.search(pattern, text, re.I)
