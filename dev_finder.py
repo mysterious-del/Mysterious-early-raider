@@ -285,6 +285,7 @@ def main():
     direct_x_results = 0
     rejected_hosts = Counter()
     rejected_reasons = Counter()
+    rejected_samples = []
     skipped_seen_urls = 0
     skipped_duplicate_candidate_urls = 0
     query_diagnostics = []
@@ -336,6 +337,13 @@ def main():
                     seen_signatures.add(signature)
             else:
                 rejected_reasons[reason] += 1
+                if len(rejected_samples) < 12:
+                    rejected_samples.append({
+                        "title": row.get("title", "")[:220],
+                        "handle": get_handle(row.get("url", ""), row.get("title", ""), row.get("description", "")),
+                        "reason": reason,
+                        "url": row.get("url", "")
+                    })
 
     print("Dev Finder query diagnostics:", json.dumps(query_diagnostics, indent=2))
     print("Dev Finder qualification diagnostics:", json.dumps({
@@ -344,7 +352,8 @@ def main():
         "skipped_seen_urls": skipped_seen_urls,
         "skipped_duplicate_candidate_urls": skipped_duplicate_candidate_urls,
         "rejected_result_hosts": dict(rejected_hosts.most_common(10)),
-        "rejected_by_reason": dict(rejected_reasons.most_common())
+        "rejected_by_reason": dict(rejected_reasons.most_common()),
+        "rejected_samples_first_12": rejected_samples
     }, indent=2))
 
     ranked = sorted(candidates.values(), key=lambda item: item["score"], reverse=True)
