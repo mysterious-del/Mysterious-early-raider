@@ -52,7 +52,7 @@ def get_handle(url, title="", description=""):
     # Search RSS results sometimes place the X URL in the title/snippet.
     candidates = [url, title, description]
     for value in candidates:
-        match = re.search(r"(?:https?://)?(?:www\.)?(?:x\.com|twitter\.com)/([A-Za-z0-9_]{1,15})(?:/status/\\d+)?", value or "", re.I)
+        match = re.search(r"(?:https?://)?(?:www\.)?(?:x\.com|twitter\.com)/([A-Za-z0-9_]{1,15})(?:/status/\d+)?", value or "", re.I)
         if match and match.group(1).lower() not in ("search", "home", "explore", "i", "intent"):
             return match.group(1)
     try:
