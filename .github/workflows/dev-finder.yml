@@ -1,0 +1,49 @@
+name: Mysterious Dev Finder
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mysterious-dev-finder
+  cancel-in-progress: true
+
+jobs:
+  find-leads:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: python -m pip install requests
+
+      - name: Find developer and growth leads
+        env:
+          BOT_TOKEN: \${{ secrets.BOT_TOKEN }}
+          CHAT_ID: \${{ secrets.CHAT_ID }}
+          MAX_ALERTS_PER_RUN: "8"
+        run: python dev_finder.py
+
+      - name: Save deduplication memory
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dev_finder_seen.json
+          if git diff --cached --quiet; then
+            echo "No new lead memory to save."
+          else
+            git commit -m "Update Dev Finder memory"
+            git push
+          fi
