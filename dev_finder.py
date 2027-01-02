@@ -285,7 +285,10 @@ def main():
     direct_x_results = 0
     rejected_hosts = Counter()
     rejected_reasons = Counter()
+    rejected_by_handle = Counter()
     rejected_samples = []
+    rejected_samples_by_handle = []
+    sampled_rejected_handles = set()
     skipped_seen_urls = 0
     skipped_duplicate_candidate_urls = 0
     query_diagnostics = []
@@ -337,13 +340,23 @@ def main():
                     seen_signatures.add(signature)
             else:
                 rejected_reasons[reason] += 1
+                rejected_handle = get_handle(
+                    row.get("url", ""), row.get("title", ""), row.get("description", "")
+                ).lower() or "(unknown)"
+                rejected_by_handle[rejected_handle] += 1
+                sample = {
+                    "title": row.get("title", "")[:220],
+                    "handle": rejected_handle,
+                    "reason": reason,
+                    "url": row.get("url", "")
+                }
                 if len(rejected_samples) < 12:
-                    rejected_samples.append({
-                        "title": row.get("title", "")[:220],
-                        "handle": get_handle(row.get("url", ""), row.get("title", ""), row.get("description", "")),
-                        "reason": reason,
-                        "url": row.get("url", "")
-                    })
+                    rejected_samples.append(sample)
+                # Keep one example per distinct account so the first noisy
+                # account cannot hide other false-positive patterns.
+                if rejected_handle not in sampled_rejected_handles and len(rejected_samples_by_handle) < 20:
+                    rejected_samples_by_handle.append(sample)
+                    sampled_rejected_handles.add(rejected_handle)
 
     print("Dev Finder query diagnostics:", json.dumps(query_diagnostics, indent=2))
     print("Dev Finder qualification diagnostics:", json.dumps({
@@ -353,7 +366,9 @@ def main():
         "skipped_duplicate_candidate_urls": skipped_duplicate_candidate_urls,
         "rejected_result_hosts": dict(rejected_hosts.most_common(10)),
         "rejected_by_reason": dict(rejected_reasons.most_common()),
-        "rejected_samples_first_12": rejected_samples
+        "rejected_by_handle": dict(rejected_by_handle.most_common(30)),
+        "rejected_samples_first_12": rejected_samples,
+        "rejected_samples_by_distinct_handle_first_20": rejected_samples_by_handle
     }, indent=2))
 
     ranked = sorted(candidates.values(), key=lambda item: item["score"], reverse=True)
