@@ -171,12 +171,12 @@ def opportunity_signature(row):
     text = clean(row.get("title", "") + " " + row.get("description", "")).lower()
     # Remove aggregator branding, dates, relative timestamps, links and common boilerplate.
     text = re.sub(r"allweb3jobs|jobs by crypto vazima|crypto vazima|web3 jobs feed", " ", text)
-    text = re.sub(r"https?://\\S+", " ", text)
-    text = re.sub(r"\\b20\\d{2}-\\d{2}-\\d{2}\\b", " ", text)
-    text = re.sub(r"\\b(?:\\d{1,2}\\s*(?:h|hours|d|days)\\s*ago)\\b", " ", text)
-    text = re.sub(r"\\b(found|original post|please verify the original post|dyor)\\b", " ", text)
+    text = re.sub(r"https?://\S+", " ", text)
+    text = re.sub(r"\b20\d{2}-\d{2}-\d{2}\b", " ", text)
+    text = re.sub(r"\b(?:\d{1,2}\s*(?:h|hours|d|days)\s*ago)\b", " ", text)
+    text = re.sub(r"\b(found|original post|please verify the original post|dyor)\b", " ", text)
     text = re.sub(r"[^a-z0-9@]+", " ", text)
-    return re.sub(r"\\s+", " ", text).strip()[:1800]
+    return re.sub(r"\s+", " ", text).strip()[:1800]
 
 
 def classify(row, now):
