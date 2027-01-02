@@ -17,14 +17,14 @@ session = requests.Session()
 session.headers.update({"User-Agent": "MysteriousDevFinder/1.0"})
 
 QUERIES = [
-    'site:x.com "community manager" crypto hiring OR looking OR wanted',
-    'site:x.com moderator crypto web3 hiring OR looking OR team',
-    'site:x.com KOL OR influencer crypto campaign hiring OR looking',
-    'site:x.com web3 "ambassador program" OR "community team" OR contributors',
-    'site:x.com Solana project "DM me" OR "reach out" community',
-    'site:twitter.com crypto web3 "community manager" hiring OR looking',
-    'site:x.com crypto project "we are hiring" OR "join our team"',
-    'site:x.com Solana web3 crypto project looking for moderator community manager KOL'
+    'site:x.com ("community manager" OR moderator) (crypto OR web3 OR solana) (hiring OR looking OR wanted)',
+    'site:x.com (moderator OR "community moderator") (crypto OR web3 OR solana) (hiring OR looking OR team)',
+    'site:x.com (KOL OR influencer OR shiller OR raider) (crypto OR web3 OR solana) (campaign OR hiring OR looking OR "DM me")',
+    'site:x.com ("ambassador program" OR "community team" OR contributors) (web3 OR crypto OR solana)',
+    'site:x.com (Solana OR web3 OR crypto) ("DM me" OR "reach out" OR "looking for") (community OR moderator OR growth)',
+    'site:twitter.com ("community manager" OR moderator) (crypto OR web3 OR solana) (hiring OR looking OR wanted)',
+    'site:x.com ("we are hiring" OR "join our team" OR "looking for") (crypto OR web3 OR solana) (community OR marketing OR growth)',
+    'site:x.com (Solana OR web3 OR crypto) ("looking for moderator" OR "community manager" OR KOL OR ambassador)'
 ]
 INTENT = [
     "looking for", "hiring", "we are hiring", "we're hiring", "join our team",
@@ -129,9 +129,16 @@ def main():
     direct_x_results = 0
     rejected_hosts = Counter()
     low_score = 0
+    query_diagnostics = []
     for query in QUERIES:
         rows = search(query)
         total_results += len(rows)
+        query_x_results = sum(1 for row in rows if is_x_source(row["url"]))
+        query_diagnostics.append({
+            "query": query,
+            "results": len(rows),
+            "direct_x_results": query_x_results
+        })
         for row in rows:
             url = row["url"]
             if not url:
@@ -151,6 +158,7 @@ def main():
             else:
                 low_score += 1
 
+    print("Dev Finder query diagnostics:", json.dumps(query_diagnostics, indent=2))
     print("Dev Finder diagnostics:", json.dumps({
         "search_results_total": total_results,
         "direct_x_results": direct_x_results,
