@@ -18,14 +18,14 @@ session = requests.Session()
 session.headers.update({"User-Agent": "MysteriousDevFinder/2.0"})
 
 QUERIES = [
-    'site:x.com ("community manager" OR moderator) (crypto OR web3 OR solana) (hiring OR looking OR wanted)',
-    'site:x.com (moderator OR "community moderator") (crypto OR web3 OR solana) (hiring OR looking OR team)',
-    'site:x.com (KOL OR influencer OR shiller OR raider) (crypto OR web3 OR solana) (campaign OR hiring OR looking OR "DM me")',
-    'site:x.com ("ambassador program" OR "community team" OR contributors) (web3 OR crypto OR solana)',
-    'site:x.com (Solana OR web3 OR crypto) ("DM me" OR "reach out" OR "looking for") (community OR moderator OR growth)',
-    'site:twitter.com ("community manager" OR moderator) (crypto OR web3 OR solana) (hiring OR looking OR wanted)',
-    'site:x.com ("we are hiring" OR "join our team" OR "looking for") (crypto OR web3 OR solana) (community OR marketing OR growth)',
-    'site:x.com (Solana OR web3 OR crypto) ("looking for moderator" OR "community manager" OR KOL OR ambassador)'
+    'site:x.com ("looking for a community manager" OR "hiring community manager" OR "community manager wanted") (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima',
+    'site:x.com ("looking for a moderator" OR "hiring moderators" OR "need a moderator") (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima',
+    'site:x.com ("looking for a KOL" OR "KOL campaign" OR "paid KOL" OR "KOLs wanted") (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima',
+    'site:x.com ("ambassador applications open" OR "ambassador program" OR "become an ambassador") (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima',
+    'site:x.com ("join our community team" OR "community team hiring" OR "community lead wanted") (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima',
+    'site:x.com ("looking for a growth manager" OR "growth contributor" OR "community growth") (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima',
+    'site:x.com ("shiller wanted" OR "looking for shillers" OR "raiders wanted" OR "looking for raiders") (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima',
+    'site:x.com ("DM me to apply" OR "DM if interested" OR "send your portfolio") (community manager OR moderator OR KOL OR ambassador) (web3 OR crypto OR solana) -"Allweb3jobs" -"Crypto Vazima" -from:crypto_vazima'
 ]
 
 # Only roles that plausibly match the user's Web3 community and growth work.
