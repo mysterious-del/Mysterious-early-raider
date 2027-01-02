@@ -54,13 +54,13 @@ AGGREGATOR_HANDLES = {"crypto_vazima"}
 # Catch roundup posts even when they come from a different X account and do
 # not contain one of the known aggregator brand names.
 ROUNDUP_PATTERNS = [
-    r"\\b\\d+\\s+(?:fresh|new|latest)\\s+(?:(?:remote|web3|crypto)\\s+){0,2}jobs?\\b",
-    r"\\b(?:fresh|latest|new)\\s+(?:remote\\s+)?(?:web3|crypto)\\s+jobs?\\b",
-    r"\\bjobs?\\s*(?:&|and)\\s*opportunities\\b",
-    r"\\ball found today\\b",
-    r"\\bpart\\s+\\d+\\s*/\\s*\\d+\\b",
-    r"\\b(?:daily|weekly)\\s+(?:web3|crypto\\s+)?jobs?\\s+(?:roundup|thread|list)\\b",
-    r"\\b\\d+\\s+(?:web3|crypto)\\s+(?:roles|opportunities|openings)\\b"
+    r"\b\d+\s+(?:fresh|new|latest)\s+(?:(?:remote|web3|crypto)\s+){0,2}jobs?\b",
+    r"\b(?:fresh|latest|new)\s+(?:remote\s+)?(?:web3|crypto)\s+jobs?\b",
+    r"\bjobs?\s*(?:&|and)\s*opportunities\b",
+    r"\ball found today\b",
+    r"\bpart\s+\d+\s*/\s*\d+\b",
+    r"\b(?:daily|weekly)\s+(?:web3|crypto\s+)?jobs?\s+(?:roundup|thread|list)\b",
+    r"\b\d+\s+(?:web3|crypto)\s+(?:roles|opportunities|openings)\b"
 ]
 HIRING_PATTERNS = [
     r"\bwe are hiring\b", r"\bwe're hiring\b", r"\bnow hiring\b",
