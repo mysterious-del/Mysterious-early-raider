@@ -25,9 +25,11 @@ CHAIN_NAMES = {
     "ton": "TON", "aptos": "Aptos", "berachain": "Berachain",
     "monad": "Monad", "near": "Near", "cosmos": "Cosmos"
 }
+# Require an explicit token or launch signal; broad words like
+# "ecosystem", "web3", or "utility" alone create irrelevant app matches.
 RELEVANCE = re.compile(
-    r"\b(token|coin|memecoin|meme coin|launch|presale|tge|utility|"
-    r"ecosystem|on.?chain|web3|crypto)\b", re.I
+    r"\b(token|tokens|coin|coins|memecoin|meme coin|launch|launching|"
+    r"presale|tge|ticker|contract address|\$[A-Z]{2,10})\b", re.I
 )
 NOISE = re.compile(
     r"\b(signal group|price prediction|airdrop checker|trading signals|"
