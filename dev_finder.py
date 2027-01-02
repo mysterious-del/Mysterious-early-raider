@@ -50,6 +50,18 @@ AGGREGATOR_TERMS = [
     "job board", "job listings", "jobs feed", "jobs by"
 ]
 AGGREGATOR_HANDLES = {"crypto_vazima"}
+
+# Catch roundup posts even when they come from a different X account and do
+# not contain one of the known aggregator brand names.
+ROUNDUP_PATTERNS = [
+    r"\\b\\d+\\s+(?:fresh|new|latest)\\s+(?:(?:remote|web3|crypto)\\s+){0,2}jobs?\\b",
+    r"\\b(?:fresh|latest|new)\\s+(?:remote\\s+)?(?:web3|crypto)\\s+jobs?\\b",
+    r"\\bjobs?\\s*(?:&|and)\\s*opportunities\\b",
+    r"\\ball found today\\b",
+    r"\\bpart\\s+\\d+\\s*/\\s*\\d+\\b",
+    r"\\b(?:daily|weekly)\\s+(?:web3|crypto\\s+)?jobs?\\s+(?:roundup|thread|list)\\b",
+    r"\\b\\d+\\s+(?:web3|crypto)\\s+(?:roles|opportunities|openings)\\b"
+]
 HIRING_PATTERNS = [
     r"\bwe are hiring\b", r"\bwe're hiring\b", r"\bnow hiring\b",
     r"\bhiring\b", r"\blooking for (?:a |an |the )?(?:community|moderator|mod|kol|influencer|shiller|raider|ambassador|growth|marketing|content|social|partnership|bd)",
@@ -200,6 +212,8 @@ def classify(row, now):
 
     if handle in AGGREGATOR_HANDLES or any(term in text for term in AGGREGATOR_TERMS):
         return False, "aggregator_or_job_roundup"
+    if any(re.search(pattern, text, re.I) for pattern in ROUNDUP_PATTERNS):
+        return False, "job_roundup_pattern"
     if any(re.search(pattern, text, re.I) for pattern in EDUCATIONAL_PATTERNS):
         return False, "educational_or_explanatory_post"
     if any(term in text for term in NOISE_TERMS):
