@@ -31,8 +31,8 @@ jobs:
 
       - name: Find developer and growth leads
         env:
-          BOT_TOKEN: \${{ secrets.BOT_TOKEN }}
-          CHAT_ID: \${{ secrets.CHAT_ID }}
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
           MAX_ALERTS_PER_RUN: "8"
         run: python dev_finder.py
 
