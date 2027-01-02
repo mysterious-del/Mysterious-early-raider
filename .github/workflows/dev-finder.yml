@@ -29,6 +29,9 @@ jobs:
       - name: Install dependencies
         run: python -m pip install requests
 
+      - name: Validate Dev Finder syntax
+        run: python -m py_compile dev_finder.py
+
       - name: Find developer and growth leads
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
