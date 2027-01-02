@@ -124,7 +124,7 @@ def main():
                 continue
             row["score"] = score(row)
             row["handle"] = get_handle(url)
-            if row["score"] >= 4 and row["handle"]:
+            if row["score"] >= 4:
                 candidates[url] = row
 
     ranked = sorted(candidates.values(), key=lambda x: x["score"], reverse=True)
@@ -132,7 +132,7 @@ def main():
     for row in ranked:
         if sent >= MAX_ALERTS:
             break
-        handle = "@" + row["handle"]
+        handle = "@" + row["handle"] if row["handle"] else "Not extracted — open the source link"
         msg = (
             "🕵️ MYSTERIOUS DEV FINDER\n\n"
             f"Lead: {row['title']}\n"
