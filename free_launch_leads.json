@@ -68,5 +68,19 @@
     "discovery_source": "DEX Screener latest token profiles",
     "first_seen": "2027-01-02T05:39:26.496687+00:00",
     "status": "SENT"
+  },
+  {
+    "id": "b9e3b0acaef092f920e994c4038b1145b2875890e63444487ad496c36342567a",
+    "x_handle": "selfpropagating",
+    "x_profile": "https://x.com/selfpropagating",
+    "chain": "Solana",
+    "token_address": "6swmMfDavfhBSgETLaYG1EQB8vYoC3vm3JKTwzFvpump",
+    "dexscreener_url": "https://dexscreener.com/solana/6swmmfdavfhbsgetlayg1eqb8vyoc3vm3jktwzfvpump",
+    "description": "launch self-propagating tokens that parasitize volume, proliferate autonomously, and metabolize fees into liquidity.",
+    "website": "https://selfpropagating.run/",
+    "updated_at": "Not provided by source",
+    "discovery_source": "DEX Screener latest token profiles",
+    "first_seen": "2027-01-02T05:44:18.814386+00:00",
+    "status": "SENT"
   }
 ]
