@@ -1,6 +1,7 @@
 import os
 import json
 import re
+from collections import Counter
 import hashlib
 import html
 import xml.etree.ElementTree as ET
@@ -124,16 +125,38 @@ def send(message):
 def main():
     seen = load_seen()
     candidates = {}
+    total_results = 0
+    direct_x_results = 0
+    rejected_hosts = Counter()
+    low_score = 0
     for query in QUERIES:
-        for row in search(query):
+        rows = search(query)
+        total_results += len(rows)
+        for row in rows:
             url = row["url"]
-            # Only accept direct X/Twitter posts or profiles, not third-party articles/guides.
-            if not url or not is_x_source(url) or url in candidates or url in seen:
+            if not url:
+                rejected_hosts["(empty URL)"] += 1
+                continue
+            if not is_x_source(url):
+                host = urlparse(url).netloc.lower() or "(no host)"
+                rejected_hosts[host] += 1
+                continue
+            direct_x_results += 1
+            if url in candidates or url in seen:
                 continue
             row["score"] = score(row)
             row["handle"] = get_handle(url)
             if row["score"] >= 4:
                 candidates[url] = row
+            else:
+                low_score += 1
+
+    print("Dev Finder diagnostics:", json.dumps({
+        "search_results_total": total_results,
+        "direct_x_results": direct_x_results,
+        "rejected_result_hosts": dict(rejected_hosts.most_common(10)),
+        "direct_x_results_below_score_threshold": low_score
+    }, indent=2))
 
     ranked = sorted(candidates.values(), key=lambda x: x["score"], reverse=True)
     sent = 0
