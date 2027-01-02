@@ -1,11 +1,10 @@
 import os
 import json
 import re
-from collections import Counter
-import hashlib
 import html
+from collections import Counter
 from urllib.parse import urlparse
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import requests
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
@@ -13,8 +12,9 @@ CHAT_ID = os.getenv("CHAT_ID", "").strip()
 TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "").strip()
 STATE_FILE = "dev_finder_seen.json"
 MAX_ALERTS = int(os.getenv("MAX_ALERTS_PER_RUN", "8"))
+MAX_AGE_DAYS = int(os.getenv("MAX_LEAD_AGE_DAYS", "60"))
 session = requests.Session()
-session.headers.update({"User-Agent": "MysteriousDevFinder/1.0"})
+session.headers.update({"User-Agent": "MysteriousDevFinder/2.0"})
 
 QUERIES = [
     'site:x.com ("community manager" OR moderator) (crypto OR web3 OR solana) (hiring OR looking OR wanted)',
@@ -26,91 +26,62 @@ QUERIES = [
     'site:x.com ("we are hiring" OR "join our team" OR "looking for") (crypto OR web3 OR solana) (community OR marketing OR growth)',
     'site:x.com (Solana OR web3 OR crypto) ("looking for moderator" OR "community manager" OR KOL OR ambassador)'
 ]
-INTENT = [
-    "looking for", "hiring", "we are hiring", "we're hiring", "join our team",
-    "community manager", "community moderator", "moderator", "ambassador",
-    "kol", "marketing", "growth partner", "contributors", "shiller",
-    "raider", "community team", "dm me", "reach out"
-]
-NOISE = ["course", "tutorial", "airdrop", "giveaway", "signals", "job board", "salary survey"]
 
-def clean(s):
-    return re.sub(r"\s+", " ", html.unescape(s or "")).strip()
+ROLE_TERMS = [
+    "community manager", "community moderator", "moderator", "mod",
+    "kol", "influencer", "shiller", "raider", "community lead",
+    "community growth", "growth manager", "growth lead", "marketing",
+    "ambassador", "content creator", "content writer", "social media",
+    "partnerships", "business development", "bd manager"
+]
+HIRING_PATTERNS = [
+    r"\bwe are hiring\b", r"\bwe're hiring\b", r"\bnow hiring\b",
+    r"\bhiring\b", r"\blooking for (?:a |an |the )?(?:community|moderator|mod|kol|influencer|shiller|raider|ambassador|growth|marketing|content|social|partnership|bd)",
+    r"\bseeking (?:a |an )?(?:community|moderator|mod|kol|influencer|shiller|raider|ambassador|growth|marketing|content|social|partnership|bd)",
+    r"\bjoin our team\b", r"\bapplications? (?:are )?open\b",
+    r"\bapply (?:now|here|today)\b", r"\bsubmit your application\b",
+    r"\bopen position\b", r"\bjob opening\b", r"\bvacancy\b",
+    r"\b(dm|message) (?:me|us)\b.*\b(role|position|work|team|hire)\b"
+]
+EDUCATIONAL_PATTERNS = [
+    r"\bwhat (?:is|are) (?:a |an )?(?:kol|moderator|community manager)\b",
+    r"\bhow to (?:get|find|become|land) (?:a |an )?(?:web3 |crypto )?(?:job|role|kol|moderator)\b",
+    r"\bhow to find true experts\b", r"\bcareer advice\b",
+    r"\bguide to (?:getting|finding|becoming)\b",
+    r"\bwhat are kols in marketing\b"
+]
+AGGREGATOR_TERMS = [
+    "allweb3jobs", "web3 jobs", "crypto jobs", "web3job", "cryptojobs",
+    "job board", "job listings", "jobs feed", "jobs by"
+]
+NOISE_TERMS = ["course", "tutorial", "airdrop", "giveaway", "signals", "salary survey"]
+
+def clean(value):
+    return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
 
 def load_seen():
     try:
-        with open(STATE_FILE, encoding="utf-8") as f:
-            data = json.load(f)
+        with open(STATE_FILE, encoding="utf-8") as file:
+            data = json.load(file)
         return set(data if isinstance(data, list) else [])
     except (OSError, ValueError):
         return set()
 
 def save_seen(seen):
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(sorted(seen), f, indent=2)
+    with open(STATE_FILE, "w", encoding="utf-8") as file:
+        json.dump(sorted(seen), file, indent=2)
 
 def get_handle(url, title="", description=""):
-    # Search RSS results sometimes place the X URL in the title/snippet.
-    candidates = [url, title, description]
-    for value in candidates:
-        match = re.search(r"(?:https?://)?(?:www\.)?(?:x\.com|twitter\.com)/([A-Za-z0-9_]{1,15})(?:/status/\d+)?", value or "", re.I)
+    # Also recover the author handle from an X /i/status link's snippet.
+    for value in (url, title, description):
+        match = re.search(
+            r"(?:https?://)?(?:www\.)?(?:x\.com|twitter\.com)/([A-Za-z0-9_]{1,15})(?:/status/\d+)?",
+            value or "", re.I
+        )
         if match and match.group(1).lower() not in ("search", "home", "explore", "i", "intent"):
             return match.group(1)
-    try:
-        p = urlparse(url)
-        host = p.netloc.lower().replace("www.", "")
-        if host not in ("x.com", "twitter.com"):
-            return ""
-        parts = [x for x in p.path.split("/") if x]
-        if parts and parts[0].lower() not in ("search", "home", "explore", "i", "intent"):
-            return parts[0] if re.fullmatch(r"[A-Za-z0-9_]{1,15}", parts[0]) else ""
-    except Exception:
-        pass
-    return ""
-
-def search(query):
-    """Search using Tavily, restricting results to direct X/Twitter domains."""
-    headers = {"Content-Type": "application/json"}
-    if TAVILY_API_KEY:
-        headers["Authorization"] = f"Bearer {TAVILY_API_KEY}"
-    else:
-        # Tavily supports limited keyless Search access for testing.
-        headers["X-Tavily-Access-Mode"] = "keyless"
-
-    payload = {
-        "query": query,
-        "search_depth": "basic",
-        "topic": "general",
-        "max_results": 20,
-        "include_answer": False,
-        "include_raw_content": False,
-        "include_domains": ["x.com", "twitter.com"],
-        "include_domains_mode": "restrict",
-        "language": "en"
-    }
-    try:
-        r = session.post(
-            "https://api.tavily.com/search",
-            headers=headers,
-            json=payload,
-            timeout=30
-        )
-        if r.status_code != 200:
-            print("Tavily search HTTP", r.status_code, r.text[:240])
-            return []
-        data = r.json()
-        rows = []
-        for item in data.get("results", []):
-            rows.append({
-                "title": clean(item.get("title", "")),
-                "url": clean(item.get("url", "")),
-                "description": clean(item.get("content", "")),
-                "date": clean(item.get("published_date", "") or "")
-            })
-        return rows
-    except (requests.RequestException, ValueError) as e:
-        print("Tavily search error:", str(e)[:200])
-        return []
+    match = re.search(r"@([A-Za-z0-9_]{1,15})", (title or "") + " " + (description or ""))
+    return match.group(1) if match else ""
 
 def is_x_source(url):
     try:
@@ -119,16 +90,108 @@ def is_x_source(url):
     except Exception:
         return False
 
-def score(row):
+def search(query):
+    headers = {"Content-Type": "application/json"}
+    if TAVILY_API_KEY:
+        headers["Authorization"] = f"Bearer {TAVILY_API_KEY}"
+    else:
+        headers["X-Tavily-Access-Mode"] = "keyless"
+    payload = {
+        "query": query, "search_depth": "basic", "topic": "general",
+        "max_results": 20, "include_answer": False,
+        "include_raw_content": False,
+        "include_domains": ["x.com", "twitter.com"],
+        "include_domains_mode": "restrict", "language": "en"
+    }
+    try:
+        response = session.post(
+            "https://api.tavily.com/search", headers=headers,
+            json=payload, timeout=30
+        )
+        if response.status_code != 200:
+            print("Tavily search HTTP", response.status_code, response.text[:240])
+            return []
+        results = []
+        for item in response.json().get("results", []):
+            results.append({
+                "title": clean(item.get("title", "")),
+                "url": clean(item.get("url", "")),
+                "description": clean(item.get("content", "")),
+                "date": clean(item.get("published_date", "") or "")
+            })
+        return results
+    except (requests.RequestException, ValueError) as error:
+        print("Tavily search error:", str(error)[:200])
+        return []
+
+def parse_date(value):
+    value = clean(value)
+    if not value:
+        return None
+    # Prefer an explicit ISO date, then common dates appearing in X snippets.
+    iso = re.search(r"\b(20\d{2}-\d{2}-\d{2})\b", value)
+    if iso:
+        try:
+            return datetime.strptime(iso.group(1), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        except ValueError:
+            pass
+    patterns = [
+        "%B %d, %Y", "%b %d, %Y", "%d %B %Y", "%d %b %Y",
+        "%B %d %Y", "%b %d %Y"
+    ]
+    for pattern in patterns:
+        for match in re.finditer(r"\b[A-Za-z]{3,9} \d{1,2},? \d{4}\b", value):
+            try:
+                return datetime.strptime(match.group(0).replace(",", ""), pattern.replace(",", "")).replace(tzinfo=timezone.utc)
+            except ValueError:
+                continue
+    return None
+
+def extract_post_date(row):
+    return parse_date(row.get("date", "")) or parse_date(row.get("title", "") + " " + row.get("description", ""))
+
+def expired_deadline(text, now):
+    # Only reject a clearly stated deadline that can be parsed confidently.
+    patterns = [
+        r"(?:deadline|apply by|applications? close|closes? on|before)\s*[:\-]?\s*([A-Z][a-z]+\s+\d{1,2},?\s+20\d{2})",
+        r"(?:deadline|apply by|applications? close|closes? on|before)\s*[:\-]?\s*(20\d{2}-\d{2}-\d{2})"
+    ]
+    for pattern in patterns:
+        match = re.search(pattern, text, re.I)
+        if match:
+            deadline = parse_date(match.group(1))
+            if deadline and deadline.date() < now.date():
+                return deadline
+    return None
+
+def classify(row, now):
     text = (row["title"] + " " + row["description"]).lower()
-    points = sum(2 for word in INTENT if word in text)
-    if any(word in text for word in NOISE):
-        points -= 5
-    if "web3" in text or "crypto" in text or "solana" in text or "token" in text:
-        points += 2
-    if get_handle(row["url"]):
-        points += 2
-    return points
+    if any(re.search(pattern, text, re.I) for pattern in EDUCATIONAL_PATTERNS):
+        return False, "educational_or_explanatory_post"
+    if any(term in text for term in NOISE_TERMS):
+        return False, "noise_content"
+    role_hits = [term for term in ROLE_TERMS if term in text]
+    hiring_hits = [pattern for pattern in HIRING_PATTERNS if re.search(pattern, text, re.I)]
+    if not role_hits:
+        return False, "no_relevant_role"
+    if not hiring_hits:
+        return False, "no_explicit_hiring_signal"
+
+    deadline = expired_deadline(text, now)
+    if deadline:
+        return False, "expired_deadline"
+
+    post_date = extract_post_date(row)
+    if post_date and (now - post_date).days > MAX_AGE_DAYS:
+        return False, "stale_post"
+
+    aggregator = any(term in text for term in AGGREGATOR_TERMS)
+    row["role_hits"] = role_hits[:3]
+    row["post_date"] = post_date.isoformat() if post_date else ""
+    row["lead_type"] = "REPOST / AGGREGATOR" if aggregator else "POTENTIAL DIRECT OPPORTUNITY"
+    row["score"] = 10 + min(len(role_hits), 4) * 2 + min(len(hiring_hits), 3)
+    row["handle"] = get_handle(row["url"], row["title"], row["description"])
+    return True, "qualified_repost" if aggregator else "qualified_direct"
 
 def send(message):
     if not BOT_TOKEN or not CHAT_ID:
@@ -136,32 +199,33 @@ def send(message):
         print(message)
         return False
     try:
-        r = session.post(
+        response = session.post(
             f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
             json={"chat_id": CHAT_ID, "text": message, "disable_web_page_preview": True},
             timeout=20
         )
-        print("Telegram:", r.status_code, r.text[:180])
-        return r.ok
-    except requests.RequestException as e:
-        print("Telegram error:", str(e)[:160])
+        print("Telegram:", response.status_code, response.text[:180])
+        return response.ok
+    except requests.RequestException as error:
+        print("Telegram error:", str(error)[:160])
         return False
 
 def main():
+    now = datetime.now(timezone.utc)
     seen = load_seen()
     candidates = {}
     total_results = 0
     direct_x_results = 0
     rejected_hosts = Counter()
-    low_score = 0
+    rejected_reasons = Counter()
     query_diagnostics = []
+
     for query in QUERIES:
         rows = search(query)
         total_results += len(rows)
         query_x_results = sum(1 for row in rows if is_x_source(row["url"]))
         query_diagnostics.append({
-            "query": query,
-            "results": len(rows),
+            "query": query, "results": len(rows),
             "direct_x_results": query_x_results
         })
         for row in rows:
@@ -170,53 +234,56 @@ def main():
                 rejected_hosts["(empty URL)"] += 1
                 continue
             if not is_x_source(url):
-                host = urlparse(url).netloc.lower() or "(no host)"
-                rejected_hosts[host] += 1
+                rejected_hosts[urlparse(url).netloc.lower() or "(no host)"] += 1
                 continue
             direct_x_results += 1
             if url in candidates or url in seen:
                 continue
-            row["score"] = score(row)
-            row["handle"] = get_handle(url)
-            if row["score"] >= 4:
+            accepted, reason = classify(row, now)
+            if accepted:
                 candidates[url] = row
             else:
-                low_score += 1
+                rejected_reasons[reason] += 1
 
     print("Dev Finder query diagnostics:", json.dumps(query_diagnostics, indent=2))
-    print("Dev Finder diagnostics:", json.dumps({
+    print("Dev Finder qualification diagnostics:", json.dumps({
         "search_results_total": total_results,
         "direct_x_results": direct_x_results,
         "rejected_result_hosts": dict(rejected_hosts.most_common(10)),
-        "direct_x_results_below_score_threshold": low_score
+        "rejected_by_reason": dict(rejected_reasons.most_common())
     }, indent=2))
 
-    ranked = sorted(candidates.values(), key=lambda x: x["score"], reverse=True)
+    ranked = sorted(candidates.values(), key=lambda item: item["score"], reverse=True)
     sent = 0
     for row in ranked:
         if sent >= MAX_ALERTS:
             break
         handle = "@" + row["handle"] if row["handle"] else "Not extracted — open the source link"
-        msg = (
+        context = row["description"][:650] or "No snippet returned"
+        date_label = row["date"] or (row["post_date"][:10] if row["post_date"] else "Date unavailable")
+        message = (
             "🕵️ MYSTERIOUS DEV FINDER\n\n"
+            f"Lead type: {row['lead_type']}\n"
             f"Lead: {row['title']}\n"
             f"X: {handle}\n"
             f"Match score: {row['score']}\n"
-            f"Context: {row['description'][:500] or 'No snippet returned'}\n"
-            f"Found: {row['date'] or 'Date unavailable'}\n"
-            f"Link: {row['url']}"
+            f"Relevant roles: {', '.join(row['role_hits'])}\n"
+            f"Context: {context}\n"
+            f"Found: {date_label}\n"
+            f"Link: {row['url']}\n\n"
+            "Please verify the original post and application status before outreach."
         )
-        if send(msg):
+        if send(message):
             seen.add(row["url"])
             sent += 1
 
     save_seen(seen)
     print(json.dumps({
         "checked_queries": len(QUERIES),
-        "new_candidates": len(ranked),
+        "qualified_candidates": len(ranked),
         "alerts_sent": sent,
         "seen_total": len(seen),
-        "checked_at_utc": datetime.now(timezone.utc).isoformat()
+        "checked_at_utc": now.isoformat()
     }, indent=2))
 
 if __name__ == "__main__":
