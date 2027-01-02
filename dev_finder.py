@@ -23,7 +23,7 @@ QUERIES = [
     'site:x.com Solana project "DM me" OR "reach out" community',
     'site:twitter.com crypto web3 "community manager" hiring OR looking',
     'site:x.com crypto project "we are hiring" OR "join our team"',
-    'Solana web3 crypto project looking for moderator community manager KOL X'
+    'site:x.com Solana web3 crypto project looking for moderator community manager KOL'
 ]
 INTENT = [
     "looking for", "hiring", "we are hiring", "we're hiring", "join our team",
@@ -86,6 +86,13 @@ def search(query):
         print("Search error:", str(e)[:160])
         return []
 
+def is_x_source(url):
+    try:
+        host = urlparse(url).netloc.lower().split(":")[0]
+        return host in ("x.com", "www.x.com", "twitter.com", "www.twitter.com")
+    except Exception:
+        return False
+
 def score(row):
     text = (row["title"] + " " + row["description"]).lower()
     points = sum(2 for word in INTENT if word in text)
@@ -120,7 +127,8 @@ def main():
     for query in QUERIES:
         for row in search(query):
             url = row["url"]
-            if not url or url in candidates or url in seen:
+            # Only accept direct X/Twitter posts or profiles, not third-party articles/guides.
+            if not url or not is_x_source(url) or url in candidates or url in seen:
                 continue
             row["score"] = score(row)
             row["handle"] = get_handle(url)
